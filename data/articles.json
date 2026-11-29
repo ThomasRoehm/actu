@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:01:02.111600+00:00",
+  "generatedAt": "2026-11-29T08:10:39.453850+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
+      "lastSuccessAt": "2026-11-29T08:10:39.453850+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "L’iPhone fête ses 19 ans en France… et il ne fonctionnera plus dans deux semaines",
+      "url": "https://www.numerama.com/tech/2386125-liphone-fete-ses-19-ans-en-france-et-il-ne-fonctionnera-plus-dans-deux-semaines.html",
+      "publishedAt": "2026-11-29T08:02:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Avengers Doomsday : quand le vrai Marvel ressemble à l’AI slop qui l’imite",
+      "url": "https://www.clubic.com/dossier-641452-avengers-doomsday-quand-le-vrai-marvel-ressemble-a-l-ai-slop-qui-l-imite.html",
+      "publishedAt": "2026-11-29T08:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "J’ai testé le SSD Kingston IronKey Vault Privacy 80 : un coffre-fort pour vos plus gros secrets",
+      "url": "https://www.presse-citron.net/kingston-ironkey-vault-privacy-80-test/",
+      "publishedAt": "2026-11-29T08:00:24+00:00"
+    },
     {
       "source": "gnt",
       "title": "VIH : une chute de 18 % des aides menace la lutte contre le sida",
       "url": "https://www.generation-nt.com/actualites/vih-chute-aides-menace-fin-sida-2085099",
       "publishedAt": "2026-11-29T08:00:01+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Black Friday en direct : les meilleures offres encore valables ce week-end, jusqu'au Cyber Monday",
+      "url": "https://www.clubic.com/actualite-639082-black-friday-2026-en-direct-les-meilleures-offres-tech-mises-a-jour-en-continu.html",
+      "publishedAt": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Fumée, pixels verts et consoles mortes : GTA 6 a un problème avec certaines PS5",
+      "url": "https://www.journaldugeek.com/2026/11/29/fumee-pixels-verts-et-consoles-mortes-gta-6-a-un-probleme-avec-certaines-ps5/",
+      "publishedAt": "2026-11-29T07:58:53+00:00"
     },
     {
       "source": "basketusa",
@@ -259,7 +289,7 @@
       "source": "basketusa",
       "title": "Le Magic se venge des Wizards",
       "url": "https://www.basketusa.com/news/965167/le-magic-se-venge-des-wizards/",
-      "publishedAt": "2026-11-29T05:19:47+00:00"
+      "publishedAt": "2026-11-29T04:19:47+00:00"
     },
     {
       "source": "clubic",
@@ -350,12 +380,6 @@
       "title": "Les puces Nvidia les plus puissantes découvertes en Chine sur un site lié à Alice Huang",
       "url": "https://www.clubic.com/actualite-641674-les-puces-nvidia-les-plus-puissantes-decouvertes-en-chine-sur-un-site-lie-a-alice-huang.html",
       "publishedAt": "2026-11-28T16:59:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday en direct : les meilleures offres encore valables ce week-end, jusqu'au Cyber Monday",
-      "url": "https://www.clubic.com/actualite-639082-black-friday-2026-en-direct-les-meilleures-offres-tech-mises-a-jour-en-continu.html",
-      "publishedAt": "2026-11-28T16:53:00+00:00"
     },
     {
       "source": "numerama",
@@ -2888,18 +2912,6 @@
       "title": "GTA 6 a failli avoir un parc d’attractions inspiré de Disney World",
       "url": "https://www.numerama.com/pop-culture/2385841-gta-6-a-failli-avoir-un-parc-dattractions-inspire-de-disney-world.html",
       "publishedAt": "2026-11-27T08:11:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'Agence France-Presse frappée par une cyberattaque",
-      "url": "https://www.generation-nt.com/actualites/afp-forum-cyberattaque-medias-2085174",
-      "publishedAt": "2026-11-27T08:05:50+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Malgré sa maladresse, Carter Bryant ne doit pas hésiter",
-      "url": "https://www.basketusa.com/news/964611/malgre-sa-maladresse-carter-bryant-ne-doit-pas-hesiter/",
-      "publishedAt": "2026-11-27T08:05:37+00:00"
     },
     {
       "source": "boulet",
