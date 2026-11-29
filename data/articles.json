@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:50:38.653582+00:00",
+  "generatedAt": "2026-11-29T08:01:02.111600+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T07:50:38.653582+00:00"
+      "lastSuccessAt": "2026-11-29T08:01:02.111600+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "VIH : une chute de 18 % des aides menace la lutte contre le sida",
+      "url": "https://www.generation-nt.com/actualites/vih-chute-aides-menace-fin-sida-2085099",
+      "publishedAt": "2026-11-29T08:00:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Zach LaVine dément vouloir quitter les Kings",
+      "url": "https://www.basketusa.com/news/965198/zach-lavine-dement-vouloir-quitter-les-kings/",
+      "publishedAt": "2026-11-29T07:54:22+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "L'app My BMW permet de créer des raccourcis Siri !",
@@ -172,16 +184,16 @@
       "publishedAt": "2026-11-29T07:30:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Kel’el Ware a franchi un cap",
-      "url": "https://www.basketusa.com/news/965208/le-mvp-de-la-nuit-kelel-ware-a-franchi-un-cap/",
-      "publishedAt": "2026-11-29T07:29:35+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Mises à jour et téléchargements de la semaine",
       "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085200",
       "publishedAt": "2026-11-29T07:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Brandon Miller, un cauchemar dans le cauchemar des Hornets",
+      "url": "https://www.basketusa.com/news/965212/brandon-miller-un-cauchemar-dans-le-cauchemar-des-hornets/",
+      "publishedAt": "2026-11-29T07:05:50+00:00"
     },
     {
       "source": "iphon",
@@ -221,9 +233,9 @@
     },
     {
       "source": "basketusa",
-      "title": "Brandon Miller, un cauchemar dans le cauchemar des Hornets",
-      "url": "https://www.basketusa.com/news/965212/brandon-miller-un-cauchemar-dans-le-cauchemar-des-hornets/",
-      "publishedAt": "2026-11-29T06:05:50+00:00"
+      "title": "Le MVP de la nuit | Kel’el Ware a franchi un cap",
+      "url": "https://www.basketusa.com/news/965208/le-mvp-de-la-nuit-kelel-ware-a-franchi-un-cap/",
+      "publishedAt": "2026-11-29T06:29:35+00:00"
     },
     {
       "source": "basketusa",
@@ -2888,60 +2900,6 @@
       "title": "Malgré sa maladresse, Carter Bryant ne doit pas hésiter",
       "url": "https://www.basketusa.com/news/964611/malgre-sa-maladresse-carter-bryant-ne-doit-pas-hesiter/",
       "publishedAt": "2026-11-27T08:05:37+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "WhatsApp : Meta s'apprête à vendre des eSIM de voyage, mais plusieurs détails importants manquent",
-      "url": "https://www.clubic.com/actualite-641341-whatsapp-meta-s-apprete-a-vendre-des-esim-de-voyage-mais-plusieurs-details-importants-manquent.html",
-      "publishedAt": "2026-11-27T08:01:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’ANSM lance une alerte après plusieurs erreurs médicales liées à l’IA",
-      "url": "https://www.journaldugeek.com/2026/11/27/lansm-lance-une-alerte-apres-plusieurs-erreurs-medicales-liees-a-lia/",
-      "publishedAt": "2026-11-27T08:00:25+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Samsung lance le premier écran gaming à 1 100 images par seconde en HD, mais il y a 2 conditions majeures",
-      "url": "https://www.presse-citron.net/samsung-lance-le-premier-ecran-gaming-a-1-100-images-par-seconde-en-hd-mais-il-y-a-2-conditions-majeures/",
-      "publishedAt": "2026-11-27T08:00:21+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Face à l’IA, Last.fm restreint son API et inquiète ses utilisateurs",
-      "url": "https://www.macg.co/services/2026/11/face-lia-lastfm-restreint-son-api-et-inquiete-ses-utilisateurs-312699",
-      "publishedAt": "2026-11-27T08:00:14+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Quiz] Avez-vous bien suivi la 11e semaine de saison régulière en NFL ?",
-      "url": "https://touchdownactu.com/361906/quiz-avez-vous-bien-suivi-la-11e-semaine-de-saison-reguliere-en-nfl/",
-      "publishedAt": "2026-11-27T08:00:04+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Victime d’une cyberattaque, l’Agence France-Presse ferme brutalement l’accès à une de ses plateformes : voici ce que l’on sait",
-      "url": "https://www.numerama.com/cyberguerre/2385847-victime-dune-cyberattaque-lagence-france-presse-ferme-brutalement-lacces-a-une-de-ses-plateformes-voici-ce-que-lon-sait.html",
-      "publishedAt": "2026-11-27T07:58:12+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Cyberattaque contre l’AFP : quand les pirates perturbent toute la chaîne de l’information",
-      "url": "https://www.mac4ever.com/ia/199332-cyberattaque-contre-l-afp-quand-les-pirates-perturbent-toute-la-chaine-de-l-information",
-      "publishedAt": "2026-11-27T07:56:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Oscar Wembanyama, un autre chemin vers la NBA ?",
-      "url": "https://www.basketusa.com/news/964228/oscar-wembanyama-un-autre-chemin-vers-la-nba/",
-      "publishedAt": "2026-11-27T07:54:53+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 20 Pro : Apple prépare une édition qui risque de coûter très cher",
-      "url": "https://www.iphon.fr/post/iphone-20-pro-2027-edition-anniversaire-limite-ceramique-rumeur",
-      "publishedAt": "2026-11-27T07:53:54+00:00"
     },
     {
       "source": "boulet",
