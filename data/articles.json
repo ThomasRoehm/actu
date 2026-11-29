@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:01:04.944020+00:00",
+  "generatedAt": "2026-11-29T19:10:41.340968+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T19:01:04.944020+00:00"
+      "lastSuccessAt": "2026-11-29T19:10:41.340968+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "« Écoute-moi bien, crétin » : ce jeu vous transforme en larbin d’une IA tyrannique, persuadée que vous êtes son agent",
+      "url": "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html",
+      "publishedAt": "2026-11-29T19:10:00+00:00"
+    },
     {
       "source": "gnt",
       "title": "Comment une simple tige de lotus peut-elle produire du courant électrique jour et nuit ?",
@@ -682,6 +688,12 @@
       "publishedAt": "2026-11-29T09:32:15+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le Heat remet en cause le format de la NBA Cup",
+      "url": "https://www.basketusa.com/news/965236/le-heat-remet-en-cause-le-format-de-la-nba-cup/",
+      "publishedAt": "2026-11-29T09:30:07+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Cet édulcorant courant augmente le risque d'AVC de 25 %",
       "url": "https://www.generation-nt.com/actualites/edulcorant-courant-augmente-risque-avc-25-2085196",
@@ -794,12 +806,6 @@
       "title": "Cet ingénieur d'AWS fait parler un ordinateur de 1984 à l'IA, et il a un message fort pour les développeurs",
       "url": "https://www.clubic.com/actualite-641569-cet-ingenieur-d-aws-fait-parler-un-ordinateur-de-1984-a-l-ia-et-il-a-un-message-fort-pour-les-developpeurs.html",
       "publishedAt": "2026-11-29T08:31:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Heat remet en cause le format de la NBA Cup",
-      "url": "https://www.basketusa.com/news/965236/le-heat-remet-en-cause-le-format-de-la-nba-cup/",
-      "publishedAt": "2026-11-29T08:30:07+00:00"
     },
     {
       "source": "basketusa",
@@ -1922,24 +1928,6 @@
       "title": "L'Ukraine abat un drone à réaction russe avec le laser Blysk",
       "url": "https://www.generation-nt.com/actualites/ukraine-abat-drone-reaction-laser-blysk-2085150",
       "publishedAt": "2026-11-27T19:15:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Bleus valident leur billet pour la Coupe du monde 2027 !",
-      "url": "https://www.basketusa.com/news/964846/les-bleus-valident-leur-billet-pour-la-coupe-du-monde-2027/",
-      "publishedAt": "2026-11-27T19:07:10+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Un œil gigantesque de 45 kilomètres de diamètre se cache au cœur du Sahara : visible depuis l’espace, c’est l’un des paysages les plus étonnants de la planète",
-      "url": "https://www.journaldugeek.com/2026/11/27/oeil-gigantesque-45-kilometres-diametre-cache-sahara-visible-depuis-lespace-paysages-plus-etonnants-planete/",
-      "publishedAt": "2026-11-27T19:02:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Curiosity fête ses 15 ans de mission : le petit rover de la NASA qui devait survivre deux ans sur Mars est toujours là",
-      "url": "https://www.presse-citron.net/curiosity-fete-15-ans-mission-petit-rover-nasa-devait-survivre-deux-ans-mars-toujours-la/",
-      "publishedAt": "2026-11-27T19:01:11+00:00"
     },
     {
       "source": "boulet",
