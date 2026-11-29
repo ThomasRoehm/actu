@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:20:37.796593+00:00",
+  "generatedAt": "2026-11-29T15:30:53.372218+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T15:20:37.796593+00:00"
+      "lastSuccessAt": "2026-11-29T15:30:53.372218+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Patrick Williams : « Si je ne joue pas, est-ce que j’abandonne ? »",
+      "url": "https://www.basketusa.com/news/965271/patrick-williams-si-je-ne-joue-pas-est-ce-que-jabandonne/",
+      "publishedAt": "2026-11-29T15:21:56+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Le gestionnaire de mots de passe pCloud touché par une cyberattaque, quelles données sont concernées ?",
+      "url": "https://www.macg.co/services/2026/11/pcloud-confirme-avoir-ete-victime-dune-cyberattaque-apres-des-alertes-de-connexions-inhabituelles-quelles-donnees-sont-concernees-312739",
+      "publishedAt": "2026-11-29T15:20:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "« Tu as raison » : pourquoi les chatbots IA sont-ils si prompts à nous flatter et si réticents à nous contredire ?",
@@ -152,6 +164,12 @@
       "title": "1Password a été piraté, les coffres-forts ont été épargnés",
       "url": "https://www.journaldugeek.com/2026/11/29/1password-a-ete-pirate-les-coffres-forts-ont-ete-epargnes/",
       "publishedAt": "2026-11-29T15:02:04+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Quantum Systems bat le record du monde avec son drone électrique à 727 km/h",
+      "url": "https://www.generation-nt.com/actualites/quantum-systems-record-electrique-727-kmh-2085171",
+      "publishedAt": "2026-11-29T15:00:01+00:00"
     },
     {
       "source": "numerama",
@@ -2114,42 +2132,6 @@
       "title": "Un trou de la couche d’ozone record et pourtant la situation n’est pas si grave : comment est-ce possible ?",
       "url": "https://www.numerama.com/sciences/2386087-un-trou-de-la-couche-dozone-record-et-pourtant-la-situation-nest-pas-si-grave-comment-est-ce-possible.html",
       "publishedAt": "2026-11-27T15:31:24+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Black Friday Fnac et Darty : les AirPods et les caméras DJI en promotion uniquement aujourd'hui",
-      "url": "https://www.generation-nt.com/actualites/black-friday-fnac-darty-airpods-5-magsafe-pro-3-camera-sport-dji-osmo-pocket-4-action-6-2085195",
-      "publishedAt": "2026-11-27T15:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday Cybertek : 4 PC gamer 100 % AMD en promo, du AMD Ryzen™ 7 8700F au 9800X3D",
-      "url": "https://www.clubic.com/actualite-640873-black-friday-cybertek-4-pc-gamer-100-amd-en-promo-du-amd-ryzen-7-8700f-au-9800x3d.html",
-      "publishedAt": "2026-11-27T15:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le Mordor, là où siège le volcan Orodruin : d’où vient ce nom dans Les Anneaux de pouvoir",
-      "url": "https://www.numerama.com/pop-culture/1137948-le-mordor-la-ou-siege-le-volcan-orodruin-dou-vient-ce-nom-dans-les-anneaux-de-pouvoir.html",
-      "publishedAt": "2026-11-27T15:27:41+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Hollow Knight Silksong : l’extension Sea of Sorrow sort dans à peine deux semaines et elle sera gratuite !",
-      "url": "https://www.journaldugeek.com/2026/11/27/hollow-knight-silksong-lextension-sea-of-sorrow-sort-dans-a-peine-deux-semaines-et-elle-sera-gratuite/",
-      "publishedAt": "2026-11-27T15:25:57+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "PlayStation Plus : les trois jeux offerts en décembre 2026",
-      "url": "https://www.generation-nt.com/actualites/playstation-plus-trois-jeux-decembre-2026-2085149",
-      "publishedAt": "2026-11-27T15:25:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "SAP, une des plus grosses sociétés européennes, pourrait licencier 10 000 personnes à cause de l'IA",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/11/sap-une-des-plus-grosses-societes-europeennes-pourrait-licencier-10-000-personnes-cause-de-lia-312717",
-      "publishedAt": "2026-11-27T15:25:00+00:00"
     },
     {
       "source": "boulet",
