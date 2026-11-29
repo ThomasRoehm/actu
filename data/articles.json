@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:20:40.690029+00:00",
+  "generatedAt": "2026-11-29T17:30:53.738312+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T17:20:40.690029+00:00"
+      "lastSuccessAt": "2026-11-29T17:30:53.738312+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Claude Ship valide le code à la place de vos collègues, Quad9 quitte la France, 1Password se fait pirater via un simple compte GitHub : on vous raconte la semaine Cyberguerre",
+      "url": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html",
+      "publishedAt": "2026-11-29T17:30:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Une plante proche du tabac modifiée pour produire un anticancéreux",
+      "url": "https://www.generation-nt.com/actualites/plante-proche-tabac-modifiee-anticancereux-2085193",
+      "publishedAt": "2026-11-29T17:10:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "GTA 6 – Comment débloquer les 5 véhicules rétro de GTA V et GTA Vice City ?",
@@ -742,6 +754,12 @@
       "publishedAt": "2026-11-29T08:31:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
+      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
+      "publishedAt": "2026-11-29T08:21:03+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Test du BenQ MA270UP : le 4K brillant pensé pour le Mac",
       "url": "https://www.mac4ever.com/mac/199248-test-du-benq-ma270up-le-4k-brillant-pense-pour-le-mac",
@@ -842,12 +860,6 @@
       "title": "Le MVP de la nuit | Kel’el Ware a franchi un cap",
       "url": "https://www.basketusa.com/news/965208/le-mvp-de-la-nuit-kelel-ware-a-franchi-un-cap/",
       "publishedAt": "2026-11-29T07:29:35+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
-      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
-      "publishedAt": "2026-11-29T07:21:03+00:00"
     },
     {
       "source": "gnt",
@@ -1976,18 +1988,6 @@
       "title": "Orange et Ligue 1+ font entrer le Dolby Atmos dans le championnat, mais sur un seul décodeur !",
       "url": "https://www.clubic.com/actualite-641491-orange-et-ligue-1-font-entrer-le-dolby-atmos-dans-le-championnat-mais-sur-un-seul-decodeur.html",
       "publishedAt": "2026-11-27T17:35:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday : l’iPhone 18 Pro est à 1 279€ au lieu de 1 479€, avec un forfait 250 Go à 12,99€/mois",
-      "url": "https://www.clubic.com/bons-plans-641533-black-friday-l-iphone-18-pro-est-a-1-279-au-lieu-de-1-479-avec-un-forfait-250-go-a-12-99-mois.html",
-      "publishedAt": "2026-11-27T17:26:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Les puces pèsent désormais plus que le pétrole dans les échanges mondiaux",
-      "url": "https://www.generation-nt.com/actualites/puces-depassent-petrole-echanges-mondiaux-2085162",
-      "publishedAt": "2026-11-27T17:25:01+00:00"
     },
     {
       "source": "boulet",
