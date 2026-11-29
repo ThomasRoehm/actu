@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:40:39.096619+00:00",
+  "generatedAt": "2026-11-29T09:50:40.607723+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T09:40:39.096619+00:00"
+      "lastSuccessAt": "2026-11-29T09:50:40.607723+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Les Anneaux de pouvoir : comment la série a forgé un deuxième Anneau unique ?",
+      "url": "https://www.journaldugeek.com/dossier/les-anneaux-de-pouvoir-comment-la-serie-a-forge-un-deuxieme-anneau-unique/",
+      "publishedAt": "2026-11-29T09:34:18+00:00"
+    },
     {
       "source": "presse",
       "title": "Dons d’argent aux enfants : d’énormes changements sont prévus en 2027",
@@ -2708,42 +2714,6 @@
       "title": "Black Friday : on vous présente les 5 meilleures offres iPhone du jour (iPhone 17 Pro, 16, 15…)",
       "url": "https://www.iphon.fr/post/black-friday-meilleures-offres-iphone-2026",
       "publishedAt": "2026-11-27T09:51:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Windows 11 distribue des pilotes Intel obsolètes et vulnérables via Windows Update",
-      "url": "https://www.clubic.com/actualite-641263-windows-update-repropose-un-pilote-intel-que-microsoft-defender-juge-vulnerable-meme-apres-sa-suppression.html",
-      "publishedAt": "2026-11-27T09:50:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Black Friday : notre podium du jour (Nothing Headphone 1, souris Logitech G502 X PLUS, iPad Air 13\" M4)",
-      "url": "https://www.generation-nt.com/actualites/casque-nothing-headphone-1-souris-gaming-logitech-g502-x-plus-ipad-air-m4-black-friday-promos-pas-cher-2085182",
-      "publishedAt": "2026-11-27T09:45:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Les mathématiques sont infinies » : face à la puissance de l’IA, le médaillé Fields Terence Tao a un plan, les maths 2.0",
-      "url": "https://www.numerama.com/tech/2385877-les-mathematiques-sont-infinies-face-a-la-puissance-de-lia-le-medaille-fields-terence-tao-a-un-plan-les-maths-2-0.html",
-      "publishedAt": "2026-11-27T09:45:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Le patch qui pourrait débrider les iMac Retina sous Linux",
-      "url": "https://korben.info/linux-imac-ecrans-tuiles.html",
-      "publishedAt": "2026-11-27T09:44:17+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le déclic des Mavericks est venu à l’entraînement",
-      "url": "https://www.basketusa.com/news/964605/le-declic-des-mavericks-est-venu-a-lentrainement/",
-      "publishedAt": "2026-11-27T09:43:42+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le casque Beats Solo 4 bradé à moitié prix pour le Black Friday : une bonne idée cadeau !",
-      "url": "https://www.mac4ever.com/audio/199340-le-casque-beats-solo-4-brade-a-moitie-prix-pour-le-black-friday-une-bonne-idee-cadeau",
-      "publishedAt": "2026-11-27T09:42:33+00:00"
     },
     {
       "source": "boulet",
