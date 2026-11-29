@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:40:46.550465+00:00",
+  "generatedAt": "2026-11-29T10:50:38.952223+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T10:40:46.550465+00:00"
+      "lastSuccessAt": "2026-11-29T10:50:38.952223+00:00"
     }
   ],
   "articles": [
@@ -520,6 +520,12 @@
       "publishedAt": "2026-11-28T18:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Des Sixers très diminués à Houston",
+      "url": "https://www.basketusa.com/news/965135/programme-du-soir-des-sixers-tres-diminues-a-houston/",
+      "publishedAt": "2026-11-28T18:28:26+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "MacBook PROLED XDR, le GRAND Test !⎜ORLM-608",
       "url": "https://www.mac4ever.com/mac/199363-macbook-proled-xdr-le-grand-test-orlm-608",
@@ -554,12 +560,6 @@
       "title": "Comment des robots soudeurs automatisés vont bâtir nos futures infrastructures dans l'espace",
       "url": "https://www.generation-nt.com/actualites/lockheed-martin-soudure-robotique-espace-base-lune-construction-2085085",
       "publishedAt": "2026-11-28T17:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Des Sixers très diminués à Houston",
-      "url": "https://www.basketusa.com/news/965135/programme-du-soir-des-sixers-tres-diminues-a-houston/",
-      "publishedAt": "2026-11-28T17:28:26+00:00"
     },
     {
       "source": "clubic",
@@ -2588,18 +2588,6 @@
       "title": "Le géant allemand SAP visé par une cyberattaque, l'IA soupçonnée d'avoir aidé les pirates",
       "url": "https://www.clubic.com/actualite-641392-le-geant-allemand-sap-vise-par-une-cyberattaque-l-ia-soupconnee-d-avoir-aide-les-pirates.html",
       "publishedAt": "2026-11-27T10:51:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "C’est parti : le Black Friday Pixmania débarque avec jusqu’à -75 % et des codes promo !",
-      "url": "https://www.generation-nt.com/actualites/iphone-17-pro-max-xiaomi-17t-pad-8-pro-samsung-galaxy-watch-ultra2-s26-aspirateur-dyson-pixmania-promos-pas-cher-black-friday-2085183",
-      "publishedAt": "2026-11-27T10:50:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Black Friday : MacPaw dévoile ses offres CleanMyMac et ça valait le coup d’attendre !",
-      "url": "https://www.iphon.fr/post/black-friday-macpaw-devoile-ses-offres-cleanmymac-et-ca-valait-le-coup-dattendre",
-      "publishedAt": "2026-11-27T10:42:11+00:00"
     },
     {
       "source": "boulet",
