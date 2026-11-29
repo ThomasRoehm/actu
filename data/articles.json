@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:30:54.900549+00:00",
+  "generatedAt": "2026-11-29T18:40:45.726456+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T18:30:54.900549+00:00"
+      "lastSuccessAt": "2026-11-29T18:40:45.726456+00:00"
     }
   ],
   "articles": [
@@ -796,12 +796,6 @@
       "publishedAt": "2026-11-29T08:30:07+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
-      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
-      "publishedAt": "2026-11-29T08:21:03+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Test du BenQ MA270UP : le 4K brillant pensé pour le Mac",
       "url": "https://www.mac4ever.com/mac/199248-test-du-benq-ma270up-le-4k-brillant-pense-pour-le-mac",
@@ -902,6 +896,12 @@
       "title": "Le MVP de la nuit | Kel’el Ware a franchi un cap",
       "url": "https://www.basketusa.com/news/965208/le-mvp-de-la-nuit-kelel-ware-a-franchi-un-cap/",
       "publishedAt": "2026-11-29T07:29:35+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
+      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
+      "publishedAt": "2026-11-29T07:21:03+00:00"
     },
     {
       "source": "gnt",
@@ -1952,18 +1952,6 @@
       "title": "Nikola Vucevic a du mal à se faire à son rôle réduit au Magic",
       "url": "https://www.basketusa.com/news/964831/nikola-vucevic-a-du-mal-a-se-faire-a-son-role-reduit-au-magic/",
       "publishedAt": "2026-11-27T18:42:07+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Rayman Legends Retold dévoile son histoire et son embargo",
-      "url": "https://www.generation-nt.com/actualites/rayman-legends-retold-histoire-embargo-2085143",
-      "publishedAt": "2026-11-27T18:40:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Les Anneaux de pouvoir : pourquoi Sauron a-t-il pris cette décision surprise à la fin de la saison 3 ?",
-      "url": "https://www.numerama.com/pop-culture/2386767-les-anneaux-de-pouvoir-pourquoi-sauron-a-t-il-pris-cette-decision-surprise-a-la-fin-de-la-saison-3.html",
-      "publishedAt": "2026-11-27T18:31:00+00:00"
     },
     {
       "source": "boulet",
