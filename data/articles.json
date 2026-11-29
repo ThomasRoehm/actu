@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:30:53.015345+00:00",
+  "generatedAt": "2026-11-29T08:40:40.436919+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     },
     {
       "id": "boulet",
@@ -131,21 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
+      "lastSuccessAt": "2026-11-29T08:40:40.436919+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Black Friday Amazon : les 100 meilleures offres tech du week-end (Apple, Samsung, Dyson…)",
+      "url": "https://www.clubic.com/bons-plans-641656-black-friday-amazon-apple-samsung-dyson-voici-nos-100-offres-tech-preferees-du-week-end.html",
+      "publishedAt": "2026-11-29T08:36:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cet ingénieur d'AWS fait parler un ordinateur de 1984 à l'IA, et il a un message fort pour les développeurs",
+      "url": "https://www.clubic.com/actualite-641569-cet-ingenieur-d-aws-fait-parler-un-ordinateur-de-1984-a-l-ia-et-il-a-un-message-fort-pour-les-developpeurs.html",
+      "publishedAt": "2026-11-29T08:31:00+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Black Friday en direct : les meilleures offres encore valables ce dimanche, avant le Cyber Monday",
       "url": "https://www.clubic.com/actualite-639082-black-friday-2026-en-direct-les-meilleures-offres-tech-mises-a-jour-en-continu.html",
       "publishedAt": "2026-11-29T08:25:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
-      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
-      "publishedAt": "2026-11-29T08:21:03+00:00"
     },
     {
       "source": "mac4ever",
@@ -244,6 +250,12 @@
       "publishedAt": "2026-11-29T07:29:35+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
+      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
+      "publishedAt": "2026-11-29T07:21:03+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Mises à jour et téléchargements de la semaine",
       "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085200",
@@ -272,12 +284,6 @@
       "title": "Apple : 50 ans et 100 témoins",
       "url": "https://www.macg.co/macgeneration/2026/11/apple-50-ans-et-100-temoins-312625",
       "publishedAt": "2026-11-29T07:00:03+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday 2026, derniers jours : Amazon casse les prix de 100 produits tech avant le Cyber Monday, jusqu'à -67%",
-      "url": "https://www.clubic.com/bons-plans-641656-black-friday-amazon-apple-samsung-dyson-voici-nos-100-offres-tech-preferees-du-week-end.html",
-      "publishedAt": "2026-11-29T07:00:00+00:00"
     },
     {
       "source": "basketusa",
@@ -334,6 +340,12 @@
       "publishedAt": "2026-11-28T18:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Des Sixers très diminués à Houston",
+      "url": "https://www.basketusa.com/news/965135/programme-du-soir-des-sixers-tres-diminues-a-houston/",
+      "publishedAt": "2026-11-28T18:28:26+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "MacBook PROLED XDR, le GRAND Test !⎜ORLM-608",
       "url": "https://www.mac4ever.com/mac/199363-macbook-proled-xdr-le-grand-test-orlm-608",
@@ -368,12 +380,6 @@
       "title": "Comment des robots soudeurs vont bâtir nos futures infrastructures dans l'espace",
       "url": "https://www.generation-nt.com/actualites/lockheed-martin-soudure-robotique-espace-base-lune-construction-2085085",
       "publishedAt": "2026-11-28T17:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Des Sixers très diminués à Houston",
-      "url": "https://www.basketusa.com/news/965135/programme-du-soir-des-sixers-tres-diminues-a-houston/",
-      "publishedAt": "2026-11-28T17:28:26+00:00"
     },
     {
       "source": "clubic",
@@ -718,12 +724,6 @@
       "publishedAt": "2026-11-28T12:10:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Comparé à Shaq, Victor Wembanyama ne manque pas de répartie",
-      "url": "https://www.basketusa.com/news/965087/compare-a-shaq-victor-wembanyama-ne-manque-pas-de-repartie/",
-      "publishedAt": "2026-11-28T12:08:28+00:00"
-    },
-    {
       "source": "numerama",
       "title": "On a (enfin) fini GTA 6 et, oui, il est extraordinaire",
       "url": "https://www.numerama.com/pop-culture/2386719-on-a-enfin-fini-gta-6-et-oui-il-est-extraordinaire.html",
@@ -782,6 +782,12 @@
       "title": "CrowdStrike rachète Zscaler pour 44 milliards de dollars",
       "url": "https://www.generation-nt.com/actualites/crowdsrike-rachat-zscaler-44-milliards-dollars-cybersecurite-2084989",
       "publishedAt": "2026-11-28T11:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Comparé à Shaq, Victor Wembanyama ne manque pas de répartie",
+      "url": "https://www.basketusa.com/news/965087/compare-a-shaq-victor-wembanyama-ne-manque-pas-de-repartie/",
+      "publishedAt": "2026-11-28T11:08:28+00:00"
     },
     {
       "source": "clubic",
@@ -2852,36 +2858,6 @@
       "title": "Cette innovation de l’Apple Watch arrive sur l’iPhone en 2027",
       "url": "https://www.iphon.fr/post/apple-watch-iphone-2027",
       "publishedAt": "2026-11-27T08:41:02+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Smartphones, PC gamer, électroménager, vélos électriques : les meilleurs bons plans Black Friday Cdiscount",
-      "url": "https://www.generation-nt.com/actualites/cdiscount-promos-pas-cher-redmi-note-15-pro-lenovo-legion-5-bose-quietcomfort-ultra-black-friday-2084981",
-      "publishedAt": "2026-11-27T08:40:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday : le casque Sonos Ace à 174,99€ chez Amazon, son prix le plus bas à ce jour",
-      "url": "https://www.clubic.com/bons-plans-641284-black-friday-le-casque-sonos-ace-a-174-99-chez-amazon-son-prix-le-plus-bas-a-ce-jour.html",
-      "publishedAt": "2026-11-27T08:36:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Viande « dopée » : le Brésil contre-attaque et accuse Emmanuel Macron de « désinformation »",
-      "url": "https://www.presse-citron.net/viande-dopee-le-bresil-contre-attaque-et-accuse-emmanuel-macron-de-desinformation/",
-      "publishedAt": "2026-11-27T08:35:18+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Quotas, jetons et iCloud+ : les dessous de la monétisation de Siri AI et Apple Intelligence",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/11/quotas-jetons-et-icloud-les-dessous-de-la-monetisation-de-siri-ai-et-apple-intelligence-312701",
-      "publishedAt": "2026-11-27T08:34:10+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Huawei Mate X8 : des aimants pour effacer le pli et faire mieux que l'iPhone Duo",
-      "url": "https://www.mac4ever.com/iphone/199333-huawei-mate-x8-des-aimants-pour-effacer-le-pli-et-faire-mieux-que-l-iphone-duo",
-      "publishedAt": "2026-11-27T08:31:00+00:00"
     },
     {
       "source": "boulet",
