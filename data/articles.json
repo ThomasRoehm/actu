@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:40:36.997208+00:00",
+  "generatedAt": "2026-11-29T12:50:37.823859+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T12:40:36.997208+00:00"
+      "lastSuccessAt": "2026-11-29T12:50:37.823859+00:00"
     }
   ],
   "articles": [
@@ -322,12 +322,6 @@
       "publishedAt": "2026-11-29T09:31:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le Heat remet en cause le format de la NBA Cup",
-      "url": "https://www.basketusa.com/news/965236/le-heat-remet-en-cause-le-format-de-la-nba-cup/",
-      "publishedAt": "2026-11-29T09:30:07+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Cet édulcorant courant augmente le risque d'AVC de 25 %",
       "url": "https://www.generation-nt.com/actualites/edulcorant-courant-augmente-risque-avc-25-2085196",
@@ -440,6 +434,12 @@
       "title": "Cet ingénieur d'AWS fait parler un ordinateur de 1984 à l'IA, et il a un message fort pour les développeurs",
       "url": "https://www.clubic.com/actualite-641569-cet-ingenieur-d-aws-fait-parler-un-ordinateur-de-1984-a-l-ia-et-il-a-un-message-fort-pour-les-developpeurs.html",
       "publishedAt": "2026-11-29T08:31:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Heat remet en cause le format de la NBA Cup",
+      "url": "https://www.basketusa.com/news/965236/le-heat-remet-en-cause-le-format-de-la-nba-cup/",
+      "publishedAt": "2026-11-29T08:30:07+00:00"
     },
     {
       "source": "basketusa",
@@ -2390,30 +2390,6 @@
       "title": "Samsung Messages : l’IA pourrait bientôt prendre le contrôle de vos conversations",
       "url": "https://www.clubic.com/actualite-641461-samsung-messages-l-ia-pourrait-bientot-prendre-le-controle-de-vos-conversations.html",
       "publishedAt": "2026-11-27T12:51:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Les données des supporters de basket sont-elles en danger ?",
-      "url": "https://www.generation-nt.com/actualites/lnb-cyberattaque-donnees-supporters-ligue-nationale-basket-2085175",
-      "publishedAt": "2026-11-27T12:50:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Obsidian Skills - Laissez votre agent IA ranger vos notes",
-      "url": "https://korben.info/obsidian-skills-agents-ia.html",
-      "publishedAt": "2026-11-27T12:45:15+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone Duo : il a 5 grands avantages qui en font un smartphone unique au monde",
-      "url": "https://www.iphon.fr/post/iphone-duo-5-avantages-smartphone-apple",
-      "publishedAt": "2026-11-27T12:45:09+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Binance rétablit les retraits après le piratage crypto record à 6,3 milliards de dollars",
-      "url": "https://www.clubic.com/actualite-641428-binance-retablit-les-retraits-apres-le-piratage-crypto-record-a-6-3-milliards-de-dollars.html",
-      "publishedAt": "2026-11-27T12:41:00+00:00"
     },
     {
       "source": "boulet",
