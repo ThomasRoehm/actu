@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:20:41.102727+00:00",
+  "generatedAt": "2026-11-29T13:30:54.142590+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T13:20:41.102727+00:00"
+      "lastSuccessAt": "2026-11-29T13:30:54.142590+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "[NCAA] Semaine 13 : La déchéance d’Alabama et de Oregon",
+      "url": "https://touchdownactu.com/362036/ncaa-semaine-13-la-decheance-dalabama-et-de-oregon/",
+      "publishedAt": "2026-11-29T13:25:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Tari Eason met son regain d’adresse sur le compte de… GTA",
+      "url": "https://www.basketusa.com/news/965262/tari-eason-met-son-regain-dadresse-sur-le-compte-de-gta/",
+      "publishedAt": "2026-11-29T13:16:52+00:00"
+    },
     {
       "source": "clubic",
       "title": "Le token crypto soutenu par Trump chute de 50 % en une nuit",
       "url": "https://www.clubic.com/actualite-641737-le-token-crypto-soutenu-par-trump-chute-de-50-en-une-nuit.html",
       "publishedAt": "2026-11-29T13:16:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Une injection expérimentale réduit de moitié la graisse dans le sang",
+      "url": "https://www.generation-nt.com/actualites/injection-reduit-triglycerides-46-pourcent-2085168",
+      "publishedAt": "2026-11-29T13:10:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -2318,48 +2336,6 @@
       "title": "pCloud Pass a bien été victime d'une cyberattaque, l'éditeur assure que vos mots de passe sont en sécurité",
       "url": "https://www.clubic.com/actualite-641488-pcloud-pass-a-bien-ete-victime-d-une-cyberattaque-l-editeur-assure-que-vos-mots-de-passe-sont-en-securite.html",
       "publishedAt": "2026-11-27T13:33:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "TV payante : l’abonnement Canal+ ne sera finalement pas taxé à 20 % comme Netflix",
-      "url": "https://www.presse-citron.net/tv-payante-labonnement-canal-ne-sera-finalement-pas-taxe-a-20-comme-netflix/",
-      "publishedAt": "2026-11-27T13:30:39+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Black Friday 2026 : les 35 bons plans les plus populaires sur AliExpress (Nintendo Switch 2, Ryzen 7, DJI...)",
-      "url": "https://www.generation-nt.com/actualites/honor-magic8-pro-station-electrique-oukitel-realme-16-pro-dji-osmo-action-6-redmi-note-17-pro-max-aliexpress-black-friday-2085185",
-      "publishedAt": "2026-11-27T13:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "San Antonio Spurs – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/964571/san-antonio-spurs-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-11-27T13:28:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday : CleanMyMac jusqu’à -55 % pour nettoyer votre Mac (et votre boîte Gmail)",
-      "url": "https://www.clubic.com/actualite-640123-black-friday-2026-cleanmymac-passe-a--30-pour-nettoyer-et-optimiser-votre-mac.html",
-      "publishedAt": "2026-11-27T13:24:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Tant qu’on en tire encore quelque chose » : un économiste propose de vendre Volkswagen à la Chine",
-      "url": "https://www.numerama.com/vroom/2386261-tant-quon-en-tire-encore-quelque-chose-un-economiste-propose-de-vendre-volkswagen-a-la-chine.html",
-      "publishedAt": "2026-11-27T13:23:57+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Lenovo prépare un nouveau PC portable Yoga Book à double écran, avec une webcam détachable ?",
-      "url": "https://www.clubic.com/actualite-641434-lenovo-prepare-un-nouveau-pc-portable-yoga-book-a-double-ecran-avec-une-webcam-detachable.html",
-      "publishedAt": "2026-11-27T13:23:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Dune 3 : le nouveau seau à popcorn vibrant qui ressemble à un sextoy fait rire tout le monde",
-      "url": "https://www.numerama.com/pop-culture/2386203-dune-3-le-nouveau-seau-a-popcorn-vibrant-qui-ressemble-a-un-sextoy-fait-rire-tout-le-monde.html",
-      "publishedAt": "2026-11-27T13:21:28+00:00"
     },
     {
       "source": "boulet",
