@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:01:04.417013+00:00",
+  "generatedAt": "2026-11-29T14:10:39.942188+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T14:01:04.417013+00:00"
+      "lastSuccessAt": "2026-11-29T14:10:39.942188+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Claude vous laisse créer vos propres applications pour Mac et Windows",
+      "url": "https://www.journaldugeek.com/2026/11/29/claude-vous-laisse-creer-vos-propres-applications-pour-mac-et-windows/",
+      "publishedAt": "2026-11-29T14:02:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Black Friday en direct : les meilleures offres encore valables ce dimanche, avant le Cyber Monday",
@@ -2246,36 +2252,6 @@
       "title": "Black Friday : le MacBook Neo 256 Go retrouve son prix de lancement de 699 €",
       "url": "https://www.macg.co/mac/2026/11/black-friday-le-macbook-neo-256-go-retrouve-son-prix-de-lancement-de-699-eu-312711",
       "publishedAt": "2026-11-27T14:12:07+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Google Play va exposer l'adresse personnelle des développeurs",
-      "url": "https://www.generation-nt.com/actualites/google-play-store-developpeurs-adresse-confidentialite-2085178",
-      "publishedAt": "2026-11-27T14:10:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Face aux barrières de l’UE, Geely va installer sa nouvelle plateforme électrique dans l’usine Ford de Valence",
-      "url": "https://www.numerama.com/vroom/2386227-face-aux-barrieres-de-lue-geely-va-installer-sa-nouvelle-plateforme-electrique-dans-lusine-ford-de-valence.html",
-      "publishedAt": "2026-11-27T14:09:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Norse Atlantic supprime tous ses vols et se met en faillite : c’est la fin de la compagnie aérienne low-cost",
-      "url": "https://www.presse-citron.net/norse-atlantic-supprime-tous-ses-vols-et-se-met-en-faillite-cest-la-fin-de-la-compagnie-aerienne-low-cost/",
-      "publishedAt": "2026-11-27T14:08:13+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Neuralink lance l'ultime essai de son implant avant une mise en vente",
-      "url": "https://korben.info/neuralink-lance-lultime-essai-de-son-implant-avant-une-mise-en-vente.html",
-      "publishedAt": "2026-11-27T14:02:42+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’eSIM débarque sur WhatsApp : fini la recherche de Wifi à l’aéroport",
-      "url": "https://www.journaldugeek.com/2026/11/27/lesim-debarque-sur-whatsapp-fini-la-recherche-de-wifi-a-laeroport/",
-      "publishedAt": "2026-11-27T14:01:23+00:00"
     },
     {
       "source": "boulet",
