@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:20:38.155299+00:00",
+  "generatedAt": "2026-11-29T08:30:53.015345+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-29T08:20:38.155299+00:00"
+      "lastSuccessAt": "2026-11-29T08:30:53.015345+00:00"
     }
   ],
   "articles": [
@@ -139,7 +139,13 @@
       "source": "clubic",
       "title": "Black Friday en direct : les meilleures offres encore valables ce dimanche, avant le Cyber Monday",
       "url": "https://www.clubic.com/actualite-639082-black-friday-2026-en-direct-les-meilleures-offres-tech-mises-a-jour-en-continu.html",
-      "publishedAt": "2026-11-29T08:12:00+00:00"
+      "publishedAt": "2026-11-29T08:25:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama n’a qu’un objectif pour la Coupe du monde 2027 : l’or !",
+      "url": "https://www.basketusa.com/news/965146/victor-wembanyama-na-quun-objectif-pour-la-coupe-du-monde-2027-lor/",
+      "publishedAt": "2026-11-29T08:21:03+00:00"
     },
     {
       "source": "mac4ever",
@@ -175,6 +181,12 @@
       "source": "gnt",
       "title": "VIH : une chute de 18 % des aides menace la lutte contre le sida",
       "url": "https://www.generation-nt.com/actualites/vih-chute-aides-menace-fin-sida-2085099",
+      "publishedAt": "2026-11-29T08:00:01+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "GNT : le top des actualités de la semaine qu'il ne fallait pas manquer",
+      "url": "https://www.generation-nt.com/actualites/gnt-top-2085204",
       "publishedAt": "2026-11-29T08:00:01+00:00"
     },
     {
@@ -301,7 +313,7 @@
       "source": "basketusa",
       "title": "Le Magic se venge des Wizards",
       "url": "https://www.basketusa.com/news/965167/le-magic-se-venge-des-wizards/",
-      "publishedAt": "2026-11-29T04:19:47+00:00"
+      "publishedAt": "2026-11-29T05:19:47+00:00"
     },
     {
       "source": "clubic",
@@ -2870,30 +2882,6 @@
       "title": "Huawei Mate X8 : des aimants pour effacer le pli et faire mieux que l'iPhone Duo",
       "url": "https://www.mac4ever.com/iphone/199333-huawei-mate-x8-des-aimants-pour-effacer-le-pli-et-faire-mieux-que-l-iphone-duo",
       "publishedAt": "2026-11-27T08:31:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Neuralink avance vers la commercialisation de son implant cérébral",
-      "url": "https://www.journaldugeek.com/2026/11/27/neuralink-avance-vers-la-commercialisation-de-son-implant-cerebral/",
-      "publishedAt": "2026-11-27T08:30:52+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Windows 11 au régime - Merci le prix de la RAM",
-      "url": "https://korben.info/windows-11-moins-de-ram.html",
-      "publishedAt": "2026-11-27T08:27:26+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Magic s’est beaucoup renseigné sur Kevin Porter Jr.",
-      "url": "https://www.basketusa.com/news/964618/le-magic-sest-beaucoup-renseigne-sur-kevin-porter-jr/",
-      "publishedAt": "2026-11-27T08:26:23+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday PS5 : pas de console pour GTA 6, mais la Xbox Series S en stock et des accessoires qui valent vraiment le coup",
-      "url": "https://www.clubic.com/bons-plans-640420-black-friday-ps5-console-jeux-manettes-les-offres-qui-valent-vraiment-le-coup.html",
-      "publishedAt": "2026-11-27T08:21:00+00:00"
     },
     {
       "source": "boulet",
