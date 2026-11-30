@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:01:14.192888+00:00",
+  "generatedAt": "2026-11-30T10:10:40.565889+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:01:14.192888+00:00"
+      "lastSuccessAt": "2026-11-30T10:10:40.565889+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Dernier jour du Black Friday : le Dyson V8 Origin facilite le ménage et perd 150€ pendant quelques heures encore",
+      "url": "https://www.clubic.com/bons-plans-641821-dernier-jour-du-black-friday-le-dyson-v8-origin-facilite-le-menage-et-perd-150-pendant-quelques-heures-encore.html",
+      "publishedAt": "2026-11-30T10:09:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Quatorze ans après sa sortie, l'iPod nano peut faire tourner iOS ! (enfin presque)",
+      "url": "https://www.mac4ever.com/audio/199370-quatorze-ans-apres-sa-sortie-l-ipod-nano-peut-faire-tourner-ios-enfin-presque",
+      "publishedAt": "2026-11-30T10:07:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Pour ses 25 ans, VLC organise une grande fête gratuite",
+      "url": "https://www.numerama.com/tech/2387469-pour-ses-25-ans-vlc-organise-une-grande-fete-gratuite.html",
+      "publishedAt": "2026-11-30T10:05:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cyber Monday : c'est le dernier jour pour avoir la Switch 2 à 429 € et ses jeux jusqu'à -27%",
+      "url": "https://www.clubic.com/bons-plans-641227-switch-2-au-black-friday-ce-qui-baisse-vraiment-de-la-console-a-429-aux-jeux-jusqu-a--27.html",
+      "publishedAt": "2026-11-30T10:04:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "La Chine aurait-elle trouvé un gisement d’uranium géant sous un désert ?",
+      "url": "https://www.journaldugeek.com/2026/11/30/la-chine-aurait-elle-trouve-un-gisement-duranium-geant-sous-un-desert/",
+      "publishedAt": "2026-11-30T10:02:56+00:00"
+    },
     {
       "source": "gnt",
       "title": "Un capteur de pollution de l'air sauve un foyer d'un incendie lié à une RTX 5090",
@@ -532,12 +562,6 @@
       "publishedAt": "2026-11-30T07:00:27+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
-      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
-      "publishedAt": "2026-11-30T07:00:06+00:00"
-    },
-    {
       "source": "korben",
       "title": "unkernel - 4 vrais usages pour un Linux en WebAssembly",
       "url": "https://korben.info/unkernel-linux-webassembly.html",
@@ -608,6 +632,12 @@
       "title": "J’ai testé le MacBook Pro tactile : pari réussi, mais pas forcément où on l’attendait !",
       "url": "https://www.presse-citron.net/test-macbook-proled-xdr-tactile/",
       "publishedAt": "2026-11-30T06:01:21+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
+      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
+      "publishedAt": "2026-11-30T06:00:06+00:00"
     },
     {
       "source": "clubic",
@@ -862,6 +892,12 @@
       "publishedAt": "2026-11-29T15:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Patrick Williams : « Si je ne joue pas, est-ce que j’abandonne ? »",
+      "url": "https://www.basketusa.com/news/965271/patrick-williams-si-je-ne-joue-pas-est-ce-que-jabandonne/",
+      "publishedAt": "2026-11-29T15:21:56+00:00"
+    },
+    {
       "source": "macg",
       "title": "Le gestionnaire de mots de passe pCloud touché par une cyberattaque, quelles données sont concernées ?",
       "url": "https://www.macg.co/services/2026/11/pcloud-confirme-avoir-ete-victime-dune-cyberattaque-apres-des-alertes-de-connexions-inhabituelles-quelles-donnees-sont-concernees-312739",
@@ -944,12 +980,6 @@
       "title": "Latécoère livre à Airbus son 2 000ᵉ pavillon d’A330 à Toulouse",
       "url": "https://www.clubic.com/actualite-641746-latecoere-livre-a-airbus-son-2-000-pavillon-d-a330-a-toulouse.html",
       "publishedAt": "2026-11-29T14:26:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Patrick Williams : « Si je ne joue pas, est-ce que j’abandonne ? »",
-      "url": "https://www.basketusa.com/news/965271/patrick-williams-si-je-ne-joue-pas-est-ce-que-jabandonne/",
-      "publishedAt": "2026-11-29T14:21:56+00:00"
     },
     {
       "source": "gnt",
@@ -1424,12 +1454,6 @@
       "title": "L'app My BMW permet de créer des raccourcis Siri !",
       "url": "https://www.mac4ever.com/auto/199364-l-app-my-bmw-permet-de-creer-des-raccourcis-siri",
       "publishedAt": "2026-11-29T07:48:10+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "En ce weekend du Black Friday, la Switch 2 reste à 429€ et ses jeux jusqu'à -27 %",
-      "url": "https://www.clubic.com/bons-plans-641227-switch-2-au-black-friday-ce-qui-baisse-vraiment-de-la-console-a-429-aux-jeux-jusqu-a--27.html",
-      "publishedAt": "2026-11-29T07:40:00+00:00"
     },
     {
       "source": "numerama",
@@ -2060,24 +2084,6 @@
       "title": "Fini les téléphones et voitures qui flanchent l’hiver ! Ces nouvelles batteries lithium-ion tiennent jusqu’à -50°C",
       "url": "https://www.clubic.com/actualite-641593-fini-les-telephones-et-voitures-qui-flanchent-l-hiver-ces-nouvelles-batteries-lithium-ion-tiennent-jusqu-a--50-c.html",
       "publishedAt": "2026-11-28T10:23:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Un laser à rayons X bat un record mondial et filme enfin le mouvement des électrons",
-      "url": "https://www.generation-nt.com/actualites/laser-rayons-x-record-electrons-2084956",
-      "publishedAt": "2026-11-28T10:05:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "pCloud ne plaisante pas au Black Friday et vous fait faire de grosses économies sur ses offres à vie",
-      "url": "https://www.iphon.fr/post/pcloud-plaisante-pas-black-friday-economies-offres-vie",
-      "publishedAt": "2026-11-28T10:04:03+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Après la hausse de Samsung, le Galaxy S26 Ultra tombe à un prix inespéré pour le Black Friday",
-      "url": "https://www.numerama.com/tech/2387125-apres-la-hausse-de-samsung-le-galaxy-s26-ultra-tombe-a-un-prix-inespere-pour-le-black-friday.html",
-      "publishedAt": "2026-11-28T10:01:58+00:00"
     },
     {
       "source": "boulet",
