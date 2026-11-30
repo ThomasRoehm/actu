@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:30:57.699095+00:00",
+  "generatedAt": "2026-11-30T14:40:42.315658+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T14:30:57.699095+00:00"
+      "lastSuccessAt": "2026-11-30T14:40:42.315658+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Fin du Black Friday : l’ordinateur portable Lenovo IdeaPad Slim 3 est encore sous la barre des 500€",
+      "url": "https://www.clubic.com/bons-plans-641914-fin-de-black-friday-l-ordinateur-portable-lenovo-ideapad-slim-3-est-encore-sous-la-barre-des-500-pour-quelques-heures-chez-amazon.html",
+      "publishedAt": "2026-11-30T14:40:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Apple lance une nouvelle gamme de produits RED : AirTag, Apple Watch, HomePod et AirPods",
+      "url": "https://www.clubic.com/actualite-641938-apple-lance-une-nouvelle-gamme-de-produits-red-airtag-apple-watch-homepod-et-airpods.html",
+      "publishedAt": "2026-11-30T14:39:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Fin de l’ADSL : des millions de Français vont perdre leur connexion internet en janvier 2027 s’ils habitent une de ces 2097 communes",
+      "url": "https://www.presse-citron.net/fin-de-ladsl-des-millions-de-francais-vont-perdre-leur-connexion-internet-en-janvier-2027-sils-habitent-une-de-ces-2097-communes/",
+      "publishedAt": "2026-11-30T14:37:02+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cyberattaques : les experts en cybersécurité tellement débordés qu'ils refusent des victimes !",
+      "url": "https://www.clubic.com/actualite-641929-cyberattaques-les-experts-en-cybersecurite-tellement-debordes-qu-ils-refusent-des-victimes.html",
+      "publishedAt": "2026-11-30T14:31:00+00:00"
+    },
     {
       "source": "tda",
       "title": "[Podcast] Debrief S12 : Seahawks, perdants sur toute la ligne !",
       "url": "https://touchdownactu.com/362083/podcast-debrief-s12-seahawks-perdants-sur-toute-la-ligne/",
       "publishedAt": "2026-11-30T14:30:32+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Dune 3 face à Avengers Doomsday, Denis Villeneuve annonce ses chances de battre le MCU",
+      "url": "https://www.journaldugeek.com/2026/11/30/dune-3-face-a-avengers-doomsday-denis-villeneuve-annonce-ses-chances-de-battre-le-mcu/",
+      "publishedAt": "2026-11-30T14:30:03+00:00"
     },
     {
       "source": "numerama",
@@ -664,12 +694,6 @@
       "publishedAt": "2026-11-30T11:10:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jusuf Nurkic, 39 minutes et déjà 24 passes décisives",
-      "url": "https://www.basketusa.com/news/965476/jusuf-nurkic-39-minutes-et-deja-24-passes-decisives/",
-      "publishedAt": "2026-11-30T11:07:22+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cyber Monday 2026 en direct : les dernières offres du Black Friday à saisir avant ce soir minuit",
       "url": "https://www.clubic.com/actualite-639082-black-friday-2026-en-direct-les-meilleures-offres-tech-mises-a-jour-en-continu.html",
@@ -854,6 +878,12 @@
       "title": "Dernier jour du Black Friday : le Dyson V8 Origin facilite le ménage et perd 150€ pendant quelques heures encore",
       "url": "https://www.clubic.com/bons-plans-641821-dernier-jour-du-black-friday-le-dyson-v8-origin-facilite-le-menage-et-perd-150-pendant-quelques-heures-encore.html",
       "publishedAt": "2026-11-30T10:09:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jusuf Nurkic, 39 minutes et déjà 24 passes décisives",
+      "url": "https://www.basketusa.com/news/965476/jusuf-nurkic-39-minutes-et-deja-24-passes-decisives/",
+      "publishedAt": "2026-11-30T10:07:22+00:00"
     },
     {
       "source": "mac4ever",
@@ -1264,12 +1294,6 @@
       "publishedAt": "2026-11-30T07:06:12+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
-      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
-      "publishedAt": "2026-11-30T07:05:06+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Elle soupçonnait son ancien vendeur de concurrence déloyale et a fait copier ses données chez OVH, la justice dit non",
       "url": "https://www.clubic.com/actualite-641791-elle-soupconnait-son-ancien-vendeur-de-concurrence-deloyale-et-a-fait-copier-ses-donnees-chez-ovh-la-justice-dit-non.html",
@@ -1354,6 +1378,12 @@
       "publishedAt": "2026-11-30T06:14:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
+      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
+      "publishedAt": "2026-11-30T06:05:06+00:00"
+    },
+    {
       "source": "presse",
       "title": "J’ai testé le MacBook Pro tactile : pari réussi, mais pas forcément où on l’attendait !",
       "url": "https://www.presse-citron.net/test-macbook-proled-xdr-tactile/",
@@ -1397,12 +1427,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Les Warriors coiffent les Clippers au buzzer !",
-      "url": "https://www.basketusa.com/news/965404/les-warriors-coiffent-les-clippers-au-buzzer/",
-      "publishedAt": "2026-11-30T05:10:05+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Davion Mitchell et Erik Spoelstra ont le dernier mot à Cleveland",
       "url": "https://www.basketusa.com/news/965391/davion-mitchell-sauve-le-heat-a-cleveland/",
       "publishedAt": "2026-11-30T04:54:37+00:00"
@@ -1412,6 +1436,12 @@
       "title": "Browns – Raiders (13-16) : première pour Fernando Mendoza, Deshaun Watson blessé",
       "url": "https://touchdownactu.com/362073/browns-raiders-13-16-premiere-pour-fernando-mendoza-deshaun-watson-blesse/",
       "publishedAt": "2026-11-30T04:37:59+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Warriors coiffent les Clippers au buzzer !",
+      "url": "https://www.basketusa.com/news/965404/les-warriors-coiffent-les-clippers-au-buzzer/",
+      "publishedAt": "2026-11-30T04:10:05+00:00"
     },
     {
       "source": "tda",
