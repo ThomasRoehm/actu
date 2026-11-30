@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:50:40.021403+00:00",
+  "generatedAt": "2026-11-30T11:01:08.525442+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-11-30T10:50:40.021403+00:00"
+      "lastSuccessAt": "2026-11-30T11:01:08.525442+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Dernières heures du Black Friday : ce PC OLED est encore à moins de 900€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-641854-dernieres-heures-du-black-friday-le-lenovo-yoga-slim-7-oled-est-encore-a-moins-de-900-chez-amazon.html",
+      "publishedAt": "2026-11-30T11:01:00+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "Les 7 leçons de la semaine 12 : les Seahawks dans les cordes, Dallas qu’est-ce qu’on attend ?",
+      "url": "https://touchdownactu.com/362071/les-7-lecons-de-la-semaine-12-les-seahawks-dans-les-cordes-dallas-quest-ce-quon-attend/",
+      "publishedAt": "2026-11-30T11:00:48+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Attention, GTA 6 dévore l’autonomie de la manette PS5",
+      "url": "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html",
+      "publishedAt": "2026-11-30T10:56:28+00:00"
+    },
     {
       "source": "clubic",
       "title": "Elon Musk annonce un correctif sur X pour limiter les vidéos indésirables sur iPhone",
@@ -158,6 +176,12 @@
       "title": "Accros à ChatGPT ou Claude, ils rejoignent des groupes de parole inspirés des Alcooliques anonymes",
       "url": "https://www.clubic.com/actualite-641830-accros-a-chatgpt-ou-claude-ils-rejoignent-des-groupes-de-parole-inspires-des-alcooliques-anonymes.html",
       "publishedAt": "2026-11-30T10:41:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Pourquoi les lunettes connectées sont-elles ciblées dans le monde ?",
+      "url": "https://www.generation-nt.com/actualites/pourquoi-lunettes-connectees-ciblees-monde-2085216",
+      "publishedAt": "2026-11-30T10:40:01+00:00"
     },
     {
       "source": "clubic",
@@ -206,6 +230,12 @@
       "title": "GTA 6. L’une des principales raisons du retard du jeu fut d’animer les personnages les mains pleines, selon Rockstar",
       "url": "https://www.presse-citron.net/gta-6-lune-des-principales-raisons-du-retard-du-jeu-fut-danimer-les-personnages-les-mains-pleines-selon-rockstar/",
       "publishedAt": "2026-11-30T10:30:17+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Black Friday YouPrice : le forfait 120 Go 5G sur le réseau Bouygues Telecom à 7,99 €/mois jusqu'à minuit",
+      "url": "https://www.generation-nt.com/actualites/forfait-mobile-pas-cher-youprice-bouygues-telecom-sfr-120-go-5g-black-friday-2085243",
+      "publishedAt": "2026-11-30T10:30:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -670,6 +700,12 @@
       "publishedAt": "2026-11-30T07:06:12+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
+      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
+      "publishedAt": "2026-11-30T07:05:06+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Elle soupçonnait son ancien vendeur de concurrence déloyale et a fait copier ses données chez OVH, la justice dit non",
       "url": "https://www.clubic.com/actualite-641791-elle-soupconnait-son-ancien-vendeur-de-concurrence-deloyale-et-a-fait-copier-ses-donnees-chez-ovh-la-justice-dit-non.html",
@@ -680,12 +716,6 @@
       "title": "La NASA veut du nucléaire sur la Lune",
       "url": "https://www.journaldugeek.com/2026/11/30/la-nasa-veut-du-nucleaire-sur-la-lune/",
       "publishedAt": "2026-11-30T07:00:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby trouve de nouvelles manières de s’amuser",
-      "url": "https://www.basketusa.com/news/965433/le-mvp-de-la-nuit-wemby-trouve-de-nouvelles-manieres-de-samuser/",
-      "publishedAt": "2026-11-30T07:00:06+00:00"
     },
     {
       "source": "korben",
@@ -826,6 +856,12 @@
       "publishedAt": "2026-11-29T23:45:46+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Boston craque face à la tornade Victor Wembanyama (40 points)",
+      "url": "https://www.basketusa.com/news/965381/boston-craque-face-a-la-tornade-victor-wembanyama-40-points/",
+      "publishedAt": "2026-11-29T22:57:04+00:00"
+    },
+    {
       "source": "macg",
       "title": "Apple : 50 ans et 100 témoins",
       "url": "https://www.macg.co/macgeneration/2026/11/apple-50-ans-et-100-temoins-312625",
@@ -838,28 +874,22 @@
       "publishedAt": "2026-11-29T22:14:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Boston craque face à la tornade Victor Wembanyama (40 points)",
-      "url": "https://www.basketusa.com/news/965381/boston-craque-face-a-la-tornade-victor-wembanyama-40-points/",
-      "publishedAt": "2026-11-29T21:57:04+00:00"
-    },
-    {
       "source": "tda",
       "title": "NFL semaine 12 : Les Vikings en deux temps, les Giants s’en sortent bien",
       "url": "https://touchdownactu.com/362058/nfl-semaine-12-les-vikings-en-deux-temps-les-giants-sen-sortent-bien/",
       "publishedAt": "2026-11-29T21:26:19+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs face aux Celtics à 22h00 !",
+      "url": "https://www.basketusa.com/news/965345/programme-du-soir-victor-wembanyama-et-les-spurs-face-aux-celtics-a-22h00/",
+      "publishedAt": "2026-11-29T19:30:30+00:00"
+    },
+    {
       "source": "numerama",
       "title": "« Écoute-moi bien, crétin » : ce jeu vous transforme en larbin d’une IA tyrannique, persuadée que vous êtes son agent",
       "url": "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html",
       "publishedAt": "2026-11-29T19:10:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs face aux Celtics à 22h00 !",
-      "url": "https://www.basketusa.com/news/965345/programme-du-soir-victor-wembanyama-et-les-spurs-face-aux-celtics-a-22h00/",
-      "publishedAt": "2026-11-29T18:30:30+00:00"
     },
     {
       "source": "gnt",
@@ -2138,36 +2168,6 @@
       "title": "On a vu la fameuse série sulfureuse de Netflix, est-ce que c’est aussi chaud qu’on le dit ?",
       "url": "https://www.journaldugeek.com/critique/on-a-vu-la-fameuse-serie-sulfureuse-de-netflix-est-ce-que-cest-aussi-chaud-quon-le-dit/",
       "publishedAt": "2026-11-28T11:03:20+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[80’s Mania] Bill Walsh : Le père de la West Coast",
-      "url": "https://touchdownactu.com/361037/80s-mania-bill-walsh-le-pere-de-la-west-coast/",
-      "publishedAt": "2026-11-28T11:00:37+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "WhatsApp veut vous vendre des cartes eSIM pour vos voyages",
-      "url": "https://www.iphon.fr/post/whatsapp-cartes-esim",
-      "publishedAt": "2026-11-28T10:59:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Luka Doncic avait personnellement réclamé Walker Kessler",
-      "url": "https://www.basketusa.com/news/964875/luka-doncic-avait-personnellement-reclame-walker-kessler/",
-      "publishedAt": "2026-11-28T10:56:50+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Galaxy S27 Ultra ferait un bond majeur en photo de nuit",
-      "url": "https://www.clubic.com/actualite-641599-le-galaxy-s27-ultra-ferait-un-bond-majeur-en-photo-de-nuit.html",
-      "publishedAt": "2026-11-28T10:52:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Les feux de cheminée sont interdits en France : ces zones très peuplées se sont lancées",
-      "url": "https://www.presse-citron.net/les-feux-de-cheminee-sont-interdits-en-france-ces-zones-tres-peuplees-se-sont-lancees/",
-      "publishedAt": "2026-11-28T10:51:58+00:00"
     },
     {
       "source": "boulet",
