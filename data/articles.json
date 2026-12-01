@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:20:41.798142+00:00",
+  "generatedAt": "2026-12-01T15:30:57.230461+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T15:20:41.798142+00:00"
+      "lastSuccessAt": "2026-12-01T15:30:57.230461+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Cette fois, on s’attaque au physique : voici USB2Shell, la faille Linux qui permet de prendre le contrôle d’une machine sans un seul clic",
+      "url": "https://www.numerama.com/cyberguerre/2389097-cette-fois-on-sattaque-au-physique-voici-usb2shell-la-faille-linux-qui-permet-de-prendre-le-controle-dune-machine-sans-un-seul-clic.html",
+      "publishedAt": "2026-12-01T15:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Orgueil et Préjugés : nouveau trailer, casting, sortie… Tout savoir sur la série Netflix",
+      "url": "https://www.numerama.com/pop-culture/2042141-orgueil-et-prejuges-netflix-teaser-casting-sortie-tout-savoir-sur-la-serie.html",
+      "publishedAt": "2026-12-01T15:29:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "ChatGPT résout en 20 minutes cette énigme vieille de plus de deux siècles",
+      "url": "https://www.mac4ever.com/ia/199417-chatgpt-resout-en-20-minutes-cette-enigme-vieille-de-plus-de-deux-siecles",
+      "publishedAt": "2026-12-01T15:29:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "You Are Empty : le FPS culte revient sur Steam après un litige DMCA",
+      "url": "https://www.generation-nt.com/actualites/you-are-empty-retour-steam-dmca-2085275",
+      "publishedAt": "2026-12-01T15:20:01+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Dauphins et orques quittent le Marineland d’Antibes : la préfecture ordonne la fin de la détention de ses cétacés",
+      "url": "https://www.presse-citron.net/dauphins-et-orques-quittent-le-marineland-dantibes-la-prefecture-ordonne-la-fin-de-la-detention-de-ses-cetaces/",
+      "publishedAt": "2026-12-01T15:17:50+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Les enceintes Sonos Era 100 et 300 en promo : AirPlay 2 et Dolby Atmos au meilleur prix !",
@@ -164,6 +194,12 @@
       "title": "Même après le Black Friday, la MX Master 4, la MX Vertical et la G Pro X Superlight 2 sont bradées",
       "url": "https://www.macg.co/materiel/2026/12/meme-apres-le-black-friday-la-mx-master-4-la-mx-vertical-et-la-g-pro-x-superlight-2-sont-bradees-312781",
       "publishedAt": "2026-12-01T15:12:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Steam annule son festival des démos Next Fest face au raz-de-marée de jeux IA",
+      "url": "https://www.generation-nt.com/actualites/steam-next-fest-festival-jeu-video-annulation-slop-ia-2085321",
+      "publishedAt": "2026-12-01T15:10:01+00:00"
     },
     {
       "source": "numerama",
@@ -3608,18 +3644,6 @@
       "title": "Pas convaincu par Copilot ? Ce constructeur intègre directement ChatGPT à ses PC sous Windows 11",
       "url": "https://www.clubic.com/actualite-641761-lenovo-preinstalle-chatgpt-sur-ses-pc-windows-11-ce-que-ca-change-pour-les-utilisateurs.html",
       "publishedAt": "2026-11-29T15:41:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Quand des oiseaux marins équipés de micros peuvent traquer les navires non identifiés",
-      "url": "https://www.generation-nt.com/actualites/oiseaux-marins-micro-suivi-acoustique-navire-non-identifie-2085133",
-      "publishedAt": "2026-11-29T15:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Patrick Williams : « Si je ne joue pas, est-ce que j’abandonne ? »",
-      "url": "https://www.basketusa.com/news/965271/patrick-williams-si-je-ne-joue-pas-est-ce-que-jabandonne/",
-      "publishedAt": "2026-11-29T15:21:56+00:00"
     },
     {
       "source": "boulet",
