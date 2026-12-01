@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:10:38.277719+00:00",
+  "generatedAt": "2026-12-01T11:20:37.335561+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T11:10:38.277719+00:00"
+      "lastSuccessAt": "2026-12-01T11:20:37.335561+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Lenovo puis MSI illustrent les premièes cartes mères Z990 pour les CPU Nova Lake d'Intel",
+      "url": "https://www.clubic.com/actualite-642085-lenovo-puis-msi-illustrent-les-premiees-cartes-meres-z990-pour-les-cpu-nova-lake-d-intel.html",
+      "publishedAt": "2026-12-01T11:18:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Après Chrome et Mozilla, Safari aussi va bloquer ces sites internet",
+      "url": "https://www.iphon.fr/post/safari-chrome-mozilla-site-internet-bloquer",
+      "publishedAt": "2026-12-01T11:11:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "1 000 kilomètres sans recharger en France : comment le Lucid Gravity a décroché son record",
@@ -146,6 +158,12 @@
       "title": "Paris veut mettre fin au stationnement gratuit des voitures électriques dès juillet 2027",
       "url": "https://www.clubic.com/actualite-642097-paris-veut-mettre-fin-au-stationnement-gratuit-des-voitures-electriques-des-juillet-2027.html",
       "publishedAt": "2026-12-01T11:09:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Si vous avez ce code PIN sur votre carte bancaire, il est temps d’en changer d’urgence",
+      "url": "https://www.journaldugeek.com/2026/12/01/si-vous-avez-ce-code-pin-sur-votre-carte-bancaire-il-est-temps-den-changer-durgence/",
+      "publishedAt": "2026-12-01T11:07:49+00:00"
     },
     {
       "source": "numerama",
@@ -3308,18 +3326,6 @@
       "title": "Un jeu Star Wars annulé par EA refait surface : trois minutes de gameplay viennent de fuiter",
       "url": "https://www.clubic.com/actualite-641722-un-jeu-star-wars-annule-par-ea-refait-surface-trois-minutes-de-gameplay-viennent-de-fuiter.html",
       "publishedAt": "2026-11-29T11:23:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Bien plus qu’une doublure, Tre Jones fait parler sa vitesse",
-      "url": "https://www.basketusa.com/news/965253/bien-plus-quune-doublure-tre-jones-fait-parler-sa-vitesse/",
-      "publishedAt": "2026-11-29T11:12:14+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Surface Pro 12″ : la tablette 2-en-1 de Microsoft se fait torpiller, elle tombe à moins de 600€ 🧨",
-      "url": "https://www.presse-citron.net/surface-pro-12-la-tablette-2-en-1-de-microsoft-se-fait-torpiller-elle-tombe-a-moins-de-600e-%f0%9f%a7%a8/",
-      "publishedAt": "2026-11-29T11:10:49+00:00"
     },
     {
       "source": "boulet",
