@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:50:48.282301+00:00",
+  "generatedAt": "2026-12-01T19:01:08.053624+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
+      "lastSuccessAt": "2026-12-01T19:01:08.053624+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "La NASA prépare la culture de fraises et de concombres en orbite",
+      "url": "https://www.generation-nt.com/actualites/nasa-prepare-culture-fraises-concombres-orbite-2085285",
+      "publishedAt": "2026-12-01T18:55:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Darryn Peterson n’a pas encore réglé la mire",
@@ -146,6 +152,12 @@
       "title": "Critique Violent Night 2 : suite aussi violente qu’une bataille de pouces",
       "url": "https://www.journaldugeek.com/critique/critique-violent-night-2/",
       "publishedAt": "2026-12-01T18:30:23+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Dites adieu à Cursor et bonjour à Grok Build de SpaceX",
+      "url": "https://www.generation-nt.com/actualites/spacex-cursor-grok-build-2085362",
+      "publishedAt": "2026-12-01T18:30:01+00:00"
     },
     {
       "source": "gnt",
@@ -269,7 +281,7 @@
     },
     {
       "source": "gnt",
-      "title": "Nvidia et SpaceX dévoilent Kyber Galaxy pour installer des supercalculateurs IA en orbite",
+      "title": "Nvidia et SpaceX dévoilent Kyber Galaxy, la solution Vera Rubin pour les satellites de Starmind",
       "url": "https://www.generation-nt.com/actualites/nvidia-spacex-kyber-galaxy-vera-rubin-puce-ia-datacenter-espace-2085325",
       "publishedAt": "2026-12-01T17:10:01+00:00"
     },
@@ -616,6 +628,12 @@
       "publishedAt": "2026-12-01T15:07:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "John Collins a donné le tournis à Nikola Jokic",
+      "url": "https://www.basketusa.com/news/968288/john-collins-a-donne-le-tournis-a-nikola-jokic/",
+      "publishedAt": "2026-12-01T15:04:16+00:00"
+    },
+    {
       "source": "clubic",
       "title": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
       "url": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
@@ -794,12 +812,6 @@
       "title": "France Travail en panne ce 1er décembre : l'actualisation bloquée",
       "url": "https://www.generation-nt.com/actualites/france-travail-panne-actualisation-bloquee-2085343",
       "publishedAt": "2026-12-01T14:05:55+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "John Collins a donné le tournis à Nikola Jokic",
-      "url": "https://www.basketusa.com/news/968288/john-collins-a-donne-le-tournis-a-nikola-jokic/",
-      "publishedAt": "2026-12-01T14:04:16+00:00"
     },
     {
       "source": "jdg",
