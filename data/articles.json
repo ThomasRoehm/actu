@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:40:37.524334+00:00",
+  "generatedAt": "2026-12-01T10:50:42.771050+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:40:37.524334+00:00"
+      "lastSuccessAt": "2026-12-01T10:50:42.771050+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Humanoïdes et chiens robots : pourquoi la Chine ne veut plus exporter librement ses technologies de pointe",
+      "url": "https://www.clubic.com/actualite-642070-humanoides-et-chiens-robots-pourquoi-la-chine-ne-veut-plus-exporter-librement-ses-technologies-de-pointe.html",
+      "publishedAt": "2026-12-01T10:47:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Slopaganda » : pourquoi ce mot sur la propagande bâclée par IA a été choisi par Oxford pour résumer 2026",
+      "url": "https://www.numerama.com/tech/2388705-slopaganda-pourquoi-ce-mot-sur-la-propagande-baclee-par-ia-a-ete-choisi-par-oxford-pour-resumer-2026.html",
+      "publishedAt": "2026-12-01T10:46:55+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Voici comment localiser un téléphone gratuitement à l’aide de Google Maps",
+      "url": "https://www.journaldugeek.com/2026/12/01/voici-comment-localiser-un-telephone-gratuitement-a-laide-de-google-maps/",
+      "publishedAt": "2026-12-01T10:42:11+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ventes Flash : Amazon enchaîne après le Black Friday avec 10 offres tech jusqu'à -56%",
+      "url": "https://www.clubic.com/actualite-642052-apres-le-black-friday-10-offres-tech-jusqu-a--56-chez-amazon-pour-preparer-noel.html",
+      "publishedAt": "2026-12-01T10:42:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "L’un des meilleurs mondes ouverts de la Switch resort jeudi sur Switch 2, et vous pouvez déjà le précommander moins cher",
+      "url": "https://www.numerama.com/pop-culture/2388567-lun-des-meilleurs-mondes-ouverts-de-la-switch-resort-jeudi-sur-switch-2-et-vous-pouvez-deja-le-precommander-moins-cher.html",
+      "publishedAt": "2026-12-01T10:41:41+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Confier vos peines de cœur à l’IA est une très mauvaise idée, la preuve",
+      "url": "https://www.journaldugeek.com/2026/12/01/confier-vos-peines-de-coeur-a-lia-est-une-tres-mauvaise-idee-la-preuve/",
+      "publishedAt": "2026-12-01T10:33:12+00:00"
+    },
     {
       "source": "macg",
       "title": "Un nouveau pilote NTFS pour macOS en FSKit, capable d'écrire et gratuit",
@@ -146,6 +182,12 @@
       "title": "Google Authenticator : ne vous trompez pas de mise à jour sur votre iPhone",
       "url": "https://www.mac4ever.com/iphone/199410-google-authenticator-ne-vous-trompez-pas-de-mise-a-jour-sur-votre-iphone",
       "publishedAt": "2026-12-01T10:31:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le All-Star Game de retour à Miami après 38 ans d’attente !",
+      "url": "https://www.basketusa.com/news/965826/le-all-star-game-de-retour-a-miami-apres-38-ans-dattente/",
+      "publishedAt": "2026-12-01T10:30:55+00:00"
     },
     {
       "source": "clubic",
@@ -350,12 +392,6 @@
       "title": "La voiture électrique passe devant l'hybride en France : 47 % en novembre !",
       "url": "https://www.mac4ever.com/auto/199406-la-voiture-electrique-passe-devant-l-hybride-en-france-47-en-novembre",
       "publishedAt": "2026-12-01T09:27:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après le Black Friday : 10 offres tech jusqu’à -56% chez Amazon pour préparer Noël",
-      "url": "https://www.clubic.com/actualite-642052-apres-le-black-friday-10-offres-tech-jusqu-a--56-chez-amazon-pour-preparer-noel.html",
-      "publishedAt": "2026-12-01T09:21:00+00:00"
     },
     {
       "source": "basketusa",
@@ -856,16 +892,16 @@
       "publishedAt": "2026-11-30T21:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
+      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
+      "publishedAt": "2026-11-30T20:53:57+00:00"
+    },
+    {
       "source": "macg",
       "title": "Lanceurs : Alfred 6 est disponible, avec plein de nouveautés sous une interface familière",
       "url": "https://www.macg.co/logiciels/2026/11/lanceurs-alfred-6-est-disponible-avec-plein-de-nouveautes-sous-une-interface-familiere-312761",
       "publishedAt": "2026-11-30T20:03:47+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
-      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
-      "publishedAt": "2026-11-30T19:53:57+00:00"
     },
     {
       "source": "tda",
