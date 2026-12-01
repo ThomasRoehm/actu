@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:01:09.349664+00:00",
+  "generatedAt": "2026-12-01T10:10:37.459998+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T10:01:09.349664+00:00"
+      "lastSuccessAt": "2026-12-01T10:10:37.459998+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Près d’une voiture sur deux immatriculée en France est électrique en novembre",
+      "url": "https://www.numerama.com/vroom/2388479-pres-dune-voiture-sur-deux-immatriculee-en-france-est-electrique-en-novembre.html",
+      "publishedAt": "2026-12-01T10:05:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "GTA 6 : missions bloquées, crashs, météo figée… Ce que le nouveau patch de Rockstar répare",
+      "url": "https://www.clubic.com/actualite-642061-gta-6-missions-bloquees-crashs-meteo-figee-ce-que-le-nouveau-patch-de-rockstar-repare.html",
+      "publishedAt": "2026-12-01T10:02:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Apple accuse le patron du matériel d’OpenAI d’avoir cloné son Mac professionnel avant de partir",
+      "url": "https://www.macg.co/aapl/2026/12/apple-accuse-le-patron-du-materiel-dopenai-davoir-clone-son-mac-professionnel-avant-de-partir-312771",
+      "publishedAt": "2026-12-01T10:01:43+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Anthropic trouve une faille théorique dans le chiffrement qui protège iMessage",
@@ -146,6 +164,18 @@
       "title": "Un résultat « galactique » : qu’est-ce que l’attaque quantique d’Anthropic prouve réellement ?",
       "url": "https://www.numerama.com/cyberguerre/2388409-un-resultat-galactique-quest-ce-que-lattaque-quantique-danthropic-prouve-reellement.html",
       "publishedAt": "2026-12-01T09:55:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Adieu les amendes pour excès de vitesse : voici le tableau des marges d’erreur de radar en décembre 2026",
+      "url": "https://www.presse-citron.net/adieu-les-amendes-pour-exces-de-vitesse-voici-le-tableau-des-marges-derreur-de-radar-en-decembre-2026/",
+      "publishedAt": "2026-12-01T09:54:30+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Piratage confirmé contre le Canada : le gouvernement suspecte une IA et ferme des sites",
+      "url": "https://www.presse-citron.net/piratage-canada-gouvernement-ia/",
+      "publishedAt": "2026-12-01T09:54:05+00:00"
     },
     {
       "source": "clubic",
@@ -170,6 +200,12 @@
       "title": "Dans la jungle napolitaine, le Tesla FSD s’en sort à merveille",
       "url": "https://www.numerama.com/vroom/2388411-dans-la-jungle-napolitaine-le-tesla-fsd-sen-sort-a-merveille.html",
       "publishedAt": "2026-12-01T09:45:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Adam Caporn, baptême en eaux troubles",
+      "url": "https://www.basketusa.com/news/965885/adam-caporn-bapteme-en-eaux-troubles/",
+      "publishedAt": "2026-12-01T09:45:22+00:00"
     },
     {
       "source": "gnt",
@@ -3158,30 +3194,6 @@
       "title": "Les meilleurs jeux MOBA à jouer sur le Samsung Galaxy S26",
       "url": "https://www.generation-nt.com/actualites/meilleurs-jeux-moba-jouer-smartphone-samsung-galaxy-s26-2085136",
       "publishedAt": "2026-11-29T10:25:53+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le Japon installe des laboratoires de puces dans des camions",
-      "url": "https://www.generation-nt.com/actualites/japon-installe-laboratoires-puces-camions-2085102",
-      "publishedAt": "2026-11-29T10:10:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "« Une solution européenne qui enferme les utilisateurs n'est certainement pas souveraine » - Interview Matrix",
-      "url": "https://www.clubic.com/dossier-640360-interview-matrix.html",
-      "publishedAt": "2026-11-29T10:09:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Ousmane Dieng, encore bourreau du Thunder",
-      "url": "https://www.basketusa.com/news/965248/ousmane-dieng-encore-bourreau-du-thunder/",
-      "publishedAt": "2026-11-29T10:07:31+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "NordVPN sort le grand jeu au Black Friday avec une offre Premium à moins de 4 €/mois",
-      "url": "https://www.iphon.fr/post/nord-vpn-black-friday-offre-premium-4-euros-mois",
-      "publishedAt": "2026-11-29T10:03:53+00:00"
     },
     {
       "source": "boulet",
