@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:50:38.299265+00:00",
+  "generatedAt": "2026-12-01T09:01:12.164685+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T08:50:38.299265+00:00"
+      "lastSuccessAt": "2026-12-01T09:01:12.164685+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Star Wars Starfighter : Ryan Gosling en pilote cynique dans le premier trailer",
+      "url": "https://www.mac4ever.com/culture/199405-star-wars-starfighter-ryan-gosling-en-pilote-cynique-dans-le-premier-trailer",
+      "publishedAt": "2026-12-01T08:56:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "GTA 6 divise par deux l'autonomie de la DualSense sur PS5",
+      "url": "https://www.generation-nt.com/actualites/gta-6-divise-autonomie-dualsense-ps5-2085286",
+      "publishedAt": "2026-12-01T08:55:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
       "url": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
       "publishedAt": "2026-12-01T08:46:55+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Pour la première en France, les ventes de voitures électriques dépassent celles des hybrides, Tesla bondit de 479 %",
+      "url": "https://www.presse-citron.net/pour-la-premiere-en-france-les-ventes-de-voitures-electriques-depassent-celles-des-hybrides-tesla-bondit-de-479/",
+      "publishedAt": "2026-12-01T08:45:19+00:00"
     },
     {
       "source": "iphon",
@@ -178,10 +196,22 @@
       "publishedAt": "2026-12-01T08:30:11+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Le CHU de Bordeaux confirme l'exfiltration de 30 Go de données",
+      "url": "https://www.generation-nt.com/actualites/chu-bordeaux-cyberattaque-donnees-patients-scarlettgroup-2085302",
+      "publishedAt": "2026-12-01T08:30:01+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Le token crypto des Trump perd 50 % en une nuit et accuse Binance",
       "url": "https://www.mac4ever.com/societe/199404-le-token-crypto-des-trump-perd-50-en-une-nuit-et-accuse-binance",
       "publishedAt": "2026-12-01T08:29:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Amen Thompson et Alperen Sengun, la connexion qui fait décoller Houston",
+      "url": "https://www.basketusa.com/news/965903/amen-thompson-et-alperen-sengun-la-connexion-qui-fait-decoller-houston/",
+      "publishedAt": "2026-12-01T08:28:56+00:00"
     },
     {
       "source": "numerama",
@@ -308,12 +338,6 @@
       "title": "On sait enfin ce qui a changé dans la Nintendo Switch 2 spéciale Union européenne",
       "url": "https://www.numerama.com/tech/2388325-on-sait-enfin-ce-qui-a-change-dans-la-nintendo-switch-2-speciale-union-europeenne.html",
       "publishedAt": "2026-12-01T07:29:16+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Amen Thompson et Alperen Sengun, la connexion qui fait décoller Houston",
-      "url": "https://www.basketusa.com/news/965903/amen-thompson-et-alperen-sengun-la-connexion-qui-fait-decoller-houston/",
-      "publishedAt": "2026-12-01T07:28:56+00:00"
     },
     {
       "source": "gnt",
@@ -773,6 +797,12 @@
     },
     {
       "source": "basketusa",
+      "title": "Charlotte Hornets – Washington Wizards : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/965294/charlotte-hornets-washington-wizards-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-11-30T16:42:53+00:00"
+    },
+    {
+      "source": "basketusa",
       "title": "Brooklyn Nets – Oklahoma City Thunder : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/965367/brooklyn-nets-oklahoma-city-thunder-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-11-30T16:40:23+00:00"
@@ -980,12 +1010,6 @@
       "title": "Amazon lance sa suite bureautique pour concurrencer Microsoft",
       "url": "https://www.clubic.com/actualite-641974-amazon-lance-sa-suite-bureautique-pour-concurrencer-microsoft.html",
       "publishedAt": "2026-11-30T15:43:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Charlotte Hornets – Washington Wizards : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/965294/charlotte-hornets-washington-wizards-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-11-30T15:42:53+00:00"
     },
     {
       "source": "mac4ever",
@@ -3044,30 +3068,6 @@
       "title": "iPhone 18 Pro : les 12 meilleures coques de 20 à 50 €",
       "url": "https://www.iphon.fr/post/selection-meilleures-coques-iphone-18-pro",
       "publishedAt": "2026-11-29T09:03:02+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Tuto : comment mettre les titres Navigo de vos enfants dans votre smartphone Android",
-      "url": "https://www.journaldugeek.com/2026/11/29/tuto-comment-mettre-les-titres-navigo-de-vos-enfants-dans-votre-smartphone-android/",
-      "publishedAt": "2026-11-29T09:00:30+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Il pose une question très simple à l’IA : elle lui fait gagner 3 000 € en deux semaines",
-      "url": "https://www.journaldugeek.com/2026/11/29/pose-question-tres-simple-ia-muse-gagner-3-000-euros-deux-semaines/",
-      "publishedAt": "2026-11-29T09:00:30+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Paris-Grenoble en Nissan Leaf : comment j’ai fait 625 km d’autoroute pour moins de 30 euros",
-      "url": "https://www.presse-citron.net/paris-grenoble-nissan-leaf-comment-faire-625-km-autoroute-pour-moins-30-euros/",
-      "publishedAt": "2026-11-29T09:00:02+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La pollution de l'air dérègle la glycémie des nouveaux diabétiques",
-      "url": "https://www.generation-nt.com/actualites/pollution-air-deregle-glycemie-diabetiques-2085100",
-      "publishedAt": "2026-11-29T09:00:01+00:00"
     },
     {
       "source": "boulet",
