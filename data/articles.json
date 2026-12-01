@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:40:39.816525+00:00",
+  "generatedAt": "2026-12-01T18:50:48.282301+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T18:40:39.816525+00:00"
+      "lastSuccessAt": "2026-12-01T18:50:48.282301+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Darryn Peterson n’a pas encore réglé la mire",
+      "url": "https://www.basketusa.com/news/968317/darryn-peterson-na-pas-encore-regle-la-mire/",
+      "publishedAt": "2026-12-01T18:34:58+00:00"
+    },
     {
       "source": "jdg",
       "title": "Critique Violent Night 2 : suite aussi violente qu’une bataille de pouces",
@@ -272,6 +278,12 @@
       "title": "Chicago Bulls – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/965808/chicago-bulls-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
       "publishedAt": "2026-12-01T17:08:18+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-01T17:06:32+00:00"
     },
     {
       "source": "basketusa",
@@ -422,12 +434,6 @@
       "title": "« 100 % IA » : Teddy Riner a-t-il vraiment fait rédiger sa lettre aux Français par ChatGPT ?",
       "url": "https://www.presse-citron.net/100-ia-teddy-riner-fait-rediger-lettre-aux-francais-chatgpt/",
       "publishedAt": "2026-12-01T16:12:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-01T16:06:32+00:00"
     },
     {
       "source": "jdg",
@@ -610,12 +616,6 @@
       "publishedAt": "2026-12-01T15:07:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "John Collins a donné le tournis à Nikola Jokic",
-      "url": "https://www.basketusa.com/news/968288/john-collins-a-donne-le-tournis-a-nikola-jokic/",
-      "publishedAt": "2026-12-01T15:04:16+00:00"
-    },
-    {
       "source": "clubic",
       "title": "OpenAI n'arrive pas à achever sa levée de fonds 20 milliards de dollars",
       "url": "https://www.clubic.com/actualite-642154-openai-n-arrive-pas-a-achever-sa-levee-de-fonds-20-milliards-de-dollars.html",
@@ -794,6 +794,12 @@
       "title": "France Travail en panne ce 1er décembre : l'actualisation bloquée",
       "url": "https://www.generation-nt.com/actualites/france-travail-panne-actualisation-bloquee-2085343",
       "publishedAt": "2026-12-01T14:05:55+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "John Collins a donné le tournis à Nikola Jokic",
+      "url": "https://www.basketusa.com/news/968288/john-collins-a-donne-le-tournis-a-nikola-jokic/",
+      "publishedAt": "2026-12-01T14:04:16+00:00"
     },
     {
       "source": "jdg",
