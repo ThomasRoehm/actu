@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:10:40.479193+00:00",
+  "generatedAt": "2026-12-01T09:20:42.866052+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:10:40.479193+00:00"
+      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
     }
   ],
   "articles": [
     {
       "source": "numerama",
+      "title": "Après l’attaque quantique de Claude, des cryptographes appellent à ne pas retarder la transition vers le chiffrement du futur",
+      "url": "https://www.numerama.com/tech/2388389-apres-lattaque-quantique-de-claude-des-cryptographes-appellent-a-ne-pas-retarder-la-transition-vers-le-chiffrement-du-futur.html",
+      "publishedAt": "2026-12-01T09:16:42+00:00"
+    },
+    {
+      "source": "numerama",
       "title": "Après GTA 6, Red Dead Redemption 3 ne sera pas forcément le prochain jeu du studio",
       "url": "https://www.numerama.com/pop-culture/2388371-apres-gta-6-red-dead-redemption-3-ne-sera-pas-forcement-le-prochain-jeu-du-studio.html",
       "publishedAt": "2026-12-01T09:09:23+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Netflix, Prime Video, Canal+, Disney+, HBO Max : quelles sont les séries à voir en décembre 2026 ?",
+      "url": "https://www.presse-citron.net/netflix-prime-video-canal-disney-hbo-max-quelles-sont-les-series-a-voir-en-decembre-2026/",
+      "publishedAt": "2026-12-01T09:03:55+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le CHU de Bordeaux s’est fait voler 30 Go de données, des millions de dossiers médicaux sont dans la nature",
+      "url": "https://www.journaldugeek.com/2026/12/01/le-chu-de-bordeaux-sest-fait-voler-30-go-de-donnees-des-millions-de-dossiers-medicaux-sont-dans-la-nature/",
+      "publishedAt": "2026-12-01T09:03:41+00:00"
     },
     {
       "source": "macg",
@@ -586,16 +604,16 @@
       "publishedAt": "2026-11-30T21:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
-      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
-      "publishedAt": "2026-11-30T20:53:57+00:00"
-    },
-    {
       "source": "macg",
       "title": "Lanceurs : Alfred 6 est disponible, avec plein de nouveautés sous une interface familière",
       "url": "https://www.macg.co/logiciels/2026/11/lanceurs-alfred-6-est-disponible-avec-plein-de-nouveautes-sous-une-interface-familiere-312761",
       "publishedAt": "2026-11-30T20:03:47+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
+      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
+      "publishedAt": "2026-11-30T19:53:57+00:00"
     },
     {
       "source": "tda",
@@ -767,7 +785,7 @@
     },
     {
       "source": "jdg",
-      "title": "Les Daft Punk débarque dans Rayman Legends Retold avec One More Time",
+      "title": "Les Daft Punk débarquent dans Rayman Legends Retold avec One More Time",
       "url": "https://www.journaldugeek.com/2026/11/30/les-daft-punk-debarque-dans-rayman-legends-retold-avec-one-more-time/",
       "publishedAt": "2026-11-30T17:00:43+00:00"
     },
@@ -3068,12 +3086,6 @@
       "title": "Pommes de terre toxiques en supermarché, 1 million de satellites SpaceX en orbite, El Niño en 2027 – le récap’ sciences de la semaine",
       "url": "https://www.numerama.com/sciences/2386641-pommes-de-terre-toxiques-en-supermarche-1-million-de-satellites-spacex-en-orbite-el-nino-en-2027-le-recap-sciences-de-la-semaine.html",
       "publishedAt": "2026-11-29T09:25:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday : voici 15 PC portables à moins de 500€ à prix DINGUES, jusqu'à -50% !",
-      "url": "https://www.clubic.com/bons-plans-641353-black-friday-voici-15-pc-portables-a-moins-de-500-a-prix-dingues-jusqu-a--50.html",
-      "publishedAt": "2026-11-29T09:14:00+00:00"
     },
     {
       "source": "boulet",
