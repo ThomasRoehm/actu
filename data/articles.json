@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:31:02.103322+00:00",
+  "generatedAt": "2026-12-01T17:40:42.217414+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T17:31:02.103322+00:00"
+      "lastSuccessAt": "2026-12-01T17:40:42.217414+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Passeport sur smartphone : l'UE valide une appli pour passer la frontière plus vite, mais avec un bémol",
+      "url": "https://www.clubic.com/actualite-642217-passeport-sur-smartphone-l-ue-valide-une-appli-pour-passer-la-frontiere-plus-vite-mais-avec-un-bemol.html",
+      "publishedAt": "2026-12-01T17:36:00+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Cadeau de Noël gaming : quel clavier Razer Huntsman V3 offrir ?",
       "url": "https://www.clubic.com/actualite-640984-cadeau-de-noel-gaming-quel-clavier-razer-huntsman-v3-offrir.html",
       "publishedAt": "2026-12-01T17:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Michael Caine (Batman) est mort à l’âge de 93 ans",
+      "url": "https://www.journaldugeek.com/2026/12/01/michael-caine-batman-est-mort-a-lage-de-93-ans/",
+      "publishedAt": "2026-12-01T17:27:16+00:00"
     },
     {
       "source": "gnt",
@@ -170,6 +182,24 @@
       "title": "Nvidia et SpaceX dévoilent Kyber Galaxy pour installer des supercalculateurs IA en orbite",
       "url": "https://www.generation-nt.com/actualites/nvidia-spacex-kyber-galaxy-vera-rubin-puce-ia-datacenter-espace-2085325",
       "publishedAt": "2026-12-01T17:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Chicago Bulls – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/965808/chicago-bulls-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
+      "publishedAt": "2026-12-01T17:08:18+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-01T17:06:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "New Orleans Pelicans – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968498/new-orleans-pelicans-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-01T17:04:45+00:00"
     },
     {
       "source": "jdg",
@@ -736,12 +766,6 @@
       "publishedAt": "2026-12-01T13:46:43+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Visite à la Maison-Blanche : les Knicks s’en prennent au New York Times",
-      "url": "https://www.basketusa.com/news/966929/visite-a-la-maison-blanche-les-knicks-sen-prennent-au-new-york-times/",
-      "publishedAt": "2026-12-01T13:46:13+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Les apps des lecteurs du jour : Photorama, Hebday, DocMate et Snowy",
       "url": "https://www.mac4ever.com/divers/199420-les-apps-des-lecteurs-du-jour-photorama-hebday-docmate-et-snowy",
@@ -836,6 +860,12 @@
       "title": "Apple attaque un ancien employé accusé d’avoir volé des documents au profit d’OpenAI",
       "url": "https://www.iphon.fr/post/apple-attaque-ancien-employe-accuse-avoir-vole-documents-profit-openai",
       "publishedAt": "2026-12-01T12:46:59+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Visite à la Maison-Blanche : les Knicks s’en prennent au New York Times",
+      "url": "https://www.basketusa.com/news/966929/visite-a-la-maison-blanche-les-knicks-sen-prennent-au-new-york-times/",
+      "publishedAt": "2026-12-01T12:46:13+00:00"
     },
     {
       "source": "gnt",
