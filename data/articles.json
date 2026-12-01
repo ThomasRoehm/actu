@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:40:41.011970+00:00",
+  "generatedAt": "2026-12-01T16:50:40.825303+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:40:41.011970+00:00"
+      "lastSuccessAt": "2026-12-01T16:50:40.825303+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Black Friday terminé ? Pas pour l’airfryer Ninja FlexDrawer, encore 110€ moins cher chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-642133-black-friday-termine-pas-pour-l-airfryer-ninja-flexdrawer-encore-110-moins-cher.html",
+      "publishedAt": "2026-12-01T16:49:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Après la puce M1 d'Apple, ses architectes défient Intel, AMD et Arm avec une start-up à 2,2 milliards",
+      "url": "https://www.clubic.com/actualite-642193-apres-la-puce-m1-d-apple-ses-architectes-defient-intel-amd-et-arm-avec-une-start-up-a-2-2-milliards.html",
+      "publishedAt": "2026-12-01T16:45:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Switch 2 européenne : plus besoin de bidouiller la colle pour changer la batterie",
@@ -164,6 +176,12 @@
       "title": "BYOD : quel danger pour votre entreprise ?",
       "url": "https://www.clubic.com/actualite-640978-byod-quel-danger-pour-votre-entreprise.html",
       "publishedAt": "2026-12-01T16:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Pacers retrouvent enfin Tyrese Haliburton",
+      "url": "https://www.basketusa.com/news/965821/les-pacers-retrouvent-enfin-tyrese-haliburton/",
+      "publishedAt": "2026-12-01T16:28:59+00:00"
     },
     {
       "source": "jdg",
@@ -218,6 +236,12 @@
       "title": "Google voudrait encore plus de serveurs SpaceX, selon Elon Musk",
       "url": "https://www.mac4ever.com/divers/199418-google-voudrait-encore-plus-de-serveurs-spacex-selon-elon-musk",
       "publishedAt": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "15 sites indispensables pour tuer l’ennui",
+      "url": "https://www.numerama.com/tech/1083200-15-sites-indispensables-pour-briser-lennui.html",
+      "publishedAt": "2026-12-01T15:59:00+00:00"
     },
     {
       "source": "presse",
@@ -314,6 +338,12 @@
       "title": "ChatGPT résout en 20 minutes cette énigme vieille de plus de deux siècles",
       "url": "https://www.mac4ever.com/ia/199417-chatgpt-resout-en-20-minutes-cette-enigme-vieille-de-plus-de-deux-siecles",
       "publishedAt": "2026-12-01T15:29:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Vidéos de famille, DVD et photos jaunies : Macxvideo AI les restaure sur Mac, dès 35,95 € jusqu'au 31 décembre",
+      "url": "https://www.macg.co/services/2026/11/videos-de-famille-dvd-et-photos-jaunies-macxvideo-ai-les-restaure-sur-mac-des-3595-eu-jusqua-fin-decembre-312641",
+      "publishedAt": "2026-12-01T15:25:00+00:00"
     },
     {
       "source": "gnt",
@@ -1034,12 +1064,6 @@
       "title": "Google rétropédale pour l'historique de recherche et l'entraînement de l'IA",
       "url": "https://www.generation-nt.com/actualites/google-historique-recherche-entrainement-ia-choix-2085304",
       "publishedAt": "2026-12-01T10:25:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Vidéos de famille, DVD et photos jaunies : Macxvideo AI les restaure sur Mac, dès 35,95 € jusqu'au 31 décembre",
-      "url": "https://www.macg.co/services/2026/11/videos-de-famille-dvd-et-photos-jaunies-macxvideo-ai-les-restaure-sur-mac-des-3595-eu-jusqua-fin-decembre-312641",
-      "publishedAt": "2026-12-01T10:25:00+00:00"
     },
     {
       "source": "korben",
