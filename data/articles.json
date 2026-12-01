@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:20:42.866052+00:00",
+  "generatedAt": "2026-12-01T09:30:53.018875+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,57 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:20:42.866052+00:00"
+      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
     }
   ],
   "articles": [
     {
       "source": "numerama",
+      "title": "Qu’a vraiment fait Tom Cruise sur le prochain Star Wars ? La réponse se cache dans le premier trailer",
+      "url": "https://www.numerama.com/pop-culture/2388459-qua-vraiment-fait-tom-cruise-sur-le-prochain-star-wars-la-reponse-se-cache-dans-le-premier-trailer.html",
+      "publishedAt": "2026-12-01T09:30:07+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Black Friday terminé, mais la Switch 2 reste à 429€ : 10 offres jusqu'à -28% sur ses jeux et accessoires",
+      "url": "https://www.clubic.com/bons-plans-641227-switch-2-au-black-friday-ce-qui-baisse-vraiment-de-la-console-a-429-aux-jeux-jusqu-a--27.html",
+      "publishedAt": "2026-12-01T09:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "“Devancer SpaceX” : Isar Aerospace dévoile une fusée géante de 101 mètres, l’Europe peut viser les étoiles",
+      "url": "https://www.clubic.com/actualite-642043-devancer-spacex-isar-aerospace-devoile-une-fusee-geante-de-101-metres-l-europe-peut-viser-les-etoiles.html",
+      "publishedAt": "2026-12-01T09:30:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "La voiture électrique passe devant l'hybride en France : 47 % en novembre !",
+      "url": "https://www.mac4ever.com/auto/199406-la-voiture-electrique-passe-devant-l-hybride-en-france-47-en-novembre",
+      "publishedAt": "2026-12-01T09:27:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Après le Black Friday : 10 offres tech jusqu’à -56% chez Amazon pour préparer Noël",
+      "url": "https://www.clubic.com/actualite-642052-apres-le-black-friday-10-offres-tech-jusqu-a--56-chez-amazon-pour-preparer-noel.html",
+      "publishedAt": "2026-12-01T09:21:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Des fleurs pour la Nike Sabrina 4",
+      "url": "https://www.basketusa.com/news/965866/des-fleurs-pour-la-nike-sabrina-4/",
+      "publishedAt": "2026-12-01T09:19:35+00:00"
+    },
+    {
+      "source": "numerama",
       "title": "Après l’attaque quantique de Claude, des cryptographes appellent à ne pas retarder la transition vers le chiffrement du futur",
       "url": "https://www.numerama.com/tech/2388389-apres-lattaque-quantique-de-claude-des-cryptographes-appellent-a-ne-pas-retarder-la-transition-vers-le-chiffrement-du-futur.html",
       "publishedAt": "2026-12-01T09:16:42+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic retarde son prochain modèle pour réguler l'auto-amélioration de l'IA",
+      "url": "https://www.generation-nt.com/actualites/anthropic-dario-amodei-modele-intelligence-artificielle-auto-amelioration-2085295",
+      "publishedAt": "2026-12-01T09:15:01+00:00"
     },
     {
       "source": "numerama",
@@ -172,6 +214,12 @@
       "publishedAt": "2026-12-01T09:01:00+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Top 3 du jour : AirPods Pro 3 à 178€, enceinte Ultimate Ears à 36€, souris Logitech MX Master 4 à 80€ avec ODR",
+      "url": "https://www.generation-nt.com/actualites/airpods-pro-3-enceinte-portable-ultimate-ears-wonderboom-play-logitech-mx-master-4-souris-sans-fil-promos-pas-cher-2085309",
+      "publishedAt": "2026-12-01T09:00:01+00:00"
+    },
+    {
       "source": "basketusa",
       "title": "Les Bucks s’amusent à couper des têtes",
       "url": "https://www.basketusa.com/news/965954/les-bucks-samusent-a-couper-des-tetes/",
@@ -188,6 +236,18 @@
       "title": "GTA 6 divise par deux l'autonomie de la DualSense sur PS5",
       "url": "https://www.generation-nt.com/actualites/gta-6-divise-autonomie-dualsense-ps5-2085286",
       "publishedAt": "2026-12-01T08:55:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Anthropic repousse le prochain Claude de six semaines pour le sécuriser",
+      "url": "https://korben.info/anthropic-repousse-le-prochain-claude-de-six-semaines-pour-le-securiser.html",
+      "publishedAt": "2026-12-01T08:53:21+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Fuite de Portal 2 - Le blob d'Episode Three refait surface",
+      "url": "https://korben.info/portal-2-code-source-fuite.html",
+      "publishedAt": "2026-12-01T08:49:31+00:00"
     },
     {
       "source": "numerama",
@@ -248,6 +308,12 @@
       "title": "Le token crypto des Trump perd 50 % en une nuit et accuse Binance",
       "url": "https://www.mac4ever.com/societe/199404-le-token-crypto-des-trump-perd-50-en-une-nuit-et-accuse-binance",
       "publishedAt": "2026-12-01T08:29:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Amen Thompson et Alperen Sengun, la connexion qui fait décoller Houston",
+      "url": "https://www.basketusa.com/news/965903/amen-thompson-et-alperen-sengun-la-connexion-qui-fait-decoller-houston/",
+      "publishedAt": "2026-12-01T08:28:56+00:00"
     },
     {
       "source": "numerama",
@@ -374,12 +440,6 @@
       "title": "On sait enfin ce qui a changé dans la Nintendo Switch 2 spéciale Union européenne",
       "url": "https://www.numerama.com/tech/2388325-on-sait-enfin-ce-qui-a-change-dans-la-nintendo-switch-2-speciale-union-europeenne.html",
       "publishedAt": "2026-12-01T07:29:16+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Amen Thompson et Alperen Sengun, la connexion qui fait décoller Houston",
-      "url": "https://www.basketusa.com/news/965903/amen-thompson-et-alperen-sengun-la-connexion-qui-fait-decoller-houston/",
-      "publishedAt": "2026-12-01T07:28:56+00:00"
     },
     {
       "source": "gnt",
@@ -604,16 +664,16 @@
       "publishedAt": "2026-11-30T21:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
+      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
+      "publishedAt": "2026-11-30T20:53:57+00:00"
+    },
+    {
       "source": "macg",
       "title": "Lanceurs : Alfred 6 est disponible, avec plein de nouveautés sous une interface familière",
       "url": "https://www.macg.co/logiciels/2026/11/lanceurs-alfred-6-est-disponible-avec-plein-de-nouveautes-sous-une-interface-familiere-312761",
       "publishedAt": "2026-11-30T20:03:47+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joueurs de la semaine | Déjà un troisième trophée pour Victor Wembanyama cette saison !",
-      "url": "https://www.basketusa.com/news/965827/joueurs-de-la-semaine-deja-un-troisieme-trophee-pour-victor-wembanyama-cette-saison/",
-      "publishedAt": "2026-11-30T19:53:57+00:00"
     },
     {
       "source": "tda",
@@ -1960,12 +2020,6 @@
       "publishedAt": "2026-11-30T10:05:00+00:00"
     },
     {
-      "source": "clubic",
-      "title": "Cyber Monday : c'est le dernier jour pour avoir la Switch 2 à 429 € et ses jeux jusqu'à -27%",
-      "url": "https://www.clubic.com/bons-plans-641227-switch-2-au-black-friday-ce-qui-baisse-vraiment-de-la-console-a-429-aux-jeux-jusqu-a--27.html",
-      "publishedAt": "2026-11-30T10:04:00+00:00"
-    },
-    {
       "source": "jdg",
       "title": "La Chine aurait-elle trouvé un gisement d’uranium géant sous un désert ?",
       "url": "https://www.journaldugeek.com/2026/11/30/la-chine-aurait-elle-trouve-un-gisement-duranium-geant-sous-un-desert/",
@@ -3068,24 +3122,6 @@
       "title": "30 cm de neige près de Paris fin novembre : cette grosse tempête a surpris la France entière",
       "url": "https://www.presse-citron.net/30-cm-de-neige-pres-de-paris-fin-novembre-cette-grosse-tempete-a-surpris-la-france-entiere/",
       "publishedAt": "2026-11-29T09:32:15+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cet édulcorant courant augmente le risque d'AVC de 25 %",
-      "url": "https://www.generation-nt.com/actualites/edulcorant-courant-augmente-risque-avc-25-2085196",
-      "publishedAt": "2026-11-29T09:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Les femmes occupent 63 % des postes les plus exposés à l’IA",
-      "url": "https://www.clubic.com/actualite-641713-les-femmes-occupent-63-des-postes-les-plus-exposes-a-l-ia.html",
-      "publishedAt": "2026-11-29T09:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Pommes de terre toxiques en supermarché, 1 million de satellites SpaceX en orbite, El Niño en 2027 – le récap’ sciences de la semaine",
-      "url": "https://www.numerama.com/sciences/2386641-pommes-de-terre-toxiques-en-supermarche-1-million-de-satellites-spacex-en-orbite-el-nino-en-2027-le-recap-sciences-de-la-semaine.html",
-      "publishedAt": "2026-11-29T09:25:00+00:00"
     },
     {
       "source": "boulet",
