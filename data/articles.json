@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:40:36.698369+00:00",
+  "generatedAt": "2026-12-01T07:50:38.448257+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T07:40:36.698369+00:00"
+      "lastSuccessAt": "2026-12-01T07:50:38.448257+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Les Fairphone 6 et 6 Plus reçoivent Android 17, mais un peu de patience pour le Fairphone 5",
+      "url": "https://www.clubic.com/actualite-641998-les-fairphone-6-et-6-plus-recoivent-android-17-avec-une-bonne-nouvelle-pour-le-fairphone-5.html",
+      "publishedAt": "2026-12-01T07:47:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Des Spurs méconnaissables",
+      "url": "https://www.basketusa.com/news/965930/des-spurs-meconnaissables/",
+      "publishedAt": "2026-12-01T07:40:29+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Safari bloque des sites légitimes ? Apple a coupé l'autorité eMudhra",
@@ -340,12 +352,6 @@
       "publishedAt": "2026-12-01T05:53:42+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Sans Wembanyama, les Spurs se réveillent trop tard à Milwaukee",
-      "url": "https://www.basketusa.com/news/965874/sans-victor-wembanyama-les-spurs-se-reveillent-trop-tard-a-milwaukee/",
-      "publishedAt": "2026-12-01T05:49:57+00:00"
-    },
-    {
       "source": "presse",
       "title": "Votre compte bancaire et vos données sont toujours à l’abri : Anthropic rassure tout le monde en annonçant sa nouvelle découverte en cryptographie",
       "url": "https://www.presse-citron.net/anthropic-rassure-decouverte-cryptographie/",
@@ -362,6 +368,12 @@
       "title": "Buccaneers – Panthers (20-38) : Chubba Hubbard en mode rouleau compresseur",
       "url": "https://touchdownactu.com/362105/buccaneers-panthers-20-38-chubba-hubbard-en-mode-rouleau-compresseur/",
       "publishedAt": "2026-12-01T05:22:38+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Sans Wembanyama, les Spurs se réveillent trop tard à Milwaukee",
+      "url": "https://www.basketusa.com/news/965874/sans-victor-wembanyama-les-spurs-se-reveillent-trop-tard-a-milwaukee/",
+      "publishedAt": "2026-12-01T04:49:57+00:00"
     },
     {
       "source": "basketusa",
@@ -418,6 +430,12 @@
       "publishedAt": "2026-11-30T19:11:36+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Luka Doncic et les Lakers à l’épreuve des Rockets",
+      "url": "https://www.basketusa.com/news/965816/programme-du-soir-luka-doncic-et-les-lakers-a-lepreuve-des-rockets/",
+      "publishedAt": "2026-11-30T19:05:53+00:00"
+    },
+    {
       "source": "presse",
       "title": "Une bataille sanglante se déroule en Chine entre deux espèces de fourmis particulièrement agressives. Des scientifiques ont découvert qu’elles usaient de tactiques dignes de véritables armées",
       "url": "https://www.presse-citron.net/bataille-sanglante-deroule-chine-deux-especes-fourmis-agressives-scientifiques-decouvert-quelles-usaient-tactiques-dignes-veritables-armees/",
@@ -452,12 +470,6 @@
       "title": "Dernière ligne droite Black Friday : PC gaming, TV OLED, Pixel 11, PS VR2… les ultimes bons plans avant minuit",
       "url": "https://www.generation-nt.com/actualites/black-friday-promos-pas-cher-gigabyte-aero-x16-casque-sony-wh-1000xm6-google-pixel-11-alexa-tablet-apple-magic-mouse-2085293",
       "publishedAt": "2026-11-30T18:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Luka Doncic et les Lakers à l’épreuve des Rockets",
-      "url": "https://www.basketusa.com/news/965816/programme-du-soir-luka-doncic-et-les-lakers-a-lepreuve-des-rockets/",
-      "publishedAt": "2026-11-30T18:05:53+00:00"
     },
     {
       "source": "jdg",
@@ -3008,12 +3020,6 @@
       "title": "Zach LaVine dément vouloir quitter les Kings",
       "url": "https://www.basketusa.com/news/965198/zach-lavine-dement-vouloir-quitter-les-kings/",
       "publishedAt": "2026-11-29T07:54:22+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "L'app My BMW permet de créer des raccourcis Siri !",
-      "url": "https://www.mac4ever.com/auto/199364-l-app-my-bmw-permet-de-creer-des-raccourcis-siri",
-      "publishedAt": "2026-11-29T07:48:10+00:00"
     },
     {
       "source": "boulet",
