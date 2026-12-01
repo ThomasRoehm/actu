@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:01:09.927926+00:00",
+  "generatedAt": "2026-12-01T16:10:39.219757+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T16:01:09.927926+00:00"
+      "lastSuccessAt": "2026-12-01T16:10:39.219757+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Voltron avec Henry Cavill dévoile sa bande-annonce et c’est extrêmement gênant",
+      "url": "https://www.journaldugeek.com/2026/12/01/voltron-avec-henry-cavill-devoile-sa-bande-annonce-et-cest-extremement-genant/",
+      "publishedAt": "2026-12-01T16:00:56+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Google voudrait encore plus de serveurs SpaceX, selon Elon Musk",
@@ -158,6 +164,12 @@
       "title": "Avant Noël, la France veut faire interdire les jouets IA",
       "url": "https://www.journaldugeek.com/2026/12/01/avant-noel-la-france-veut-faire-interdire-les-jouets-ia/",
       "publishedAt": "2026-12-01T15:51:04+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pour JJ Redick, les arbitres laissent trop de liberté aux défenseurs de Luka Doncic",
+      "url": "https://www.basketusa.com/news/965940/pour-jj-redick-les-arbitres-laissent-trop-de-liberte-aux-defenseurs-de-luka-doncic/",
+      "publishedAt": "2026-12-01T15:51:01+00:00"
     },
     {
       "source": "numerama",
@@ -3686,30 +3698,6 @@
       "title": "Samsung prépare le lancement de son premier robot humanoïde",
       "url": "https://www.clubic.com/actualite-641767-samsung-prepare-le-lancement-de-son-premier-robot-humanoide-debut-2027.html",
       "publishedAt": "2026-11-29T16:17:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Hubble prépare le terrain pour Roman au cœur de notre Voie lactée",
-      "url": "https://www.generation-nt.com/actualites/hubble-roman-voie-lactee-microlentilles-gravitationnelles-2085170",
-      "publishedAt": "2026-11-29T16:10:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Intel évoque officiellement le retour du socket LGA-1700 avec les CPU Raptor Lake Next",
-      "url": "https://www.clubic.com/actualite-641764-intel-evoque-officiellement-le-retour-du-socket-lga-1700-avec-les-cpu-raptor-lake-next.html",
-      "publishedAt": "2026-11-29T16:09:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jalen Suggs retrouve des couleurs",
-      "url": "https://www.basketusa.com/news/965285/jalen-suggs-retrouve-des-couleurs/",
-      "publishedAt": "2026-11-29T16:05:05+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "New York ne veut plus de peluches qui carburent à l’IA",
-      "url": "https://www.journaldugeek.com/2026/11/29/new-york-ne-veut-plus-de-peluches-qui-carburent-a-lia/",
-      "publishedAt": "2026-11-29T16:02:03+00:00"
     },
     {
       "source": "boulet",
