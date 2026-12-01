@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:30:53.018875+00:00",
+  "generatedAt": "2026-12-01T09:40:37.097901+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-01T09:30:53.018875+00:00"
+      "lastSuccessAt": "2026-12-01T09:40:37.097901+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Sur Strava, la muscu décolle et la génération Z s’entraîne pour durer",
+      "url": "https://www.clubic.com/actualite-642058-sur-strava-la-muscu-decolle-et-la-generation-z-s-entraine-pour-durer.html",
+      "publishedAt": "2026-12-01T09:37:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone 18 : attendu pour le printemps 2027, il est déjà en retard",
+      "url": "https://www.iphon.fr/post/iphone-18-printemps-date-lancement-rumeurs",
+      "publishedAt": "2026-12-01T09:31:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Qu’a vraiment fait Tom Cruise sur le prochain Star Wars ? La réponse se cache dans le premier trailer",
@@ -152,6 +164,12 @@
       "title": "“Devancer SpaceX” : Isar Aerospace dévoile une fusée géante de 101 mètres, l’Europe peut viser les étoiles",
       "url": "https://www.clubic.com/actualite-642043-devancer-spacex-isar-aerospace-devoile-une-fusee-geante-de-101-metres-l-europe-peut-viser-les-etoiles.html",
       "publishedAt": "2026-12-01T09:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "GTA 6 : Rockstar semble déjà préparer du contenu solo, en plus de GTA 6 Online",
+      "url": "https://www.journaldugeek.com/2026/12/01/gta-6-rockstar-semble-deja-preparer-du-contenu-solo-en-plus-de-gta-6-online/",
+      "publishedAt": "2026-12-01T09:28:08+00:00"
     },
     {
       "source": "mac4ever",
@@ -790,12 +808,6 @@
       "publishedAt": "2026-11-30T17:33:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les cinq majeurs de la semaine | Victor Wembanyama et Scottie Barnes donnent le ton",
-      "url": "https://www.basketusa.com/news/965777/les-cinq-majeurs-de-la-semaine-victor-wembanyama-et-scottie-barnes-donnent-le-ton/",
-      "publishedAt": "2026-11-30T17:30:40+00:00"
-    },
-    {
       "source": "jdg",
       "title": "Test Rowenta X-Clean Vision Pro : après lui, on ne lave plus ses sols de la même manière",
       "url": "https://www.journaldugeek.com/test/test-rowenta-x-clean-vision-pro-apres-lui-on-ne-lave-plus-ses-sols-de-la-meme-maniere/",
@@ -956,6 +968,12 @@
       "title": "Que va bien pouvoir faire Claude dans les magasins Intermarché ?",
       "url": "https://www.mac4ever.com/ia/199396-que-va-bien-pouvoir-faire-claude-dans-les-magasins-intermarche",
       "publishedAt": "2026-11-30T16:31:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les cinq majeurs de la semaine | Victor Wembanyama et Scottie Barnes donnent le ton",
+      "url": "https://www.basketusa.com/news/965777/les-cinq-majeurs-de-la-semaine-victor-wembanyama-et-scottie-barnes-donnent-le-ton/",
+      "publishedAt": "2026-11-30T16:30:40+00:00"
     },
     {
       "source": "gnt",
@@ -3104,24 +3122,6 @@
       "title": "NordVPN sort le grand jeu au Black Friday avec une offre Premium à moins de 4 €/mois",
       "url": "https://www.iphon.fr/post/nord-vpn-black-friday-offre-premium-4-euros-mois",
       "publishedAt": "2026-11-29T10:03:53+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Les Anneaux de pouvoir : comment la série a forgé un deuxième Anneau unique ?",
-      "url": "https://www.journaldugeek.com/dossier/les-anneaux-de-pouvoir-comment-la-serie-a-forge-un-deuxieme-anneau-unique/",
-      "publishedAt": "2026-11-29T09:34:18+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Dons d’argent aux enfants : d’énormes changements sont prévus en 2027",
-      "url": "https://www.presse-citron.net/dons-dargent-aux-enfants-denormes-changements-sont-prevus-en-2027/",
-      "publishedAt": "2026-11-29T09:33:43+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "30 cm de neige près de Paris fin novembre : cette grosse tempête a surpris la France entière",
-      "url": "https://www.presse-citron.net/30-cm-de-neige-pres-de-paris-fin-novembre-cette-grosse-tempete-a-surpris-la-france-entiere/",
-      "publishedAt": "2026-11-29T09:32:15+00:00"
     },
     {
       "source": "boulet",
