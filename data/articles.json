@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:20:40.444335+00:00",
+  "generatedAt": "2026-12-02T07:30:55.815562+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T07:20:40.444335+00:00"
+      "lastSuccessAt": "2026-12-02T07:30:55.815562+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Siimply.cloud : découvrez ce nouveau cloud français (et profitez de 25 % de réduction pendant 12 mois)",
+      "url": "https://www.clubic.com/actualite-640837-siimply-cloud-decouvrez-ce-nouveau-cloud-francais-et-profitez-de-25-de-reduction-pendant-12-mois.html",
+      "publishedAt": "2026-12-02T07:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Rockstar a corrigé le bug pour jouer en vue FPS à GTA 6, alors un autre a été trouvé",
+      "url": "https://www.numerama.com/pop-culture/2389569-rockstar-a-corrige-le-bug-pour-jouer-en-vue-fps-a-gta-6-alors-un-autre-a-ete-trouve.html",
+      "publishedAt": "2026-12-02T07:24:31+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Pascal Siakam sort le très grand jeu",
+      "url": "https://www.basketusa.com/news/968579/mvp-de-la-nuit-pascal-siakam-sort-le-tres-grand-jeu/",
+      "publishedAt": "2026-12-02T07:21:35+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Jensen Huang (Nvidia) dément tout échange d'informations sensibles avec Alice Huang",
+      "url": "https://www.generation-nt.com/actualites/nvidia-jensen-huang-espionnage-chine-alice-huang-megaspeed-2085361",
+      "publishedAt": "2026-12-02T07:20:02+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Warren Buffett, légende de la finance américaine, est mort : le monde de la tech lui rend hommage",
+      "url": "https://www.presse-citron.net/warren-buffett-legende-de-la-finance-americaine-est-mort-le-monde-de-la-tech-lui-rend-hommage/",
+      "publishedAt": "2026-12-02T07:18:10+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Claude débarque sur l’Apple Watch (avant ChatGPT !)",
@@ -367,7 +397,7 @@
       "source": "basketusa",
       "title": "Victor Wembanyama et Giannis Antetokounmpo, premiers joueurs du mois en NBA",
       "url": "https://www.basketusa.com/news/968525/victor-wembanyama-et-giannis-antetokounmpo-joueurs-du-mois/",
-      "publishedAt": "2026-12-01T21:11:02+00:00"
+      "publishedAt": "2026-12-01T20:11:02+00:00"
     },
     {
       "source": "gnt",
@@ -569,12 +599,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-01T17:06:32+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "New Orleans Pelicans – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/968498/new-orleans-pelicans-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-12-01T17:04:45+00:00"
@@ -722,6 +746,12 @@
       "title": "« 100 % IA » : Teddy Riner a-t-il vraiment fait rédiger sa lettre aux Français par ChatGPT ?",
       "url": "https://www.presse-citron.net/100-ia-teddy-riner-fait-rediger-lettre-aux-francais-chatgpt/",
       "publishedAt": "2026-12-01T16:12:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-01T16:06:32+00:00"
     },
     {
       "source": "jdg",
@@ -3944,18 +3974,6 @@
       "title": "Rockstar Games a dévoilé l’une des raisons pour lesquelles GTA 6 a pris autant de temps",
       "url": "https://www.numerama.com/pop-culture/2387375-rockstar-games-a-devoile-lune-des-raisons-pour-lesquelles-gta-6-a-pris-autant-de-temps.html",
       "publishedAt": "2026-11-30T07:31:36+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "VPN gratuit : comment Avast finance-t-il son service sans vendre vos données ?",
-      "url": "https://www.clubic.com/actualite-639352-vpn-gratuit-comment-avast-finance-t-il-son-service-sans-vendre-vos-donnees.html",
-      "publishedAt": "2026-11-30T07:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday Dernières Heures : les 100 meilleures offres tech du cyber Monday (Apple, Samsung, Dyson…)",
-      "url": "https://www.clubic.com/bons-plans-641656-black-friday-amazon-apple-samsung-dyson-voici-nos-100-offres-tech-preferees-du-week-end.html",
-      "publishedAt": "2026-11-30T07:24:00+00:00"
     },
     {
       "source": "boulet",
