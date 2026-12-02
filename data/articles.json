@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:50:42.681662+00:00",
+  "generatedAt": "2026-12-02T10:01:05.672026+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:50:42.681662+00:00"
+      "lastSuccessAt": "2026-12-02T10:01:05.672026+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Mercedes intègre les lunettes Meta dans ses voitures, mais les porter au volant sera peut-être illégal en France",
+      "url": "https://www.numerama.com/vroom/2389629-mercedes-integre-les-lunettes-meta-dans-ses-voitures-mais-les-porter-au-volant-sera-peut-etre-illegal-en-france.html",
+      "publishedAt": "2026-12-02T09:58:43+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Paris veut rendre payant le stationnement des voitures électriques",
+      "url": "https://www.generation-nt.com/actualites/paris-stationnement-payant-voitures-electriques-2085341",
+      "publishedAt": "2026-12-02T09:55:01+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Pour alimenter les géants de l'IA, Emmanuel Macron promet 8 nouveaux réacteurs nucléaires « et des gros, comme l'EPR »",
+      "url": "https://www.clubic.com/actualite-642301-pour-alimenter-les-geants-de-l-ia-emmanuel-macron-promet-8-nouveaux-reacteurs-nucleaires-et-des-gros-comme-l-epr.html",
+      "publishedAt": "2026-12-02T09:53:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Ce malware Android se fait passer pour Chrome et active le mode développeur pour tout contrôler",
@@ -188,6 +206,12 @@
       "title": "Les conducteurs français peuvent maintenant gérer leurs e-mails au volant grâce à cette mise à jour Gemini sur Android Auto",
       "url": "https://www.presse-citron.net/gerer-e-mails-au-volant-gemini-android-auto/",
       "publishedAt": "2026-12-02T09:30:31+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Google Search introduit les Favoris pour vos sites préférés",
+      "url": "https://www.generation-nt.com/actualites/google-search-favoris-sites-preferes-discover-2085376",
+      "publishedAt": "2026-12-02T09:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -278,6 +302,12 @@
       "title": "On a visité les studios Harry Potter avant la série HBO : la magie est-elle toujours intacte ?",
       "url": "https://www.journaldugeek.com/dossier/on-a-visite-les-studios-harry-potter-avant-la-serie-hbo-la-magie-est-elle-toujours-intacte/",
       "publishedAt": "2026-12-02T09:00:52+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Le Journal des Rookies] S12 : Première pour Fernando Mendoza !",
+      "url": "https://touchdownactu.com/362145/le-journal-des-rookies-s12-premiere-pour-fernando-mendoza/",
+      "publishedAt": "2026-12-02T09:00:10+00:00"
     },
     {
       "source": "gnt",
@@ -400,6 +430,12 @@
       "publishedAt": "2026-12-02T08:20:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "LeBron James, la vieillesse sans naufrage",
+      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
+      "publishedAt": "2026-12-02T08:12:31+00:00"
+    },
+    {
       "source": "macg",
       "title": "Claude, Electron et faux Liquid Glass : l’approche d’Anthropic est plus maligne qu’il n’y paraît",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/claude-electron-et-faux-liquid-glass-lapproche-danthropic-est-plus-maligne-quil-ny-parait-312797",
@@ -506,12 +542,6 @@
       "title": "Warren Buffett, légende de la finance américaine, est mort : le monde de la tech lui rend hommage",
       "url": "https://www.presse-citron.net/warren-buffett-legende-de-la-finance-americaine-est-mort-le-monde-de-la-tech-lui-rend-hommage/",
       "publishedAt": "2026-12-02T07:18:10+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James, la vieillesse sans naufrage",
-      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
-      "publishedAt": "2026-12-02T07:12:31+00:00"
     },
     {
       "source": "mac4ever",
@@ -3980,60 +4010,6 @@
       "title": "La Chine aurait-elle trouvé un gisement d’uranium géant sous un désert ?",
       "url": "https://www.journaldugeek.com/2026/11/30/la-chine-aurait-elle-trouve-un-gisement-duranium-geant-sous-un-desert/",
       "publishedAt": "2026-11-30T10:02:56+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Un capteur de pollution de l'air sauve un foyer d'un incendie lié à une RTX 5090",
-      "url": "https://www.generation-nt.com/actualites/capteur-air-incendie-rtx-5090-2085215",
-      "publishedAt": "2026-11-30T10:00:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "C'est le Cyber Monday : promotions sur des câbles, hubs et stations d'accueil Thunderbolt",
-      "url": "https://www.macg.co/materiel/2026/11/cest-le-cyber-monday-promotions-sur-des-cables-hubs-et-stations-daccueil-thunderbolt-312747",
-      "publishedAt": "2026-11-30T09:56:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Thermal Master P3 Lite - la caméra thermique pour smartphone qui va à l'essentiel",
-      "url": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html",
-      "publishedAt": "2026-11-30T09:55:56+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Black Friday : Intego ONE à moitié prix, la sécurité Mac tout-en-un dès 30 €",
-      "url": "https://www.macg.co/services/2026/11/black-friday-intego-one-moitie-prix-la-securite-mac-tout-en-un-des-30-eu-312461",
-      "publishedAt": "2026-11-30T09:55:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le Jeep Renegade va renaître en électrique, mais il faudra oublier la promesse des 25 000 €",
-      "url": "https://www.numerama.com/vroom/2387439-le-jeep-renegade-va-renaitre-en-electrique-mais-il-faudra-oublier-la-promesse-des-25-000-e.html",
-      "publishedAt": "2026-11-30T09:54:20+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Leclerc : depuis 15 ans, les clients de ce supermarché prennent une décharge électrique en faisant leurs courses, que se passe-t-il ?",
-      "url": "https://www.presse-citron.net/leclerc-depuis-15-ans-les-clients-de-ce-supermarche-prennent-une-decharge-electrique-en-faisant-leurs-courses-que-se-passe-t-il/",
-      "publishedAt": "2026-11-30T09:54:02+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "La serrure connectée Aqara compatible HomeKit en promo au meilleur prix pour le Black Friday !",
-      "url": "https://www.mac4ever.com/domotique/199373-la-serrure-connectee-aqara-compatible-homekit-en-promo-au-meilleur-prix-pour-le-black-friday",
-      "publishedAt": "2026-11-30T09:51:06+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "GrapheneOS pointe l'emprise de Google pour les paiements mobiles",
-      "url": "https://www.clubic.com/actualite-641827-grapheneos-google-wallet.html",
-      "publishedAt": "2026-11-30T09:51:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Guerre des puces : les Pays-Bas montrent les crocs pour défendre l'Europe face à Washington",
-      "url": "https://www.clubic.com/actualite-641812-guerre-des-puces-les-pays-bas-montrent-les-crocs-pour-defendre-l-europe-face-a-washington.html",
-      "publishedAt": "2026-11-30T09:51:00+00:00"
     },
     {
       "source": "boulet",
