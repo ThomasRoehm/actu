@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:10:40.729901+00:00",
+  "generatedAt": "2026-12-02T09:20:46.516806+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T09:10:40.729901+00:00"
+      "lastSuccessAt": "2026-12-02T09:20:46.516806+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Dust 2 dessiné comme un plan d'architecte : un développeur fait tourner Counter-Strike 1.6 dans AutoCAD",
+      "url": "https://www.clubic.com/actualite-642280-dust-2-dessine-comme-un-plan-d-architecte-un-developpeur-fait-tourner-counter-strike-1-6-dans-autocad.html",
+      "publishedAt": "2026-12-02T09:18:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Le monde du cyber a fondamentalement changé » : GPT-6.2 Astra a craqué le test de piratage le plus dur des autorités britanniques",
+      "url": "https://www.numerama.com/cyberguerre/2389615-le-monde-du-cyber-a-fondamentalement-change-gpt-6-2-astra-a-craque-le-test-de-piratage-le-plus-dur-des-autorites-britanniques.html",
+      "publishedAt": "2026-12-02T09:11:39+00:00"
+    },
     {
       "source": "clubic",
       "title": "Meta veut vous faire lâcher votre écran avec IRL, une app pour dénicher concerts et sorties près de chez vous",
@@ -167,7 +179,7 @@
     },
     {
       "source": "numerama",
-      "title": "Joy-Con 2 Kirby : la première paire à thème de la Nintendo Switch 2 est en précommande",
+      "title": "Joy-Con 2 Kirby : la première paire à thème de la Switch 2 vendue seule est en précommande",
       "url": "https://www.numerama.com/tech/2389603-joy-con-2-kirby-la-premiere-paire-a-theme-de-la-nintendo-switch-2-est-en-precommande.html",
       "publishedAt": "2026-12-02T09:02:45+00:00"
     },
@@ -298,12 +310,6 @@
       "publishedAt": "2026-12-02T08:20:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "LeBron James, la vieillesse sans naufrage",
-      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
-      "publishedAt": "2026-12-02T08:12:31+00:00"
-    },
-    {
       "source": "macg",
       "title": "Claude, Electron et faux Liquid Glass : l’approche d’Anthropic est plus maligne qu’il n’y paraît",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/claude-electron-et-faux-liquid-glass-lapproche-danthropic-est-plus-maligne-quil-ny-parait-312797",
@@ -410,6 +416,12 @@
       "title": "Warren Buffett, légende de la finance américaine, est mort : le monde de la tech lui rend hommage",
       "url": "https://www.presse-citron.net/warren-buffett-legende-de-la-finance-americaine-est-mort-le-monde-de-la-tech-lui-rend-hommage/",
       "publishedAt": "2026-12-02T07:18:10+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "LeBron James, la vieillesse sans naufrage",
+      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
+      "publishedAt": "2026-12-02T07:12:31+00:00"
     },
     {
       "source": "mac4ever",
@@ -643,7 +655,7 @@
       "source": "basketusa",
       "title": "Victor Wembanyama et Giannis Antetokounmpo, premiers joueurs du mois en NBA",
       "url": "https://www.basketusa.com/news/968525/victor-wembanyama-et-giannis-antetokounmpo-joueurs-du-mois/",
-      "publishedAt": "2026-12-01T21:11:02+00:00"
+      "publishedAt": "2026-12-01T20:11:02+00:00"
     },
     {
       "source": "gnt",
@@ -4016,12 +4028,6 @@
       "title": "Pourquoi il n’y a aucun film Marvel entre Avengers: Doomsday et Avengers: Secret Wars",
       "url": "https://www.numerama.com/pop-culture/2387391-pourquoi-il-ny-a-aucun-film-marvel-entre-avengers-doomsday-et-avengers-secret-wars.html",
       "publishedAt": "2026-11-30T09:20:55+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Cyber Monday Dyson : l’aspirateur balai V16 Piston Animal perd 250 euros, le haut de gamme enfin accessible [Sponso]",
-      "url": "https://www.numerama.com/tech/2380169-black-friday-dyson-laspirateur-balai-v16-piston-animal-perd-250-euros-le-haut-de-gamme-enfin-accessible.html",
-      "publishedAt": "2026-11-30T09:14:49+00:00"
     },
     {
       "source": "boulet",
