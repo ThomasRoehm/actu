@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:40:39.634647+00:00",
+  "generatedAt": "2026-12-02T10:50:38.327106+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:40:39.634647+00:00"
+      "lastSuccessAt": "2026-12-02T10:50:38.327106+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Jensen Huang devant le Congrès : « J'ai commis de graves erreurs », reconnaît le patron de NVIDIA",
+      "url": "https://www.clubic.com/actualite-642310-jensen-huang-devant-le-congres-j-ai-commis-de-graves-erreurs-reconnait-le-patron-de-nvidia.html",
+      "publishedAt": "2026-12-02T10:43:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Alors que l'Europe cherche des alternatives souveraines, la Pologne mise sur Palantir et sur son IA militaire",
+      "url": "https://www.clubic.com/actualite-642265-face-a-la-menace-russe-la-pologne-mise-sur-palantir-et-sur-son-systeme-d-ia-militaire.html",
+      "publishedAt": "2026-12-02T10:42:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Les notifications de macOS changent de place grâce à NotiVacation",
+      "url": "https://www.macg.co/logiciels/2026/12/les-notifications-de-macos-changent-de-place-grace-notivacation-312801",
+      "publishedAt": "2026-12-02T10:38:38+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "L'actualisation France Travail en panne chez vous ? C'est normal",
@@ -3986,30 +4004,6 @@
       "title": "4 h 30 de batterie avec GTA 6 : Rockstar a sacrifié l’autonomie de la manette PS5 pour l’immersion",
       "url": "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html",
       "publishedAt": "2026-11-30T10:56:28+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Elon Musk annonce un correctif sur X pour limiter les vidéos indésirables sur iPhone",
-      "url": "https://www.clubic.com/actualite-641857-elon-musk-annonce-un-correctif-sur-x-pour-limiter-les-videos-indesirables-sur-iphone.html",
-      "publishedAt": "2026-11-30T10:47:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Pour le Cyber Monday, Amazon baisse le prix du radiateur connecté Dreo, pour être prêt pour l’hiver",
-      "url": "https://www.numerama.com/tech/2387689-pour-le-cyber-monday-amazon-baisse-le-prix-du-radiateur-connecte-dreo-pour-etre-pret-pour-lhiver.html",
-      "publishedAt": "2026-11-30T10:45:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? Des chercheurs de premier plan s’unissent",
-      "url": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-des-chercheurs-de-premier-plan-sunissent.html",
-      "publishedAt": "2026-11-30T10:41:30+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Accros à ChatGPT ou Claude, ils rejoignent des groupes de parole inspirés des Alcooliques anonymes",
-      "url": "https://www.clubic.com/actualite-641830-accros-a-chatgpt-ou-claude-ils-rejoignent-des-groupes-de-parole-inspires-des-alcooliques-anonymes.html",
-      "publishedAt": "2026-11-30T10:41:00+00:00"
     },
     {
       "source": "boulet",
