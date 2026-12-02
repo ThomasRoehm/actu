@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:20:40.095085+00:00",
+  "generatedAt": "2026-12-02T10:30:55.503274+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T10:20:40.095085+00:00"
+      "lastSuccessAt": "2026-12-02T10:30:55.503274+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Arc Browser va disparaître, mais ce petit navigateur libre et open source compte bien prendre la relève",
+      "url": "https://www.clubic.com/actualite-642103-arc-browser-va-disparaitre-mais-ce-petit-navigateur-libre-et-open-source-compte-bien-prendre-la-releve.html",
+      "publishedAt": "2026-12-02T10:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Tesla profite à fond du boom de l’électrique en Europe",
+      "url": "https://www.numerama.com/vroom/2389831-tesla-profite-a-fond-du-boom-de-lelectrique-en-europe.html",
+      "publishedAt": "2026-12-02T10:21:22+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 fait beaucoup moins bien que ses prédécesseurs sur ce point",
+      "url": "https://www.iphon.fr/post/ios-27-3-predecesseurs-ai-siri",
+      "publishedAt": "2026-12-02T10:21:20+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "L'Android Drop de décembre est là : quelles nouveautés débarquent sur votre smartphone ?",
+      "url": "https://www.clubic.com/actualite-642244-android-les-nouveautes-du-pixel-drop-de-decembre-2026-devoilees.html",
+      "publishedAt": "2026-12-02T10:21:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Comparatif Sosh Fibre : La Boîte à 24,99 € contre la Boost à 28,99 €",
+      "url": "https://www.generation-nt.com/actualites/box-boite-sosh-fibre-boost-pas-cher-wifi-6e-7-tv-orange-haut-debit-2085388",
+      "publishedAt": "2026-12-02T10:15:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "Google a changé les règles : sans ce simple réglage, vous risquez de ne plus voir nos articles 😢",
@@ -152,6 +182,12 @@
       "title": "Facebook Messenger s'installe tranquillement sur CarPlay",
       "url": "https://www.mac4ever.com/auto/199429-facebook-messenger-s-installe-tranquillement-sur-carplay",
       "publishedAt": "2026-12-02T10:06:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'électrique prend la tête du marché automobile français pour la première fois, devant l'hybride",
+      "url": "https://www.generation-nt.com/actualites/vehicule-electriques-ventes-marche-automobile-france-2085370",
+      "publishedAt": "2026-12-02T10:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -3956,60 +3992,6 @@
       "title": "Diesel à 2,06 €/L, essence à 1,92 €/L : les prix du carburant sont au plus bas en France depuis le mois d’août",
       "url": "https://www.presse-citron.net/diesel-a-206-e-l-essence-a-192-e-l-les-prix-du-carburant-sont-au-plus-bas-en-france-depuis-le-mois-daout/",
       "publishedAt": "2026-11-30T10:35:05+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Promotions Cyber Monday : nos 4 meilleures trouvailles Apple (iPhone, Watch, AirPods et Mac)",
-      "url": "https://www.iphon.fr/post/meilleures-promotions-apple-cyber-monday-iphone-mac",
-      "publishedAt": "2026-11-30T10:30:48+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La Grèce ne verra pas la Coupe du monde 2027…",
-      "url": "https://www.basketusa.com/news/965364/la-grece-ne-verra-pas-la-coupe-du-monde-2027/",
-      "publishedAt": "2026-11-30T10:30:42+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "GTA 6. L’une des principales raisons du retard du jeu fut d’animer les personnages les mains pleines, selon Rockstar",
-      "url": "https://www.presse-citron.net/gta-6-lune-des-principales-raisons-du-retard-du-jeu-fut-danimer-les-personnages-les-mains-pleines-selon-rockstar/",
-      "publishedAt": "2026-11-30T10:30:17+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Black Friday YouPrice : le forfait 120 Go 5G sur le réseau Bouygues Telecom à 7,99 €/mois jusqu'à minuit",
-      "url": "https://www.generation-nt.com/actualites/forfait-mobile-pas-cher-youprice-bouygues-telecom-sfr-120-go-5g-black-friday-2085243",
-      "publishedAt": "2026-11-30T10:30:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Black Friday Anker SOLIX : jusqu’à 2 300 € de réduction sur les batteries domestiques et portables",
-      "url": "https://www.mac4ever.com/ecotech/199235-black-friday-anker-solix-jusqu-a-2-300-de-reduction-sur-les-batteries-domestiques-et-portables",
-      "publishedAt": "2026-11-30T10:30:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Si vous cherchez une tronçonneuse dans GTA 6, on a une mauvaise nouvelle",
-      "url": "https://www.journaldugeek.com/2026/11/30/si-vous-cherchez-une-tronconneuse-dans-gta-6-on-a-une-mauvaise-nouvelle/",
-      "publishedAt": "2026-11-30T10:29:55+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Starlink : une offre exceptionnelle divise son prix par deux. Mais il faut vite la saisir !",
-      "url": "https://www.clubic.com/actualite-641842-starlink-une-offre-exceptionnelle-divise-son-prix-par-deux-mais-il-faut-vite-la-saisir.html",
-      "publishedAt": "2026-11-30T10:28:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Black Friday bientôt est terminé, mais Amazon maintient ses prix sur Kindle, Fire TV et Echo jusqu'à -67 %",
-      "url": "https://www.clubic.com/bons-plans-641125-black-friday-a-la-veille-du-jour-j-amazon-fait-chuter-le-prix-de-10-de-ses-appareils-des-23-99.html",
-      "publishedAt": "2026-11-30T10:25:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS menacé de piratage : voici l’action à faire de toute urgence",
-      "url": "https://www.iphon.fr/post/ios-menace-piratage-action-faire-urgence-mise-a-jour",
-      "publishedAt": "2026-11-30T10:22:45+00:00"
     },
     {
       "source": "boulet",
