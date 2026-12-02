@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:50:48.683715+00:00",
+  "generatedAt": "2026-12-02T12:01:06.789515+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:50:48.683715+00:00"
+      "lastSuccessAt": "2026-12-02T12:01:06.789515+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Sur Mars, 1 g de cyanobactéries suffirait à produire 27 g de plantes",
+      "url": "https://www.generation-nt.com/actualites/mars-1g-bacteries-produire-27g-plantes-2085345",
+      "publishedAt": "2026-12-02T11:50:01+00:00"
+    },
     {
       "source": "macg",
       "title": "MacBook Pro OLED, HomeView, analyses… le mois de novembre du Club iGen",
@@ -176,6 +182,12 @@
       "title": "Démenti en 2025, aveu en 2026 : sous serment, Jensen Huang admet finalement que des puces Nvidia ont été détournées au profit de la Chine",
       "url": "https://www.presse-citron.net/jensen-huang-admet-puces-nvidia-detournees-chine/",
       "publishedAt": "2026-12-02T11:30:08+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Ergo : Amazon lance un modèle open-weight de 1 100 milliards de paramètres",
+      "url": "https://www.generation-nt.com/actualites/amazon-ergo-modele-ia-open-weight-trainium-aws-2085380",
+      "publishedAt": "2026-12-02T11:30:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -257,7 +269,7 @@
     },
     {
       "source": "gnt",
-      "title": "Elon Musk veut archiver connaissances terrestres sur la Lune, au cas où ça tourne mal sur Terre",
+      "title": "Elon Musk veut archiver connaissances terrestres sur la Lune, au cas où ça tournerait mal sur Terre",
       "url": "https://www.generation-nt.com/actualites/elon-musk-archive-savoir-humain-danger-terre-2085389",
       "publishedAt": "2026-12-02T11:00:01+00:00"
     },
@@ -422,6 +434,12 @@
       "title": "Carrefour rachète un géant de la distribution alimentaire : pourquoi cette transaction est stratégique ?",
       "url": "https://www.presse-citron.net/carrefour-rachete-un-geant-de-la-distribution-alimentaire-pourquoi-cette-transaction-est-strategique/",
       "publishedAt": "2026-12-02T09:58:25+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Darko Rajakovic hors de lui : « On ne peut pas jouer à cinq contre huit »",
+      "url": "https://www.basketusa.com/news/968661/darko-rajakovic-hors-de-lui-on-ne-peut-pas-jouer-a-cinq-contre-huit/",
+      "publishedAt": "2026-12-02T09:56:18+00:00"
     },
     {
       "source": "gnt",
@@ -610,12 +628,6 @@
       "publishedAt": "2026-12-02T08:58:24+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Darko Rajakovic hors de lui : « On ne peut pas jouer à cinq contre huit »",
-      "url": "https://www.basketusa.com/news/968661/darko-rajakovic-hors-de-lui-on-ne-peut-pas-jouer-a-cinq-contre-huit/",
-      "publishedAt": "2026-12-02T08:56:18+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Le Français Quandela mise sur la lumière et lève 130 millions d'euros pour l'ordinateur quantique",
       "url": "https://www.clubic.com/actualite-642262-le-francais-quandela-mise-sur-la-lumiere-et-leve-130-millions-d-euros-pour-l-ordinateur-quantique.html",
@@ -718,6 +730,12 @@
       "publishedAt": "2026-12-02T08:20:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "LeBron James, la vieillesse sans naufrage",
+      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
+      "publishedAt": "2026-12-02T08:12:31+00:00"
+    },
+    {
       "source": "macg",
       "title": "Claude, Electron et faux Liquid Glass : l’approche d’Anthropic est plus maligne qu’il n’y paraît",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/claude-electron-et-faux-liquid-glass-lapproche-danthropic-est-plus-maligne-quil-ny-parait-312797",
@@ -772,6 +790,12 @@
       "publishedAt": "2026-12-02T07:50:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Klay Thompson (trop) impatient de dépasser Ray Allen",
+      "url": "https://www.basketusa.com/news/968591/klay-thompson-trop-impatient-de-depasser-ray-allen/",
+      "publishedAt": "2026-12-02T07:47:18+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Wikipédia : de Messi à la présidentielle, ce que les Français ont consulté en 2026",
       "url": "https://www.clubic.com/actualite-642169-wikipedia-de-messi-a-la-presidentielle-ce-que-les-francais-ont-consulte-en-2026.html",
@@ -818,12 +842,6 @@
       "title": "Warren Buffett, légende de la finance américaine, est mort : le monde de la tech lui rend hommage",
       "url": "https://www.presse-citron.net/warren-buffett-legende-de-la-finance-americaine-est-mort-le-monde-de-la-tech-lui-rend-hommage/",
       "publishedAt": "2026-12-02T07:18:10+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James, la vieillesse sans naufrage",
-      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
-      "publishedAt": "2026-12-02T07:12:31+00:00"
     },
     {
       "source": "mac4ever",
@@ -878,12 +896,6 @@
       "title": "Les Wolves ont encore le dernier mot face aux Blazers",
       "url": "https://www.basketusa.com/news/968612/les-wolves-ont-encore-le-dernier-mot-face-aux-blazers/",
       "publishedAt": "2026-12-02T06:52:08+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Klay Thompson (trop) impatient de dépasser Ray Allen",
-      "url": "https://www.basketusa.com/news/968591/klay-thompson-trop-impatient-de-depasser-ray-allen/",
-      "publishedAt": "2026-12-02T06:47:18+00:00"
     },
     {
       "source": "numerama",
@@ -3944,24 +3956,6 @@
       "title": "Vous devriez peut-être attendre 2028 avant de changer de smartphone",
       "url": "https://www.clubic.com/actualite-641869-vous-devriez-peut-etre-attendre-2028-avant-de-changer-de-smartphone.html",
       "publishedAt": "2026-11-30T12:04:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Starlink a-t-il été utilisé par l’Iran contre les États-Unis ? Personne n’est d’accord",
-      "url": "https://www.presse-citron.net/starlink-a-t-il-ete-utilise-par-liran-contre-les-etats-unis-personne-nest-daccord/",
-      "publishedAt": "2026-11-30T12:00:57+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le Seigneur des Anneaux : The Hunt for Gollum s’offre une grosse star pour un personnage inédit !",
-      "url": "https://www.journaldugeek.com/2026/11/30/le-seigneur-des-anneaux-the-hunt-for-gollum-soffre-une-grosse-star-pour-un-personnage-inedit/",
-      "publishedAt": "2026-11-30T12:00:29+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Pour gagner, Scottie Barnes prêt à en perdre haleine",
-      "url": "https://www.basketusa.com/news/965494/pour-gagner-scottie-barnes-pret-a-en-perdre-haleine/",
-      "publishedAt": "2026-11-30T11:54:11+00:00"
     },
     {
       "source": "boulet",
