@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:50:41.732440+00:00",
+  "generatedAt": "2026-12-02T18:01:12.363717+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Flux sans entrée reconnue",
       "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T17:50:41.732440+00:00"
+      "lastSuccessAt": "2026-12-02T18:01:12.363717+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "“Le jour de Noël” : HBO va diffuser la nouvelle série Harry Potter et voici le calendrier",
+      "url": "https://www.presse-citron.net/le-jour-de-noel-hbo-va-diffuser-la-nouvelle-serie-harry-potter-et-voici-le-calendrier/",
+      "publishedAt": "2026-12-02T17:55:24+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA",
+      "url": "https://www.clubic.com/actualite-642424-les-geant-chinois-augmentent-leur-budget-2027-pour-acheter-des-puces-chinoises-loin-de-nvidia.html",
+      "publishedAt": "2026-12-02T17:54:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Luka Doncic convaincu de pouvoir tenir la cadence au scoring",
+      "url": "https://www.basketusa.com/news/968545/luka-doncic-convaincu-de-pouvoir-tenir-la-cadence-au-scoring/",
+      "publishedAt": "2026-12-02T17:50:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Pour la première fois, Claude d'Anthropic peut tourner dans le data center d'une entreprise grâce à AWS",
@@ -146,6 +164,12 @@
       "title": "AMD lance 7 nouveaux Ryzen 8000 Desktop, dont les Ryzen 7 8695F et Ryzen 5 8395F",
       "url": "https://www.clubic.com/actualite-642379-amd-lance-7-nouveaux-ryzen-8000-desktop-dont-les-ryzen-7-8695f-et-ryzen-5-8395f.html",
       "publishedAt": "2026-12-02T17:47:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Meilleures promos du jour : Samsung Galaxy S26 FE à 439€ avec ODR, volant Logitech G29 + casque Astro à 200€..",
+      "url": "https://www.generation-nt.com/actualites/samsung-galaxy-s26-fe-volant-logitech-g29-ssd-1-to-netac-ipad-air-13-m4-promos-pas-cher-2085437",
+      "publishedAt": "2026-12-02T17:40:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -232,6 +256,12 @@
       "publishedAt": "2026-12-02T17:02:51+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Oklahoma City Thunder – Brookyln Nets : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968504/oklahoma-city-thunder-brookyln-nets-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T17:01:32+00:00"
+    },
+    {
       "source": "presse",
       "title": "Mort de Warren Buffett : pourquoi ses enfants n’hériteront pas de sa fortune, mais devront la redistribuer avant fin 2034",
       "url": "https://www.presse-citron.net/mort-de-warren-buffett-pourquoi-ses-enfants-nheriteront-pas-de-sa-fortune-mais-devront-la-redistribuer-avant-fin-2034/",
@@ -244,6 +274,18 @@
       "publishedAt": "2026-12-02T17:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Milwaukee Bucks – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968751/milwaukee-bucks-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T16:59:13+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Philadelphie 76ers – Denver Nuggets : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968766/philadelphie-76ers-denver-nuggets-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T16:57:50+00:00"
+    },
+    {
       "source": "macg",
       "title": "Apple vante les mérites de ses produits auprès des parents en situation de handicap",
       "url": "https://www.macg.co/video/2026/12/apple-vante-les-merites-de-ses-produits-aupres-des-parents-en-situation-de-handicap-312815",
@@ -254,6 +296,12 @@
       "title": "Dyson Airwrap : 100€ de moins sur le coffret de Noël Dyson chez Amazon",
       "url": "https://www.clubic.com/bons-plans-642340-airwrap-i-d-100-de-moins-sur-le-coffret-de-noel-dyson-chez-amazon.html",
       "publishedAt": "2026-12-02T16:56:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "San Antonio Spurs – Toronto Raptors : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968769/san-antonio-spurs-toronto-raptors-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T16:55:19+00:00"
     },
     {
       "source": "numerama",
@@ -3878,24 +3926,6 @@
       "title": "Que se passe-t-il au cœur d’un trou noir ? Pour le savoir, des physiciens ont simulé l’envoi d’une sonde quantique à l’intérieur",
       "url": "https://www.journaldugeek.com/2026/11/30/que-se-passe-t-il-coeur-trou-noir-pour-savoir-physiciens-simule-lenvoi-sonde-quantique-linterieur/",
       "publishedAt": "2026-11-30T18:02:05+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Une grève dans les aéroports de Paris juste avant Noël ? Le préavis est déposé, ce qu’il faut savoir",
-      "url": "https://www.presse-citron.net/une-greve-dans-les-aeroports-de-paris-juste-avant-noel-le-preavis-est-depose-ce-quil-faut-savoir/",
-      "publishedAt": "2026-11-30T18:00:12+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Moins de 1 % de joueurs actifs : Netflix peut-il vraiment percer dans le jeu vidéo ?",
-      "url": "https://www.generation-nt.com/actualites/netflix-joueurs-actifs-percer-jeu-video-2085210",
-      "publishedAt": "2026-11-30T18:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Black Friday est presque terminé : c’est votre dernière chance d’obtenir les Google Pixel Buds 2a à 79 € chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-641971-le-black-friday-est-presque-termine-c-est-votre-derniere-chance-d-obtenir-les-google-pixel-buds-2a-a-79-chez-amazon.html",
-      "publishedAt": "2026-11-30T17:56:00+00:00"
     },
     {
       "source": "boulet",
