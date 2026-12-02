@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:40:36.019649+00:00",
+  "generatedAt": "2026-12-02T05:50:37.876847+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T05:40:36.019649+00:00"
+      "lastSuccessAt": "2026-12-02T05:50:37.876847+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Au finish, les Sixers passent entre les griffes des Grizzlies",
+      "url": "https://www.basketusa.com/news/968550/au-finish-les-sixers-passent-entre-les-griffes-des-grizzlies/",
+      "publishedAt": "2026-12-02T05:37:58+00:00"
+    },
     {
       "source": "presse",
       "title": "Yuka veut devenir le TripAdvisor des produits du quotidien : l’application intègre désormais une dimension communautaire avec cette nouvelle fonctionnalité",
@@ -157,7 +163,7 @@
       "source": "basketusa",
       "title": "Victor Wembanyama et Giannis Antetokounmpo, premiers joueurs du mois en NBA",
       "url": "https://www.basketusa.com/news/968525/victor-wembanyama-et-giannis-antetokounmpo-joueurs-du-mois/",
-      "publishedAt": "2026-12-01T20:11:02+00:00"
+      "publishedAt": "2026-12-01T21:11:02+00:00"
     },
     {
       "source": "macg",
@@ -3914,12 +3920,6 @@
       "title": "Une imprimante 3D à 450 $ suffit pour fabriquer des matériaux vivants",
       "url": "https://www.journaldugeek.com/2026/11/30/une-imprimante-3d-a-450-suffit-pour-fabriquer-des-materiaux-vivants/",
       "publishedAt": "2026-11-30T05:59:46+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "iPhone Duo : Apple préfère dorénavant réparer l'écran fissuré plutôt que remplacer votre smartphone",
-      "url": "https://www.clubic.com/actualite-641779-iphone-duo-apple-prefere-dorenavant-reparer-l-ecran-fissure-plutot-que-remplacer-votre-smartphone.html",
-      "publishedAt": "2026-11-30T05:43:00+00:00"
     },
     {
       "source": "boulet",
