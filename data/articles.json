@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:10:40.621490+00:00",
+  "generatedAt": "2026-12-02T08:20:40.788992+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:10:40.621490+00:00"
+      "lastSuccessAt": "2026-12-02T08:20:40.788992+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "LeBron James, la vieillesse sans naufrage",
+      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
+      "publishedAt": "2026-12-02T08:12:31+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Claude, Electron et faux Liquid Glass : l’approche d’Anthropic est plus maligne qu’il n’y paraît",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/claude-electron-et-faux-liquid-glass-lapproche-danthropic-est-plus-maligne-quil-ny-parait-312797",
+      "publishedAt": "2026-12-02T08:10:06+00:00"
+    },
     {
       "source": "iphon",
       "title": "Le prix de cette batterie externe Ugreen 24k mAh pour Mac en promotion va vous surprendre",
@@ -158,6 +170,18 @@
       "title": "Après Mullvad, Surfshark renonce à son tour à ses DNS publics gratuits",
       "url": "https://www.clubic.com/actualite-642196-apres-mullvad-surfshark-renonce-a-son-tour-a-ses-dns-publics-gratuits.html",
       "publishedAt": "2026-12-02T08:02:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
+      "url": "https://korben.info/metrolist-client-libre-youtube-music.html",
+      "publishedAt": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Siri AI va piocher ses actualités chez la BBC, CNN et l'AP",
+      "url": "https://korben.info/siri-ai-va-piocher-ses-actualites-chez-la-bbc-cnn-et-lap.html",
+      "publishedAt": "2026-12-02T07:52:24+00:00"
     },
     {
       "source": "mac4ever",
@@ -3944,18 +3968,6 @@
       "title": "Une IA aurait-elle cassé RSA-2048 ? Ce que changerait la rumeur relayée par Elon Musk",
       "url": "https://www.macg.co/intelligence-artificielle/2026/11/une-ia-aurait-elle-casse-rsa-2048-ce-que-changerait-la-rumeur-relayee-par-elon-musk-312745",
       "publishedAt": "2026-11-30T08:25:32+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Les puces d'IA Blackwell de Nvidia repérées en Chine dans des infrastructures liées à Alice Huang",
-      "url": "https://www.generation-nt.com/actualites/nvidia-blackwell-puces-ia-exportation-chine-alice-huang-2085207",
-      "publishedAt": "2026-11-30T08:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après la Norvège, le Canada : ce fleuron des fusées européennes passe à la vitesse supérieure",
-      "url": "https://www.clubic.com/actualite-641797-apres-la-norvege-le-canada-ce-fleuron-des-fusees-europeennes-passe-a-la-vitesse-superieure.html",
-      "publishedAt": "2026-11-30T08:19:00+00:00"
     },
     {
       "source": "boulet",
