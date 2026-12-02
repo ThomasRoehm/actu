@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:20:44.484233+00:00",
+  "generatedAt": "2026-12-02T16:30:56.421831+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,58 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T16:20:44.484233+00:00"
+      "lastSuccessAt": "2026-12-02T16:30:56.421831+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "YouTube Premium : 2 mois d’essai offerts pour regarder vos vidéos sans aucune publicité",
+      "url": "https://www.clubic.com/actualite-640312-youtube-premium-2-mois-d-essai-offerts-pour-regarder-vos-videos-sans-aucune-publicite.html",
+      "publishedAt": "2026-12-02T16:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "La France aura besoin de plus d’électricité, Macron promet 8 réacteurs nucléaires EPR2 en plus",
+      "url": "https://www.numerama.com/sciences/2390411-la-france-aura-besoin-de-plus-delectricite-macron-promet-8-reacteurs-nucleaires-epr2-en-plus.html",
+      "publishedAt": "2026-12-02T16:29:58+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
+      "url": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
+      "publishedAt": "2026-12-02T16:29:37+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "GTA VI frôle les 30 images/seconde sur Mac, mais c'est très moche",
+      "url": "https://www.mac4ever.com/gaming/199454-gta-vi-frole-les-30-images-seconde-sur-mac-mais-c-est-tres-moche",
+      "publishedAt": "2026-12-02T16:28:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "The One Piece s’offre une nouvelle bande-annonce et la VF crispe déjà les fans…",
+      "url": "https://www.journaldugeek.com/2026/12/02/the-one-piece-soffre-une-nouvelle-bande-annonce-et-la-vf-crispe-deja-les-fans/",
+      "publishedAt": "2026-12-02T16:23:23+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "La Russie cesse de déclarer ses satellites militaires à l’ONU, une première depuis la guerre froide",
+      "url": "https://www.numerama.com/tech/2389697-la-russie-cesse-de-declarer-ses-satellites-militaires-a-lonu-une-premiere-depuis-la-guerre-froide.html",
+      "publishedAt": "2026-12-02T16:22:59+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Noël : E.Leclerc casse les prix sur l'informatique, l'image et le son jusqu'au 24 décembre !",
+      "url": "https://www.generation-nt.com/actualites/leclerc-noel-promos-samsung-galaxy-a27-asus-zenbook-14-tablette-lenovo-projecteur-xgimi-vibe-one-lite-redmi-pad-2-pas-cher-2085410",
+      "publishedAt": "2026-12-02T16:20:01+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "OpenAI dots les abonnés ChatGPT Plus de leurs agents IA, y compris en Europe",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/openai-dots-les-abonnes-chatgpt-plus-de-leurs-agents-ia-y-compris-en-europe-312813",
+      "publishedAt": "2026-12-02T16:20:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Ce logiciel gratuit rend enfin agréable une chose que Windows 11 fait très mal pour les gamers",
@@ -188,6 +236,12 @@
       "title": "iPhone 18e : voici les 2 nouveautés qui vous feront craquer pour le plus abordable des nouveaux smartphones Apple",
       "url": "https://www.presse-citron.net/iphone-18e-nouveautes-abordable-smartphones-apple/",
       "publishedAt": "2026-12-02T16:00:06+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Robots : la Chine verrouille ses exportations et menace Tesla Optimus",
+      "url": "https://www.generation-nt.com/actualites/robots-chine-verrouille-exportations-menace-tesla-optimus-2085333",
+      "publishedAt": "2026-12-02T16:00:01+00:00"
     },
     {
       "source": "clubic",
@@ -260,6 +314,12 @@
       "title": "Binance quitte la France : Bitpanda vous récompense pour le transfert de vos cryptos",
       "url": "https://www.clubic.com/actualite-641005-binance-quitte-la-france-bitpanda-vous-recompense-pour-le-transfert-de-vos-cryptos.html",
       "publishedAt": "2026-12-02T15:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Que sont les réacteurs nucléaires EPR 2 qui verront le jour en France ?",
+      "url": "https://www.numerama.com/sciences/850551-que-sont-les-reacteurs-nucleaires-epr-2-qui-verront-le-jour-en-france.html",
+      "publishedAt": "2026-12-02T15:28:49+00:00"
     },
     {
       "source": "gnt",
@@ -1474,12 +1534,6 @@
       "publishedAt": "2026-12-02T07:18:10+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "LeBron James, la vieillesse sans naufrage",
-      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
-      "publishedAt": "2026-12-02T07:12:31+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Claude débarque sur l’Apple Watch (avant ChatGPT !)",
       "url": "https://www.mac4ever.com/watch/199427-claude-debarque-sur-l-apple-watch-avant-chatgpt",
@@ -1592,6 +1646,12 @@
       "title": "Microsoft Store : de fausses applis 2FA et IA cachent des portes dérobées",
       "url": "https://www.clubic.com/actualite-642232-microsoft-store-de-fausses-applis-2fa-et-ia-cachent-des-portes-derobees.html",
       "publishedAt": "2026-12-02T06:15:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "LeBron James, la vieillesse sans naufrage",
+      "url": "https://www.basketusa.com/news/968623/lebron-james-la-vieillesse-sans-naufrage/",
+      "publishedAt": "2026-12-02T06:12:31+00:00"
     },
     {
       "source": "mac4ever",
@@ -3860,30 +3920,6 @@
       "title": "Que va bien pouvoir faire Claude dans les magasins Intermarché ?",
       "url": "https://www.mac4ever.com/ia/199396-que-va-bien-pouvoir-faire-claude-dans-les-magasins-intermarche",
       "publishedAt": "2026-11-30T16:31:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Claude d'Anthropic accusé de saboter le code de ses propres utilisateurs !",
-      "url": "https://www.generation-nt.com/actualites/anthropic-claude-sabotage-accusation-dementi-2085267",
-      "publishedAt": "2026-11-30T16:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Samsung Galaxy S26 FE s'effondre à 299 € chez RED, soit 500 € de remise avant la fin du Black Friday !",
-      "url": "https://www.clubic.com/actualite-641956-black-friday-le-samsung-galaxy-s26-fe-s-effondre-a-299-chez-red-soit-500-de-remise-avant-la-fin-des-promotions.html",
-      "publishedAt": "2026-11-30T16:30:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Google bannit un développeur par erreur et doit revoir toute sa machine à suspendre les comptes",
-      "url": "https://korben.info/google-bannit-un-developpeur-par-erreur-et-doit-revoir-toute-sa-machine-a-suspendre-les-comptes.html",
-      "publishedAt": "2026-11-30T16:29:44+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 reçoit déjà un nouveau patch, et celui-là est énorme avec plus d’une centaine de changements",
-      "url": "https://www.journaldugeek.com/2026/11/30/gta-6-recoit-deja-un-nouveau-patch-et-celui-la-est-enorme-avec-plus-dune-centaine-de-changements/",
-      "publishedAt": "2026-11-30T16:21:50+00:00"
     },
     {
       "source": "boulet",
