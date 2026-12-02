@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:50:39.508810+00:00",
+  "generatedAt": "2026-12-02T09:01:17.174429+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T08:50:39.508810+00:00"
+      "lastSuccessAt": "2026-12-02T09:01:17.174429+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "CellGemma : l’IA de DeepMind qui a rendu des cellules cancéreuses résistantes vulnérables à l’immunothérapie",
+      "url": "https://www.numerama.com/tech/2389591-cellgemma-lia-de-deepmind-qui-a-rendu-des-cellules-cancereuses-resistantes-vulnerables-a-limmunotherapie.html",
+      "publishedAt": "2026-12-02T08:58:24+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Le Français Quandela mise sur la lumière et lève 130 millions d'euros pour l'ordinateur quantique",
+      "url": "https://www.clubic.com/actualite-642262-le-francais-quandela-mise-sur-la-lumiere-et-leve-130-millions-d-euros-pour-l-ordinateur-quantique.html",
+      "publishedAt": "2026-12-02T08:56:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Netflix : vous allez adorer cette section entièrement dédiée aux Anime",
+      "url": "https://www.presse-citron.net/netflix-vous-allez-adorer-cette-section-entierement-dediee-aux-anime/",
+      "publishedAt": "2026-12-02T08:53:13+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "La souris Logitech G Pro X Superlight 2 chute en promo à -44% : ultra légère, au meilleur prix !",
+      "url": "https://www.mac4ever.com/mac/199439-la-souris-logitech-g-pro-x-superlight-2-chute-en-promo-a-44-ultra-legere-au-meilleur-prix",
+      "publishedAt": "2026-12-02T08:52:52+00:00"
+    },
     {
       "source": "iphon",
       "title": "Ces 20 produits Apple affichent encore des prix “Black Friday” (iPhone 16 Pro, MacBook, iPad…)",
@@ -142,10 +166,22 @@
       "publishedAt": "2026-12-02T08:47:45+00:00"
     },
     {
+      "source": "jdg",
+      "title": "Warren Buffett est mort, et l’iPhone lui doit beaucoup",
+      "url": "https://www.journaldugeek.com/2026/12/02/warren-buffett-est-mort-et-liphone-lui-doit-beaucoup/",
+      "publishedAt": "2026-12-02T08:47:07+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Siri AI : la bêta de macOS 27.3 réduit les quotas, mais pas encore en France",
       "url": "https://www.clubic.com/actualite-642175-siri-ai-la-beta-de-macos-27-3-reduit-les-quotas-mais-pas-encore-en-france.html",
       "publishedAt": "2026-12-02T08:46:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "GTA 6 : Rockstar prépare des DLC plutôt qu'une suite",
+      "url": "https://www.generation-nt.com/actualites/gta-6-rockstar-prepare-dlc-plutot-suite-2085352",
+      "publishedAt": "2026-12-02T08:45:01+00:00"
     },
     {
       "source": "iphon",
@@ -166,10 +202,22 @@
       "publishedAt": "2026-12-02T08:32:00+00:00"
     },
     {
+      "source": "korben",
+      "title": "WhatsApp lâche les vieux iPhone sous iOS 15.5 - une mise à jour gratuite les sauve",
+      "url": "https://korben.info/whatsapp-lache-les-vieux-iphone-sous-ios-15-5-une-mise-a-jour-gratuite-les-sauve.html",
+      "publishedAt": "2026-12-02T08:31:47+00:00"
+    },
+    {
       "source": "presse",
       "title": "Emmanuel Macron va annoncer la construction de 8 nouveaux réacteurs nucléaires en France, ils alimenteront les data centers IA",
       "url": "https://www.presse-citron.net/emmanuel-macron-va-annoncer-la-construction-de-8-nouveaux-reacteurs-nucleaires-en-france-ils-alimenteront-les-data-centers-ia/",
       "publishedAt": "2026-12-02T08:30:45+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Une dernière vague de nouveautés Android pour finir l'année",
+      "url": "https://www.generation-nt.com/actualites/android-drop-decembre-nouveautes-2085375",
+      "publishedAt": "2026-12-02T08:30:01+00:00"
     },
     {
       "source": "jdg",
@@ -299,7 +347,7 @@
     },
     {
       "source": "gnt",
-      "title": "Jensen Huang (Nvidia) dément tout échange d'informations sensibles avec Alice Huang",
+      "title": "Espionnage chinois : Jensen Huang (Nvidia) dément tout échange d'informations sensibles avec Alice Huang",
       "url": "https://www.generation-nt.com/actualites/nvidia-jensen-huang-espionnage-chine-alice-huang-megaspeed-2085361",
       "publishedAt": "2026-12-02T07:20:02+00:00"
     },
@@ -743,6 +791,12 @@
     },
     {
       "source": "basketusa",
+      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-01T17:06:32+00:00"
+    },
+    {
+      "source": "basketusa",
       "title": "New Orleans Pelicans – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/968498/new-orleans-pelicans-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-12-01T17:04:45+00:00"
@@ -890,12 +944,6 @@
       "title": "« 100 % IA » : Teddy Riner a-t-il vraiment fait rédiger sa lettre aux Français par ChatGPT ?",
       "url": "https://www.presse-citron.net/100-ia-teddy-riner-fait-rediger-lettre-aux-francais-chatgpt/",
       "publishedAt": "2026-12-01T16:12:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Dallas Mavericks – Orlando Magic : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/968490/dallas-mavericks-orlando-magic-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-01T16:06:32+00:00"
     },
     {
       "source": "jdg",
@@ -3932,66 +3980,6 @@
       "title": "ChatGPT a 4 ans : comment un simple chatbot a bouleversé l'économie mondiale",
       "url": "https://www.mac4ever.com/ia/199367-chatgpt-a-4-ans-comment-un-simple-chatbot-a-bouleverse-l-economie-mondiale",
       "publishedAt": "2026-11-30T09:04:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Pourquoi les K7 reviennent en force grâce à l’IA : une révolution inattendue !",
-      "url": "https://www.journaldugeek.com/2026/11/30/pourquoi-les-k7-reviennent-en-force-grace-a-lia-une-revolution-inattendue/",
-      "publishedAt": "2026-11-30T09:00:46+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Black Friday : notre podium du jour (Apple Watch Series 11 GPS, Marshall Bromley 450, mini PC ACEMAGIC)",
-      "url": "https://www.generation-nt.com/actualites/apple-watch-series-11-gps-enceinte-marshall-bromley-450-mini-pc-acemagic-f5a-ai-black-friday-promos-pas-cher-2085239",
-      "publishedAt": "2026-11-30T09:00:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
-      "url": "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
-      "publishedAt": "2026-11-30T09:00:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Codes de triche GTA 6 : la liste complète des 61 combinaisons sur PS5 et Xbox",
-      "url": "https://www.numerama.com/pop-culture/2377209-codes-triche-gta-6.html",
-      "publishedAt": "2026-11-30T08:59:26+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Jazz relance Cam Thomas",
-      "url": "https://www.basketusa.com/news/965408/le-jazz-relance-cam-thomas/",
-      "publishedAt": "2026-11-30T08:58:33+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Panique sur le Web ? Elon Musk évoque une IA qui aurait fait sauter un verrou des banques en ligne",
-      "url": "https://www.clubic.com/actualite-641806-panique-sur-le-web-elon-musk-evoque-une-ia-qui-aurait-fait-sauter-un-verrou-des-banques-en-ligne.html",
-      "publishedAt": "2026-11-30T08:57:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Black Friday : Norton 360 jusqu’à -75 %, dernières heures avant la fin de l’offre",
-      "url": "https://www.clubic.com/bons-plans-640567-ces-offres-100-cybersecurite-pour-le-black-friday-se-terminent-bientot---74-de-reduction-a-saisir.html",
-      "publishedAt": "2026-11-30T08:56:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "🔴Alerte tsunami en France : les téléphones de nombreux Français vont sonner ce lundi dans ces grandes villes",
-      "url": "https://www.presse-citron.net/%f0%9f%94%b4alerte-tsunami-en-france-les-telephones-de-nombreux-francais-vont-sonner-ce-lundi-dans-ces-grandes-villes/",
-      "publishedAt": "2026-11-30T08:55:44+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "ChatGPT a 4 ans : du « code rouge » de Google au milliard d’utilisateurs, voici les 5 dates qui ont bouleversé notre quotidien",
-      "url": "https://www.presse-citron.net/chatgpt-4-ans-code-rouge-google-milliard-utilisateurs/",
-      "publishedAt": "2026-11-30T08:55:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Votre compte Google a été suspendu par erreur ? Un simple SMS pourra bientôt vous sortir d'affaire",
-      "url": "https://www.clubic.com/actualite-641800-votre-compte-google-a-ete-suspendu-par-erreur-un-simple-sms-pourra-bientot-vous-sortir-d-affaire.html",
-      "publishedAt": "2026-11-30T08:55:00+00:00"
     },
     {
       "source": "boulet",
