@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:10:38.455848+00:00",
+  "generatedAt": "2026-12-02T11:20:42.093880+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-02T11:10:38.455848+00:00"
+      "lastSuccessAt": "2026-12-02T11:20:42.093880+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Objectif, rattraper la Chine : Amazon lance Ergo, le modèle d’IA américain que « le monde attendait »",
+      "url": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html",
+      "publishedAt": "2026-12-02T11:19:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Ajouter de l’eau dans un moteur diesel pour consommer moins ? Voici ce qu’en dit vraiment la science",
+      "url": "https://www.journaldugeek.com/2026/12/02/ajouter-de-leau-dans-un-moteur-diesel-pour-consommer-moins-voici-ce-quen-dit-vraiment-la-science/",
+      "publishedAt": "2026-12-02T11:15:32+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Mistral ouvre Clipstral, une IA capable de retrouver photos et vidéos sans connaître leurs noms",
+      "url": "https://www.clubic.com/actualite-642319-mistral-ouvre-clipstral-une-ia-capable-de-retrouver-photos-et-videos-sans-connaitre-leurs-noms.html",
+      "publishedAt": "2026-12-02T11:15:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Cavaliers à la dérive, Peyton Watson ne mâche plus ses mots",
+      "url": "https://www.basketusa.com/news/968660/les-cavaliers-a-la-derive-peyton-watson-ne-mache-plus-ses-mots/",
+      "publishedAt": "2026-12-02T11:14:53+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Apple Music Replay : voici comment voir votre récap 2026",
+      "url": "https://www.iphon.fr/post/apple-music-replay-voici-comment-voir-recap-2026",
+      "publishedAt": "2026-12-02T11:11:05+00:00"
+    },
     {
       "source": "numerama",
       "title": "Un commandant d’A330 filme un blue jet, cet éclair qui monte au lieu de tomber",
@@ -967,7 +997,7 @@
       "source": "basketusa",
       "title": "Victor Wembanyama et Giannis Antetokounmpo, premiers joueurs du mois en NBA",
       "url": "https://www.basketusa.com/news/968525/victor-wembanyama-et-giannis-antetokounmpo-joueurs-du-mois/",
-      "publishedAt": "2026-12-01T21:11:02+00:00"
+      "publishedAt": "2026-12-01T20:11:02+00:00"
     },
     {
       "source": "gnt",
@@ -3974,24 +4004,6 @@
       "title": "Philips Hue : votre interrupteur va bientôt faire monter le son de vos enceintes Sonos",
       "url": "https://www.clubic.com/actualite-641851-philips-hue-votre-interrupteur-va-bientot-faire-monter-le-son-de-vos-enceintes-sonos.html",
       "publishedAt": "2026-11-30T11:22:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apple privilégie désormais la réparation de l'écran fissuré sur l'iPhone Duo plutôt que le remplacement",
-      "url": "https://www.generation-nt.com/actualites/apple-privilegie-reparation-ecran-iphone-duo-2085227",
-      "publishedAt": "2026-11-30T11:15:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple et OpenAI se déchirent en justice : 12 nouvelles plaintes viennent de tomber",
-      "url": "https://www.iphon.fr/post/openai-apple-justice-nouvelles-plaintes",
-      "publishedAt": "2026-11-30T11:11:18+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "GTA 6 sur PC : après avoir supprimé 3 007 dépôts, GitHub fait la promotion d'un outil de portage",
-      "url": "https://www.clubic.com/actualite-641860-gta-6-sur-pc-apres-avoir-supprime-3-007-depots-github-fait-la-promotion-d-un-outil-de-portage.html",
-      "publishedAt": "2026-11-30T11:11:00+00:00"
     },
     {
       "source": "boulet",
