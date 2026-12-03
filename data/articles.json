@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:40:38.215836+00:00",
+  "generatedAt": "2026-12-03T10:50:36.960735+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T10:40:38.215836+00:00"
+      "lastSuccessAt": "2026-12-03T10:50:36.960735+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Xerox: un QR code oublié sur des centaines d’imprimantes redirige vers un site porno chinois",
+      "url": "https://www.clubic.com/actualite-642502-xerox-un-qr-code-oublie-sur-des-centaines-d-imprimantes-redirige-vers-un-site-porno-chinois.html",
+      "publishedAt": "2026-12-03T10:47:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "LEGO fait surgir le ver des sables de Dune dans un décor de 1 837 pièces",
+      "url": "https://www.mac4ever.com/divers/199470-lego-fait-surgir-le-ver-des-sables-de-dune-dans-un-decor-de-1-837-pieces",
+      "publishedAt": "2026-12-03T10:47:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Le message est assez clair quand on lit entre les lignes » : après l’alerte relayée par Anthropic et OpenAI, des cryptographes déduisent ce que l’IA aurait cassé",
+      "url": "https://www.numerama.com/cyberguerre/2390909-le-message-est-assez-clair-quand-on-lit-entre-les-lignes-apres-lalerte-relayee-par-anthropic-et-openai-des-cryptographes-deduisent-ce-que-lia-aurait-casse.html",
+      "publishedAt": "2026-12-03T10:46:02+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "100 000 € sur Ulule : un nouveau palier et quelques jours de rab pour commander le livre",
+      "url": "https://www.macg.co/macgeneration/2026/12/100-000-eu-sur-ulule-un-nouveau-palier-et-quelques-jours-de-rab-pour-commander-le-livre-312831",
+      "publishedAt": "2026-12-03T10:42:03+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Dylan Harper, le goût des moments chauds",
+      "url": "https://www.basketusa.com/news/968942/dylan-harper-le-gout-des-moments-chauds/",
+      "publishedAt": "2026-12-03T10:42:01+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Carte grise sur smartphone, compteurs trafiqués, contrôle technique : ce que l’Europe prépare pour les automobilistes",
+      "url": "https://www.clubic.com/actualite-642547-carte-grise-sur-smartphone-compteurs-trafiques-controle-technique-ce-que-l-europe-prepare-pour-les-automobilistes.html",
+      "publishedAt": "2026-12-03T10:41:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Deezer veut changer la façon dont les artistes sont payés, et vise fin 2027 avec tous les ayants droit",
@@ -3950,30 +3986,6 @@
       "title": "Une pâte bleue coupe le moteur des avions Cessna 172S en plein vol",
       "url": "https://www.generation-nt.com/actualites/pate-bleue-coupe-moteur-cessna-172s-2085283",
       "publishedAt": "2026-12-01T10:55:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Humanoïdes et chiens robots : pourquoi la Chine ne veut plus exporter librement ses technologies de pointe",
-      "url": "https://www.clubic.com/actualite-642070-humanoides-et-chiens-robots-pourquoi-la-chine-ne-veut-plus-exporter-librement-ses-technologies-de-pointe.html",
-      "publishedAt": "2026-12-01T10:47:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Oxford choisit « slopaganda » en mot de l’année : des oies armées de mitraillettes pour influencer l’opinion, c’est ça 2026",
-      "url": "https://www.numerama.com/tech/2388705-slopaganda-pourquoi-ce-mot-sur-la-propagande-baclee-par-ia-a-ete-choisi-par-oxford-pour-resumer-2026.html",
-      "publishedAt": "2026-12-01T10:46:55+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Voici comment localiser un téléphone gratuitement à l’aide de Google Maps",
-      "url": "https://www.journaldugeek.com/2026/12/01/voici-comment-localiser-un-telephone-gratuitement-a-laide-de-google-maps/",
-      "publishedAt": "2026-12-01T10:42:11+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "L’un des meilleurs mondes ouverts de la Switch resort jeudi sur Switch 2, et vous pouvez déjà le précommander moins cher",
-      "url": "https://www.numerama.com/pop-culture/2388567-lun-des-meilleurs-mondes-ouverts-de-la-switch-resort-jeudi-sur-switch-2-et-vous-pouvez-deja-le-precommander-moins-cher.html",
-      "publishedAt": "2026-12-01T10:41:41+00:00"
     },
     {
       "source": "boulet",
