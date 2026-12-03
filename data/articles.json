@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:40:38.446583+00:00",
+  "generatedAt": "2026-12-03T08:50:38.554382+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T08:40:38.446583+00:00"
+      "lastSuccessAt": "2026-12-03T08:50:38.554382+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Après l'attaque par des agents IA, Hugging Face a lancé un redoutable agent de sécurité pour monter la garde",
+      "url": "https://www.clubic.com/actualite-642442-apres-l-attaque-par-des-agents-ia-hugging-face-a-lance-un-redoutable-agent-de-securite-pour-monter-la-garde.html",
+      "publishedAt": "2026-12-03T08:45:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Fnac Darty, Cdiscount, Joybuy : ces concurrents ont désormais plus en commun qu'on ne le croit",
+      "url": "https://www.clubic.com/actualite-642487-fnac-darty-cdiscount-joybuy-ces-concurrents-ont-desormais-plus-en-commun-qu-on-ne-le-croit.html",
+      "publishedAt": "2026-12-03T08:44:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Après PlayStation, Nintendo semble à son tour vouloir enterrer les jeux physiques",
+      "url": "https://www.numerama.com/pop-culture/2390719-apres-playstation-nintendo-semble-a-son-tour-vouloir-enterrer-les-jeux-physiques.html",
+      "publishedAt": "2026-12-03T08:43:21+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "\"Demi idiots\" : quand l'Europe veut se passer de Palantir, son patron répond par des insultes",
+      "url": "https://www.clubic.com/actualite-642409-souverainete-numerique-l-europe-veut-se-passer-de-palantir-son-patron-lui-repond-par-des-insultes.html",
+      "publishedAt": "2026-12-03T08:43:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Windows 11 : un vieux pilote de gravure de DVD empêche certains PC de démarrer",
+      "url": "https://www.macg.co/ailleurs/2026/12/windows-11-un-vieux-pilote-de-gravure-de-dvd-empeche-certains-pc-de-demarrer-312825",
+      "publishedAt": "2026-12-03T08:42:49+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone 20 Pro : l’écran du smartphone de 2027 ne sera pas aussi fou que prévu",
+      "url": "https://www.iphon.fr/post/iphone-20-pro-ecran-smartphone-2027-pas-aussi-fou-que-prevu",
+      "publishedAt": "2026-12-03T08:41:12+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "L'IA menace-t-elle le chiffrement de nos données : Apple et d'autres se préparent...",
@@ -316,6 +352,12 @@
       "publishedAt": "2026-12-03T07:20:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Luka Doncic avait gardé le meilleur pour la fin",
+      "url": "https://www.basketusa.com/news/968896/le-mvp-de-la-nuit-luka-doncic-avait-garde-le-meilleur-pour-la-fin/",
+      "publishedAt": "2026-12-03T07:15:04+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "macompta.fr victime d'une cyberattaque : quelles données touchées ?",
       "url": "https://www.mac4ever.com/securite/199460-macompta-fr-victime-d-une-cyberattaque-quelles-donnees-touchees",
@@ -422,12 +464,6 @@
       "title": "iPhone Duo : Apple manque déjà de pièces détachées pour réparer les écrans fissurés",
       "url": "https://www.mac4ever.com/iphone/199461-iphone-duo-apple-manque-deja-de-pieces-detachees-pour-reparer-les-ecrans-fissures",
       "publishedAt": "2026-12-03T06:21:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Luka Doncic avait gardé le meilleur pour la fin",
-      "url": "https://www.basketusa.com/news/968896/le-mvp-de-la-nuit-luka-doncic-avait-garde-le-meilleur-pour-la-fin/",
-      "publishedAt": "2026-12-03T06:15:04+00:00"
     },
     {
       "source": "clubic",
@@ -760,6 +796,12 @@
       "publishedAt": "2026-12-02T17:02:51+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Oklahoma City Thunder – Brookyln Nets : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968504/oklahoma-city-thunder-brookyln-nets-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T17:01:32+00:00"
+    },
+    {
       "source": "presse",
       "title": "Mort de Warren Buffett : pourquoi ses enfants n’hériteront pas de sa fortune, mais devront la redistribuer avant fin 2034",
       "url": "https://www.presse-citron.net/mort-de-warren-buffett-pourquoi-ses-enfants-nheriteront-pas-de-sa-fortune-mais-devront-la-redistribuer-avant-fin-2034/",
@@ -944,12 +986,6 @@
       "title": "Stratégie puces 2035 : la France choisit ses batailles plutôt que de vouloir tout fabriquer",
       "url": "https://www.numerama.com/tech/2390177-strategie-puces-2035-la-france-choisit-ses-batailles-plutot-que-de-vouloir-tout-fabriquer.html",
       "publishedAt": "2026-12-02T16:05:23+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Oklahoma City Thunder – Brookyln Nets : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/968504/oklahoma-city-thunder-brookyln-nets-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-02T16:01:32+00:00"
     },
     {
       "source": "jdg",
@@ -3926,30 +3962,6 @@
       "title": "Anthropic repousse le prochain Claude de six semaines pour le sécuriser",
       "url": "https://korben.info/anthropic-repousse-le-prochain-claude-de-six-semaines-pour-le-securiser.html",
       "publishedAt": "2026-12-01T08:53:21+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Fuite de Portal 2 - Le blob d'Episode Three refait surface",
-      "url": "https://korben.info/portal-2-code-source-fuite.html",
-      "publishedAt": "2026-12-01T08:49:31+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
-      "url": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
-      "publishedAt": "2026-12-01T08:46:55+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Pour la première fois en France, les ventes de voitures électriques dépassent celles des hybrides, Tesla bondit de 479 %",
-      "url": "https://www.presse-citron.net/pour-la-premiere-en-france-les-ventes-de-voitures-electriques-depassent-celles-des-hybrides-tesla-bondit-de-479/",
-      "publishedAt": "2026-12-01T08:45:19+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 18e : sa maquette fuite et dévoile enfin la nouveauté que vous attendiez",
-      "url": "https://www.iphon.fr/post/iphone-18e-maquette-fuite-nouveaute-attendue-dynamic-island",
-      "publishedAt": "2026-12-01T08:42:02+00:00"
     },
     {
       "source": "boulet",
