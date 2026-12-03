@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:40:38.622267+00:00",
+  "generatedAt": "2026-12-03T07:50:39.704482+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:40:38.622267+00:00"
+      "lastSuccessAt": "2026-12-03T07:50:39.704482+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Proton lance un gestionnaire de mots de passe gratuit pour les équipes jusqu'à 30 personnes",
+      "url": "https://www.clubic.com/actualite-642355-proton-pass-basic.html",
+      "publishedAt": "2026-12-03T07:43:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Knicks continuent de s’enfoncer : 4e défaite de suite !",
@@ -146,6 +152,12 @@
       "title": "GTA 6 a fait baisser les ventes de Steam… sans même y être disponible",
       "url": "https://www.journaldugeek.com/2026/12/03/gta-6-a-fait-baisser-les-ventes-de-steam-sans-meme-y-etre-disponible/",
       "publishedAt": "2026-12-03T07:31:03+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "L’iPhone 5c, sorti en 2013, fait un surprenant come-back : on sait pourquoi la Gen Z en raffole",
+      "url": "https://www.presse-citron.net/iphone-5c-come-back-gen-z/",
+      "publishedAt": "2026-12-03T07:30:20+00:00"
     },
     {
       "source": "clubic",
@@ -382,12 +394,6 @@
       "publishedAt": "2026-12-03T05:13:37+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Déjà joueur du mois, Victor Wembanyama est aussi défenseur du mois !",
-      "url": "https://www.basketusa.com/news/968819/deja-joueur-du-mois-victor-wembanyama-est-aussi-defenseur-du-mois/",
-      "publishedAt": "2026-12-02T20:50:47+00:00"
-    },
-    {
       "source": "numerama",
       "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
       "url": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
@@ -398,6 +404,12 @@
       "title": "Cyberattaque : la BRED ferme ses services en ligne pour protéger les comptes de ses clients",
       "url": "https://www.macg.co/ailleurs/2026/12/cyberattaque-la-bred-ferme-ses-services-en-ligne-pour-proteger-les-comptes-de-ses-clients-312817",
       "publishedAt": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Déjà joueur du mois, Victor Wembanyama est aussi défenseur du mois !",
+      "url": "https://www.basketusa.com/news/968819/deja-joueur-du-mois-victor-wembanyama-est-aussi-defenseur-du-mois/",
+      "publishedAt": "2026-12-02T19:50:47+00:00"
     },
     {
       "source": "gnt",
@@ -635,12 +647,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Milwaukee Bucks – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/968751/milwaukee-bucks-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-02T16:59:13+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Philadelphie 76ers – Denver Nuggets : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/968766/philadelphie-76ers-denver-nuggets-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-12-02T16:57:50+00:00"
@@ -824,6 +830,12 @@
       "title": "Robots : la Chine verrouille ses exportations et menace Tesla Optimus",
       "url": "https://www.generation-nt.com/actualites/robots-chine-verrouille-exportations-menace-tesla-optimus-2085333",
       "publishedAt": "2026-12-02T16:00:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Milwaukee Bucks – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/968751/milwaukee-bucks-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-02T15:59:13+00:00"
     },
     {
       "source": "clubic",
@@ -3938,24 +3950,6 @@
       "title": "WSA-Next - Le WSA lâché par Microsoft passe à Android 15",
       "url": "https://korben.info/wsa-next-android-15-windows-11.html",
       "publishedAt": "2026-12-01T08:00:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Transmédia et IA : les défis du retour de Rayman chez Ubisoft",
-      "url": "https://www.generation-nt.com/actualites/transmedia-ia-defis-retour-rayman-ubisoft-2085279",
-      "publishedAt": "2026-12-01T07:50:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Quel PC gamer choisir pour son écran ? Voici trois configurations 100 % AMD du Full HD à la 4K livrées prêtes à jouer [Sponso]",
-      "url": "https://www.numerama.com/pop-culture/2384203-quel-pc-gamer-choisir-pour-son-ecran-voici-trois-configurations-100-amd-du-full-hd-a-la-4k-livrees-pretes-a-jouer.html",
-      "publishedAt": "2026-12-01T07:50:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Les Fairphone 6 et 6 Plus reçoivent Android 17, mais un peu de patience pour le Fairphone 5",
-      "url": "https://www.clubic.com/actualite-641998-les-fairphone-6-et-6-plus-recoivent-android-17-avec-une-bonne-nouvelle-pour-le-fairphone-5.html",
-      "publishedAt": "2026-12-01T07:47:00+00:00"
     },
     {
       "source": "boulet",
