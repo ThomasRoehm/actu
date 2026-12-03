@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:10:53.073183+00:00",
+  "generatedAt": "2026-12-03T16:20:39.931940+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T16:10:53.073183+00:00"
+      "lastSuccessAt": "2026-12-03T16:20:39.931940+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Le chiffrement en ébullition : : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur calendrier d’urgence",
+      "url": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html",
+      "publishedAt": "2026-12-03T16:13:28+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le rebond, le talon d’Achille des Mavericks",
+      "url": "https://www.basketusa.com/news/968948/le-rebond-le-talon-dachille-des-mavericks/",
+      "publishedAt": "2026-12-03T16:05:53+00:00"
+    },
     {
       "source": "clubic",
       "title": "Amazon casse le prix de la manette PS5 DualSense HYPERPOP Rhythm Blue : 63,99€ au lieu de 84,99€",
@@ -169,7 +181,7 @@
       "source": "macg",
       "title": "App Store Awards 2026 : un beau palmarès, sauf une récompense qui fait un peu tâche",
       "url": "https://www.macg.co/logiciels/2026/12/app-store-awards-2026-un-beau-palmares-sauf-une-recompense-qui-fait-un-peu-tache-312855",
-      "publishedAt": "2026-12-03T15:56:17+00:00"
+      "publishedAt": "2026-12-03T15:56:00+00:00"
     },
     {
       "source": "gnt",
@@ -3920,24 +3932,6 @@
       "title": "Voltron : pourquoi le nouveau film avec Henry Cavill se fait moquer sur les réseaux sociaux",
       "url": "https://www.numerama.com/pop-culture/2389209-voltron-pourquoi-le-nouveau-film-avec-henry-cavill-se-fait-moquer-sur-les-reseaux-sociaux.html",
       "publishedAt": "2026-12-01T16:21:14+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La Xbox Elite Series 3 fuite avec double batterie et écran LED",
-      "url": "https://www.generation-nt.com/actualites/xbox-elite-3-batterie-ecran-2085260",
-      "publishedAt": "2026-12-01T16:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Google lance Favoris : voici comment forcer le moteur de recherche et son IA à mettre en avant vos sites préférés",
-      "url": "https://www.clubic.com/actualite-642184-google-lance-favoris-voici-comment-forcer-le-moteur-de-recherche-et-son-ia-a-mettre-en-avant-vos-sites-preferes.html",
-      "publishedAt": "2026-12-01T16:17:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« 100 % IA » : Teddy Riner a-t-il vraiment fait rédiger sa lettre aux Français par ChatGPT ?",
-      "url": "https://www.presse-citron.net/100-ia-teddy-riner-fait-rediger-lettre-aux-francais-chatgpt/",
-      "publishedAt": "2026-12-01T16:12:27+00:00"
     },
     {
       "source": "boulet",
