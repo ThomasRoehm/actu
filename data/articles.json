@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:50:42.274075+00:00",
+  "generatedAt": "2026-12-03T12:01:08.185967+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
+      "lastSuccessAt": "2026-12-03T12:01:08.185967+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "AMD relance l'architecture Zen 4 avec sept nouveaux Ryzen 8000 sur AM5",
+      "url": "https://www.generation-nt.com/actualites/amd-relance-zen-4-sept-nouveaux-ryzen-8000-am5-2085443",
+      "publishedAt": "2026-12-03T12:00:01+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Cette grosse batterie externe de 25k mAh et 165 W s’écroule à -25%",
+      "url": "https://www.iphon.fr/post/grosse-batterie-externe-25k-mah-165-w-25-pourcents",
+      "publishedAt": "2026-12-03T11:59:26+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Offrir la Switch 2 à Noël ? Le pack avec Switch Sports Resort descend à 459,98€ sur Amazon",
+      "url": "https://www.clubic.com/bons-plans-642544-offrir-la-switch-2-a-noel-le-pack-avec-switch-sports-resort-descend-a-459-98-sur-amazon.html",
+      "publishedAt": "2026-12-03T11:54:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Mais pourquoi les grandes enseignes vendent de plus en plus de Blu-ray et DVD ?",
@@ -152,6 +170,12 @@
       "title": "RSA 2048, courbe elliptique, ML-KEM et ML-DSA : 5 minutes de cryptographie pour comprendre la menace sur le chiffrement d’Internet",
       "url": "https://www.presse-citron.net/rsa-2048-courbe-elliptique-ml-kem-et-ml-dsa-5-minutes-de-cryptographie-pour-comprendre-la-menace-sur-le-chiffrement-dinternet/",
       "publishedAt": "2026-12-03T11:40:05+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "AWS rend Claude d'Anthropic disponible sur site",
+      "url": "https://www.generation-nt.com/actualites/aws-amazon-claude-anthropic-on-premise-entreprises-2085460",
+      "publishedAt": "2026-12-03T11:40:01+00:00"
     },
     {
       "source": "macg",
@@ -3950,42 +3974,6 @@
       "title": "Le Black Friday est passé, mais le prix de l’Apple Watch Ultra est quand même en chute libre",
       "url": "https://www.iphon.fr/post/black-friday-derriere-prix-apple-watch-ultra-chute-libre",
       "publishedAt": "2026-12-01T12:01:59+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "The Book : on a trouvé le meilleur cadeau de Noël pour échapper à la fin du monde",
-      "url": "https://www.journaldugeek.com/2026/12/01/the-book-on-a-trouve-le-meilleur-cadeau-de-noel-pour-echapper-a-la-fin-du-monde/",
-      "publishedAt": "2026-12-01T12:00:49+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "Jésus dans le vestiaire",
-      "url": "https://touchdownactu.com/354585/jesus-dans-le-vestiaire/",
-      "publishedAt": "2026-12-01T12:00:07+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Vol de mots de passe : pourquoi la France est une cible de choix pour les pirates ?",
-      "url": "https://www.mac4ever.com/securite/199411-vol-de-mots-de-passe-pourquoi-la-france-est-une-cible-de-choix-pour-les-pirates",
-      "publishedAt": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« Il est bien mieux de ne pas interférer dans les élections des autres » : Emmanuel Macron prévient Trump sur une éventuelle ingérence",
-      "url": "https://www.presse-citron.net/il-est-bien-mieux-de-ne-pas-interferer-dans-les-elections-des-autres-emmanuel-macron-previent-trump-sur-une-eventuelle-ingerence/",
-      "publishedAt": "2026-12-01T12:00:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Fuite AMD : Ryzen AI 500, nouveau label Ryzen AIR et iGPU Radeon 900M dévoilés",
-      "url": "https://www.clubic.com/actualite-642088-fuite-amd-ryzen-ai-500-nouveau-label-ryzen-air-et-igpu-radeon-900m-devoiles.html",
-      "publishedAt": "2026-12-01T11:58:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Domantas Sabonis laissé sur le banc ? Doug Christie assume",
-      "url": "https://www.basketusa.com/news/965959/domantas-sabonis-laisse-sur-le-banc-doug-christie-assume/",
-      "publishedAt": "2026-12-01T11:53:16+00:00"
     },
     {
       "source": "boulet",
