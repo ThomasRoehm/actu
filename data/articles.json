@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:20:38.374250+00:00",
+  "generatedAt": "2026-12-03T11:31:06.544262+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:20:38.374250+00:00"
+      "lastSuccessAt": "2026-12-03T11:31:06.544262+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Telegram lance « Dictator », une IA qui lit vos messages et répond à votre place",
+      "url": "https://www.clubic.com/actualite-642526-telegram-lance-dictator-une-ia-qui-lit-vos-messages-et-repond-a-votre-place.html",
+      "publishedAt": "2026-12-03T11:22:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Meta lance le Muse Charm à 299 dollars : un boîtier IA en 5G qui ne peut même pas passer d'appels",
+      "url": "https://www.generation-nt.com/actualites/meta-muse-charm-299-dollars-boitier-ia-5g-sans-appels-2085412",
+      "publishedAt": "2026-12-03T11:20:01+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "La nouvelle station de charge d'Anker avale ses câbles toute seule",
@@ -152,6 +164,12 @@
       "title": "Boulanger pulvérise le prix de ce pack Philips Hue complet avec pont à -61%",
       "url": "https://www.clubic.com/bons-plans-642511-boulanger-pulverise-le-prix-de-ce-pack-philips-hue-complet-avec-pont--61.html",
       "publishedAt": "2026-12-03T11:11:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'audition du directeur juridique de Nvidia fragilise Jensen Huang devant le Congrès américain",
+      "url": "https://www.generation-nt.com/actualites/nvidia-jensen-huang-embauche-alice-huang-megaspeed-audition-2085471",
+      "publishedAt": "2026-12-03T11:10:01+00:00"
     },
     {
       "source": "macg",
@@ -760,6 +778,12 @@
       "publishedAt": "2026-12-03T07:43:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Knicks continuent de s’enfoncer : 4e défaite de suite !",
+      "url": "https://www.basketusa.com/news/968924/les-knicks-continuent-de-senfoncer-4e-defaite-de-suite/",
+      "publishedAt": "2026-12-03T07:34:07+00:00"
+    },
+    {
       "source": "jdg",
       "title": "GTA 6 a fait baisser les ventes de Steam… sans même y être disponible",
       "url": "https://www.journaldugeek.com/2026/12/03/gta-6-a-fait-baisser-les-ventes-de-steam-sans-meme-y-etre-disponible/",
@@ -826,6 +850,12 @@
       "publishedAt": "2026-12-03T06:58:34+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Le Thunder s’enfonce face aux Nets",
+      "url": "https://www.basketusa.com/news/968911/stats-highlights-le-thunder-senfonce-face-aux-nets/",
+      "publishedAt": "2026-12-03T06:58:34+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Le Roborock Q7 L5+ à 169,99€ : un robot laveur qui se vide tout seul en promo chez Amazon",
       "url": "https://www.clubic.com/bons-plans-642343-le-roborock-q7-l5-a-169-99-un-robot-laveur-qui-se-vide-tout-seul.html",
@@ -860,12 +890,6 @@
       "title": "Présidentielle 2027 : l'Arcom souhaite imposer les règles du pluralisme politique à YouTube et Twitch, les créateurs protestent",
       "url": "https://www.macg.co/ailleurs/2026/12/presidentielle-2027-larcom-souhaite-imposer-les-regles-du-pluralisme-politique-youtube-et-twitch-les-createurs-protestent-312811",
       "publishedAt": "2026-12-03T06:40:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Knicks continuent de s’enfoncer : 4e défaite de suite !",
-      "url": "https://www.basketusa.com/news/968924/les-knicks-continuent-de-senfoncer-4e-defaite-de-suite/",
-      "publishedAt": "2026-12-03T06:34:07+00:00"
     },
     {
       "source": "presse",
@@ -956,12 +980,6 @@
       "title": "Identité et IBAN de clients volés lors d'une cyberattaque contre la BRED",
       "url": "https://www.clubic.com/actualite-642439-identite-et-iban-de-clients-voles-lors-d-une-cyberattaque-contre-la-bred.html",
       "publishedAt": "2026-12-03T06:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Le Thunder s’enfonce face aux Nets",
-      "url": "https://www.basketusa.com/news/968911/stats-highlights-le-thunder-senfonce-face-aux-nets/",
-      "publishedAt": "2026-12-03T05:58:34+00:00"
     },
     {
       "source": "macg",
@@ -3968,30 +3986,6 @@
       "title": "GTA 6 reçoit plus de 100 correctifs dans un gros patch",
       "url": "https://www.mac4ever.com/gaming/199409-gta-6-recoit-plus-de-100-correctifs-dans-un-gros-patch",
       "publishedAt": "2026-12-01T11:35:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "On dirait presque des jawas : que sont ces nouvelles créatures dans le trailer de Star Wars Starfighter ?",
-      "url": "https://www.numerama.com/pop-culture/2388621-que-sont-les-nouvelles-creatures-mignonnes-vues-dans-le-trailer-de-star-wars-starfighter.html",
-      "publishedAt": "2026-12-01T11:31:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 : de nouvelles zones à explorer arrivent bientôt",
-      "url": "https://www.journaldugeek.com/2026/12/01/gta-6-de-nouvelles-zones-a-explorer-arrivent-bientot/",
-      "publishedAt": "2026-12-01T11:30:43+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le mot de l’année 2026 est “slopaganda” selon Oxford : d’où vient ce terme et que signifie-t-il ?",
-      "url": "https://www.presse-citron.net/le-mot-de-lannee-2026-est-slopaganda-selon-oxford-dou-vient-ce-terme-et-que-signifie-t-il/",
-      "publishedAt": "2026-12-01T11:30:16+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "GTA VI réalise une première pour le jeu vidéo : sa musique entre dans l’histoire",
-      "url": "https://www.clubic.com/actualite-642094-gta-vi-realise-une-premiere-pour-le-jeu-video-sa-musique-entre-dans-l-histoire.html",
-      "publishedAt": "2026-12-01T11:25:00+00:00"
     },
     {
       "source": "boulet",
