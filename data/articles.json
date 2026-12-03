@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:40:46.303581+00:00",
+  "generatedAt": "2026-12-03T15:50:40.184660+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
+      "lastSuccessAt": "2026-12-03T15:50:40.184660+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Telegram lance un assistant IA pour macOS : voici tout ce qu’il peut faire à votre place",
+      "url": "https://www.iphon.fr/post/telegram-lance-assistant-ia-macos-voici-tout-peut-faire-votre-place",
+      "publishedAt": "2026-12-03T15:48:59+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Même NVIDIA touché ! Une cyberattaque aurait permis de dérober 650 Go de données ultra-confidentielles",
+      "url": "https://www.clubic.com/actualite-642628-meme-nvidia-touche-une-cyberattaque-aurait-permis-de-derober-650-go-de-donnees-ultra-confidentielles.html",
+      "publishedAt": "2026-12-03T15:46:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Draft 2027 : Hugo Yimga-Moukouri, seul Français dans les projections d’ESPN",
+      "url": "https://www.basketusa.com/news/969064/draft-2027-hugo-yimga-moukouri-seul-francais-dans-les-projections-despn/",
+      "publishedAt": "2026-12-03T15:43:35+00:00"
+    },
     {
       "source": "clubic",
       "title": "Amazon casse les prix avant Noël : 7 cadeaux jusqu'à -42%, des AirPods Pro 3 au Dyson Airstrait",
@@ -212,6 +230,12 @@
       "title": "Le Pixel 11 Pro noté 8/10 par Clubic chute à 899 € sur Amazon, soit -300€",
       "url": "https://www.clubic.com/bons-plans-642535-le-pixel-11-pro-note-8-10-par-clubic-chute-a-899-sur-amazon-soit--300.html",
       "publishedAt": "2026-12-03T15:02:00+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Podcast] Draft, busts, NCAA : on répond à vos questions",
+      "url": "https://touchdownactu.com/362129/podcast-on-repond-a-vos-questions/",
+      "publishedAt": "2026-12-03T15:00:58+00:00"
     },
     {
       "source": "mac4ever",
@@ -3920,24 +3944,6 @@
       "title": "Pour JJ Redick, les arbitres laissent trop de liberté aux défenseurs de Luka Doncic",
       "url": "https://www.basketusa.com/news/965940/pour-jj-redick-les-arbitres-laissent-trop-de-liberte-aux-defenseurs-de-luka-doncic/",
       "publishedAt": "2026-12-01T15:51:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Quels sont les meilleurs jeux PS5 ? Notre sélection de 20 incontournables",
-      "url": "https://www.numerama.com/pop-culture/665953-ps5-tous-les-jeux-et-accessoires-pour-bien-debuter.html",
-      "publishedAt": "2026-12-01T15:50:38+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple Podcasts : voici le classement des meilleures émissions de 2026",
-      "url": "https://www.iphon.fr/post/apple-podcasts-voici-classement-meilleures-emissions-2026",
-      "publishedAt": "2026-12-01T15:46:32+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un iPhone chargé à 50% en 25 minutes : après le Black Friday cette batterie Belkin avec écran passe à 24,99€",
-      "url": "https://www.clubic.com/bons-plans-642139-apres-le-black-friday-amazon-fait-un-geste-sur-cette-batterie-belkin-10-000-mah-a-ecran.html",
-      "publishedAt": "2026-12-01T15:41:00+00:00"
     },
     {
       "source": "boulet",
