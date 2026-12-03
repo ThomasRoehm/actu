@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:30:58.109856+00:00",
+  "generatedAt": "2026-12-03T15:40:46.303581+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T15:30:58.109856+00:00"
+      "lastSuccessAt": "2026-12-03T15:40:46.303581+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Amazon casse les prix avant Noël : 7 cadeaux jusqu'à -42%, des AirPods Pro 3 au Dyson Airstrait",
+      "url": "https://www.clubic.com/bons-plans-642337-dyson-ninja-roborock-7-cadeaux-de-noel-a-prix-fous-chez-amazon-jusqu-a--42.html",
+      "publishedAt": "2026-12-03T15:37:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cyberattaque chez IONOS : le géant européen du cloud confirme une intrusion, ses services toujours perturbés en France",
+      "url": "https://www.clubic.com/actualite-642643-cyberattaque-chez-ionos-le-geant-europeen-du-cloud-confirme-une-intrusion-ses-services-toujours-perturbes-en-france.html",
+      "publishedAt": "2026-12-03T15:36:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Dune 3 : les premiers avis sont tombés et il pourrait décevoir pas mal de monde",
+      "url": "https://www.journaldugeek.com/2026/12/03/dune-3-les-premiers-avis-sont-tombes-et-il-pourrait-decevoir-pas-mal-de-monde/",
+      "publishedAt": "2026-12-03T15:30:32+00:00"
+    },
     {
       "source": "clubic",
       "title": "Noël, chargé de magie avec UGREEN : rejoindre ses proches pour les fêtes sans craindre la panne de batterie",
@@ -170,6 +188,12 @@
       "title": "DDR5 : Micron prépare des barrettes de 64 Go à 9 200 MT/s plus sobres",
       "url": "https://www.generation-nt.com/actualites/ddr5-micron-barrettes-64-go-9200-mts-sobres-2085436",
       "publishedAt": "2026-12-03T15:15:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Xerox laisse expirer un domaine et ses imprimantes renvoient vers du porno",
+      "url": "https://korben.info/xerox-laisse-expirer-un-domaine-et-ses-imprimantes-renvoient-vers-du-porno.html",
+      "publishedAt": "2026-12-03T15:09:08+00:00"
     },
     {
       "source": "jdg",
@@ -788,12 +812,6 @@
       "title": "Deezer veut changer la façon dont les artistes sont payés, et vise fin 2027 avec tous les ayants droit",
       "url": "https://www.clubic.com/actualite-642478-deezer-veut-changer-la-facon-dont-les-artistes-sont-payes-et-vise-fin-2027-avec-tous-les-ayants-droit.html",
       "publishedAt": "2026-12-03T10:40:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon casse les prix avant Noël : 7 cadeaux jusqu'à -42%, des AirPods Pro 3 au Dyson Airstrait",
-      "url": "https://www.clubic.com/bons-plans-642337-dyson-ninja-roborock-7-cadeaux-de-noel-a-prix-fous-chez-amazon-jusqu-a--42.html",
-      "publishedAt": "2026-12-03T10:38:00+00:00"
     },
     {
       "source": "jdg",
@@ -3920,36 +3938,6 @@
       "title": "Un iPhone chargé à 50% en 25 minutes : après le Black Friday cette batterie Belkin avec écran passe à 24,99€",
       "url": "https://www.clubic.com/bons-plans-642139-apres-le-black-friday-amazon-fait-un-geste-sur-cette-batterie-belkin-10-000-mah-a-ecran.html",
       "publishedAt": "2026-12-01T15:41:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Amazon défie Microsoft et Google avec une suite bureautique dédiée à l'IA",
-      "url": "https://www.generation-nt.com/actualites/amazon-aws-quick-suite-bureautique-ia-docs-sheets-slides-2085337",
-      "publishedAt": "2026-12-01T15:40:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Harry Potter : on sait enfin exactement quand seront diffusés tous les épisodes",
-      "url": "https://www.journaldugeek.com/2026/12/01/la-serie-harry-potter-fait-une-jolie-surprise-pour-noel/",
-      "publishedAt": "2026-12-01T15:33:27+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le YouTube Recap 2026 est là : voici comment voir le résumé de votre année",
-      "url": "https://www.numerama.com/tech/2389201-le-youtube-recap-2026-est-la-voici-comment-voir-le-resume-de-votre-annee.html",
-      "publishedAt": "2026-12-01T15:33:13+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Test de l'improbable coussin chauffant Mellow de chez Duux",
-      "url": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux.html",
-      "publishedAt": "2026-12-01T15:32:52+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 : où trouver les baskets PlayStation et les maillots de baskets inspirés des Miami Heat ?",
-      "url": "https://www.journaldugeek.com/2026/12/01/gta-6-ou-trouver-les-baskets-playstation-et-les-maillots-de-baskets-inspires-des-miami-heat/",
-      "publishedAt": "2026-12-01T15:32:07+00:00"
     },
     {
       "source": "boulet",
