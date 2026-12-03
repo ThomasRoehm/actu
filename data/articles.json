@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T11:40:41.278449+00:00",
+  "generatedAt": "2026-12-03T11:50:42.274075+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T11:40:41.278449+00:00"
+      "lastSuccessAt": "2026-12-03T11:50:42.274075+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Mais pourquoi les grandes enseignes vendent de plus en plus de Blu-ray et DVD ?",
+      "url": "https://www.mac4ever.com/tv/199473-mais-pourquoi-les-grandes-enseignes-vendent-de-plus-en-plus-de-blu-ray-et-dvd",
+      "publishedAt": "2026-12-03T11:49:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« On appuie sur le bouton avec un petit frisson » : Revolut nous raconte la nuit où 9 millions de Français ont changé de banque",
+      "url": "https://www.numerama.com/tech/2391045-on-appuie-sur-le-bouton-avec-un-petit-frisson-revolut-nous-raconte-la-nuit-ou-9-millions-de-francais-ont-change-de-banque.html",
+      "publishedAt": "2026-12-03T11:40:39+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "RSA 2048, courbe elliptique, ML-KEM et ML-DSA : 5 minutes de cryptographie pour comprendre la menace sur le chiffrement d’Internet",
+      "url": "https://www.presse-citron.net/rsa-2048-courbe-elliptique-ml-kem-et-ml-dsa-5-minutes-de-cryptographie-pour-comprendre-la-menace-sur-le-chiffrement-dinternet/",
+      "publishedAt": "2026-12-03T11:40:05+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Alors que les revendeurs Apple ferment en France, Lab9 poursuit son expansion en Belgique",
+      "url": "https://www.macg.co/aapl/2026/12/alors-que-les-revendeurs-apple-ferment-en-france-lab9-poursuit-son-expansion-en-belgique-312835",
+      "publishedAt": "2026-12-03T11:35:59+00:00"
+    },
     {
       "source": "clubic",
       "title": "Galaxy S26 : 120€ de remise chez Amazon, le compact Samsung 9/10 descend à 999€",
       "url": "https://www.clubic.com/bons-plans-642532-galaxy-s26-120-de-remise-chez-amazon-le-compact-samsung-9-10-descend-a-999.html",
       "publishedAt": "2026-12-03T11:34:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Pokémon Pocket : Lugia remonte à la surface pour Noël avec le booster Légende des Océans d’Argent",
+      "url": "https://www.journaldugeek.com/2026/12/03/pokemon-pocket-lugia-remonte-a-la-surface-pour-noel-avec-le-booster-legende-des-oceans-dargent/",
+      "publishedAt": "2026-12-03T11:32:11+00:00"
     },
     {
       "source": "basketusa",
@@ -656,6 +686,12 @@
       "title": "Robert Downey Jr dévoile son film Marvel préféré et surprise, il n’est même pas dedans !",
       "url": "https://www.journaldugeek.com/2026/12/03/robert-downey-jr-devoile-son-film-marvel-prefere-et-surprise-il-nest-meme-pas-dedans/",
       "publishedAt": "2026-12-03T08:35:41+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Preview] Semaine 13 (jeudi) : Kansas City au révélateur Rams",
+      "url": "https://touchdownactu.com/362080/preview-semaine-13-jeudi-kansas-city-au-revelateur-rams/",
+      "publishedAt": "2026-12-03T08:30:41+00:00"
     },
     {
       "source": "jdg",
@@ -3950,42 +3986,6 @@
       "title": "Domantas Sabonis laissé sur le banc ? Doug Christie assume",
       "url": "https://www.basketusa.com/news/965959/domantas-sabonis-laisse-sur-le-banc-doug-christie-assume/",
       "publishedAt": "2026-12-01T11:53:16+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Siri AI : Apple s'associe à des organismes de presse pour fournir des réponses",
-      "url": "https://www.generation-nt.com/actualites/siri-ai-reponses-apple-partenariat-presse-2085308",
-      "publishedAt": "2026-12-01T11:50:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Box 10 : le Wi-Fi 7 arrive chez RED by SFR pour 24,99 €/mois",
-      "url": "https://www.macg.co/services/2026/12/box-10-le-wi-fi-7-arrive-chez-red-sfr-pour-2499-eumois-312775",
-      "publishedAt": "2026-12-01T11:46:13+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Claude n’a pas cassé le chiffrement RSA-2048 : voici ce qu’Anthropic a réellement découvert",
-      "url": "https://www.journaldugeek.com/2026/12/01/claude-na-pas-casse-le-chiffrement-rsa-2048-voici-ce-quanthropic-a-reellement-decouvert/",
-      "publishedAt": "2026-12-01T11:46:03+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "France Travail en panne : des problèmes de connexion en plein versement des allocations chômage",
-      "url": "https://www.clubic.com/actualite-642109-france-travail-en-panne-des-problemes-de-connexion-en-plein-versement-des-allocations-chomage.html",
-      "publishedAt": "2026-12-01T11:45:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle, et veut brider ses IA avec un « QI »",
-      "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html",
-      "publishedAt": "2026-12-01T11:44:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Bonne nouvelle ! Les utilisateurs de GIMP attendaient cette nouveauté depuis 30 ans !",
-      "url": "https://www.clubic.com/actualite-642055-bonne-nouvelle-les-utilisateurs-de-gimp-attendait-cette-nouveaute-depuis-30-ans.html",
-      "publishedAt": "2026-12-01T11:42:00+00:00"
     },
     {
       "source": "boulet",
