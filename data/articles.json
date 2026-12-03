@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:20:49.562876+00:00",
+  "generatedAt": "2026-12-03T17:30:57.461885+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T17:20:49.562876+00:00"
+      "lastSuccessAt": "2026-12-03T17:30:57.461885+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Crédit immobilier : algorithme ou humain, qui décide vraiment ?",
+      "url": "https://www.clubic.com/actualite-638017-credit-immobilier-algorithme-ou-humain-qui-decide-vraiment.html",
+      "publishedAt": "2026-12-03T17:30:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Terafab prend du retard : Elon Musk contraint d'appeler Intel en renfort ?",
+      "url": "https://www.generation-nt.com/actualites/terafab-production-puces-retard-intel-client-gravure-2085448",
+      "publishedAt": "2026-12-03T17:25:01+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Apple Music débarque dans les BMW et MINI, sans passer par CarPlay",
+      "url": "https://www.mac4ever.com/auto/199486-apple-music-debarque-dans-les-bmw-et-mini-sans-passer-par-carplay",
+      "publishedAt": "2026-12-03T17:21:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
@@ -146,6 +164,12 @@
       "title": "Les Kings virent Doug Christie… et pensent à Tom Thibodeau",
       "url": "https://www.basketusa.com/news/969117/les-kings-virent-doug-christie-et-pensent-a-tom-thibodeau/",
       "publishedAt": "2026-12-03T17:15:50+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Intel améliore ses ventirads boîte Laminar RH3 et RM3… mais ignore ses derniers processeurs Core Ultra",
+      "url": "https://www.generation-nt.com/actualites/intel-ameliore-ventirads-laminar-rh3-rm3-ignore-core-ultra-2085440",
+      "publishedAt": "2026-12-03T17:15:01+00:00"
     },
     {
       "source": "clubic",
@@ -670,12 +694,6 @@
       "publishedAt": "2026-12-03T13:31:48+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Tacko Fall savoure sa seconde chance en NBA",
-      "url": "https://www.basketusa.com/news/968967/tacko-fall-savoure-sa-seconde-chance-en-nba/",
-      "publishedAt": "2026-12-03T13:31:01+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Le MacBook Pro M6 est déjà en promo, tout comme les M5 Pro/Max: économisez jusqu'à 600€ !",
       "url": "https://www.mac4ever.com/mac/199477-le-macbook-pro-m6-est-deja-en-promo-tout-comme-les-m5-pro-max-economisez-jusqu-a-600",
@@ -770,6 +788,12 @@
       "title": "Affiché à 366,70 €, ce mini PC SOYO M5 passe à 169,88 € avec un code : que vaut cette offre ?",
       "url": "https://www.clubic.com/bons-plans-642568-affiche-a-366-70-ce-mini-pc-soyo-m5-passe-a-169-88-avec-un-code-que-vaut-l-offre.html",
       "publishedAt": "2026-12-03T12:32:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Tacko Fall savoure sa seconde chance en NBA",
+      "url": "https://www.basketusa.com/news/968967/tacko-fall-savoure-sa-seconde-chance-en-nba/",
+      "publishedAt": "2026-12-03T12:31:01+00:00"
     },
     {
       "source": "presse",
@@ -3890,24 +3914,6 @@
       "title": "Un iPod nano de 2012 fait tourner dix versions d'iOS",
       "url": "https://www.generation-nt.com/actualites/ipod-nano-2012-dix-versions-ios-2085282",
       "publishedAt": "2026-12-01T17:35:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cadeau de Noël gaming : quel clavier Razer Huntsman V3 offrir ?",
-      "url": "https://www.clubic.com/actualite-640984-cadeau-de-noel-gaming-quel-clavier-razer-huntsman-v3-offrir.html",
-      "publishedAt": "2026-12-01T17:30:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Michael Caine, légende du cinéma et inoubliable Alfred dans Batman, est mort à 93 ans",
-      "url": "https://www.journaldugeek.com/2026/12/01/michael-caine-batman-est-mort-a-lage-de-93-ans/",
-      "publishedAt": "2026-12-01T17:27:16+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Google Search prépare sa mue en agent IA personnel",
-      "url": "https://www.generation-nt.com/actualites/google-search-agent-ia-personnel-connaissance-2085303",
-      "publishedAt": "2026-12-01T17:25:01+00:00"
     },
     {
       "source": "boulet",
