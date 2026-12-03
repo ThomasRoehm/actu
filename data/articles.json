@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:10:42.322700+00:00",
+  "generatedAt": "2026-12-03T07:20:37.805166+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T07:10:42.322700+00:00"
+      "lastSuccessAt": "2026-12-03T07:20:37.805166+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Luka Doncic avait gardé le meilleur pour la fin",
+      "url": "https://www.basketusa.com/news/968896/le-mvp-de-la-nuit-luka-doncic-avait-garde-le-meilleur-pour-la-fin/",
+      "publishedAt": "2026-12-03T07:15:04+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "macompta.fr victime d'une cyberattaque : quelles données touchées ?",
       "url": "https://www.mac4ever.com/securite/199460-macompta-fr-victime-d-une-cyberattaque-quelles-donnees-touchees",
       "publishedAt": "2026-12-03T07:06:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "« Un véritable claque » : comment cette IA est devenue l’outil réflexe de 40 000 médecins en France",
+      "url": "https://www.presse-citron.net/un-veritable-claque-comment-cette-ia-est-devenue-loutil-reflexe-de-40-000-medecins-en-france/",
+      "publishedAt": "2026-12-03T07:02:47+00:00"
     },
     {
       "source": "presse",
@@ -3938,36 +3950,6 @@
       "title": "On sait enfin ce qui a changé dans la Nintendo Switch 2 spéciale Union européenne",
       "url": "https://www.numerama.com/tech/2388325-on-sait-enfin-ce-qui-a-change-dans-la-nintendo-switch-2-speciale-union-europeenne.html",
       "publishedAt": "2026-12-01T07:29:16+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Nuvacore, fondée par des anciens d'Apple, veut bousculer le marché des puces IA pour agents autonomes",
-      "url": "https://www.generation-nt.com/actualites/nuvacore-processeur-serveurs-ia-agents-autonomes-investissement-2085291",
-      "publishedAt": "2026-12-01T07:20:02+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le prochain jeu d’Hideo Kojima est tellement effrayant qu’il pourrait inclure… des couches",
-      "url": "https://www.numerama.com/pop-culture/2388339-le-prochain-jeu-dhideo-kojima-est-tellement-effrayant-quil-pourrait-inclure-des-couches.html",
-      "publishedAt": "2026-12-01T07:19:14+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Zion Williamson impose sa loi à Sacramento",
-      "url": "https://www.basketusa.com/news/965899/le-mvp-de-la-nuit-zion-williamson-impose-sa-loi-a-sacramento/",
-      "publishedAt": "2026-12-01T07:17:09+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Le Mac, c'était mieux avant ? Retour sur l'année noire de 2016",
-      "url": "https://www.macg.co/mac/2026/12/le-mac-cetait-mieux-avant-retour-sur-lannee-noire-de-2016-312765",
-      "publishedAt": "2026-12-01T07:16:37+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Comme OpenAI, Apple se tourne vers la presse pour enrichir Siri AI",
-      "url": "https://www.mac4ever.com/ia/199400-comme-openai-apple-se-tourne-vers-la-presse-pour-enrichir-siri-ai",
-      "publishedAt": "2026-12-01T07:15:00+00:00"
     },
     {
       "source": "boulet",
