@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:50:42.003962+00:00",
+  "generatedAt": "2026-12-03T04:01:03.094354+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -8,8 +8,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/gnt.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
       "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
     },
     {
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     },
     {
       "id": "boulet",
@@ -131,16 +131,10 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-03T03:50:42.003962+00:00"
+      "lastSuccessAt": "2026-12-03T04:01:03.094354+00:00"
     }
   ],
   "articles": [
-    {
-      "source": "basketusa",
-      "title": "Déjà joueur du mois, Victor Wembanyama est aussi défenseur du mois !",
-      "url": "https://www.basketusa.com/news/968819/deja-joueur-du-mois-victor-wembanyama-est-aussi-defenseur-du-mois/",
-      "publishedAt": "2026-12-02T20:50:47+00:00"
-    },
     {
       "source": "numerama",
       "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
@@ -152,6 +146,12 @@
       "title": "Cyberattaque : la BRED ferme ses services en ligne pour protéger les comptes de ses clients",
       "url": "https://www.macg.co/ailleurs/2026/12/cyberattaque-la-bred-ferme-ses-services-en-ligne-pour-proteger-les-comptes-de-ses-clients-312817",
       "publishedAt": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Déjà joueur du mois, Victor Wembanyama est aussi défenseur du mois !",
+      "url": "https://www.basketusa.com/news/968819/deja-joueur-du-mois-victor-wembanyama-est-aussi-defenseur-du-mois/",
+      "publishedAt": "2026-12-02T19:50:47+00:00"
     },
     {
       "source": "gnt",
