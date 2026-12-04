@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:10:40.324345+00:00",
+  "generatedAt": "2026-12-04T17:20:43.687171+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T17:10:40.324345+00:00"
+      "lastSuccessAt": "2026-12-04T17:20:43.687171+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "J'ai essayé de tromper un détecteur d'IA avec ChatGPT et Claude : voici ce que j'ai découvert",
+      "url": "https://www.clubic.com/actualite-642871-j-ai-essaye-de-tromper-un-detecteur-d-ia-avec-chatgpt-et-claude-voici-ce-que-j-ai-decouvert.html",
+      "publishedAt": "2026-12-04T17:20:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La Puma Hali 2 prête pour le grand saut",
+      "url": "https://www.basketusa.com/news/969343/la-puma-hali-2-prete-pour-le-grand-saut/",
+      "publishedAt": "2026-12-04T17:13:12+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Tomber amoureux d’un robot ? La Chine dit non, non, non !",
+      "url": "https://www.mac4ever.com/ia/199497-tomber-amoureux-d-un-robot-la-chine-veut-poser-des-limites",
+      "publishedAt": "2026-12-04T17:11:00+00:00"
+    },
     {
       "source": "presse",
       "title": "Voici 4 films à voir absolument au ciné ce week-end",
@@ -3530,24 +3548,6 @@
       "title": "Piscine, pelouse et énergie : iGarden fait entrer l’IA dans le jardin avec AI Garden",
       "url": "https://www.clubic.com/actualite-641011-piscine-pelouse-et-energie-igarden-fait-entrer-l-ia-dans-le-jardin-avec-ai-garden.html",
       "publishedAt": "2026-12-02T17:30:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Défense : la Pologne mise 300 millions de dollars sur l'IA militaire américaine de Palantir",
-      "url": "https://www.generation-nt.com/actualites/defense-pologne-300-millions-ia-militaire-palantir-2085346",
-      "publishedAt": "2026-12-02T17:20:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "L'Apple Store en ligne se prépare à l’arrivée des agents IA",
-      "url": "https://www.mac4ever.com/ia/199456-l-apple-store-en-ligne-se-prepare-a-l-arrivee-des-agents-ia",
-      "publishedAt": "2026-12-02T17:20:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "The Body aura-t-elle une saison 2 ? Netflix a tranché",
-      "url": "https://www.journaldugeek.com/2026/12/02/the-body-aura-t-elle-une-saison-2-netflix-a-tranche/",
-      "publishedAt": "2026-12-02T17:17:47+00:00"
     },
     {
       "source": "boulet",
