@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:01:02.345444+00:00",
+  "generatedAt": "2026-12-04T04:10:36.607182+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -8,9 +8,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/gnt.png",
-      "ok": false,
-      "error": "HTTP Error 503: Service Temporarily Unavailable",
-      "lastSuccessAt": "2026-12-04T03:50:35.536730+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T04:01:02.345444+00:00"
+      "lastSuccessAt": "2026-12-04T04:10:36.607182+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "Rams – Chiefs (10-17) : Matthew Stafford étouffé par la défense des Chiefs",
+      "url": "https://touchdownactu.com/362210/rams-chiefs-10-17-matthew-stafford-etouffe-par-la-defense-des-chiefs/",
+      "publishedAt": "2026-12-04T04:05:58+00:00"
+    },
     {
       "source": "macg",
       "title": "Certains Mac M5 ont bien du mal à suivre le rythme du Studio Display XDR",
@@ -1756,12 +1762,6 @@
       "publishedAt": "2026-12-03T07:20:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Luka Doncic avait gardé le meilleur pour la fin",
-      "url": "https://www.basketusa.com/news/968896/le-mvp-de-la-nuit-luka-doncic-avait-garde-le-meilleur-pour-la-fin/",
-      "publishedAt": "2026-12-03T07:15:04+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "macompta.fr victime d'une cyberattaque : quelles données touchées ?",
       "url": "https://www.mac4ever.com/securite/199460-macompta-fr-victime-d-une-cyberattaque-quelles-donnees-touchees",
@@ -1868,6 +1868,12 @@
       "title": "iPhone Duo : Apple manque déjà de pièces détachées pour réparer les écrans fissurés",
       "url": "https://www.mac4ever.com/iphone/199461-iphone-duo-apple-manque-deja-de-pieces-detachees-pour-reparer-les-ecrans-fissures",
       "publishedAt": "2026-12-03T06:21:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Luka Doncic avait gardé le meilleur pour la fin",
+      "url": "https://www.basketusa.com/news/968896/le-mvp-de-la-nuit-luka-doncic-avait-garde-le-meilleur-pour-la-fin/",
+      "publishedAt": "2026-12-03T06:15:04+00:00"
     },
     {
       "source": "clubic",
