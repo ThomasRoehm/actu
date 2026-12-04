@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:30:56.929311+00:00",
+  "generatedAt": "2026-12-04T16:40:40.310920+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T16:30:56.929311+00:00"
+      "lastSuccessAt": "2026-12-04T16:40:40.310920+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle",
+      "url": "https://www.numerama.com/pop-culture/2384901-le-loup-mal-aime-dintermarche-revient-comment-et-quand-precommander-la-peluche-officielle.html",
+      "publishedAt": "2026-12-04T16:30:36+00:00"
+    },
     {
       "source": "clubic",
       "title": "Allez au plus simple : Pennylane lance un compte pro qui organise votre comptabilité et votre gestion",
@@ -1438,6 +1444,12 @@
       "publishedAt": "2026-12-04T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Cavaliers mettent fin à leur vilaine série à Chicago",
+      "url": "https://www.basketusa.com/news/969163/les-cavaliers-mettent-fin-a-leur-vilaine-serie-a-chicago/",
+      "publishedAt": "2026-12-04T05:44:58+00:00"
+    },
+    {
       "source": "macg",
       "title": "Nvidia : devant le Sénat américain, Jensen Huang en prend pour son grade",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/nvidia-devant-le-senat-americain-jensen-huang-en-prend-pour-son-grade-312863",
@@ -1460,12 +1472,6 @@
       "title": "Macompta.fr paralysé : 1,2 million de factures et 56 000 IBAN menacés",
       "url": "https://www.generation-nt.com/actualites/macompta-fr-paralyse-factures-iban-2085505",
       "publishedAt": "2026-12-04T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Cavaliers mettent fin à leur vilaine série à Chicago",
-      "url": "https://www.basketusa.com/news/969163/les-cavaliers-mettent-fin-a-leur-vilaine-serie-a-chicago/",
-      "publishedAt": "2026-12-04T04:44:58+00:00"
     },
     {
       "source": "tda",
@@ -3608,12 +3614,6 @@
       "title": "Fujifilm X-T6 : capteur inédit, vidéo 8K et autofocus revu pour 2 099 euros",
       "url": "https://www.mac4ever.com/divers/199453-fujifilm-x-t6-capteur-inedit-video-8k-et-autofocus-revu-pour-2-099-euros",
       "publishedAt": "2026-12-02T16:42:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'IA Gemini 4 de Google découvre une nouvelle réaction chimique en un mois",
-      "url": "https://www.generation-nt.com/actualites/ia-gemini-4-google-nouvelle-reaction-chimique-2085332",
-      "publishedAt": "2026-12-02T16:40:01+00:00"
     },
     {
       "source": "boulet",
