@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:30:54.265095+00:00",
+  "generatedAt": "2026-12-04T06:40:41.048516+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T06:30:54.265095+00:00"
+      "lastSuccessAt": "2026-12-04T06:40:41.048516+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Amazon confirme l’arrivée imminente de son concurrent de Starlink et annonce 5 000 nouveaux satellites",
+      "url": "https://www.presse-citron.net/amazon-confirme-larrivee-imminente-de-son-concurrent-de-starlink-et-annonce-5-000-nouveaux-satellites/",
+      "publishedAt": "2026-12-04T06:30:07+00:00"
+    },
     {
       "source": "gnt",
       "title": "Des puces Nvidia ont entraîné l'IA d'un satellite iranien pointé sur des bases américaines",
@@ -152,6 +158,12 @@
       "title": "Free pourra entraîner son IA avec les données de ses abonnés",
       "url": "https://www.clubic.com/actualite-642688-free-pourra-entrainer-son-ia-avec-les-donnees-de-ses-abonnes.html",
       "publishedAt": "2026-12-04T06:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Backbone corrige enfin le plus gros défaut de sa manette PlayStation",
+      "url": "https://www.journaldugeek.com/2026/12/04/backbone-corrige-enfin-le-plus-gros-defaut-de-sa-manette-playstation/",
+      "publishedAt": "2026-12-04T06:28:11+00:00"
     },
     {
       "source": "mac4ever",
@@ -215,7 +227,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Le Heat renverse les Wizards et Klay Thompson dépasse Ray Allen",
+      "title": "Klay Thompson dans l’histoire, le Heat dans la douleur…",
       "url": "https://www.basketusa.com/news/969167/le-heat-renverse-les-wizards-et-klay-thompson-depasse-ray-allen/",
       "publishedAt": "2026-12-04T05:32:35+00:00"
     },
@@ -3848,18 +3860,6 @@
       "title": "PC gaming, ordinateur portable, composants : 7 idées de cadeaux tech AMD pour Noël [Sponso]",
       "url": "https://www.numerama.com/tech/2387879-pc-gaming-ordinateur-portable-composants-7-idees-de-cadeaux-tech-amd-pour-noel.html",
       "publishedAt": "2026-12-02T06:47:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Un million de satellites pour l’IA de Musk : l’ESO a calculé le désastre pour l’astronomie",
-      "url": "https://www.numerama.com/sciences/2389229-un-million-de-satellites-pour-lia-de-musk-leso-a-calcule-le-desastre-pour-lastronomie.html",
-      "publishedAt": "2026-12-02T06:31:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Décès de Warren Buffet : Apple perd l’un de ses plus célèbres investisseurs (et admirateurs)",
-      "url": "https://www.mac4ever.com/divers/199431-deces-de-warren-buffet-apple-perd-l-un-de-ses-plus-celebres-investisseurs-et-admirateurs",
-      "publishedAt": "2026-12-02T06:31:00+00:00"
     },
     {
       "source": "boulet",
