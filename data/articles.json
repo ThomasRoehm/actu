@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:50:37.957188+00:00",
+  "generatedAt": "2026-12-04T06:01:05.537215+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T05:50:37.957188+00:00"
+      "lastSuccessAt": "2026-12-04T06:01:05.537215+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Seize puces NVIDIA ont entraîné l'IA d'un satellite acheté par l'Iran",
+      "url": "https://www.clubic.com/actualite-642691-seize-puces-nvidia-ont-entraine-l-ia-d-un-satellite-achete-par-l-iran.html",
+      "publishedAt": "2026-12-04T06:00:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Cavaliers mettent fin à leur vilaine série à Chicago",
@@ -158,6 +164,12 @@
       "title": "J’ai testé la Coros Pace 4 Pro : elle bat la meilleure des Garmin pour 300 € de moins",
       "url": "https://www.presse-citron.net/test-coros-pace-4-pro-avis-montre-premium/",
       "publishedAt": "2026-12-04T05:30:43+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Macompta.fr paralysé : 1,2 million de factures et 56 000 IBAN menacés",
+      "url": "https://www.generation-nt.com/actualites/macompta-fr-paralyse-factures-iban-2085505",
+      "publishedAt": "2026-12-04T05:30:01+00:00"
     },
     {
       "source": "tda",
@@ -3860,36 +3872,6 @@
       "title": "Canal+ : ces 5 films exceptionnels qui débarquent en décembre",
       "url": "https://www.presse-citron.net/canal-ces-5-films-exceptionnels-qui-debarquent-en-decembre/",
       "publishedAt": "2026-12-02T06:02:53+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "L’UE impose un marquage pour les contenus générés par IA",
-      "url": "https://www.clubic.com/actualite-642238-l-ue-impose-un-marquage-pour-les-contenus-generes-par-ia.html",
-      "publishedAt": "2026-12-02T06:00:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Advent of CVE - Le calendrier de l'Avent des hackers",
-      "url": "https://korben.info/advent-of-cve.html",
-      "publishedAt": "2026-12-02T06:00:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Nvidia : Kimberly Powell sur le départ, le marathon politique de Jensen Huang commence",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/nvidia-kimberly-powell-sur-le-depart-le-marathon-politique-de-jensen-huang-commence-312795",
-      "publishedAt": "2026-12-02T05:59:46+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Warriors dilapident 21 points d’avance face au Jazz",
-      "url": "https://www.basketusa.com/news/968556/les-warriors-dilapident-21-points-davance-face-au-jazz/",
-      "publishedAt": "2026-12-02T05:57:45+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "1000 kilomètres sans recharge : le SUV Lucid Gravity s'offre une belle pub en France",
-      "url": "https://www.clubic.com/actualite-642226-record-pour-le-lucid-gravity-ce-suv-electrique-parcourt-1-000-km-sans-recharge-en-france.html",
-      "publishedAt": "2026-12-02T05:57:00+00:00"
     },
     {
       "source": "boulet",
