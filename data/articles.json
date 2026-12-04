@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:30:56.478624+00:00",
+  "generatedAt": "2026-12-04T14:40:44.227645+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
+      "lastSuccessAt": "2026-12-04T14:40:44.227645+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Les données de 4 millions de patients dans la nature : ce grand CHU victime d’une cyberattaque",
+      "url": "https://www.presse-citron.net/les-donnees-de-4-millions-de-patients-dans-la-nature-ce-grand-chu-victime-dune-cyberattaque/",
+      "publishedAt": "2026-12-04T14:34:50+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Enfin l’heure du déclic pour Payton Pritchard ?",
+      "url": "https://www.basketusa.com/news/969148/enfin-lheure-du-declic-pour-payton-pritchard/",
+      "publishedAt": "2026-12-04T14:34:03+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "La \"mort du bitcoin\" ! Avec les progrès de l'IA dans le chiffrement, certains craignent pour l'avenir de la crypto",
+      "url": "https://www.clubic.com/actualite-642838-la-mort-du-bitcoin-avec-les-progres-de-l-ia-dans-le-chiffrement-certains-craignent-pour-l-avenir-de-la-crypto.html",
+      "publishedAt": "2026-12-04T14:31:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "À la TV ce soir : 3 films à regarder ce dimanche 6 décembre 2026",
+      "url": "https://www.journaldugeek.com/2026/12/04/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-6-decembre-2026/",
+      "publishedAt": "2026-12-04T14:30:49+00:00"
+    },
     {
       "source": "numerama",
       "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
@@ -1192,12 +1216,6 @@
       "publishedAt": "2026-12-04T06:28:11+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
-      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
-      "publishedAt": "2026-12-04T06:25:59+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "iPhone 20 Pro : le grand retour du titane ?",
       "url": "https://www.mac4ever.com/iphone/199488-iphone-20-pro-le-grand-retour-du-titane",
@@ -1268,6 +1286,12 @@
       "title": "Macompta.fr paralysé : 1,2 million de factures et 56 000 IBAN menacés",
       "url": "https://www.generation-nt.com/actualites/macompta-fr-paralyse-factures-iban-2085505",
       "publishedAt": "2026-12-04T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
+      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
+      "publishedAt": "2026-12-04T05:25:59+00:00"
     },
     {
       "source": "tda",
@@ -3728,36 +3752,6 @@
       "title": "Snapdragon X3 Elite : la prochaine puce pour PC de Qualcomm surchaufferait",
       "url": "https://www.clubic.com/actualite-642388-snapdragon-x3-elite-la-prochaine-puce-pour-pc-de-qualcomm-surchaufferait.html",
       "publishedAt": "2026-12-02T14:43:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Cyberattaque à la BRED Banque Populaire : l’établissement confirme une fuite de données et dit suspendre ses services en ligne",
-      "url": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html",
-      "publishedAt": "2026-12-02T14:39:39+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le dernier AirTag 2 d'Apple de retour en promo à 25€ : -29%, une bonne idée cadeau pour Noël !",
-      "url": "https://www.mac4ever.com/iphone/199450-le-dernier-airtag-2-d-apple-de-retour-en-promo-a-25-29-une-bonne-idee-cadeau-pour-noel",
-      "publishedAt": "2026-12-02T14:35:07+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Roamovie, Mousetroke et SafeNTFS, les apps des lecteurs du jour",
-      "url": "https://www.mac4ever.com/divers/199446-roamovie-mousetroke-et-safentfs-les-apps-des-lecteurs-du-jour",
-      "publishedAt": "2026-12-02T14:33:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "À Minnesota, la force du collectif à l’épreuve des blessures",
-      "url": "https://www.basketusa.com/news/968714/a-minnesota-la-force-du-collectif-a-lepreuve-des-blessures/",
-      "publishedAt": "2026-12-02T14:32:56+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 : où trouver la voiture de Vin Diesel en mode Fast and Furious ?",
-      "url": "https://www.journaldugeek.com/2026/12/02/gta-6-ou-trouver-la-voiture-de-vin-diesel-en-mode-fast-and-furious/",
-      "publishedAt": "2026-12-02T14:32:02+00:00"
     },
     {
       "source": "boulet",
