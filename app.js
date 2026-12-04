@@ -82,16 +82,27 @@ function relativeTime(date) {
 }
 
 function renderSources(sources, articles, revision) {
-  if (!byId('sources-dialog').open) return;
-  const key = revision;
+  const dialog = byId('sources-dialog');
+  if (!dialog.open) return;
+  const key = `${revision}:${state.newsError}`;
   if (renderCache.sources === key) return;
   renderCache.sources = key;
   const counts = new Map();
   for (const article of articles) counts.set(article.source, (counts.get(article.source) || 0) + 1);
+  const container = byId('sources-list');
+  const active = document.activeElement;
+  const focusedUrl = container.contains(active) ? active.href : null;
+  const scrollTop = dialog.scrollTop;
+  let replacement;
   const list = document.createDocumentFragment();
+  if (!sources.length) {
+    const message = state.newsError ? 'Impossible de charger les sources.' : state.data ? 'Aucune source disponible.' : 'Chargement des sources…';
+    list.append(element('p', 'empty', message));
+  }
   for (const source of sources) {
     const row = element('a', 'source-row');
     row.href = safeUrl(source.url);
+    if (row.href === focusedUrl) replacement = row;
     row.target = '_blank';
     row.rel = 'noopener noreferrer';
     const description = element('span', 'source-description', source.name);
@@ -102,7 +113,9 @@ function renderSources(sources, articles, revision) {
     row.append(icon(source), description, status);
     list.append(row);
   }
-  byId('sources-list').replaceChildren(list);
+  container.replaceChildren(list);
+  replacement?.focus({ preventScroll: true });
+  if (dialog.scrollTop !== scrollTop) dialog.scrollTop = scrollTop;
 }
 
 function renderMangas() {
@@ -243,12 +256,12 @@ function restorePosition(position) {
 function viewModel(now) {
   const version = `${versions.news}:${versions.mangas}`;
   if (cachedView?.version === version && now >= cachedView.time && now < cachedView.until) return cachedView;
-  const sources = new Map(state.data.sources.map(source => [source.id, source]));
+  const sources = new Map((state.data?.sources || []).map(source => [source.id, source]));
   const midnight = new Date(now);
   midnight.setHours(24, 0, 0, 0);
   let until = midnight.getTime();
   const dated = [];
-  for (const article of state.data.articles) {
+  for (const article of state.data?.articles || []) {
     const source = sources.get(article.source);
     if (!source) continue;
     const time = Date.parse(article.publishedAt);
@@ -280,15 +293,33 @@ function viewModel(now) {
   return cachedView = { version, revision: (cachedView?.revision || 0) + 1, time: now, until, sources, articles, today, counts, groups, mangaEntries };
 }
 
+function renderCollectionStatus(now, sources) {
+  let message = '';
+  if (state.data) {
+    byId('source-count').textContent = sources.size;
+    const generated = new Date(state.data.generatedAt);
+    const age = relativeTime(generated);
+    const updatedTime = byId('updated-time');
+    if (updatedTime.textContent !== age) {
+      updatedTime.textContent = age;
+      byId('updated').setAttribute('aria-label', `Dernière collecte : ${age}`);
+    }
+    byId('updated').title = `Dernière collecte : ${generated.toLocaleString('fr-FR')}. Déclenchement demandé toutes les 10 minutes par cron-job.org, sous réserve des délais de GitHub Actions.`;
+    const failed = state.data.sources.filter((source) => !source.ok).length;
+    const stale = now - generated.getTime() > 3600000;
+    message = [state.newsError ? 'Actualisation des actualités impossible. Les dernières données connues restent affichées ; réessai automatique.' : '', stale ? 'La collecte a du retard. Les actualités de plus de 48 heures sont masquées, sauf les dernières publications BD.' : '', failed ? `${failed} source${failed > 1 ? 's' : ''} temporairement indisponible${failed > 1 ? 's' : ''}. Détails dans « Sources » ; les articles sont conservés pendant 48 heures, sans expiration pour la dernière publication BD.` : ''].filter(Boolean).join(' ');
+  } else if (state.newsError) {
+    message = 'Impossible de charger les actualités. Réessai automatique.';
+  }
+  const notice = byId('notice');
+  if (notice.textContent !== message) notice.textContent = message;
+  notice.hidden = !message;
+}
+
 function render(preservePosition = true) {
   const position = preservePosition ? readingPosition() : null;
   try {
     renderMangas();
-    if (!state.data) {
-      byId('notice').hidden = !state.newsError;
-      byId('notice').textContent = state.newsError ? 'Impossible de charger les actualités. Vérifiez votre connexion puis rechargez la page.' : '';
-      return;
-    }
     const now = Date.now();
     const { sources, articles, today, counts, groups, mangaEntries, revision } = viewModel(now);
     tabs.forEach((button) => {
@@ -296,21 +327,12 @@ function render(preservePosition = true) {
       button.querySelector('.tab-count').textContent = counts[group];
       button.setAttribute('aria-label', `${group} : ${counts[group]} publication${counts[group] === 1 ? '' : 's'} aujourd’hui`);
     });
-    const filtered = groups[state.group];
-    byId('source-count').textContent = sources.size;
-    const generated = new Date(state.data.generatedAt);
-    byId('updated-time').textContent = relativeTime(generated);
-    byId('updated').setAttribute('aria-label', `Dernière collecte : ${relativeTime(generated)}`);
-    byId('updated').title = `Dernière collecte : ${generated.toLocaleString('fr-FR')}. Déclenchement demandé toutes les 10 minutes par cron-job.org, sous réserve des délais de GitHub Actions.`;
-    const failed = state.data.sources.filter((source) => !source.ok).length;
-    const stale = now - generated.getTime() > 3600000;
-    byId('notice').hidden = !state.newsError && !failed && !stale;
-    byId('notice').textContent = [state.newsError ? 'Actualisation des actualités impossible. Les dernières données connues restent affichées ; réessai automatique.' : '', stale ? 'La collecte a du retard. Les actualités de plus de 48 heures sont masquées, sauf les dernières publications BD.' : '', failed ? `${failed} source${failed > 1 ? 's' : ''} temporairement indisponible${failed > 1 ? 's' : ''}. Détails dans « Sources » ; les articles sont conservés pendant 48 heures, sans expiration pour la dernière publication BD.` : ''].filter(Boolean).join(' ');
-    renderSources(state.data.sources, articles, revision);
-    const feedKey = `${revision}:${state.group}`;
+    renderCollectionStatus(now, sources);
+    renderSources(state.data?.sources || [], articles, revision);
+    const feedKey = `${revision}:${state.group}:${!state.data && state.newsError}`;
     if (renderCache.feed === feedKey) return;
     renderCache.feed = feedKey;
-    const entries = feedEntries(filtered, state.group === 'BD' ? mangaEntries : []);
+    const entries = feedEntries(groups[state.group], state.group === 'BD' ? mangaEntries : []);
     const feed = byId('feed');
     const previous = new Map([...feed.querySelectorAll('.article')].map(row => [row.dataset.key, row]));
     const fragment = document.createDocumentFragment();
@@ -342,10 +364,12 @@ function render(preservePosition = true) {
       fragment.append(section);
     }
     if (!entries.length) {
-      const empty = document.createElement('div');
-      empty.className = 'empty';
-      empty.textContent = state.group === 'BD' ? 'Aucune publication BD ni chapitre disponible.' : 'Aucune nouveauté dans cette catégorie sur les dernières 48 heures.';
-      fragment.append(empty);
+      if (state.data) {
+        const message = state.group === 'BD' ? 'Aucune publication BD ni chapitre disponible.' : 'Aucune nouveauté dans cette catégorie sur les dernières 48 heures.';
+        fragment.append(element('div', 'empty', message));
+      } else if (!state.newsError) {
+        fragment.append(element('div', 'empty', 'Récupération de vos actualités…'));
+      }
     }
     feed.replaceChildren(fragment);
   } finally {
@@ -366,7 +390,7 @@ async function load() {
     state.newsError = false;
   } catch {
     state.newsError = true;
-    if (!state.data) { byId('feed').textContent = ''; byId('updated-time').textContent = '—'; byId('updated').setAttribute('aria-label', 'Connexion interrompue'); }
+    if (!state.data) { byId('updated-time').textContent = '—'; byId('updated').setAttribute('aria-label', 'Connexion interrompue'); }
   } finally {
     state.loading = false;
     byId('feed').setAttribute('aria-busy', 'false');
@@ -385,7 +409,9 @@ byId('show-sources').addEventListener('click', ({ currentTarget }) => {
   byId('sources-dialog').showModal();
   render();
 });
-byId('close-sources').addEventListener('click', () => byId('sources-dialog').close());
+if (!('commandForElement' in HTMLButtonElement.prototype)) {
+  byId('close-sources').addEventListener('click', () => byId('sources-dialog').close());
+}
 // Safari antérieur à closedby : seul un geste commencé ET terminé dehors ferme.
 if (!('closedBy' in HTMLDialogElement.prototype)) {
   const dialog = byId('sources-dialog');

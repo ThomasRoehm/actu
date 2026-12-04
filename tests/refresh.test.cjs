@@ -283,6 +283,12 @@ const root = path.resolve(__dirname, "..");
       await p.locator(".source-row").first().innerText(),
       /1 article/,
     );
+    const activeSource = p.locator(".source-row").first();
+    await activeSource.focus();
+    const focusedSource = await activeSource.getAttribute("href");
+    data.generatedAt = new Date(boundary + 1000).toISOString();
+    await p.evaluate(() => load());
+    assert.equal(await p.evaluate(() => document.activeElement.href), focusedSource);
     await p.keyboard.press("Escape");
     await p.waitForFunction(() => document.activeElement.id === "show-sources");
     await p.locator("#show-sources").click();
@@ -318,6 +324,25 @@ const root = path.resolve(__dirname, "..");
     );
     await p.locator('[data-group="BD"]').click();
     assert.equal(await p.locator(".chapter-star").count(), 0);
+
+    // An initial news failure must not hide successfully loaded manga data.
+    failNews = true;
+    await p.reload();
+    await p.waitForFunction(() => state.newsError && state.mangas);
+    assert.match(await p.locator("#notice").innerText(), /Impossible de charger les actualités/);
+    await p.getByRole("button", { name: "Sources", exact: true }).click();
+    const dialog = p.getByRole("dialog", { name: "Sources", exact: true });
+    assert.match(await dialog.innerText(), /Impossible de charger les sources/);
+    await dialog.getByRole("button", { name: "Fermer" }).click();
+    assert.equal(await dialog.isVisible(), false);
+    assert.equal(await p.evaluate(() => document.activeElement.id), "show-sources");
+    await p.locator('[data-group="BD"]').click();
+    assert.equal(await p.locator(".manga-article").count(), 2);
+    await p.locator('[data-group="Tech"]').click();
+    assert.equal(await p.locator(".manga-article").count(), 0);
+    failNews = false;
+    await p.evaluate(() => load());
+    assert.ok(await p.locator("#feed .article").count());
     async function pageClock(time) {
       await p.clock.setSystemTime(new Date(time));
     }
