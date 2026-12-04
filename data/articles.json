@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:20:38.477014+00:00",
+  "generatedAt": "2026-12-04T11:31:02.210569+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T11:20:38.477014+00:00"
+      "lastSuccessAt": "2026-12-04T11:31:02.210569+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Sans nouvelle antenne, Bouygues Telecom accélère grandement sa 5G grâce à l'IA d'Ericsson",
+      "url": "https://www.clubic.com/actualite-642784-sans-nouvelle-antenne-bouygues-telecom-accelere-grandement-sa-5g-grace-a-l-ia-d-ericsson.html",
+      "publishedAt": "2026-12-04T11:29:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "La NSA ne veut pas qu’OpenAI et Anthropic aillent trop loin sur l’IA et le chiffrement (en tout cas pas sans elle)",
+      "url": "https://www.numerama.com/tech/2391891-la-nsa-freine-openai-et-anthropic-sur-le-chiffrement.html",
+      "publishedAt": "2026-12-04T11:25:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Bascule historique en Europe : les voitures électriques dépassent l'essence, et la France et l'Allemagne mènent la danse",
+      "url": "https://www.clubic.com/actualite-642742-dans-l-ue-les-voitures-100-electriques-depassent-pour-la-premiere-fois-les-essence-sur-douze-mois.html",
+      "publishedAt": "2026-12-04T11:21:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "One UI 9.5 : Samsung teste Recompose pour changer l'angle d'une photo en 3D",
+      "url": "https://www.generation-nt.com/actualites/one-ui-9-5-samsung-recompose-changer-angle-photo-3d-2085498",
+      "publishedAt": "2026-12-04T11:20:01+00:00"
+    },
     {
       "source": "macg",
       "title": "Free entraîne une IA avec vos données et ne propose pas de solutions simples pour l'éviter",
@@ -152,6 +176,12 @@
       "title": "Un spyware est resté six mois sur l'App Store, et Apple n'a rien vu",
       "url": "https://www.clubic.com/actualite-642769-un-spyware-est-reste-six-mois-sur-l-app-store-et-apple-n-a-rien-vu.html",
       "publishedAt": "2026-12-04T11:11:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Près de la moitié des publications LinkedIn émane désormais de l'intelligence artificielle",
+      "url": "https://www.generation-nt.com/actualites/linkedin-reseau-social-professionnel-publication-intelligence-artificielle-2085547",
+      "publishedAt": "2026-12-04T11:10:01+00:00"
     },
     {
       "source": "numerama",
@@ -593,7 +623,7 @@
     },
     {
       "source": "gnt",
-      "title": "La sonde Europa Clipper a utilisé la Terre comme une fronde pour accélérer son voyage vers Jupiter",
+      "title": "La sonde Europa Clipper passe une étape décisive avant d'atteindre Jupiter",
       "url": "https://www.generation-nt.com/actualites/europa-clipper-sonde-exploration-jupiter-assistance-gravitationnelle-2085515",
       "publishedAt": "2026-12-04T08:20:01+00:00"
     },
@@ -808,6 +838,12 @@
       "publishedAt": "2026-12-04T06:28:11+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
+      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
+      "publishedAt": "2026-12-04T06:25:59+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "iPhone 20 Pro : le grand retour du titane ?",
       "url": "https://www.mac4ever.com/iphone/199488-iphone-20-pro-le-grand-retour-du-titane",
@@ -878,12 +914,6 @@
       "title": "Macompta.fr paralysé : 1,2 million de factures et 56 000 IBAN menacés",
       "url": "https://www.generation-nt.com/actualites/macompta-fr-paralyse-factures-iban-2085505",
       "publishedAt": "2026-12-04T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
-      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
-      "publishedAt": "2026-12-04T05:25:59+00:00"
     },
     {
       "source": "tda",
@@ -3770,36 +3800,6 @@
       "title": "Razer BlackShark V2 HyperSpeed : 280 g et 70 h d’autonomie pour 57,99€",
       "url": "https://www.clubic.com/bons-plans-642289-razer-blackshark-v2-hyperspeed-280-g-et-70-h-d-autonomie-pour-57-99.html",
       "publishedAt": "2026-12-02T11:38:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Emmanuel Macron veut réduire la dépendance européenne aux puces de Nvidia",
-      "url": "https://www.macg.co/ailleurs/2026/12/emmanuel-macron-veut-reduire-la-dependance-europeenne-aux-puces-de-nvidia-312803",
-      "publishedAt": "2026-12-02T11:30:41+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "LEGO vient d’annoncer un set Dune, et il est affreux",
-      "url": "https://www.journaldugeek.com/2026/12/02/lego-vient-dannoncer-un-set-dune-et-il-est-affreux/",
-      "publishedAt": "2026-12-02T11:30:10+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Démenti en 2025, aveu en 2026 : sous serment, Jensen Huang admet finalement que des puces Nvidia ont été détournées au profit de la Chine",
-      "url": "https://www.presse-citron.net/jensen-huang-admet-puces-nvidia-detournees-chine/",
-      "publishedAt": "2026-12-02T11:30:08+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Ergo : Amazon lance un modèle open-weight de 1 100 milliards de paramètres",
-      "url": "https://www.generation-nt.com/actualites/amazon-ergo-modele-ia-open-weight-trainium-aws-2085380",
-      "publishedAt": "2026-12-02T11:30:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple One grossit encore avec iOS 27.3, et le prix français ne bouge pas",
-      "url": "https://www.mac4ever.com/iphone/199438-apple-one-grossit-encore-avec-ios-27-3-et-le-prix-francais-ne-bouge-pas",
-      "publishedAt": "2026-12-02T11:23:00+00:00"
     },
     {
       "source": "boulet",
