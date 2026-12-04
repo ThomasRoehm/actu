@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:30:55.320806+00:00",
+  "generatedAt": "2026-12-04T13:40:38.901820+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T13:30:55.320806+00:00"
+      "lastSuccessAt": "2026-12-04T13:40:38.901820+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Lidl ouvre 31 nouveaux supermarchés en France : voici les villes concernées",
+      "url": "https://www.presse-citron.net/lidl-ouvre-31-nouveaux-supermarches-en-france-voici-les-villes-concernees/",
+      "publishedAt": "2026-12-04T13:34:16+00:00"
+    },
     {
       "source": "clubic",
       "title": "Pourquoi 1 000 satellites Starlink vont brûler dans l'atmosphère",
@@ -230,6 +236,12 @@
       "title": "Meta réinvente et recycle son matériel avec Muse",
       "url": "https://www.generation-nt.com/actualites/meta-muse-nouveaux-appareils-smartphone-montre-connectee-2085540",
       "publishedAt": "2026-12-04T12:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Mavericks retrouvent le casse-tête Victor Wembanyama",
+      "url": "https://www.basketusa.com/news/969243/les-mavericks-face-au-casse-tete-victor-wembanyama/",
+      "publishedAt": "2026-12-04T12:28:11+00:00"
     },
     {
       "source": "gnt",
@@ -344,12 +356,6 @@
       "title": "Sans nouvelle antenne, Bouygues Telecom accélère grandement sa 5G grâce à l'IA d'Ericsson",
       "url": "https://www.clubic.com/actualite-642784-sans-nouvelle-antenne-bouygues-telecom-accelere-grandement-sa-5g-grace-a-l-ia-d-ericsson.html",
       "publishedAt": "2026-12-04T11:29:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Mavericks retrouvent le casse-tête Victor Wembanyama",
-      "url": "https://www.basketusa.com/news/969243/les-mavericks-face-au-casse-tete-victor-wembanyama/",
-      "publishedAt": "2026-12-04T11:28:11+00:00"
     },
     {
       "source": "numerama",
@@ -862,12 +868,6 @@
       "publishedAt": "2026-12-04T08:15:29+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Paul George sous le charme de la méthode Mazzulla",
-      "url": "https://www.basketusa.com/news/969208/paul-george-sous-le-charme-de-la-methode-mazzulla/",
-      "publishedAt": "2026-12-04T08:10:12+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Pourquoi Alan Dye a quitté Apple ? Le créateur de Liquid Glass se confie",
       "url": "https://www.mac4ever.com/divers/199489-pourquoi-alan-dye-a-quitte-apple-le-createur-de-liquid-glass-se-confie",
@@ -974,6 +974,12 @@
       "title": "Gros sous et blessures : les 5 infos NFL du vendredi",
       "url": "https://touchdownactu.com/362206/gros-sous-et-blessures-les-5-infos-nfl-du-vendredi/",
       "publishedAt": "2026-12-04T07:17:54+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Paul George sous le charme de la méthode Mazzulla",
+      "url": "https://www.basketusa.com/news/969208/paul-george-sous-le-charme-de-la-methode-mazzulla/",
+      "publishedAt": "2026-12-04T07:10:12+00:00"
     },
     {
       "source": "jdg",
@@ -3758,48 +3764,6 @@
       "title": "iPhone Duo vs Galaxy Z Fold 8 : le duel des ventes est beaucoup plus serré que prévu",
       "url": "https://www.clubic.com/actualite-642361-iphone-duo-vs-galaxy-z-fold-8-le-duel-des-ventes-est-beaucoup-plus-serre-que-prevu.html",
       "publishedAt": "2026-12-02T13:43:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cyberattaques par IA : le Canada prêt à couper ses sites publics",
-      "url": "https://www.generation-nt.com/actualites/cyberattaques-ia-canada-couper-sites-publics-2085354",
-      "publishedAt": "2026-12-02T13:40:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Le loup d’Intermarché, c’est GTA 6 ? » Avant la précommande, tous les produits dérivés se font déjà scalper sur Vinted",
-      "url": "https://www.numerama.com/pop-culture/2389699-le-loup-dintermarche-cest-gta-6-avant-la-precommande-tous-les-produits-derives-se-font-deja-scalper-sur-vinted.html",
-      "publishedAt": "2026-12-02T13:40:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "La nouvelle Bose TV Speaker 2 baisse ENFIN son prix : 249€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-642292-la-nouvelle-bose-tv-speaker-2-baisse-enfin-son-prix-249-chez-amazon.html",
-      "publishedAt": "2026-12-02T13:39:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "75 pouces et 144 Hz, ce TV QD-Mini LED géant idéal pour les films et les jeux est à moins de 800 €",
-      "url": "https://www.numerama.com/tech/2389873-75-pouces-et-144-hz-ce-tv-qd-mini-led-geant-ideal-pour-les-films-et-les-jeux-est-a-moins-de-800.html",
-      "publishedAt": "2026-12-02T13:35:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le loup d’Intermarché revient, et il veut encore retourner Noël",
-      "url": "https://www.journaldugeek.com/2026/12/02/le-loup-dintermarche-revient-et-il-veut-encore-retourner-noel/",
-      "publishedAt": "2026-12-02T13:34:27+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Starmind autorisé à un million de satellites : « fondamentalement », le ciel nocturne ne serait plus le même",
-      "url": "https://www.numerama.com/sciences/2389229-starmind-autorise-a-un-million-de-satellites-fondamentalement-le-ciel-nocturne-ne-serait-plus-le-meme.html",
-      "publishedAt": "2026-12-02T13:32:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Windows 11 : Microsoft préparerait des changements d'interface pour 2027",
-      "url": "https://www.clubic.com/actualite-642358-windows-11-microsoft-preparerait-des-changements-d-interface-pour-2027.html",
-      "publishedAt": "2026-12-02T13:31:00+00:00"
     },
     {
       "source": "boulet",
