@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:20:38.956340+00:00",
+  "generatedAt": "2026-12-04T14:30:56.478624+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-04T14:20:38.956340+00:00"
+      "lastSuccessAt": "2026-12-04T14:30:56.478624+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
+      "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
+      "publishedAt": "2026-12-04T14:25:28+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Une feuille de papier placée dans la valise : pourquoi de nombreux voyageurs utilisent cette astuce pour protéger leurs affaires ?",
+      "url": "https://www.presse-citron.net/une-feuille-de-papier-placee-dans-la-valise-pourquoi-de-nombreux-voyageurs-utilisent-cette-astuce-pour-proteger-leurs-affaires/",
+      "publishedAt": "2026-12-04T14:23:08+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Made in Europe » ou « Made with Europe » : les Vingt-Sept n’arrivent pas toujours à trancher pour l’automobile",
+      "url": "https://www.numerama.com/vroom/2392173-made-in-europe-ou-made-with-europe-les-vingt-sept-narrivent-pas-toujours-a-trancher-pour-lautomobile.html",
+      "publishedAt": "2026-12-04T14:21:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Avant les repas de fêtes, l’airfryer Ninja Double Stack XL passe à 189,99€",
@@ -164,6 +182,12 @@
       "title": "1 004 secondes de feu : le moteur de New Glenn bat son record, pendant que la fusée reste clouée au sol",
       "url": "https://www.numerama.com/sciences/2392297-1-004-secondes-de-feu-le-moteur-de-new-glenn-bat-son-record-pendant-que-la-fusee-reste-clouee-au-sol.html",
       "publishedAt": "2026-12-04T14:15:34+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "DeepSeek pourrait restreindre ses modèles open source",
+      "url": "https://www.generation-nt.com/actualites/deepseek-securite-modeles-ia-open-source-2085537",
+      "publishedAt": "2026-12-04T14:10:01+00:00"
     },
     {
       "source": "clubic",
@@ -1168,6 +1192,12 @@
       "publishedAt": "2026-12-04T06:28:11+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
+      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
+      "publishedAt": "2026-12-04T06:25:59+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "iPhone 20 Pro : le grand retour du titane ?",
       "url": "https://www.mac4ever.com/iphone/199488-iphone-20-pro-le-grand-retour-du-titane",
@@ -1238,12 +1268,6 @@
       "title": "Macompta.fr paralysé : 1,2 million de factures et 56 000 IBAN menacés",
       "url": "https://www.generation-nt.com/actualites/macompta-fr-paralyse-factures-iban-2085505",
       "publishedAt": "2026-12-04T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Klay Thompson réalise son rêve : dépasser Ray Allen !",
-      "url": "https://www.basketusa.com/news/969173/klay-thompson-realise-son-reve-depasser-ray-allen/",
-      "publishedAt": "2026-12-04T05:25:59+00:00"
     },
     {
       "source": "tda",
@@ -3734,42 +3758,6 @@
       "title": "GTA 6 : où trouver la voiture de Vin Diesel en mode Fast and Furious ?",
       "url": "https://www.journaldugeek.com/2026/12/02/gta-6-ou-trouver-la-voiture-de-vin-diesel-en-mode-fast-and-furious/",
       "publishedAt": "2026-12-02T14:32:02+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Fibre optique : le bras de fer financier qui menace le très haut débit dans les zones rurales",
-      "url": "https://www.generation-nt.com/actualites/fibre-optique-campagnes-rip-financement-arcep-2085403",
-      "publishedAt": "2026-12-02T14:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "ChatGPT Dots arrive en France : deux mois avec l'assistant d'OpenAI qui prévient avant qu'on lui demande",
-      "url": "https://www.clubic.com/actualite-642304-chatgpt-dots-arrive-en-france-deux-mois-avec-l-assistant-d-openai-qui-previent-avant-qu-on-lui-demande.html",
-      "publishedAt": "2026-12-02T14:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "OpenAI lance dots en Europe : j’ai testé l’agent IA qui travaille pendant que je dors",
-      "url": "https://www.numerama.com/tech/2388809-openai-lance-dots-en-europe-jai-teste-lagent-ia-qui-travaille-pendant-que-je-dors.html",
-      "publishedAt": "2026-12-02T14:30:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Amazon lâche Ergo, son IA de 1 100 milliards de paramètres, en téléchargement gratuit",
-      "url": "https://korben.info/amazon-lache-ergo-son-ia-de-1-100-milliards-de-parametres-en-telechargement-gratuit.html",
-      "publishedAt": "2026-12-02T14:29:36+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "AI Act : depuis aujourd’hui en France, ChatGPT, Gemini et Claude doivent signer tout ce qu’ils produisent",
-      "url": "https://www.journaldugeek.com/2026/12/02/ai-act-a-partir-de-demain-chatgpt-gemini-et-claude-vont-devoir-signer-tout-ce-quils-produisent/",
-      "publishedAt": "2026-12-02T14:24:28+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "One UI 9.5 Beta 2 : un nouvel indice confirme l’arrivée de Galaxy AI Shorts",
-      "url": "https://www.clubic.com/actualite-642370-one-ui-9-5-beta-2-un-nouvel-indice-confirme-l-arrivee-de-galaxy-ai-shorts.html",
-      "publishedAt": "2026-12-02T14:24:00+00:00"
     },
     {
       "source": "boulet",
