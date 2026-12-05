@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:01:03.040681+00:00",
+  "generatedAt": "2026-12-05T12:10:38.178748+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:01:03.040681+00:00"
+      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Test de la Kindle Click : à moins de 40 €, cet accessoire nous est vite devenu indispensable",
+      "url": "https://www.journaldugeek.com/test/test-de-la-kindle-click-a-moins-de-40-e-cet-accessoire-nous-est-vite-devenu-indispensable/",
+      "publishedAt": "2026-12-05T12:00:04+00:00"
+    },
     {
       "source": "presse",
       "title": "Rachat de SFR : voici ce qui bloque encore avant la signature avec Bouygues Telecom, Free et Orange",
@@ -2948,30 +2954,6 @@
       "title": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
       "url": "https://korben.info/guides-style-interface-wichary.html",
       "publishedAt": "2026-12-03T12:11:51+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Entre cryptographie menacée et panique sur les taux, le Bitcoin s'effondre !",
-      "url": "https://www.generation-nt.com/actualites/bitcoin-valeur-chute-crainte-cryptographie-taux-directeurs-2085472",
-      "publishedAt": "2026-12-03T12:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joan Beringer a parfaitement assuré l’intérim de Rudy Gobert",
-      "url": "https://www.basketusa.com/news/968947/joan-beringer-a-parfaitement-assure-linterim-de-rudy-gobert/",
-      "publishedAt": "2026-12-03T12:04:27+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Bientôt des films en kit ? Comment Marvel et Disney importent la pire tendance du jeu vidéo au cinéma",
-      "url": "https://www.numerama.com/pop-culture/2391073-bientot-des-films-en-kit-comment-marvel-et-disney-importent-la-pire-tendance-du-jeu-video-au-cinema.html",
-      "publishedAt": "2026-12-03T12:02:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Avec ses 560 millions de barils de pétrole, ce pays africain vient enfin de mettre la main sur son jackpot et espère en tirer 3 milliards de dollars",
-      "url": "https://www.presse-citron.net/avec-560-millions-barils-petrole-pays-africain-mettre-main-jackpot-espere-tirer-3-milliards-dollars/",
-      "publishedAt": "2026-12-03T12:01:56+00:00"
     },
     {
       "source": "boulet",
