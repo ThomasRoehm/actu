@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:10:38.178748+00:00",
+  "generatedAt": "2026-12-05T12:20:37.359980+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T12:10:38.178748+00:00"
+      "lastSuccessAt": "2026-12-05T12:20:37.359980+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "AMD lance le Ryzen 5 7525U : l’APU du Steam Deck débarque sur PC portables",
+      "url": "https://www.clubic.com/actualite-642907-amd-lance-le-ryzen-5-7525u-l-apu-du-steam-deck-debarque-sur-pc-portables.html",
+      "publishedAt": "2026-12-05T12:11:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Test de la Kindle Click : à moins de 40 €, cet accessoire nous est vite devenu indispensable",
@@ -164,12 +170,6 @@
       "title": "En attendant Avengers: Doomsday, on vous résume Avengers: Infinity War",
       "url": "https://www.numerama.com/pop-culture/2392865-en-attendant-avengers-doomsday-on-vous-resume-avengers-infinity-war.html",
       "publishedAt": "2026-12-05T11:12:31+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
-      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
-      "publishedAt": "2026-12-05T11:12:22+00:00"
     },
     {
       "source": "gnt",
@@ -218,6 +218,12 @@
       "title": "ASRock confirme la compatbiilté de ses AiO LGA-1851 avec le LGA-1954 de Nova Lake",
       "url": "https://www.clubic.com/actualite-642901-asrock-confirme-la-compatbiilte-de-ses-aio-lga-1851-avec-le-lga-1954-de-nova-lake.html",
       "publishedAt": "2026-12-05T10:24:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
+      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
+      "publishedAt": "2026-12-05T10:12:22+00:00"
     },
     {
       "source": "gnt",
@@ -448,6 +454,12 @@
       "publishedAt": "2026-12-05T07:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Face à Victor Wembanyama, Cooper Flagg a découvert le parfum des playoffs",
+      "url": "https://www.basketusa.com/news/969459/face-a-victor-wembanyama-cooper-flagg-a-decouvert-le-parfum-des-playoffs/",
+      "publishedAt": "2026-12-05T07:29:25+00:00"
+    },
+    {
       "source": "macg",
       "title": "AppleCare+ : deux hausses de prix en cinq mois sur les Mac",
       "url": "https://www.macg.co/mac/2026/12/applecare-deux-hausses-de-prix-en-cinq-mois-sur-les-mac-312887",
@@ -518,12 +530,6 @@
       "title": "Le MVP de la nuit | Wemby promet d’être encore plus effrayant",
       "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/",
       "publishedAt": "2026-12-05T06:30:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Face à Victor Wembanyama, Cooper Flagg a découvert le parfum des playoffs",
-      "url": "https://www.basketusa.com/news/969459/face-a-victor-wembanyama-cooper-flagg-a-decouvert-le-parfum-des-playoffs/",
-      "publishedAt": "2026-12-05T06:29:25+00:00"
     },
     {
       "source": "clubic",
@@ -689,12 +695,6 @@
     },
     {
       "source": "basketusa",
-      "title": "La Puma Hali 2 prête pour le grand saut",
-      "url": "https://www.basketusa.com/news/969343/la-puma-hali-2-prete-pour-le-grand-saut/",
-      "publishedAt": "2026-12-04T17:13:12+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Atlanta Hawks – Philadelphie 76ers : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/969143/atlanta-hawks-philadelphie-76ers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-12-04T17:11:09+00:00"
@@ -806,6 +806,12 @@
       "title": "La Nintendo Switch 2 en promo à 429€ (489€ avec Zelda) : le bon plan de Noël !",
       "url": "https://www.mac4ever.com/gaming/199507-la-nintendo-switch-2-en-promo-a-429-489-avec-zelda-le-bon-plan-de-noel",
       "publishedAt": "2026-12-04T16:17:21+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La Puma Hali 2 prête pour le grand saut",
+      "url": "https://www.basketusa.com/news/969343/la-puma-hali-2-prete-pour-le-grand-saut/",
+      "publishedAt": "2026-12-04T16:13:12+00:00"
     },
     {
       "source": "clubic",
@@ -2930,30 +2936,6 @@
       "title": "Xiaomi veut sa propre recharge rapide face à BYD et ses 12 000 stations",
       "url": "https://www.mac4ever.com/auto/199474-xiaomi-veut-sa-propre-recharge-rapide-face-a-byd-et-ses-12-000-stations",
       "publishedAt": "2026-12-03T12:22:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Noël 2026 sur Cdiscount : les meilleures idées cadeaux high-tech pour tous les budgets",
-      "url": "https://www.generation-nt.com/actualites/cdiscount-promos-drone-platine-vinyle-enceinte-jbl-go-5-ecouteurs-sony-casque-logitech-xiaomi-tv-box-redmi-watch-pas-cher-noel-2085470",
-      "publishedAt": "2026-12-03T12:20:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Wybotics lance le Wybot S3 : le robot de piscine à qui rien ne fait peur",
-      "url": "https://www.clubic.com/actualite-642574-wybotics-lance-le-wybot-s3-le-robot-de-piscine-a-qui-rien-ne-fait-peur.html",
-      "publishedAt": "2026-12-03T12:20:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Comment une IA autonome a ciblé Perplexity pour voler des identifiants cloud",
-      "url": "https://www.clubic.com/actualite-642517-comment-une-ia-autonome-a-cible-perplexity-pour-voler-des-identifiants-cloud.html",
-      "publishedAt": "2026-12-03T12:14:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Tous les vieux guides d'interface rétro réunis sur un seul site !",
-      "url": "https://korben.info/guides-style-interface-wichary.html",
-      "publishedAt": "2026-12-03T12:11:51+00:00"
     },
     {
       "source": "boulet",
