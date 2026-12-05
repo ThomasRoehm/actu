@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:40:36.146717+00:00",
+  "generatedAt": "2026-12-05T15:50:36.204692+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:40:36.146717+00:00"
+      "lastSuccessAt": "2026-12-05T15:50:36.204692+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
+      "url": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
+      "publishedAt": "2026-12-05T15:45:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Le jour où la Nasa a fourni une centaine de tampons à Sally Ride pour une semaine dans l’espace",
@@ -2672,24 +2678,6 @@
       "title": "Xbox transforme chaque console du commerce en kit de développement pour séduire les petits studios",
       "url": "https://www.clubic.com/actualite-642646-xbox-transforme-chaque-console-du-commerce-en-kit-de-developpement-pour-seduire-les-petits-studios.html",
       "publishedAt": "2026-12-03T15:51:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Telegram lance un assistant IA pour macOS : voici tout ce qu’il peut faire à votre place",
-      "url": "https://www.iphon.fr/post/telegram-lance-assistant-ia-macos-voici-tout-peut-faire-votre-place",
-      "publishedAt": "2026-12-03T15:48:59+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Même NVIDIA touché ! Une cyberattaque aurait permis de dérober 650 Go de données ultra-confidentielles",
-      "url": "https://www.clubic.com/actualite-642628-meme-nvidia-touche-une-cyberattaque-aurait-permis-de-derober-650-go-de-donnees-ultra-confidentielles.html",
-      "publishedAt": "2026-12-03T15:46:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Draft 2027 : Hugo Yimga-Moukouri, seul Français dans les projections d’ESPN",
-      "url": "https://www.basketusa.com/news/969064/draft-2027-hugo-yimga-moukouri-seul-francais-dans-les-projections-despn/",
-      "publishedAt": "2026-12-03T15:43:35+00:00"
     },
     {
       "source": "boulet",
