@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:01:00.415738+00:00",
+  "generatedAt": "2026-12-05T21:10:37.964453+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T21:01:00.415738+00:00"
+      "lastSuccessAt": "2026-12-05T21:10:37.964453+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Anthropic et OpenAI confirment : des chiffrements qui protègent internet ont des faiblesses, mais pas au point de nous faire paniquer tout de suite",
+      "url": "https://www.journaldugeek.com/2026/12/05/anthropic-openai-confirment-chiffrements-internet-affaiblis/",
+      "publishedAt": "2026-12-05T21:02:53+00:00"
+    },
     {
       "source": "macg",
       "title": "Anthropic et OpenAI tentent de calmer les inquiétudes",
@@ -232,12 +238,6 @@
       "publishedAt": "2026-12-05T17:35:02+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Il y a 10 ans, Klay Thompson mettait 60 points en… 11 dribbles !",
-      "url": "https://www.basketusa.com/news/581041/2016-klay-thompson-60-points-11-dribbles/",
-      "publishedAt": "2026-12-05T17:33:35+00:00"
-    },
-    {
       "source": "clubic",
       "title": "TikTok recommande des vidéos de looksmaxxing qui vantent des méthodes extrêmes pour changer de physique",
       "url": "https://www.clubic.com/actualite-642925-tiktok-recommande-des-videos-de-looksmaxxing-qui-vantent-des-methodes-extremes-pour-changer-de-physique.html",
@@ -274,6 +274,12 @@
       "publishedAt": "2026-12-05T16:45:28+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Il y a 10 ans, Klay Thompson mettait 60 points en… 11 dribbles !",
+      "url": "https://www.basketusa.com/news/581041/2016-klay-thompson-60-points-11-dribbles/",
+      "publishedAt": "2026-12-05T16:33:35+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Idées cadeaux tech : 13 offres Amazon et Boulanger à glisser sous le sapin sans se ruiner",
       "url": "https://www.clubic.com/bons-plans-642829-idees-cadeaux-tech-13-offres-amazon-et-boulanger-a-glisser-sous-le-sapin-sans-se-ruiner.html",
@@ -290,12 +296,6 @@
       "title": "Arrêt de la carte d’invalidité : elle ne sera plus valide en 2027, voici la date limite officielle pour la remplacer par la carte Mobilité Inclusion",
       "url": "https://www.presse-citron.net/arret-de-la-carte-dinvalidite-elle-ne-sera-plus-valide-en-2027-voici-la-date-limite-officielle-pour-la-remplacer-par-la-carte-mobilite-inclusion/",
       "publishedAt": "2026-12-05T16:26:19+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les jeux seraient faits pour la franchise de Las Vegas",
-      "url": "https://www.basketusa.com/news/969560/les-jeux-seraient-faits-pour-la-franchise-de-las-vegas/",
-      "publishedAt": "2026-12-05T16:16:15+00:00"
     },
     {
       "source": "macg",
@@ -356,6 +356,12 @@
       "title": "Les Pacers perdent un joker pour plusieurs mois",
       "url": "https://www.basketusa.com/news/969550/les-pacers-perdent-un-joker-pour-plusieurs-mois/",
       "publishedAt": "2026-12-05T15:22:06+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les jeux seraient faits pour la franchise de Las Vegas",
+      "url": "https://www.basketusa.com/news/969560/les-jeux-seraient-faits-pour-la-franchise-de-las-vegas/",
+      "publishedAt": "2026-12-05T15:16:15+00:00"
     },
     {
       "source": "clubic",
@@ -911,12 +917,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Au service du collectif, De’Aaron Fox sort le match quasi parfait",
-      "url": "https://www.basketusa.com/news/969482/au-service-du-collectif-deaaron-fox-sort-le-match-quasi-parfait/",
-      "publishedAt": "2026-12-05T06:56:05+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Le MVP de la nuit | Wemby promet d’être encore plus effrayant",
       "url": "https://www.basketusa.com/news/969444/le-mvp-de-la-nuit-wemby-promet-detre-encore-plus-effrayant/",
       "publishedAt": "2026-12-05T06:30:38+00:00"
@@ -932,6 +932,12 @@
       "title": "Test du 5G Backup : une connexion de secours très facile à ajouter à un réseau UniFi",
       "url": "https://www.macg.co/tests/2026/12/test-du-5g-backup-une-connexion-de-secours-tres-facile-ajouter-un-reseau-unifi-312827",
       "publishedAt": "2026-12-05T06:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Au service du collectif, De’Aaron Fox sort le match quasi parfait",
+      "url": "https://www.basketusa.com/news/969482/au-service-du-collectif-deaaron-fox-sort-le-match-quasi-parfait/",
+      "publishedAt": "2026-12-05T05:56:05+00:00"
     },
     {
       "source": "basketusa",
