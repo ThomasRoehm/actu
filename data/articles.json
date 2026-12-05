@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:50:35.656843+00:00",
+  "generatedAt": "2026-12-05T18:01:00.105139+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:50:35.656843+00:00"
+      "lastSuccessAt": "2026-12-05T18:01:00.105139+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Lecture de plaques partout en France : ce que les automobilistes doivent savoir",
+      "url": "https://www.journaldugeek.com/2026/12/05/lecture-de-plaques-partout-en-france-ce-que-les-automobilistes-doivent-savoir/",
+      "publishedAt": "2026-12-05T17:51:36+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vous l’aviez raté ? Spider-Man 2 coûte moins de 32€ sur PS5",
       "url": "https://www.clubic.com/bons-plans-642820-pas-encore-fini-marvel-s-spider-man-2-le-jeu-ps5-tombe-a-31-14.html",
       "publishedAt": "2026-12-05T17:50:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Les États-Unis autorisent la première usine d'enrichissement d'uranium par laser",
+      "url": "https://www.generation-nt.com/actualites/uranium-enrichissement-laser-programme-silex-validation-nrc-2085365",
+      "publishedAt": "2026-12-05T17:35:02+00:00"
     },
     {
       "source": "basketusa",
@@ -2516,12 +2528,6 @@
       "title": "Cet œil monumental semble observer la Terre depuis le cœur du Sahara : avec ses 45 km de diamètre, il est visible depuis l’orbite",
       "url": "https://www.presse-citron.net/oeil-monumental-observer-terre-depuis-coeur-sahara-45-km-diametre-visible-depuis-lorbite/",
       "publishedAt": "2026-12-03T18:02:12+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Tacit : ce casque à 499 dollars lit sur les lèvres par ondes radio",
-      "url": "https://www.generation-nt.com/actualites/tacit-casque-499-dollars-lit-levres-ondes-radio-2085423",
-      "publishedAt": "2026-12-03T17:55:01+00:00"
     },
     {
       "source": "boulet",
