@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:20:42.456238+00:00",
+  "generatedAt": "2026-12-05T15:30:52.332249+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T15:20:42.456238+00:00"
+      "lastSuccessAt": "2026-12-05T15:30:52.332249+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Les Pacers perdent un joker pour plusieurs mois",
+      "url": "https://www.basketusa.com/news/969550/les-pacers-perdent-un-joker-pour-plusieurs-mois/",
+      "publishedAt": "2026-12-05T15:22:06+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vos objets connectés peuvent profiter de l'IA sans être remplacés, à une condition",
       "url": "https://www.clubic.com/dossier-642736-vos-objets-connectes-peuvent-profiter-de-l-ia-sans-etre-remplaces-a-une-condition.html",
       "publishedAt": "2026-12-05T15:11:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'IA vient au secours de la bière sans alcool",
+      "url": "https://www.generation-nt.com/actualites/intelligence-artificielle-biere-sans-alcool-saveur-2085366",
+      "publishedAt": "2026-12-05T15:10:01+00:00"
     },
     {
       "source": "iphon",
@@ -721,7 +733,7 @@
       "source": "basketusa",
       "title": "Aaron Wiggins éclipse LeBron James et qualifie les Hawks !",
       "url": "https://www.basketusa.com/news/969411/aaron-wiggins-assomme-les-sixers-et-envoie-atlanta-en-demi-finale/",
-      "publishedAt": "2026-12-05T05:20:49+00:00"
+      "publishedAt": "2026-12-05T04:20:49+00:00"
     },
     {
       "source": "macg",
@@ -2684,36 +2696,6 @@
       "title": "Cyberattaque chez IONOS : le géant européen du cloud confirme une intrusion, ses services toujours perturbés en France",
       "url": "https://www.clubic.com/actualite-642643-cyberattaque-chez-ionos-le-geant-europeen-du-cloud-confirme-une-intrusion-ses-services-toujours-perturbes-en-france.html",
       "publishedAt": "2026-12-03T15:36:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Dune 3 : les premiers avis sont tombés et il pourrait décevoir pas mal de monde",
-      "url": "https://www.journaldugeek.com/2026/12/03/dune-3-les-premiers-avis-sont-tombes-et-il-pourrait-decevoir-pas-mal-de-monde/",
-      "publishedAt": "2026-12-03T15:30:32+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Noël, chargé de magie avec UGREEN : rejoindre ses proches pour les fêtes sans craindre la panne de batterie",
-      "url": "https://www.clubic.com/actualite-641575-noel-charge-de-magie-avec-ugreen-rejoindre-ses-proches-pour-les-fetes-sans-craindre-la-panne-de-batterie.html",
-      "publishedAt": "2026-12-03T15:30:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple Plans : Flyover s'offre six nouvelles villes françaises, d'Arras à Valence",
-      "url": "https://www.mac4ever.com/divers/199481-apple-plans-flyover-s-offre-six-nouvelles-villes-francaises-d-arras-a-valence",
-      "publishedAt": "2026-12-03T15:29:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Amazon commande un nombre record de 120 lancements de New Glenn pour Amazon Leo",
-      "url": "https://www.generation-nt.com/actualites/amazon-leo-constellation-satellite-blue-origin-new-glenn-commande-massive-2085478",
-      "publishedAt": "2026-12-03T15:25:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "GTA 6, licenciements, syndicalisation : on vous résume le bazar en cours chez Rockstar",
-      "url": "https://www.numerama.com/politique/2391243-gta-6-licenciements-syndicalisation-on-vous-resume-le-bazar-en-cours-chez-rockstar.html",
-      "publishedAt": "2026-12-03T15:22:59+00:00"
     },
     {
       "source": "boulet",
