@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:50:36.114759+00:00",
+  "generatedAt": "2026-12-05T08:01:01.981308+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T07:50:36.114759+00:00"
+      "lastSuccessAt": "2026-12-05T08:01:01.981308+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "La France votera pour la conduite assistée de Tesla dans l’UE",
+      "url": "https://www.clubic.com/actualite-642895-la-france-votera-pour-la-conduite-assistee-de-tesla-dans-l-ue.html",
+      "publishedAt": "2026-12-05T07:50:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo",
@@ -152,12 +158,6 @@
       "title": "Cadeau de Noël gaming : la souris Razer de 49 grammes et son tapis assorti",
       "url": "https://www.clubic.com/actualite-641326-cadeau-de-noel-gaming-la-souris-razer-de-49-grammes-et-son-tapis-assorti.html",
       "publishedAt": "2026-12-05T07:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Face à Victor Wembanyama, Cooper Flagg a découvert le parfum des playoffs",
-      "url": "https://www.basketusa.com/news/969459/face-a-victor-wembanyama-cooper-flagg-a-decouvert-le-parfum-des-playoffs/",
-      "publishedAt": "2026-12-05T07:29:25+00:00"
     },
     {
       "source": "macg",
@@ -226,6 +226,12 @@
       "publishedAt": "2026-12-05T06:30:38+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Face à Victor Wembanyama, Cooper Flagg a découvert le parfum des playoffs",
+      "url": "https://www.basketusa.com/news/969459/face-a-victor-wembanyama-cooper-flagg-a-decouvert-le-parfum-des-playoffs/",
+      "publishedAt": "2026-12-05T06:29:25+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Fini les cartouches : l’imprimante à réservoirs HP Smart Tank 7307 perd 29%",
       "url": "https://www.clubic.com/bons-plans-642763-fini-les-cartouches-l-imprimante-a-reservoirs-hp-smart-tank-7307-perd-29.html",
@@ -238,12 +244,6 @@
       "publishedAt": "2026-12-05T06:00:32+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et Dylan Harper ont le dernier mot face à Cooper Flagg",
-      "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
-      "publishedAt": "2026-12-05T05:53:08+00:00"
-    },
-    {
       "source": "numerama",
       "title": "La France dit oui au Tesla FSD, Renault tourne le dos aux batteries sodium-ion et on a essayé la BMW i3 : le récap Vroom de la semaine",
       "url": "https://www.numerama.com/vroom/2392727-la-france-dit-oui-au-tesla-fsd-renault-tourne-le-dos-aux-batteries-sodium-ion-et-on-a-essaye-la-bmw-i3-le-recap-vroom-de-la-semaine.html",
@@ -253,7 +253,13 @@
       "source": "basketusa",
       "title": "Aaron Wiggins éclipse LeBron James et qualifie les Hawks !",
       "url": "https://www.basketusa.com/news/969411/aaron-wiggins-assomme-les-sixers-et-envoie-atlanta-en-demi-finale/",
-      "publishedAt": "2026-12-05T04:20:49+00:00"
+      "publishedAt": "2026-12-05T05:20:49+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et Dylan Harper ont le dernier mot face à Cooper Flagg",
+      "url": "https://www.basketusa.com/news/969431/victor-wembanyama-et-dylan-harper-ont-le-dernier-mot-face-a-cooper-flagg/",
+      "publishedAt": "2026-12-05T04:53:08+00:00"
     },
     {
       "source": "macg",
@@ -316,12 +322,6 @@
       "publishedAt": "2026-12-04T18:38:41+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs visent les demi-finales",
-      "url": "https://www.basketusa.com/news/969398/programme-du-soir-victor-wembanyama-et-les-spurs-visent-les-demi-finales/",
-      "publishedAt": "2026-12-04T18:35:40+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Metro 2039 est terminé et révèle 18 minutes de gameplay inédit",
       "url": "https://www.generation-nt.com/actualites/metro-2039-termine-gameplay-inedit-2085512",
@@ -362,6 +362,12 @@
       "title": "WhatsApp ouvre ses groupes aux applications tierces en Europe",
       "url": "https://www.generation-nt.com/actualites/whatsapp-interoperabilite-conversations-groupe-europe-balsio-2085560",
       "publishedAt": "2026-12-04T17:40:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs visent les demi-finales",
+      "url": "https://www.basketusa.com/news/969398/programme-du-soir-victor-wembanyama-et-les-spurs-visent-les-demi-finales/",
+      "publishedAt": "2026-12-04T17:35:40+00:00"
     },
     {
       "source": "jdg",
@@ -410,12 +416,6 @@
       "title": "Face aux périls technologiques de l'IA, Bill Gates sonne l'alarme au Congrès américain",
       "url": "https://www.generation-nt.com/actualites/bill-gates-inteliligence-artificielle-danger-regulation-congres-2085559",
       "publishedAt": "2026-12-04T17:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Oklahoma City Thunder – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969330/oklahoma-city-thunder-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-04T17:09:57+00:00"
     },
     {
       "source": "basketusa",
@@ -512,6 +512,12 @@
       "title": "iPhone 18 : des retards de production dus aux coûts exorbitants des composants mémoires",
       "url": "https://www.clubic.com/actualite-642868-iphone-18-des-retards-dus-aux-couts-exorbitants-des-composants-memoires.html",
       "publishedAt": "2026-12-04T16:11:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Oklahoma City Thunder – Los Angeles Lakers : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/969330/oklahoma-city-thunder-los-angeles-lakers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-04T16:09:57+00:00"
     },
     {
       "source": "jdg",
@@ -844,6 +850,12 @@
       "publishedAt": "2026-12-04T13:15:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Allen Graves, la bonne pioche des Raptors",
+      "url": "https://www.basketusa.com/news/969234/allen-graves-la-bonne-pioche-des-raptors/",
+      "publishedAt": "2026-12-04T13:12:20+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "iPhone 18 en retard ? Le prix de la mémoire et des décisions de John Ternus...",
       "url": "https://www.mac4ever.com/iphone/199502-iphone-18-en-retard-le-prix-de-la-memoire-et-des-decisions-de-john-ternus",
@@ -904,12 +916,6 @@
       "publishedAt": "2026-12-04T12:30:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les Mavericks retrouvent le casse-tête Victor Wembanyama",
-      "url": "https://www.basketusa.com/news/969243/les-mavericks-face-au-casse-tete-victor-wembanyama/",
-      "publishedAt": "2026-12-04T12:28:11+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Meilleur IPTV France 2027 : quel abonnement IPTV choisir ?",
       "url": "https://www.generation-nt.com/actualites/iptv-france-2027-2085532",
@@ -920,12 +926,6 @@
       "title": "Vous voulez du vrai son dans votre salon ? La Sonos Era 100 est à 189€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-642748-vous-voulez-du-vrai-son-dans-votre-salon-la-sonos-era-100-est-a-189.html",
       "publishedAt": "2026-12-04T12:16:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Allen Graves, la bonne pioche des Raptors",
-      "url": "https://www.basketusa.com/news/969234/allen-graves-la-bonne-pioche-des-raptors/",
-      "publishedAt": "2026-12-04T12:12:20+00:00"
     },
     {
       "source": "gnt",
@@ -1028,6 +1028,12 @@
       "title": "Sans nouvelle antenne, Bouygues Telecom accélère grandement sa 5G grâce à l'IA d'Ericsson",
       "url": "https://www.clubic.com/actualite-642784-sans-nouvelle-antenne-bouygues-telecom-accelere-grandement-sa-5g-grace-a-l-ia-d-ericsson.html",
       "publishedAt": "2026-12-04T11:29:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Mavericks retrouvent le casse-tête Victor Wembanyama",
+      "url": "https://www.basketusa.com/news/969243/les-mavericks-face-au-casse-tete-victor-wembanyama/",
+      "publishedAt": "2026-12-04T11:28:11+00:00"
     },
     {
       "source": "numerama",
@@ -3326,54 +3332,6 @@
       "title": "Oxford a choisi son mot de l’année 2026, et c’est une très mauvaise nouvelle pour Internet",
       "url": "https://www.journaldugeek.com/2026/12/03/oxford-a-choisi-son-mot-de-lannee-2026-et-cest-une-tres-mauvaise-nouvelle-pour-internet/",
       "publishedAt": "2026-12-03T08:06:37+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "La nouvelle adaptation d’Orgueil et Préjugés par Netflix éclipse-t-elle le film de 2005 ?",
-      "url": "https://www.numerama.com/pop-culture/2389601-orgueil-et-prejuges-la-nouvelle-adaptation-netflix-eclipse-t-elle-le-film-de-2005.html",
-      "publishedAt": "2026-12-03T08:01:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« C’est grave » : la Russie ne déclare plus ses satellites militaires à l’ONU, une pratique qu’elle appliquait même en pleine guerre froide",
-      "url": "https://www.presse-citron.net/cest-grave-la-russie-ne-declare-plus-ses-satellites-militaires-a-lonu-une-pratique-quelle-appliquait-meme-en-pleine-guerre-froide/",
-      "publishedAt": "2026-12-03T08:00:03+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Brevets 4G - Apple obtient l'annulation de la facture de 502 millions d'Optis",
-      "url": "https://korben.info/brevets-4g-apple-obtient-lannulation-de-la-facture-de-502-millions-doptis.html",
-      "publishedAt": "2026-12-03T07:59:17+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "La NSA et Cloudflare pressent de passer au chiffrement post-quantique, sans dire pourquoi",
-      "url": "https://www.clubic.com/actualite-642475-le-patron-de-cloudflare-presse-d-abandonner-rsa-et-le-chiffrement-a-courbes-elliptiques-sans-dire-pourquoi.html",
-      "publishedAt": "2026-12-03T07:57:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple Watch : Siri a un nouveau concurrent de taille",
-      "url": "https://www.iphon.fr/post/apple-watch-anthropic-devoile-application-claude",
-      "publishedAt": "2026-12-03T07:54:39+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "Bobby Wagner et Von Miller déménagent ! Les 12 infos NFL du jeudi",
-      "url": "https://touchdownactu.com/362181/bobby-wagner-et-von-miller-demenagent-les-12-infos-nfl-du-jeudi/",
-      "publishedAt": "2026-12-03T07:54:20+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Que signifie la nouvelle scène post-générique de Spider-Man: Brand New Day ?",
-      "url": "https://www.numerama.com/pop-culture/2390713-que-signifie-la-nouvelle-scene-post-generique-de-spider-man-brand-new-day.html",
-      "publishedAt": "2026-12-03T07:52:46+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Journée internationale des personnes handicapées : l’iPhone à la rescousse des parents !",
-      "url": "https://www.mac4ever.com/divers/199458-journee-internationale-des-personnes-handicapees-l-iphone-a-la-rescousse-des-parents",
-      "publishedAt": "2026-12-03T07:51:00+00:00"
     },
     {
       "source": "boulet",
