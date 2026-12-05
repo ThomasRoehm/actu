@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:10:35.275466+00:00",
+  "generatedAt": "2026-12-05T17:20:36.402146+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-05T17:01:05.573120+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-05T17:10:35.275466+00:00"
+      "lastSuccessAt": "2026-12-05T17:20:36.402146+00:00"
     }
   ],
   "articles": [
@@ -466,6 +466,12 @@
       "publishedAt": "2026-12-05T11:12:31+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
+      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
+      "publishedAt": "2026-12-05T11:12:22+00:00"
+    },
+    {
       "source": "gnt",
       "title": "L'amitié augmente l'espérance de vie des dauphins",
       "url": "https://www.generation-nt.com/actualites/dauphins-longevite-amitie-duree-vie-2085298",
@@ -518,12 +524,6 @@
       "title": "ASRock confirme la compatbiilté de ses AiO LGA-1851 avec le LGA-1954 de Nova Lake",
       "url": "https://www.clubic.com/actualite-642901-asrock-confirme-la-compatbiilte-de-ses-aio-lga-1851-avec-le-lga-1954-de-nova-lake.html",
       "publishedAt": "2026-12-05T10:24:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
-      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
-      "publishedAt": "2026-12-05T10:12:22+00:00"
     },
     {
       "source": "gnt",
@@ -2564,48 +2564,6 @@
       "title": "Apple Music débarque dans les BMW et MINI, sans passer par CarPlay",
       "url": "https://www.mac4ever.com/auto/199486-apple-music-debarque-dans-les-bmw-et-mini-sans-passer-par-carplay",
       "publishedAt": "2026-12-03T17:21:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Pourquoi Renault tourne le dos aux batteries sodium-ion au profit d’une chimie sans cobalt",
-      "url": "https://www.numerama.com/vroom/2391463-pourquoi-renault-tourne-le-dos-aux-batteries-sodium-ion-au-profit-dune-chimie-sans-cobalt.html",
-      "publishedAt": "2026-12-03T17:20:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Kings virent Doug Christie… et pensent à Tom Thibodeau",
-      "url": "https://www.basketusa.com/news/969117/les-kings-virent-doug-christie-et-pensent-a-tom-thibodeau/",
-      "publishedAt": "2026-12-03T17:15:50+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Intel améliore ses ventirads boîte Laminar RH3 et RM3… mais ignore ses derniers processeurs Core Ultra",
-      "url": "https://www.generation-nt.com/actualites/intel-ameliore-ventirads-laminar-rh3-rm3-ignore-core-ultra-2085440",
-      "publishedAt": "2026-12-03T17:15:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Jensen Huang admet au Congrès américain que des puces Nvidia sont passées en contrebande à l’étranger",
-      "url": "https://www.clubic.com/actualite-642667-jensen-huang-admet-au-congres-americain-que-des-puces-nvidia-sont-passees-en-contrebande-a-l-etranger.html",
-      "publishedAt": "2026-12-03T17:15:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Chicago Bulls – Cleveland Cavaliers : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969105/chicago-bulls-cleveland-cavaliers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-03T17:13:56+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Dallas Mavericks – San Antonio Spurs : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969114/dallas-mavericks-san-antonio-spurs-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
-      "publishedAt": "2026-12-03T17:11:15+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Craintes sur l'IA : DeepSeek va limiter l'open source en Chine !",
-      "url": "https://www.clubic.com/actualite-642664-craintes-sur-l-ia-deepseek-va-limiter-l-open-source-en-chine.html",
-      "publishedAt": "2026-12-03T17:11:00+00:00"
     },
     {
       "source": "boulet",
