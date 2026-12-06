@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:40:38.307971+00:00",
+  "generatedAt": "2026-12-06T13:50:37.272297+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:40:38.307971+00:00"
+      "lastSuccessAt": "2026-12-06T13:50:37.272297+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Nova Lake et Raptor Lake NEXT : deux générations de CPU Intel, mais un lancement commun ?",
+      "url": "https://www.clubic.com/actualite-642955-nova-lake-et-raptor-lake-next-deux-generations-de-cpu-intel-mais-un-lancement-commun.html",
+      "publishedAt": "2026-12-06T13:45:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Plus de peur que de mal pour Pelle Larsson ?",
@@ -796,12 +802,6 @@
       "publishedAt": "2026-12-05T16:00:51+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Detroit Pistons – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969378/detroit-pistons-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
-      "publishedAt": "2026-12-05T15:54:10+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
       "url": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
@@ -848,6 +848,12 @@
       "title": "La banquise antarctique a perdu plus d’un million de km² en quatre semaines",
       "url": "https://www.journaldugeek.com/2026/12/05/la-banquise-antarctique-a-perdu-plus-dun-million-de-km%c2%b2-en-quatre-semaines/",
       "publishedAt": "2026-12-05T15:00:26+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Detroit Pistons – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/969378/detroit-pistons-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
+      "publishedAt": "2026-12-05T14:54:10+00:00"
     },
     {
       "source": "numerama",
@@ -1940,18 +1946,6 @@
       "title": "Pour concurrencer Starlink, Eutelsat va lancer 32 satellites grâce à Elon Musk !",
       "url": "https://www.mac4ever.com/divers/199495-pour-concurrencer-starlink-eutelsat-va-lancer-32-satellites-grace-a-elon-musk",
       "publishedAt": "2026-12-04T13:53:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Cam Thomas ne regrette pas son pari perdu à Brooklyn",
-      "url": "https://www.basketusa.com/news/969318/cam-thomas-ne-regrette-pas-son-pari-perdu-a-brooklyn/",
-      "publishedAt": "2026-12-04T13:49:59+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Notés 9/10 par Clubic, les AirPods Pro 3 sont toujours à 199€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-642832-notes-9-10-par-clubic-les-airpods-pro-3-passent-a-199-chez-amazon.html",
-      "publishedAt": "2026-12-04T13:47:00+00:00"
     },
     {
       "source": "boulet",
