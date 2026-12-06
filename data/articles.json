@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:40:38.245733+00:00",
+  "generatedAt": "2026-12-06T14:50:44.113702+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T14:40:38.245733+00:00"
+      "lastSuccessAt": "2026-12-06T14:50:44.113702+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Netflix condamné pour une scène avec le David de Michel-Ange",
+      "url": "https://www.clubic.com/actualite-642967-netflix-condamne-pour-une-scene-avec-le-david-de-michel-ange.html",
+      "publishedAt": "2026-12-06T14:50:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Disney+ : les meilleurs films de Noël sur la plateforme avec des classiques, mais pas que",
@@ -1838,18 +1844,6 @@
       "title": "Ce billet de 5 € vaut en réalité 5000 € : vous l’avez peut-être sur vous sans le savoir",
       "url": "https://www.presse-citron.net/ce-billet-de-5-e-vaut-en-realite-5000-e-vous-lavez-peut-etre-sur-vous-sans-le-savoir/",
       "publishedAt": "2026-12-04T14:52:05+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "De fausses applications Meta Ads Manager dans l'App Store",
-      "url": "https://www.generation-nt.com/actualites/app-store-fausses-applications-meta-ads-manager-2085539",
-      "publishedAt": "2026-12-04T14:50:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple imagine un MacBook avec un clavier entièrement en verre !",
-      "url": "https://www.mac4ever.com/mac/199500-apple-imagine-un-macbook-avec-un-clavier-entierement-en-verre",
-      "publishedAt": "2026-12-04T14:47:00+00:00"
     },
     {
       "source": "boulet",
