@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:40:36.261268+00:00",
+  "generatedAt": "2026-12-06T16:50:38.566486+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T16:40:36.261268+00:00"
+      "lastSuccessAt": "2026-12-06T16:50:38.566486+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Avec Android 18 Google veut garder vos applis en mémoire",
+      "url": "https://www.clubic.com/actualite-642976-android-18-beta-limites-memoire-applis-arriere-plan.html",
+      "publishedAt": "2026-12-06T16:48:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un clic : on vous raconte la semaine Cyberguerre",
@@ -556,12 +562,6 @@
       "publishedAt": "2026-12-06T08:25:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Josh Giddey : « Je ne sais pas pourquoi je joue aussi mal »",
-      "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
-      "publishedAt": "2026-12-06T08:18:31+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Taché juste avant les fêtes ? Le détacheur Shark StainStriker tombe à 129,99€",
       "url": "https://www.clubic.com/bons-plans-642814-tache-juste-avant-les-fetes-le-detacheur-shark-stainstriker-tombe-a-129-99.html",
@@ -626,6 +626,12 @@
       "title": "Stephen Curry prêt à remettre les Warriors sur les bons rails",
       "url": "https://www.basketusa.com/news/969645/stephen-curry-pret-a-remettre-les-warriors-sur-les-rails/",
       "publishedAt": "2026-12-06T07:29:29+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Josh Giddey : « Je ne sais pas pourquoi je joue aussi mal »",
+      "url": "https://www.basketusa.com/news/969369/josh-giddey-je-ne-sais-pas-pourquoi-je-joue-aussi-mal/",
+      "publishedAt": "2026-12-06T07:18:31+00:00"
     },
     {
       "source": "gnt",
@@ -1742,18 +1748,6 @@
       "title": "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
       "url": "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
       "publishedAt": "2026-12-04T17:00:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Moins de 140€ pour un aspirateur balai sans fil réparable 15 ans : le Rowenta X-PERT 6.80",
-      "url": "https://www.clubic.com/bons-plans-642751-moins-de-140-pour-un-aspirateur-balai-sans-fil-reparable-15-ans-le-rowenta-x-pert-6-80.html",
-      "publishedAt": "2026-12-04T16:48:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Après des mois de réserves, la France accepte de soutenir le système de conduite assistée de Tesla",
-      "url": "https://www.macg.co/mobilites/2026/12/apres-des-mois-de-reserves-la-france-accepte-de-soutenir-le-systeme-de-conduite-assistee-de-tesla-312879",
-      "publishedAt": "2026-12-04T16:41:53+00:00"
     },
     {
       "source": "boulet",
