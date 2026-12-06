@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:10:37.274229+00:00",
+  "generatedAt": "2026-12-06T17:20:37.329074+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T17:10:37.274229+00:00"
+      "lastSuccessAt": "2026-12-06T17:20:37.329074+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "50 ans d’Apple : plus que deux heures pour s’offrir notre livre et nos goodies !",
+      "url": "https://www.macg.co/macgeneration/2026/12/50-ans-dapple-plus-que-12-heures-pour-soffrir-notre-livre-avant-noel-312901",
+      "publishedAt": "2026-12-06T17:13:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "Top de la rédaction : voici les 5 apps iPhone les plus utilisées par Jean-Yves en 2026",
@@ -151,12 +157,6 @@
       "source": "numerama",
       "title": "En attendant Avengers: Doomsday, on vous résume Avengers: Endgame",
       "url": "https://www.numerama.com/pop-culture/2392291-en-attendant-avengers-doomsday-on-vous-resume-avengers-endgame.html",
-      "publishedAt": "2026-12-06T17:00:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "50 ans d’Apple : plus que deux heures pour s’offrir notre livre et nos goodies !",
-      "url": "https://www.macg.co/macgeneration/2026/12/50-ans-dapple-plus-que-12-heures-pour-soffrir-notre-livre-avant-noel-312901",
       "publishedAt": "2026-12-06T17:00:00+00:00"
     },
     {
@@ -1694,36 +1694,6 @@
       "title": "Avant le ménage des fêtes, le laveur Roborock F25 GT Gen2 tombe à 149€",
       "url": "https://www.clubic.com/bons-plans-642760-avant-le-menage-des-fetes-le-laveur-roborock-f25-gt-gen2-tombe-a-149.html",
       "publishedAt": "2026-12-04T17:28:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Photo mobile : Tecno dévoile un barillet rotatif à trois objectifs",
-      "url": "https://www.generation-nt.com/actualites/photo-mobile-tecno-barillet-rotatif-trois-objectifs-2085497",
-      "publishedAt": "2026-12-04T17:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "J'ai essayé de tromper un détecteur d'IA avec ChatGPT et Claude : voici ce que j'ai découvert",
-      "url": "https://www.clubic.com/actualite-642871-j-ai-essaye-de-tromper-un-detecteur-d-ia-avec-chatgpt-et-claude-voici-ce-que-j-ai-decouvert.html",
-      "publishedAt": "2026-12-04T17:20:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La Puma Hali 2 prête pour le grand saut",
-      "url": "https://www.basketusa.com/news/969343/la-puma-hali-2-prete-pour-le-grand-saut/",
-      "publishedAt": "2026-12-04T17:13:12+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Atlanta Hawks – Philadelphie 76ers : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969143/atlanta-hawks-philadelphie-76ers-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-04T17:11:09+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Tomber amoureux d’un robot ? La Chine dit non, non, non !",
-      "url": "https://www.mac4ever.com/ia/199497-tomber-amoureux-d-un-robot-la-chine-veut-poser-des-limites",
-      "publishedAt": "2026-12-04T17:11:00+00:00"
     },
     {
       "source": "boulet",
