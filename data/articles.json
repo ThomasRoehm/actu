@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:00:58.800034+00:00",
+  "generatedAt": "2026-12-06T08:10:42.051255+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T08:00:58.800034+00:00"
+      "lastSuccessAt": "2026-12-06T08:10:42.051255+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Qwen4 en local : quel PC ou quel Mac faut-il pour faire tourner l'IA gratuite d'Alibaba ?",
+      "url": "https://www.clubic.com/actualite-642940-qwen4-en-local-quel-pc-ou-quel-mac-faut-il-pour-faire-tourner-l-ia-gratuite-d-alibaba.html",
+      "publishedAt": "2026-12-06T08:05:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Essai XPeng G9L : le luxe en 7 places 100% électrique à 75 000€, adieu les allemands ?",
+      "url": "https://www.mac4ever.com/auto/199432-essai-xpeng-g9l-le-luxe-en-7-places-100-electrique-a-75-000-adieu-les-allemands",
+      "publishedAt": "2026-12-06T08:01:45+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Votre iPhone risque d’être dépassé : Meta confirme qu’il pourrait lancer un smartphone propulsé par l’agent IA Muse",
+      "url": "https://www.presse-citron.net/meta-lancer-smartphone-agent-ia-muse/",
+      "publishedAt": "2026-12-06T08:00:25+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Noël 2026 : 25 idées de cadeaux high-tech à moins de 100€",
       "url": "https://www.clubic.com/actualite-642673-noel-2026-25-idees-de-cadeaux-high-tech-a-moins-de-100.html",
       "publishedAt": "2026-12-06T08:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Paul George perd patience face à un supporter des Pistons",
+      "url": "https://www.basketusa.com/news/969620/paul-george-perd-patience-face-a-un-supporter-des-pistons/",
+      "publishedAt": "2026-12-06T07:57:16+00:00"
     },
     {
       "source": "numerama",
@@ -164,12 +188,6 @@
       "title": "Mises à jour et téléchargements de la semaine",
       "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085564",
       "publishedAt": "2026-12-06T07:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Cam Spencer, la revanche d’un sous-estimé",
-      "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
-      "publishedAt": "2026-12-06T07:06:08+00:00"
     },
     {
       "source": "clubic",
@@ -224,6 +242,12 @@
       "title": "Jayson Tatum et les Celtics font leur loi à Detroit",
       "url": "https://www.basketusa.com/news/969608/jayson-tatum-et-les-celtics-font-leur-loi-a-detroit/",
       "publishedAt": "2026-12-06T06:17:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Cam Spencer, la revanche d’un sous-estimé",
+      "url": "https://www.basketusa.com/news/969626/cam-spencer-la-revanche-dun-sous-estime/",
+      "publishedAt": "2026-12-06T06:06:08+00:00"
     },
     {
       "source": "macg",
@@ -400,6 +424,12 @@
       "publishedAt": "2026-12-05T16:45:28+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Il y a 10 ans, Klay Thompson mettait 60 points en 11 dribbles",
+      "url": "https://www.basketusa.com/news/581041/2016-klay-thompson-60-points-11-dribbles/",
+      "publishedAt": "2026-12-05T16:33:35+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Idées cadeaux tech : 13 offres Amazon et Boulanger à glisser sous le sapin sans se ruiner",
       "url": "https://www.clubic.com/bons-plans-642829-idees-cadeaux-tech-13-offres-amazon-et-boulanger-a-glisser-sous-le-sapin-sans-se-ruiner.html",
@@ -460,16 +490,16 @@
       "publishedAt": "2026-12-05T16:00:51+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Detroit Pistons – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/969378/detroit-pistons-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
+      "publishedAt": "2026-12-05T15:54:10+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
       "url": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
       "publishedAt": "2026-12-05T15:45:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Il y a 10 ans, Klay Thompson mettait 60 points en 11 dribbles",
-      "url": "https://www.basketusa.com/news/581041/2016-klay-thompson-60-points-11-dribbles/",
-      "publishedAt": "2026-12-05T15:33:35+00:00"
     },
     {
       "source": "numerama",
@@ -514,22 +544,10 @@
       "publishedAt": "2026-12-05T15:00:26+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Detroit Pistons – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969378/detroit-pistons-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
-      "publishedAt": "2026-12-05T14:54:10+00:00"
-    },
-    {
       "source": "numerama",
       "title": "Prime Video : grosse livraison de films de Noël pour passer de très bonnes fêtes",
       "url": "https://www.numerama.com/pop-culture/2392535-prime-video-grosse-livraison-de-films-de-noel-pour-passer-de-tres-bonnes-fetes.html",
       "publishedAt": "2026-12-05T14:50:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le fils de Jamal Crawford devient le plus jeune joueur signé par Nike",
-      "url": "https://www.basketusa.com/news/969362/le-fils-de-jamal-crawford-devient-le-plus-jeune-joueur-signe-par-nike/",
-      "publishedAt": "2026-12-05T14:49:16+00:00"
     },
     {
       "source": "presse",
@@ -578,6 +596,12 @@
       "title": "Nvidia victime d’un nouveau piratage ? Les hackers réclament une rançon",
       "url": "https://www.journaldugeek.com/2026/12/05/nvidia-victime-dun-nouveau-piratage-les-hackers-reclament-une-rancon/",
       "publishedAt": "2026-12-05T14:02:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le fils de Jamal Crawford devient le plus jeune joueur signé par Nike",
+      "url": "https://www.basketusa.com/news/969362/le-fils-de-jamal-crawford-devient-le-plus-jeune-joueur-signe-par-nike/",
+      "publishedAt": "2026-12-05T13:49:16+00:00"
     },
     {
       "source": "clubic",
@@ -694,6 +718,12 @@
       "publishedAt": "2026-12-05T11:12:31+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
+      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
+      "publishedAt": "2026-12-05T11:12:22+00:00"
+    },
+    {
       "source": "gnt",
       "title": "L'amitié augmente l'espérance de vie des dauphins",
       "url": "https://www.generation-nt.com/actualites/dauphins-longevite-amitie-duree-vie-2085298",
@@ -746,12 +776,6 @@
       "title": "ASRock confirme la compatbiilté de ses AiO LGA-1851 avec le LGA-1954 de Nova Lake",
       "url": "https://www.clubic.com/actualite-642901-asrock-confirme-la-compatbiilte-de-ses-aio-lga-1851-avec-le-lga-1954-de-nova-lake.html",
       "publishedAt": "2026-12-05T10:24:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Spurs possèdent-ils le meilleur cinq majeur de la NBA ?",
-      "url": "https://www.basketusa.com/news/969515/les-spurs-possedent-ils-le-meilleur-cinq-majeur-de-la-nba/",
-      "publishedAt": "2026-12-05T10:12:22+00:00"
     },
     {
       "source": "gnt",
@@ -2354,24 +2378,6 @@
       "title": "« Vous n’êtes pas crédible » : Jensen Huang (Nvidia) se fait étriller en direct devant le Sénat américain",
       "url": "https://www.presse-citron.net/vous-netes-pas-credible-jensen-huang-nvidia-se-fait-etriller-en-direct-devant-le-senat-americain/",
       "publishedAt": "2026-12-04T08:15:29+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Paul George sous le charme de la méthode Mazzulla",
-      "url": "https://www.basketusa.com/news/969208/paul-george-sous-le-charme-de-la-methode-mazzulla/",
-      "publishedAt": "2026-12-04T08:10:12+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Pourquoi Alan Dye a quitté Apple ? Le créateur de Liquid Glass se confie",
-      "url": "https://www.mac4ever.com/divers/199489-pourquoi-alan-dye-a-quitte-apple-le-createur-de-liquid-glass-se-confie",
-      "publishedAt": "2026-12-04T08:09:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 lance sa boutique de fringues officielle avec une veste à plus de 800 euros !",
-      "url": "https://www.journaldugeek.com/2026/12/04/gta-6-lance-sa-boutique-de-fringues-officielle-avec-une-veste-a-plus-de-800-euros/",
-      "publishedAt": "2026-12-04T08:07:08+00:00"
     },
     {
       "source": "boulet",
