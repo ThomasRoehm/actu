@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:20:35.018125+00:00",
+  "generatedAt": "2026-12-06T13:30:49.753571+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-06T13:20:35.018125+00:00"
+      "lastSuccessAt": "2026-12-06T13:30:49.753571+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Vos sols lavés sans effort ? Le Deebot T90 Max Pro chute à 449€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-642811-vos-sols-laves-sans-effort-le-deebot-t90-max-pro-chute-a-449-chez-amazon.html",
+      "publishedAt": "2026-12-06T13:22:00+00:00"
+    },
     {
       "source": "tda",
       "title": "[NCAA] Finale Conf. – Georgia dominant, la surprise Wake Forest",
@@ -164,6 +170,12 @@
       "title": "J’ai testé l’Apple Watch Series 12 : elle m’a réconcilié avec la montre Apple",
       "url": "https://www.presse-citron.net/jai-teste-lapple-watch-series-12-elle-ma-reconcilie-avec-la-montre-apple/",
       "publishedAt": "2026-12-06T13:00:05+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le Viagra freinerait la propagation des métastases cancéreuses",
+      "url": "https://www.generation-nt.com/actualites/viagra-freiner-propagation-metastases-cancereuses-2085517",
+      "publishedAt": "2026-12-06T13:00:01+00:00"
     },
     {
       "source": "basketusa",
@@ -1946,30 +1958,6 @@
       "title": "Lidl ouvre 31 nouveaux supermarchés en France : voici les villes concernées",
       "url": "https://www.presse-citron.net/lidl-ouvre-31-nouveaux-supermarches-en-france-voici-les-villes-concernees/",
       "publishedAt": "2026-12-04T13:34:16+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Pourquoi 1 000 satellites Starlink vont brûler dans l'atmosphère",
-      "url": "https://www.clubic.com/actualite-642796-pourquoi-1-000-satellites-starlink-vont-bruler-dans-l-atmosphere.html",
-      "publishedAt": "2026-12-04T13:29:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La Russie déploie une nouvelle grappe de satellites Rassvet, malgré les sanctions occidentales",
-      "url": "https://www.generation-nt.com/actualites/russie-rassvet-constellation-satellite-deploiement-lancement-orbital-2085522",
-      "publishedAt": "2026-12-04T13:25:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Tesla FSD : feu vert de la France avant le vote européen du 15 décembre",
-      "url": "https://www.mac4ever.com/auto/199503-tesla-fsd-feu-vert-de-la-france-avant-le-vote-europeen-du-15-decembre",
-      "publishedAt": "2026-12-04T13:23:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Free se sert de vos données Freebox et mobile pour entraîner ses IA",
-      "url": "https://korben.info/free-se-sert-de-vos-donnees-freebox-et-mobile-pour-entrainer-ses-ia.html",
-      "publishedAt": "2026-12-04T13:22:32+00:00"
     },
     {
       "source": "boulet",
