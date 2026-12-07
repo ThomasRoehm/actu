@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:40:37.909830+00:00",
+  "generatedAt": "2026-12-07T12:50:39.501160+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
+      "lastSuccessAt": "2026-12-07T12:50:39.501160+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Apple veut lancer un nouvel App Store 100 % IA pour votre iPhone",
+      "url": "https://www.iphon.fr/post/apple-veut-lancer-nouvel-app-store-100-ia-iphone",
+      "publishedAt": "2026-12-07T12:47:27+00:00"
+    },
     {
       "source": "jdg",
       "title": "GTA 6 : notre guide pour trouver les voitures rares, exclusives ou spéciales du jeu",
@@ -149,7 +155,7 @@
     },
     {
       "source": "numerama",
-      "title": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué",
+      "title": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué »",
       "url": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html",
       "publishedAt": "2026-12-07T12:31:00+00:00"
     },
@@ -2102,12 +2108,6 @@
       "title": "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
       "url": "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
       "publishedAt": "2026-12-05T13:01:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Deux ordinateurs quantiques pulvérisent un record de distance, avec une connexion possible à plus de 2 000 km",
-      "url": "https://www.journaldugeek.com/2026/12/05/deux-ordinateurs-quantiques-pulverisent-un-record-de-distance-avec-une-connexion-possible-a-plus-de-2-000-km/",
-      "publishedAt": "2026-12-05T12:42:15+00:00"
     },
     {
       "source": "boulet",
