@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:50:37.742641+00:00",
+  "generatedAt": "2026-12-07T09:01:06.215062+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T08:50:37.742641+00:00"
+      "lastSuccessAt": "2026-12-07T09:01:06.215062+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Claude Code gaspille vos tokens pour signaler ses propres bugs à Anthropic, sans même vous le demander",
+      "url": "https://www.clubic.com/actualite-643021-claude-code-gaspille-vos-tokens-pour-signaler-ses-propres-bugs-a-anthropic-sans-meme-vous-le-demander.html",
+      "publishedAt": "2026-12-07T08:58:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Sentinel sera « ce que les fans veulent » : un fan atteint d’un cancer a joué à The Elder Scrolls VI avant tout le monde",
+      "url": "https://www.numerama.com/pop-culture/2393227-sentinel-sera-ce-que-les-fans-veulent-un-fan-atteint-dun-cancer-a-joue-a-the-elder-scrolls-vi-avant-tout-le-monde.html",
+      "publishedAt": "2026-12-07T08:52:41+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Siri pourrait changer un réflexe sur l’iPhone : ouvrir une appli",
+      "url": "https://www.clubic.com/actualite-643015-siri-pourrait-changer-un-reflexe-sur-l-iphone-ouvrir-une-appli.html",
+      "publishedAt": "2026-12-07T08:52:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "L’IA menace-t-elle le chiffrement de nos données ? OpenAI et Anthropic ne rassurent pas vraiment...",
+      "url": "https://www.mac4ever.com/securite/199517-l-ia-menace-t-elle-le-chiffrement-de-nos-donnees-openai-et-anthropic-ne-rassurent-pas-vraiment",
+      "publishedAt": "2026-12-07T08:51:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "iPhone 18 Pro Max : Apple vous ment-il sur les 43 heures d’autonomie ? Voici l’explication",
       "url": "https://www.iphon.fr/post/iphone-18-pro-max-comment-atteint-43-heures-autonomie-voici-explication",
       "publishedAt": "2026-12-07T08:45:49+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "GTA VI : 33 000 PNJ uniques et 1 000 bâtiments ouverts à Leonida",
+      "url": "https://www.generation-nt.com/actualites/gta-vi-33000-pnj-1000-batiments-leonida-2085586",
+      "publishedAt": "2026-12-07T08:45:01+00:00"
     },
     {
       "source": "clubic",
@@ -152,6 +182,12 @@
       "title": "Le jour où Apple a créé un Mac Pro rouge unique au monde",
       "url": "https://www.macg.co/mac/2026/12/le-jour-ou-apple-cree-un-mac-pro-rouge-unique-au-monde-312911",
       "publishedAt": "2026-12-07T08:43:26+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Télé Hisense - Le mouchard qui écoute ce que vous regardez",
+      "url": "https://korben.info/hisense-vidaa-acr-nexxen.html",
+      "publishedAt": "2026-12-07T08:34:30+00:00"
     },
     {
       "source": "basketusa",
@@ -176,6 +212,12 @@
       "title": "Vought Rising : la série dérivée de The Boys s’offre un trailer bien crade qui va plaire aux fans",
       "url": "https://www.journaldugeek.com/2026/12/07/vought-rising-la-serie-derivee-de-the-boys-soffre-un-trailer-bien-crade-qui-va-plaire-aux-fans/",
       "publishedAt": "2026-12-07T08:30:49+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Zimbra - Changer de mot de passe ne ferme pas la porte",
+      "url": "https://korben.info/zimbra-failles-boites-mail.html",
+      "publishedAt": "2026-12-07T08:21:29+00:00"
     },
     {
       "source": "gnt",
@@ -254,12 +296,6 @@
       "title": "Le cours du bitcoin chute vers 40 000 dollars face aux avancées de la cryptographie automatisée",
       "url": "https://www.generation-nt.com/actualites/bitcoin-valeur-chute-40-000-dollars-risque-blockchain-cryptographie-2085582",
       "publishedAt": "2026-12-07T07:20:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La coûteuse boulette d’Alex Caruso",
-      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
-      "publishedAt": "2026-12-07T07:16:05+00:00"
     },
     {
       "source": "numerama",
@@ -364,6 +400,12 @@
       "publishedAt": "2026-12-07T06:16:53+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "La coûteuse boulette d’Alex Caruso",
+      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
+      "publishedAt": "2026-12-07T06:16:05+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Un escroc détourne son numéro et lui vole près de 11 000 euros",
       "url": "https://www.clubic.com/actualite-642994-sim-swapping-buraliste-la-bassee-credit-agricole-refuse-rembourser.html",
@@ -451,7 +493,7 @@
       "source": "basketusa",
       "title": "Alperen Sengun régale, les Rockets enchaînent !",
       "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
-      "publishedAt": "2026-12-06T23:08:01+00:00"
+      "publishedAt": "2026-12-07T00:08:01+00:00"
     },
     {
       "source": "tda",
@@ -506,12 +548,6 @@
       "title": "Test DUUX Yentl et Snooze : un plaid et un surmatelas chauffants, le cadeau idéal pour Noël !",
       "url": "https://www.mac4ever.com/divers/199513-test-duux-yentl-et-snooze-un-plaid-et-un-surmatelas-chauffants-le-cadeau-ideal-pour-noel",
       "publishedAt": "2026-12-06T17:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Il ne manque plus qu’une bague au bonheur de Mike Conley",
-      "url": "https://www.basketusa.com/news/969736/il-ne-manque-quune-bague-au-bonheur-de-mike-conley/",
-      "publishedAt": "2026-12-06T17:27:45+00:00"
     },
     {
       "source": "gnt",
@@ -575,7 +611,7 @@
     },
     {
       "source": "gnt",
-      "title": "Moscou cesse de déclarer ses satellites militaires secrets à l'ONU",
+      "title": "Moscou cesse de déclarer ses satellites militaires secrets à l'ONU et c'est un problème",
       "url": "https://www.generation-nt.com/actualites/russie-satellite-militaire-declaration-onu-2085521",
       "publishedAt": "2026-12-06T16:35:01+00:00"
     },
@@ -584,6 +620,12 @@
       "title": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un clic : on vous raconte la semaine Cyberguerre",
       "url": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
       "publishedAt": "2026-12-06T16:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Il ne manque plus qu’une bague au bonheur de Mike Conley",
+      "url": "https://www.basketusa.com/news/969736/il-ne-manque-quune-bague-au-bonheur-de-mike-conley/",
+      "publishedAt": "2026-12-06T16:27:45+00:00"
     },
     {
       "source": "clubic",
@@ -629,7 +671,7 @@
     },
     {
       "source": "gnt",
-      "title": "Les tardigrades peuvent survivre un millénaire sur Mars à l'abri des radiations",
+      "title": "Survie extrême : les tardigrades peuvent résister un millénaire sur Mars à l'abri des radiations",
       "url": "https://www.generation-nt.com/actualites/mars-tardigrades-dessication-survie-mille-ans-2085544",
       "publishedAt": "2026-12-06T15:30:01+00:00"
     },
@@ -1736,42 +1778,6 @@
       "title": "iPhone Duo : 1 mois après l’avoir acheté, le regret s’installe",
       "url": "https://www.iphon.fr/post/iphone-duo-1-mois-apres-lavoir-achete-le-regret-sinstalle",
       "publishedAt": "2026-12-05T09:02:17+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Tim Cook reprend du service ! Et célèbre 100 millions de puces Apple made in USA",
-      "url": "https://www.mac4ever.com/divers/199509-tim-cook-reprend-du-service-et-celebre-100-millions-de-puces-apple-made-in-usa",
-      "publishedAt": "2026-12-05T09:01:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Fini le vieil ordinateur qui dort au grenier : ce site français transforme vos vieux gadgets tech en trésors de collection",
-      "url": "https://www.presse-citron.net/fini-le-vieil-ordinateur-qui-dort-au-grenier-ce-site-francais-transforme-vos-vieux-gadgets-tech-en-tresors-de-collection/",
-      "publishedAt": "2026-12-05T09:00:32+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le nouveau patron de Twitch est un gamer professionnel, voici ce qui attend la plateforme",
-      "url": "https://www.journaldugeek.com/2026/12/05/le-nouveau-patron-de-twitch-est-un-gamer-professionnel-voici-ce-qui-attend-la-plateforme/",
-      "publishedAt": "2026-12-05T09:00:26+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Stockage de CO2 au Canada : des séismes jusqu'à 4,3 de magnitude",
-      "url": "https://www.generation-nt.com/actualites/stockage-co2-canada-seismes-4-3-2085266",
-      "publishedAt": "2026-12-05T09:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un seul data center girondin pèserait 92 % de la puissance du Sud-Ouest",
-      "url": "https://www.clubic.com/actualite-642889-un-data-center-en-projet-en-gironde-consommerait-autant-d-electricite-que-730-000-foyers.html",
-      "publishedAt": "2026-12-05T09:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Dallas “ne pouvait pas mieux défendre” sur Victor Wembanyama",
-      "url": "https://www.basketusa.com/news/969498/dallas-ne-pouvait-pas-mieux-defendre-sur-victor-wembanyama/",
-      "publishedAt": "2026-12-05T08:52:14+00:00"
     },
     {
       "source": "boulet",
