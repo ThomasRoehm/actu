@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:40:41.725921+00:00",
+  "generatedAt": "2026-12-07T21:50:39.525579+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-07T21:30:53.474430+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T21:40:41.725921+00:00"
+      "lastSuccessAt": "2026-12-07T21:50:39.525579+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Alperen Sengun et Franz Wagner élus joueurs de la semaine",
+      "url": "https://www.basketusa.com/news/970093/alperen-sengun-et-franz-wagner-elus-joueurs-de-la-semaine/",
+      "publishedAt": "2026-12-07T20:54:24+00:00"
+    },
     {
       "source": "macg",
       "title": "Adobe a décidé qu'une licence perpétuelle d'Acrobat était finalement expirée après six ans",
@@ -1396,6 +1402,12 @@
       "publishedAt": "2026-12-07T09:26:51+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Luka Doncic a dû serrer les dents sur le parquet du Thunder",
+      "url": "https://www.basketusa.com/news/969849/luka-doncic-a-du-serrer-les-dents-sur-le-parquet-du-thunder/",
+      "publishedAt": "2026-12-07T09:24:00+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Avec Shiyan-33, la Chine teste un tir d'arme spatiale contre un missile en vol",
       "url": "https://www.generation-nt.com/actualites/chine-shiyan-33-satellite-destruction-missile-2085607",
@@ -1520,12 +1532,6 @@
       "title": "Vought Rising : la série dérivée de The Boys s’offre un trailer bien crade qui va plaire aux fans",
       "url": "https://www.journaldugeek.com/2026/12/07/vought-rising-la-serie-derivee-de-the-boys-soffre-un-trailer-bien-crade-qui-va-plaire-aux-fans/",
       "publishedAt": "2026-12-07T08:30:49+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Luka Doncic a dû serrer les dents sur le parquet du Thunder",
-      "url": "https://www.basketusa.com/news/969849/luka-doncic-a-du-serrer-les-dents-sur-le-parquet-du-thunder/",
-      "publishedAt": "2026-12-07T08:24:00+00:00"
     },
     {
       "source": "korben",
@@ -2480,12 +2486,6 @@
       "title": "Seahawks : Grosse blessure pour Jadarian Price",
       "url": "https://touchdownactu.com/362240/seahawks-grosse-blessure-pour-jadarian-price/",
       "publishedAt": "2026-12-05T22:52:55+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison",
-      "url": "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html",
-      "publishedAt": "2026-12-05T21:50:09+00:00"
     },
     {
       "source": "boulet",
