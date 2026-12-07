@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:30:52.759279+00:00",
+  "generatedAt": "2026-12-07T06:40:35.520546+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T06:30:52.759279+00:00"
+      "lastSuccessAt": "2026-12-07T06:40:35.520546+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Bernard Arnault n’est plus la personne la plus riche d’Europe : voici le milliardaire de 90 ans qui le remplace",
+      "url": "https://www.presse-citron.net/bernard-arnault-nest-plus-la-personne-la-plus-riche-deurope-voici-le-milliardaire-de-90-ans-qui-le-remplace/",
+      "publishedAt": "2026-12-07T06:30:53+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "YouTube vous rappelle vos goûts d’il y a 6 ans : le Recap 2026 est disponible et il contient une grosse surprise",
+      "url": "https://www.presse-citron.net/youtube-vous-rappelle-vos-gouts-dil-y-a-6-ans-le-recap-2026-est-disponible-et-il-contient-une-grosse-surprise/",
+      "publishedAt": "2026-12-07T06:30:15+00:00"
+    },
     {
       "source": "clubic",
       "title": "Shark : le code CLUBICSN10 fait baisser le prix du tout nouvel AquaReach",
@@ -146,6 +158,18 @@
       "title": "Ford BlueCruise 2, le rival du FSD de Tesla, arrive sur le Fathom",
       "url": "https://www.clubic.com/actualite-642985-ford-bluecruise-fathom-rival-fsd-tesla.html",
       "publishedAt": "2026-12-07T06:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cadeaux de Noël : notre TOP 20 des meilleures offres Amazon cette semaine",
+      "url": "https://www.clubic.com/bons-plans-642850-cadeaux-de-noel-notre-top-20-des-meilleures-offres-amazon.html",
+      "publishedAt": "2026-12-07T06:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "« Vraiment énorme » : El Niño affole les compteurs de la NASA",
+      "url": "https://www.journaldugeek.com/2026/12/07/vraiment-enorme-el-nino-affole-les-compteurs-de-la-nasa/",
+      "publishedAt": "2026-12-07T06:28:51+00:00"
     },
     {
       "source": "mac4ever",
@@ -209,7 +233,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Au bout du suspense, les Lakers stoppent leur série noire face au Thunder",
+      "title": "Les Lakers brisent enfin la malédiction face au Thunder !",
       "url": "https://www.basketusa.com/news/969809/au-bout-du-suspense-les-lakers-stoppent-leur-serie-noire-face-au-thunder/",
       "publishedAt": "2026-12-07T05:52:33+00:00"
     },
@@ -218,6 +242,12 @@
       "title": "G.Skill piraté : des pilotes Windows piégés diffusés directement depuis le site officiel",
       "url": "https://www.generation-nt.com/actualites/gskill-pirate-pilotes-windows-pieges-site-officiel-2085601",
       "publishedAt": "2026-12-07T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jonathan Kuminga et Rudy Gobert crucifient les Clippers !",
+      "url": "https://www.basketusa.com/news/969808/jonathan-kuminga-rudy-gobert-crucifient-clippers/",
+      "publishedAt": "2026-12-07T05:16:53+00:00"
     },
     {
       "source": "basketusa",
@@ -878,12 +908,6 @@
       "title": "Assurance casse et vol : Apple ou Samsung, qui est le plus cher ?",
       "url": "https://www.iphon.fr/post/comparaison-assurance-smartphone-apple-samsung",
       "publishedAt": "2026-12-06T07:01:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cadeaux de Noël : notre TOP 20 des meilleures offres Amazon ce weekend",
-      "url": "https://www.clubic.com/bons-plans-642850-cadeaux-de-noel-notre-top-20-des-meilleures-offres-amazon.html",
-      "publishedAt": "2026-12-06T07:00:00+00:00"
     },
     {
       "source": "basketusa",
