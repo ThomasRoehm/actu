@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:30:58.656584+00:00",
+  "generatedAt": "2026-12-07T09:40:40.633469+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T09:30:58.656584+00:00"
+      "lastSuccessAt": "2026-12-07T09:40:40.633469+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Intel reconnaît un bug lié à l'Hyper-Threading sur quatre générations de Core, et ne le corrigera pas",
+      "url": "https://www.clubic.com/actualite-643018-intel-reconnait-un-bug-lie-a-l-hyper-threading-sur-quatre-generations-de-core-et-ne-le-corrigera-pas.html",
+      "publishedAt": "2026-12-07T09:38:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Et si une IA était intégrée dans les verres d’une paire de lunettes ? Les RayNeo iO passent à 466,65 € pour Noël [Sponso]",
+      "url": "https://www.numerama.com/tech/2383965-et-si-une-ia-etait-integree-dans-les-verres-dune-paire-de-lunettes-les-rayneo-io-passent-a-46665-e-pour-noel.html",
+      "publishedAt": "2026-12-07T09:36:51+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "9,3 de gravité : des hackers exploitent une faille Exchange et obligent Microsoft à réactiver une protection bannie en juillet",
+      "url": "https://www.numerama.com/cyberguerre/2394129-93-de-gravite-des-hackers-exploitent-une-faille-exchange-et-obligent-microsoft-a-reactiver-une-protection-bannie-en-juillet.html",
+      "publishedAt": "2026-12-07T09:35:34+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Apple ajoute une mention invisible «modifiée avec l’IA» sur vos photos",
+      "url": "https://www.iphon.fr/post/apple-mention-invisible-ia-photo",
+      "publishedAt": "2026-12-07T09:31:39+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "« Internet au-delà des nuages » : L’Europe valide le déploiement de la fibre jusque dans l’espace",
+      "url": "https://www.journaldugeek.com/2026/12/07/internet-au-dela-des-nuages-leurope-valide-le-deploiement-de-la-fibre-jusque-dans-lespace/",
+      "publishedAt": "2026-12-07T09:30:48+00:00"
+    },
     {
       "source": "clubic",
       "title": "Google Chrome commence à lâcher Windows 10, êtes-vous concerné ?",
@@ -298,6 +328,12 @@
       "publishedAt": "2026-12-07T08:08:22+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Rudy Gobert, l’homme de la dernière minute",
+      "url": "https://www.basketusa.com/news/969842/rudy-gobert-lhomme-de-la-derniere-minute/",
+      "publishedAt": "2026-12-07T08:08:19+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Android 18 : une première version bêta est arrivée par surprise",
       "url": "https://www.generation-nt.com/actualites/android-18-beta-1-google-pixel-2085608",
@@ -382,12 +418,6 @@
       "publishedAt": "2026-12-07T07:10:35+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Rudy Gobert, l’homme de la dernière minute",
-      "url": "https://www.basketusa.com/news/969842/rudy-gobert-lhomme-de-la-derniere-minute/",
-      "publishedAt": "2026-12-07T07:08:19+00:00"
-    },
-    {
       "source": "jdg",
       "title": "Crashtral : l’IA française qui prend un malin plaisir à casser des voitures",
       "url": "https://www.journaldugeek.com/2026/12/07/crashtral-lia-francaise-qui-prend-un-malin-plaisir-a-casser-des-voitures/",
@@ -410,12 +440,6 @@
       "title": "Le MVP de la nuit | Anthony Davis retrouve des couleurs au Madison Square Garden",
       "url": "https://www.basketusa.com/news/969822/le-mvp-de-la-nuit-anthony-davis-retrouve-des-couleurs-au-madison-square-garden/",
       "publishedAt": "2026-12-07T06:52:26+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Le Magic bascule dans le positif",
-      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
-      "publishedAt": "2026-12-07T06:32:10+00:00"
     },
     {
       "source": "presse",
@@ -524,6 +548,12 @@
       "title": "Nestlé sous la menace de pirates qui réclament 80 millions de dollars",
       "url": "https://www.clubic.com/actualite-643000-nestle-pirates-emperador-rancon-80-millions-dollars.html",
       "publishedAt": "2026-12-07T06:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Le Magic bascule dans le positif",
+      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
+      "publishedAt": "2026-12-07T05:32:10+00:00"
     },
     {
       "source": "gnt",
@@ -1778,12 +1808,6 @@
       "title": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
       "url": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
       "publishedAt": "2026-12-05T09:44:25+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Les dots de ChatGPT sont arrivés en France",
-      "url": "https://korben.info/les-dots-de-chatgpt-sont-arrives-en-france.html",
-      "publishedAt": "2026-12-05T09:37:15+00:00"
     },
     {
       "source": "boulet",
