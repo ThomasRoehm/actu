@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:10:40.256608+00:00",
+  "generatedAt": "2026-12-07T19:33:30.640504+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T19:10:40.256608+00:00"
+      "lastSuccessAt": "2026-12-07T19:33:30.640504+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Rockstar fait entrer les secrets de GTA 6 à la BnF",
+      "url": "https://www.generation-nt.com/actualites/gta-6-rockstar-games-bnf-archives-patrimoine-2085655",
+      "publishedAt": "2026-12-07T19:10:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "Une espèce inconnue de scorpion vient d’être découverte dans l’un des endroits les plus inhospitaliers de la planète, à plus de 4 000 mètres d’altitude",
@@ -748,12 +754,6 @@
       "publishedAt": "2026-12-07T13:36:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Larry Bird a 70 ans | Le génie inégalé des Celtics",
-      "url": "https://www.basketusa.com/news/87632/portrait-larry-bird-indiana-state-boston-celtics-pacers/",
-      "publishedAt": "2026-12-07T13:32:30+00:00"
-    },
-    {
       "source": "presse",
       "title": "Oubliez l’App Store : Apple pourrait lancer une seconde boutique dédiée à l’IA pour l’iPhone",
       "url": "https://www.presse-citron.net/oubliez-lapp-store-apple-pourrait-lancer-une-seconde-boutique-dediee-a-lia-pour-liphone/",
@@ -866,6 +866,12 @@
       "title": "Mémoire flash : 100 milliards de revenus grâce à l'IA, mais les prix des SSD baissent",
       "url": "https://www.generation-nt.com/actualites/memoire-flash-100-milliards-revenus-ia-prix-ssd-baissent-2085602",
       "publishedAt": "2026-12-07T12:40:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Larry Bird a 70 ans | Le génie inégalé des Celtics",
+      "url": "https://www.basketusa.com/news/87632/portrait-larry-bird-indiana-state-boston-celtics-pacers/",
+      "publishedAt": "2026-12-07T12:32:30+00:00"
     },
     {
       "source": "jdg",
@@ -1270,6 +1276,12 @@
       "publishedAt": "2026-12-07T09:47:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Tobias Harris se rapproche (enfin) de ses débuts avec les Spurs",
+      "url": "https://www.basketusa.com/news/969769/tobias-harris-se-rapproche-enfin-de-ses-debuts-avec-les-spurs/",
+      "publishedAt": "2026-12-07T09:45:12+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Cryptographie sur Internet : Anthropic et OpenAI confirment la découverte de faiblesses",
       "url": "https://www.generation-nt.com/actualites/cryptographique-internet-faiblesses-anthropic-openai-2085611",
@@ -1424,12 +1436,6 @@
       "title": "iPhone 18 Pro Max : Apple vous ment-il sur les 43 heures d’autonomie ? Voici l’explication",
       "url": "https://www.iphon.fr/post/iphone-18-pro-max-comment-atteint-43-heures-autonomie-voici-explication",
       "publishedAt": "2026-12-07T08:45:49+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Tobias Harris se rapproche (enfin) de ses débuts avec les Spurs",
-      "url": "https://www.basketusa.com/news/969769/tobias-harris-se-rapproche-enfin-de-ses-debuts-avec-les-spurs/",
-      "publishedAt": "2026-12-07T08:45:12+00:00"
     },
     {
       "source": "gnt",
@@ -2474,12 +2480,6 @@
       "title": "50 ans d’Apple : plus que 24 heures pour s’offrir notre livre avant Noël !",
       "url": "https://www.macg.co/macgeneration/2026/12/50-ans-dapple-dernier-week-end-pour-soffrir-notre-livre-avant-noel-312889",
       "publishedAt": "2026-12-05T19:45:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
-      "url": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
-      "publishedAt": "2026-12-05T19:25:34+00:00"
     },
     {
       "source": "boulet",
