@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:50:37.417077+00:00",
+  "generatedAt": "2026-12-07T11:01:07.027135+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T10:50:37.417077+00:00"
+      "lastSuccessAt": "2026-12-07T11:01:07.027135+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Cellules souches : le Japon autorise un premier patch cardiaque",
+      "url": "https://www.generation-nt.com/actualites/cellules-souches-japon-autorise-patch-cardiaque-2085600",
+      "publishedAt": "2026-12-07T10:55:01+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Meta veut son smartphone pour échapper à l'App Store et à Google Play",
+      "url": "https://www.mac4ever.com/iphone/199523-meta-veut-son-smartphone-pour-echapper-a-l-app-store-et-a-google-play",
+      "publishedAt": "2026-12-07T10:54:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Après les Dots de ChatGPT, Meta dégaine son assistant IA gratuit en France",
@@ -142,10 +154,22 @@
       "publishedAt": "2026-12-07T10:48:00+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Linux : une faille critique vieille de 20 ans contourne les pare-feu",
+      "url": "https://www.generation-nt.com/actualites/linux-faille-critique-pare-feu-ipv6-netfilter-2085610",
+      "publishedAt": "2026-12-07T10:45:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Nouvel Outlook : la boîte unifiée est là mais n'échappe pas à plusieurs bugs",
       "url": "https://www.clubic.com/actualite-642979-le-nouvel-outlook-va-enfin-avoir-une-boite-unifiee.html",
       "publishedAt": "2026-12-07T10:45:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Mur LED : les entreprises délaissent le vidéoprojecteur, voici ce que coûte la bascule",
+      "url": "https://www.generation-nt.com/actualites/mur-led-entreprises-delaissent-videoprojecteur-cout-2085624",
+      "publishedAt": "2026-12-07T10:40:02+00:00"
     },
     {
       "source": "numerama",
@@ -176,6 +200,12 @@
       "title": "Stephen Curry fier de voir Klay Thompson dépasser Ray Allen",
       "url": "https://www.basketusa.com/news/969768/stephen-curry-fier-de-voir-klay-thompson-depasser-ray-allen/",
       "publishedAt": "2026-12-07T10:30:41+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Freebox Pop : mise en service offerte + jusqu'à 151 € remboursés !",
+      "url": "https://www.generation-nt.com/actualites/freebox-pop-box-free-fibre-pas-cher-wifi-7-decodeur-tv-appels-illimites-telephonie-haut-debit-2085606",
+      "publishedAt": "2026-12-07T10:30:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -580,12 +610,6 @@
       "publishedAt": "2026-12-07T07:20:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "La coûteuse boulette d’Alex Caruso",
-      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
-      "publishedAt": "2026-12-07T07:16:05+00:00"
-    },
-    {
       "source": "numerama",
       "title": "Voici le film et la série à voir impérativement avant Avengers: Doomsday, selon Joe Russo",
       "url": "https://www.numerama.com/pop-culture/2393217-voici-le-film-et-la-serie-a-voir-imperativement-avant-avengers-doomsday-selon-joe-russo.html",
@@ -626,12 +650,6 @@
       "title": "Le MVP de la nuit | Anthony Davis retrouve des couleurs au Madison Square Garden",
       "url": "https://www.basketusa.com/news/969822/le-mvp-de-la-nuit-anthony-davis-retrouve-des-couleurs-au-madison-square-garden/",
       "publishedAt": "2026-12-07T06:52:26+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Le Magic bascule dans le positif",
-      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
-      "publishedAt": "2026-12-07T06:32:10+00:00"
     },
     {
       "source": "presse",
@@ -688,6 +706,12 @@
       "publishedAt": "2026-12-07T06:16:53+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "La coûteuse boulette d’Alex Caruso",
+      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
+      "publishedAt": "2026-12-07T06:16:05+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Un escroc détourne son numéro et lui vole près de 11 000 euros",
       "url": "https://www.clubic.com/actualite-642994-sim-swapping-buraliste-la-bassee-credit-agricole-refuse-rembourser.html",
@@ -742,6 +766,12 @@
       "publishedAt": "2026-12-07T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Le Magic bascule dans le positif",
+      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
+      "publishedAt": "2026-12-07T05:32:10+00:00"
+    },
+    {
       "source": "gnt",
       "title": "G.Skill piraté : des pilotes Windows piégés diffusés directement depuis le site officiel",
       "url": "https://www.generation-nt.com/actualites/gskill-pirate-pilotes-windows-pieges-site-officiel-2085601",
@@ -775,7 +805,7 @@
       "source": "basketusa",
       "title": "Alperen Sengun régale, les Rockets enchaînent !",
       "url": "https://www.basketusa.com/news/969758/alperen-sengun-regale-les-rockets-enchainent/",
-      "publishedAt": "2026-12-06T23:08:01+00:00"
+      "publishedAt": "2026-12-07T00:08:01+00:00"
     },
     {
       "source": "tda",
@@ -1916,12 +1946,6 @@
       "title": "Ni l’iPhone ni le Mac : voici le meilleur produit Apple jamais sorti",
       "url": "https://www.iphon.fr/post/airpods-meilleur-produit-apple-editorial",
       "publishedAt": "2026-12-05T11:03:45+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[80’s Mania] Mike Singletary : Un grain de folie dans les yeux",
-      "url": "https://touchdownactu.com/361310/80s-mania-mike-singletary-un-grain-de-folie-dans-les-yeux/",
-      "publishedAt": "2026-12-05T11:00:57+00:00"
     },
     {
       "source": "boulet",
