@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:30:54.713876+00:00",
+  "generatedAt": "2026-12-07T12:40:37.909830+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     },
     {
       "id": "boulet",
@@ -131,21 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T12:30:54.713876+00:00"
+      "lastSuccessAt": "2026-12-07T12:40:37.909830+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "GTA 6 : notre guide pour trouver les voitures rares, exclusives ou spéciales du jeu",
+      "url": "https://www.journaldugeek.com/2026/12/07/gta-6-notre-guide-pour-trouver-les-voitures-rares-exclusives-ou-speciales-du-jeu/",
+      "publishedAt": "2026-12-07T12:32:03+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "« Les crédits à taux fixes pourraient disparaître » : votre futur prêt immobilier menacé par l’Europe, prévient le patron du Crédit Agricole",
+      "url": "https://www.presse-citron.net/les-credits-a-taux-fixes-pourraient-disparaitre-votre-futur-pret-immobilier-menace-par-leurope-previent-le-patron-du-credit-agricole/",
+      "publishedAt": "2026-12-07T12:31:37+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué",
+      "url": "https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html",
+      "publishedAt": "2026-12-07T12:31:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Mangmi Air X Pro : une console portable à 200 dollars avec la puce du Galaxy S20",
       "url": "https://www.mac4ever.com/gaming/199527-mangmi-air-x-pro-une-console-portable-a-200-dollars-avec-la-puce-du-galaxy-s20",
       "publishedAt": "2026-12-07T12:29:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "En pleine crise, les Cavs font bloc derrière Kenny Atkinson",
-      "url": "https://www.basketusa.com/news/969909/en-pleine-crise-les-cavs-font-bloc-derriere-kenny-atkinson/",
-      "publishedAt": "2026-12-07T12:17:01+00:00"
     },
     {
       "source": "clubic",
@@ -158,6 +170,12 @@
       "title": "Douze ans plus tard, les recherches pour retrouver le vol MH370 reprennent dans l'océan Indien",
       "url": "https://www.generation-nt.com/actualites/vol-mh370-disparition-malaysian-airlines-recherche-ocean-indien-2085623",
       "publishedAt": "2026-12-07T12:15:02+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Vos abonnements YouTube ne financeront plus les morceaux 100 % IA",
+      "url": "https://korben.info/vos-abonnements-youtube-ne-financeront-plus-les-morceaux-100-ia.html",
+      "publishedAt": "2026-12-07T12:10:54+00:00"
     },
     {
       "source": "clubic",
@@ -298,6 +316,12 @@
       "publishedAt": "2026-12-07T11:19:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "En pleine crise, les Cavs font bloc derrière Kenny Atkinson",
+      "url": "https://www.basketusa.com/news/969909/en-pleine-crise-les-cavs-font-bloc-derriere-kenny-atkinson/",
+      "publishedAt": "2026-12-07T11:17:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Rockstar fait toujours attendre les joueurs PC, mais GTA 6 se lance déjà sur une console portable",
       "url": "https://www.clubic.com/actualite-643030-rockstar-fait-toujours-attendre-les-joueurs-pc-mais-gta-6-se-lance-deja-sur-une-console-portable.html",
@@ -407,7 +431,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Stephen Curry fier de voir Klay Thompson dépasser Ray Allen",
+      "title": "Stephen Curry fier de voir Klay Thompson dépasser Ray Allen !",
       "url": "https://www.basketusa.com/news/969768/stephen-curry-fier-de-voir-klay-thompson-depasser-ray-allen/",
       "publishedAt": "2026-12-07T10:30:41+00:00"
     },
@@ -604,6 +628,12 @@
       "publishedAt": "2026-12-07T09:26:51+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Luka Doncic a dû serrer les dents sur le parquet du Thunder",
+      "url": "https://www.basketusa.com/news/969849/luka-doncic-a-du-serrer-les-dents-sur-le-parquet-du-thunder/",
+      "publishedAt": "2026-12-07T09:24:00+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Avec Shiyan-33, la Chine teste un tir d'arme spatiale contre un missile en vol",
       "url": "https://www.generation-nt.com/actualites/chine-shiyan-33-satellite-destruction-missile-2085607",
@@ -707,7 +737,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Alperen Sengun se rêve en futur MVP",
+      "title": "Alperen Sengun se rêve en futur MVP de la NBA",
       "url": "https://www.basketusa.com/news/969851/alperen-sengun-se-reve-en-futur-mvp/",
       "publishedAt": "2026-12-07T08:33:49+00:00"
     },
@@ -728,12 +758,6 @@
       "title": "Vought Rising : la série dérivée de The Boys s’offre un trailer bien crade qui va plaire aux fans",
       "url": "https://www.journaldugeek.com/2026/12/07/vought-rising-la-serie-derivee-de-the-boys-soffre-un-trailer-bien-crade-qui-va-plaire-aux-fans/",
       "publishedAt": "2026-12-07T08:30:49+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Luka Doncic a dû serrer les dents sur le parquet du Thunder",
-      "url": "https://www.basketusa.com/news/969849/luka-doncic-a-du-serrer-les-dents-sur-le-parquet-du-thunder/",
-      "publishedAt": "2026-12-07T08:24:00+00:00"
     },
     {
       "source": "korben",
@@ -797,7 +821,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Un champion à la dérive : 5e défaite d’affilée des Knicks !",
+      "title": "Un champion à la dérive : 5e défaite consécutive des Knicks !",
       "url": "https://www.basketusa.com/news/969841/un-champion-a-la-derive-5e-defaite-daffilee-des-knicks/",
       "publishedAt": "2026-12-07T07:42:22+00:00"
     },
@@ -1066,12 +1090,6 @@
       "publishedAt": "2026-12-06T17:30:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Il ne manque plus qu’une bague au bonheur de Mike Conley",
-      "url": "https://www.basketusa.com/news/969736/il-ne-manque-quune-bague-au-bonheur-de-mike-conley/",
-      "publishedAt": "2026-12-06T17:27:45+00:00"
-    },
-    {
       "source": "gnt",
       "title": "L'astéroïde Bennu révèle les composants qui manquaient pour l'apparition de la vie",
       "url": "https://www.generation-nt.com/actualites/osiris-rex-asteroide-bennu-composant-phosphore-vie-extraterrestre-2085523",
@@ -1142,6 +1160,12 @@
       "title": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un clic : on vous raconte la semaine Cyberguerre",
       "url": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
       "publishedAt": "2026-12-06T16:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Il ne manque plus qu’une bague au bonheur de Mike Conley",
+      "url": "https://www.basketusa.com/news/969736/il-ne-manque-quune-bague-au-bonheur-de-mike-conley/",
+      "publishedAt": "2026-12-06T16:27:45+00:00"
     },
     {
       "source": "clubic",
