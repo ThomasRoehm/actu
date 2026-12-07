@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:20:36.058260+00:00",
+  "generatedAt": "2026-12-07T15:30:53.011464+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:20:36.058260+00:00"
+      "lastSuccessAt": "2026-12-07T15:30:53.011464+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "On a essayé l’ASUS ProArt P14 RTX Spark : l’ultraportable idéal pour découvrir l’IA locale",
+      "url": "https://www.clubic.com/actualite-642592-on-a-essaye-l-asus-proart-p14-rtx-spark-l-ultraportable-ideal-pour-decouvrir-l-ia-locale.html",
+      "publishedAt": "2026-12-07T15:30:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "RAM DDR5 : un analyste pense que les prix vont baisser en 2028",
       "url": "https://www.mac4ever.com/mac/199532-ram-ddr5-un-analyste-pense-que-les-prix-vont-baisser-en-2028",
       "publishedAt": "2026-12-07T15:16:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "iPhone des 20 ans : pourquoi Apple renonce finalement à l'écran sans aucune bordure",
+      "url": "https://www.generation-nt.com/actualites/iphone-20-ans-apple-renonce-ecran-sans-bordure-2085594",
+      "publishedAt": "2026-12-07T15:15:01+00:00"
     },
     {
       "source": "clubic",
@@ -170,6 +182,12 @@
       "title": "[Podcast] Debrief S13 : Les Patriots, bêtes noires de Buffalo !",
       "url": "https://touchdownactu.com/362288/podcast-debrief-s13-les-patriots-betes-noires-de-buffalo/",
       "publishedAt": "2026-12-07T15:00:38+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Noël Boulanger : 200 € de remise immédiate sur le vidéoprojecteur nomade Hisense P1 (2K, Triple Laser)",
+      "url": "https://www.generation-nt.com/actualites/boulanger-noel-promos-mini-projecteur-hisense-p1-2k-triple-laser-2085636",
+      "publishedAt": "2026-12-07T15:00:01+00:00"
     },
     {
       "source": "numerama",
@@ -1234,6 +1252,12 @@
       "publishedAt": "2026-12-07T06:52:26+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Le Magic bascule dans le positif",
+      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
+      "publishedAt": "2026-12-07T06:32:10+00:00"
+    },
+    {
       "source": "presse",
       "title": "Bernard Arnault n’est plus la personne la plus riche d’Europe : voici le milliardaire de 90 ans qui le remplace",
       "url": "https://www.presse-citron.net/bernard-arnault-nest-plus-la-personne-la-plus-riche-deurope-voici-le-milliardaire-de-90-ans-qui-le-remplace/",
@@ -1334,12 +1358,6 @@
       "title": "Nestlé sous la menace de pirates qui réclament 80 millions de dollars",
       "url": "https://www.clubic.com/actualite-643000-nestle-pirates-emperador-rancon-80-millions-dollars.html",
       "publishedAt": "2026-12-07T06:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Le Magic bascule dans le positif",
-      "url": "https://www.basketusa.com/news/969812/stats-highlights-le-magic-bascule-dans-le-positif/",
-      "publishedAt": "2026-12-07T05:32:10+00:00"
     },
     {
       "source": "gnt",
@@ -2294,18 +2312,6 @@
       "title": "Le jour où la Nasa a fourni une centaine de tampons à Sally Ride pour une semaine dans l’espace",
       "url": "https://www.numerama.com/sciences/2389853-le-jour-ou-la-nasa-a-fourni-une-centaine-de-tampons-a-sally-ride-pour-une-semaine-dans-lespace.html",
       "publishedAt": "2026-12-05T15:31:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Samsung Heavy prépare le premier grand centre de données flottant au Texas",
-      "url": "https://www.generation-nt.com/actualites/samsung-heavy-datacenter-flottant-texas-hyperscaler-2085363",
-      "publishedAt": "2026-12-05T15:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Pacers perdent un joker pour plusieurs mois",
-      "url": "https://www.basketusa.com/news/969550/les-pacers-perdent-un-joker-pour-plusieurs-mois/",
-      "publishedAt": "2026-12-05T15:22:06+00:00"
     },
     {
       "source": "boulet",
