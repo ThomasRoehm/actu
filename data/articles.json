@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:50:40.762883+00:00",
+  "generatedAt": "2026-12-07T16:01:06.052137+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-07T15:50:40.762883+00:00"
+      "lastSuccessAt": "2026-12-07T16:01:06.052137+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Tout le monde veut le loup d’Intermarché : sur Vinted et Leboncoin, certains en profitent pour faire grimper les prix",
+      "url": "https://www.presse-citron.net/tout-le-monde-veut-le-loup-dintermarche-sur-vinted-et-leboncoin-certains-en-profitent-pour-faire-grimper-les-prix/",
+      "publishedAt": "2026-12-07T15:58:44+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Intel Arc Pro B65 Super : 32 Go de VRAM et 91 % des performances de la B70 pour l'IA locale",
+      "url": "https://www.generation-nt.com/actualites/intel-arc-pro-b65-super-32-go-vram-91-performances-b70-ia-2085591",
+      "publishedAt": "2026-12-07T15:55:01+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "La future Peugeot e-208 pourrait se recharger en 15 minutes grâce au 800 volts",
+      "url": "https://www.mac4ever.com/auto/199533-la-future-peugeot-e-208-pourrait-se-recharger-en-15-minutes-grace-au-800-volts",
+      "publishedAt": "2026-12-07T15:51:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« On a un portefeuille de commandes à 70 % sur l’électrique » : pourquoi Volkswagen France n’est pas près de couler",
+      "url": "https://www.numerama.com/vroom/2394645-on-a-un-portefeuille-de-commandes-a-70-sur-lelectrique-pourquoi-volkswagen-france-nest-pas-pres-de-couler.html",
+      "publishedAt": "2026-12-07T15:50:21+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cadeau de Noël : la Xiaomi Redmi Pad 2 et son écran 2,5K passent à 189,53€ chez AliExpress",
@@ -164,6 +188,12 @@
       "title": "Amazon coupe presque en deux le prix de cet immense écran gaming 45″ OLED incurvé de LG",
       "url": "https://www.numerama.com/tech/2394719-amazon-coupe-presque-en-deux-le-prix-de-cet-immense-ecran-gaming-45%e2%80%b3-oled-incurve-de-lg.html",
       "publishedAt": "2026-12-07T15:33:53+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Tesla et SpaceX renoncent officiellement à leur projet de rapprochement",
+      "url": "https://www.generation-nt.com/actualites/tesla-spacex-rapprochement-fusion-abandon-2085644",
+      "publishedAt": "2026-12-07T15:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -329,7 +359,7 @@
     },
     {
       "source": "numerama",
-      "title": "Fin des tickets de métro en carton à Paris : la méthode pour ne pas perdre vos 2,15 € avant le 14 janvier",
+      "title": "Fini le ticket de métro en carton à Paris : dès le 15 décembre, les portiques ne s’ouvriront plus avec",
       "url": "https://www.numerama.com/vroom/2394493-fin-des-tickets-de-metro-en-carton-a-paris-la-methode-pour-ne-pas-perdre-vos-215-e-avant-le-14-janvier.html",
       "publishedAt": "2026-12-07T14:15:53+00:00"
     },
@@ -1240,6 +1270,12 @@
       "publishedAt": "2026-12-07T07:20:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "La coûteuse boulette d’Alex Caruso",
+      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
+      "publishedAt": "2026-12-07T07:16:05+00:00"
+    },
+    {
       "source": "numerama",
       "title": "Voici le film et la série à voir impérativement avant Avengers: Doomsday, selon Joe Russo",
       "url": "https://www.numerama.com/pop-culture/2393217-voici-le-film-et-la-serie-a-voir-imperativement-avant-avengers-doomsday-selon-joe-russo.html",
@@ -1331,9 +1367,9 @@
     },
     {
       "source": "basketusa",
-      "title": "La coûteuse boulette d’Alex Caruso",
-      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
-      "publishedAt": "2026-12-07T06:16:05+00:00"
+      "title": "Jonathan Kuminga et Rudy Gobert crucifient les Clippers",
+      "url": "https://www.basketusa.com/news/969808/jonathan-kuminga-rudy-gobert-crucifient-clippers/",
+      "publishedAt": "2026-12-07T06:16:53+00:00"
     },
     {
       "source": "clubic",
@@ -1394,12 +1430,6 @@
       "title": "G.Skill piraté : des pilotes Windows piégés diffusés directement depuis le site officiel",
       "url": "https://www.generation-nt.com/actualites/gskill-pirate-pilotes-windows-pieges-site-officiel-2085601",
       "publishedAt": "2026-12-07T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jonathan Kuminga et Rudy Gobert crucifient les Clippers",
-      "url": "https://www.basketusa.com/news/969808/jonathan-kuminga-rudy-gobert-crucifient-clippers/",
-      "publishedAt": "2026-12-07T05:16:53+00:00"
     },
     {
       "source": "basketusa",
@@ -2324,18 +2354,6 @@
       "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
       "url": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
       "publishedAt": "2026-12-05T16:10:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Quand le QR code d’une imprimante Xerox mène à un site pour adultes",
-      "url": "https://www.journaldugeek.com/2026/12/05/quand-le-qr-code-dune-imprimante-xerox-mene-a-un-site-pour-adultes/",
-      "publishedAt": "2026-12-05T16:00:51+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Detroit Pistons – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/969378/detroit-pistons-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba-2/",
-      "publishedAt": "2026-12-05T15:54:10+00:00"
     },
     {
       "source": "boulet",
