@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:40:35.712633+00:00",
+  "generatedAt": "2026-12-08T08:50:43.732657+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
+      "lastSuccessAt": "2026-12-08T08:50:43.732657+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "La nouvelle ère du gigantesque Starship démarre : SpaceX envoie le Super Heavy en Floride",
+      "url": "https://www.numerama.com/sciences/2395261-la-nouvelle-ere-du-gigantesque-starship-demarre-spacex-envoie-le-super-heavy-en-floride.html",
+      "publishedAt": "2026-12-08T08:44:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Plus de 560 000 dollars pour la première couverture NBA de Michael Jordan !",
+      "url": "https://www.basketusa.com/news/970103/la-premiere-couverture-nba-de-michael-jordan-vendue-a-plus-de-560-000-dollars/",
+      "publishedAt": "2026-12-08T08:44:20+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Brave commence à purger son index des médias qui le dérangent un peu trop",
+      "url": "https://www.clubic.com/actualite-643204-brave-commence-a-censurer-les-medias-qui-le-derangent-un-peu-trop.html",
+      "publishedAt": "2026-12-08T08:44:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "iPadOS 27.3 : Apple réserve une surprise aux utilisateurs de l'Apple Pencil !",
+      "url": "https://www.mac4ever.com/ipad/199545-ipados-27-3-apple-reserve-une-surprise-aux-utilisateurs-de-l-apple-pencil",
+      "publishedAt": "2026-12-08T08:42:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 disponible en bêta RC : avec quels changements ?",
+      "url": "https://www.iphon.fr/post/ios-27-3-quelles-nouveautes",
+      "publishedAt": "2026-12-08T08:40:02+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Le prix du gaz et de l’électricité explose : voici comment bien choisir ou changer son fournisseur d’énergie pour réduire votre facture",
+      "url": "https://www.presse-citron.net/le-prix-du-gaz-et-de-lelectricite-explose-voici-comment-bien-choisir-ou-changer-son-fournisseur-denergie-pour-reduire-votre-facture/",
+      "publishedAt": "2026-12-08T08:36:54+00:00"
+    },
     {
       "source": "clubic",
       "title": "PhOLED bleu : LORDIN revendique 300 % de durée de vie en plus face à un émetteur de référence",
@@ -146,6 +182,12 @@
       "title": "GTA 6 prépare peut-être une surprise pour Noël, et des joueurs ont déjà trouvé des indices",
       "url": "https://www.numerama.com/pop-culture/2395243-gta-6-prepare-peut-etre-une-surprise-pour-noel-et-des-joueurs-ont-deja-trouve-des-indices.html",
       "publishedAt": "2026-12-08T08:33:41+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Lunettes connectées : Xiaomi fait mieux que Meta sur ce point essentiel",
+      "url": "https://www.journaldugeek.com/2026/12/08/lunettes-connectees-xiaomi-fait-mieux-que-meta-sur-ce-point-essentiel/",
+      "publishedAt": "2026-12-08T08:32:10+00:00"
     },
     {
       "source": "presse",
@@ -2714,18 +2756,6 @@
       "title": "YouTube ne rémunérera plus les morceaux 100 % IA avec l’argent des abonnés",
       "url": "https://www.clubic.com/actualite-642931-youtube-morceaux-ia-revenus-abonnement-voix-artistes.html",
       "publishedAt": "2026-12-06T09:00:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Le code de Left 4 Dead 2 fuite, et son ancêtre avec",
-      "url": "https://korben.info/left-4-dead-2-code-source-fuite.html",
-      "publishedAt": "2026-12-06T08:46:42+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Sans Cade Cunningham, Ausar Thompson prend ses responsabilités",
-      "url": "https://www.basketusa.com/news/969644/sans-cade-cunningham-ausar-thompson-prend-ses-responsabilites/",
-      "publishedAt": "2026-12-06T08:43:39+00:00"
     },
     {
       "source": "boulet",
