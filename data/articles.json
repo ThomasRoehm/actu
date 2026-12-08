@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:01:04.976434+00:00",
+  "generatedAt": "2026-12-08T09:10:43.973142+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T09:01:04.976434+00:00"
+      "lastSuccessAt": "2026-12-08T09:10:43.973142+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le Roborock Q7 L5+ à 169,99€ : un robot laveur qui se vide tout seul en promo chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-642343-le-roborock-q7-l5-a-169-99-un-robot-laveur-qui-se-vide-tout-seul.html",
+      "publishedAt": "2026-12-08T09:08:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Alerte de la NSA : Mullvad soupçonne une rupture des algorithmes cryptographiques utilisés par les VPN et HTTPS",
+      "url": "https://www.clubic.com/actualite-643261-alerte-de-la-nsa-mullvad-soupconne-une-rupture-des-algorithmes-cryptographiques-utilises-par-les-vpn-et-https.html",
+      "publishedAt": "2026-12-08T09:02:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "iOS 27.3 : la bêta RC cache une toute nouvelle app, à quoi sert-elle ?",
       "url": "https://www.iphon.fr/post/ios-27-3-beta-rc-cache-toute-nouvelle-app-a-quoi-sert-elle",
       "publishedAt": "2026-12-08T09:00:38+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "J’ai essayé les Snap Specs, les lunettes du futur qui veulent ringardiser l’Apple Vision Pro",
+      "url": "https://www.presse-citron.net/jai-essaye-les-snap-specs-les-lunettes-du-futur-qui-veulent-ringardiser-lapple-vision-pro/",
+      "publishedAt": "2026-12-08T09:00:29+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Aucun retard toléré : TeamViewer prend une mesure radicale contre les appareils non mis à jour après la découverte d’une faille de 10 sur 10",
+      "url": "https://www.numerama.com/cyberguerre/2395271-aucun-retard-tolere-teamviewer-prend-une-mesure-radicale-contre-les-appareils-non-mis-a-jour-apres-la-decouverte-dune-faille-de-10-sur-10.html",
+      "publishedAt": "2026-12-08T09:00:20+00:00"
     },
     {
       "source": "mac4ever",
@@ -230,12 +254,6 @@
       "title": "Mauvaise nouvelle pour Elon Musk : les fusées de Jeff Bezos viennent de lever 10 milliards de dollars pour une valorisation de 140 milliards de dollars",
       "url": "https://www.presse-citron.net/mauvaise-nouvelle-elon-musk-fusees-jeff-bezos-lever-10-milliards-de-dollars/",
       "publishedAt": "2026-12-08T08:30:22+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Nets rendent une bonne gifle aux Bulls",
-      "url": "https://www.basketusa.com/news/970157/les-nets-rendent-une-bonne-gifle-aux-bulls/",
-      "publishedAt": "2026-12-08T08:21:43+00:00"
     },
     {
       "source": "gnt",
@@ -380,6 +398,12 @@
       "title": "Corsair retire son watercooling Nautilus II des rayons : des fuites ont déjà abîmé des cartes graphiques",
       "url": "https://www.clubic.com/actualite-643225-corsair-retire-son-watercooling-nautilus-ii-des-rayons-des-fuites-ont-deja-abime-des-cartes-graphiques.html",
       "publishedAt": "2026-12-08T07:27:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Nets rendent une bonne gifle aux Bulls",
+      "url": "https://www.basketusa.com/news/970157/les-nets-rendent-une-bonne-gifle-aux-bulls/",
+      "publishedAt": "2026-12-08T07:21:43+00:00"
     },
     {
       "source": "gnt",
@@ -2750,42 +2774,6 @@
       "title": "Adieu Netflix : ce site propose 644 films gratuits disponibles dès aujourd’hui",
       "url": "https://www.presse-citron.net/adieu-netflix-ce-site-propose-644-films-gratuits-disponibles-des-aujourdhui/",
       "publishedAt": "2026-12-06T09:12:12+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "RAM DDR5 hors de prix : une chute des tarifs de 75 % prévue en 2028",
-      "url": "https://www.generation-nt.com/actualites/ram-ddr5-hors-prix-chute-tarifs-2028-2085439",
-      "publishedAt": "2026-12-06T09:10:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Les propriétaires ne vont pas aimer : c’est quoi ce PPPT, cette nouvelle obligation qui va faire très mal au porte-monnaie ?",
-      "url": "https://www.presse-citron.net/les-proprietaires-ne-vont-pas-aimer-cest-quoi-ce-pppt-cette-nouvelle-obligation-qui-va-faire-tres-mal-au-porte-monnaie/",
-      "publishedAt": "2026-12-06T09:08:22+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Si le numéro qui appelle commence par un de ces 4 chiffres, bloquez le immédiatement : c’est du spam",
-      "url": "https://www.presse-citron.net/si-le-numero-qui-appelle-commence-par-un-de-ces-4-chiffres-bloquez-le-immediatement-cest-du-spam/",
-      "publishedAt": "2026-12-06T09:06:25+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avengers Doomsday : qui sont les Sorcières Latvériennes et pourquoi sont-elles cruciales ?",
-      "url": "https://www.journaldugeek.com/2026/12/06/avengers-doomsday-qui-sont-les-sorcieres-latveriennes-et-pourquoi-sont-elles-cruciales/",
-      "publishedAt": "2026-12-06T09:04:20+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Les 10 meilleures séries de 2026 selon les experts du cinéma",
-      "url": "https://www.iphon.fr/post/meilleures-serie-2026-classement-afi-apple-tv",
-      "publishedAt": "2026-12-06T09:02:23+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "DirectX 12 ouvre le rendu par IA aux GeForce, Radeon et Arc : la fin du chacun pour soi ?",
-      "url": "https://www.clubic.com/actualite-642937-directx-12-ouvre-le-rendu-par-ia-aux-geforce-radeon-et-arc-la-fin-du-chacun-pour-soi.html",
-      "publishedAt": "2026-12-06T09:02:00+00:00"
     },
     {
       "source": "boulet",
