@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:50:42.985900+00:00",
+  "generatedAt": "2026-12-08T06:01:06.837287+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-08T05:40:45.228474+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T05:50:42.985900+00:00"
+      "lastSuccessAt": "2026-12-08T06:01:06.837287+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "223 kilomètres creusés sous les Alpes : l’Europe construit le plus long tunnel ferroviaire du monde",
+      "url": "https://www.journaldugeek.com/2026/12/08/223-kilometres-creuses-sous-les-alpes-leurope-construit-le-plus-long-tunnel-ferroviaire-du-monde/",
+      "publishedAt": "2026-12-08T06:00:02+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Un seul chargeur pour le portable, le téléphone et les écouteurs : l'Anker Nano II 65 W tombe à 19,75€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-643114-un-seul-chargeur-pour-le-portable-le-telephone-et-les-ecouteurs-l-anker-nano-ii-65-w-tombe-a-19-75-chez-amazon.html",
+      "publishedAt": "2026-12-08T06:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "LG Energy Solution a arrêté ses usines après une cyberattaque",
+      "url": "https://www.clubic.com/actualite-643219-lg-energy-solution-cyberattaque-usines-batteries-arretees.html",
+      "publishedAt": "2026-12-08T06:00:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cartes cadeaux piratées : une vague mondiale de cyberattaques dopées à l’IA actuellement en cours",
@@ -143,7 +161,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Miami goûte à la furia de Tyrese Haliburton !",
+      "title": "Le Heat goûte à la furia de Tyrese Haliburton !",
       "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
       "publishedAt": "2026-12-08T05:43:39+00:00"
     },
