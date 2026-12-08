@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:10:41.048887+00:00",
+  "generatedAt": "2026-12-08T14:20:40.223118+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T14:10:41.048887+00:00"
+      "lastSuccessAt": "2026-12-08T14:20:40.223118+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Moins de 100€ pour ce ventilateur de plafond OSRAM à LED chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-643327-moins-de-100-pour-ce-ventilateur-de-plafond-osram-a-led-chez-amazon.html",
+      "publishedAt": "2026-12-08T14:20:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Une manœuvre quasi hors de portée humaine : l’Ukraine affirme avoir abattu un Geran-5 de front grâce à un drone dopé à l’IA",
+      "url": "https://www.numerama.com/tech/2395747-une-manoeuvre-quasi-hors-de-portee-humaine-lukraine-affirme-avoir-abattu-un-geran-5-de-front-grace-a-un-drone-dope-a-lia.html",
+      "publishedAt": "2026-12-08T14:18:55+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Face ID encore plus rapide sur iPhone, Apple aurait trouvé une solution",
+      "url": "https://www.iphon.fr/post/face-id-iphone-apple-solution",
+      "publishedAt": "2026-12-08T14:16:46+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "La psychologie est très claire : les personnes qui marchent avec les mains derrière leur dos ne le font pas par réflexe, mais afin de favoriser le calme et la réflexion",
+      "url": "https://www.presse-citron.net/la-psychologie-est-tres-claire-les-personnes-qui-marchent-avec-les-mains-derriere-leur-dos-ne-le-font-pas-par-reflexe-mais-afin-de-favoriser-le-calme-et-la-reflexion/",
+      "publishedAt": "2026-12-08T14:09:03+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "L'ANSSI a confié un tunnel routier et le noyau Linux à des IA qui s'attribuent encore des réussites imaginaires",
       "url": "https://www.clubic.com/actualite-643321-l-anssi-a-confie-un-tunnel-routier-et-le-noyau-linux-a-des-ia-qui-s-attribuent-encore-des-reussites-imaginaires.html",
       "publishedAt": "2026-12-08T14:04:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Warriors, Raptors et Hawks à l’affût pour Anthony Davis",
+      "url": "https://www.basketusa.com/news/970350/les-warriors-raptors-et-hawks-a-laffut-pour-anthony-davis/",
+      "publishedAt": "2026-12-08T14:03:22+00:00"
     },
     {
       "source": "iphon",
@@ -1156,6 +1186,12 @@
       "publishedAt": "2026-12-08T07:10:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stephen Curry, ce « trésor national » si cher aux Warriors",
+      "url": "https://www.basketusa.com/news/970156/stephen-curry-ce-tresor-national/",
+      "publishedAt": "2026-12-08T07:09:11+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Cadeau de Noël : le casque antibruit Sony WH-1000XM6 est à 329,90€ sur AliExpress, expédié depuis la France",
       "url": "https://www.clubic.com/bons-plans-643120-cadeau-de-noel-le-casque-antibruit-sony-wh-1000xm6-est-a-329-90-sur-aliexpress-expedie-depuis-la-france.html",
@@ -1268,12 +1304,6 @@
       "title": "500 000 km sans aucun souci : c’est la voiture la plus solide d’après les contrôleurs techniques interrogés",
       "url": "https://www.presse-citron.net/500-000-km-sans-aucun-souci-cest-la-voiture-la-plus-solide-dapres-les-controleurs-techniques-interroges/",
       "publishedAt": "2026-12-08T06:09:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stephen Curry, ce « trésor national » si cher aux Warriors",
-      "url": "https://www.basketusa.com/news/970156/stephen-curry-ce-tresor-national/",
-      "publishedAt": "2026-12-08T06:09:11+00:00"
     },
     {
       "source": "macg",
@@ -3242,12 +3272,6 @@
       "title": "Disney+ : les meilleurs films de Noël sur la plateforme avec des classiques, mais pas que",
       "url": "https://www.numerama.com/pop-culture/2391343-disney-les-meilleurs-film-de-noel-sur-la-plateforme-avec-des-classiques-mais-pas-que.html",
       "publishedAt": "2026-12-06T14:30:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le Parlement prépare le « Livret D », un placement défiscalisé à 3,5 % où l’épargne des Français pourrait financer la dette",
-      "url": "https://www.presse-citron.net/le-parlement-prepare-le-livret-d-un-placement-defiscalise-a-35-ou-lepargne-des-francais-pourrait-financer-la-dette/",
-      "publishedAt": "2026-12-06T14:18:13+00:00"
     }
   ]
 }
