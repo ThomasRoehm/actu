@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:01:07.546271+00:00",
+  "generatedAt": "2026-12-08T13:10:41.368413+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:01:07.546271+00:00"
+      "lastSuccessAt": "2026-12-08T13:10:41.368413+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "WireGuard v2 : le créateur du protocole VPN travaille officiellement à sa transition post-quantique",
+      "url": "https://www.clubic.com/actualite-643342-wireguard-v2-le-createur-du-protocole-vpn-travaille-officiellement-a-sa-transition-post-quantique.html",
+      "publishedAt": "2026-12-08T13:01:00+00:00"
+    },
     {
       "source": "presse",
       "title": "Électricité : voici à quelle heure il faut lancer sa machine à laver pour faire de grosses économies en décembre 2026",
@@ -3170,18 +3176,6 @@
       "title": "[NCAA] Finale Conf. – Georgia dominant, la surprise Wake Forest",
       "url": "https://touchdownactu.com/362248/ncaa-finale-conf-georgia-dominant-la-surprise-wake-forest/",
       "publishedAt": "2026-12-06T13:12:48+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Mais que faut-il faire pour virer un grand patron de l’IA ?",
-      "url": "https://www.mac4ever.com/ia/199468-mais-que-faut-il-faire-pour-virer-un-grand-patron-de-l-ia",
-      "publishedAt": "2026-12-06T13:05:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 27.3, AirTag, cybersécurité… voici les 6 articles les plus lus cette semaine sur iPhon.fr",
-      "url": "https://www.iphon.fr/post/recapitulatif-top-articles-semaine-49-2026",
-      "publishedAt": "2026-12-06T13:03:14+00:00"
     }
   ]
 }
