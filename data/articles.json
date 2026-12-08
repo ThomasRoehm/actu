@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:40:39.631895+00:00",
+  "generatedAt": "2026-12-08T13:50:38.142292+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
+      "lastSuccessAt": "2026-12-08T13:50:38.142292+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "8 nouveaux EPR2 annoncés par Macron en France : où seront construits ces nouveaux réacteurs ? (carte)",
+      "url": "https://www.numerama.com/sciences/2395711-8-nouveaux-epr2-annonces-par-macron-en-france-ou-seront-construits-ces-nouveaux-reacteurs-carte.html",
+      "publishedAt": "2026-12-08T13:46:22+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Vous attendez le nouveau Professeur Layton ? Voici l’heure à laquelle vous pourrez y jouer",
+      "url": "https://www.numerama.com/pop-culture/2395705-vous-attendez-le-nouveau-professeur-layton-voici-lheure-a-laquelle-vous-pourrez-y-jouer.html",
+      "publishedAt": "2026-12-08T13:44:46+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le jeu Marvel’s Iron Man a-t-il utilisé l’IA ? EA dans la sauce",
+      "url": "https://www.journaldugeek.com/2026/12/08/le-jeu-marvels-iron-man-a-t-il-utilise-lia-ea-dans-la-sauce/",
+      "publishedAt": "2026-12-08T13:31:35+00:00"
+    },
     {
       "source": "presse",
       "title": "Cette alternative gratuite à Microsoft Word et Excel annonce un record de téléchargements : pour LibreOffice, les gens réalisent enfin qu’ils ont fait de “mauvais choix”",
@@ -701,7 +719,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Pour Tyrese Haliburton, un doigt d’honneur de soulagement ?",
+      "title": "Pour Tyrese Haliburton, un doigt d’honneur… de soulagement ?",
       "url": "https://www.basketusa.com/news/970170/tyrese-haliburton-un-doigt-dhonneur-en-guise-de-soulagement/",
       "publishedAt": "2026-12-08T09:30:43+00:00"
     },
@@ -3194,12 +3212,6 @@
       "title": "Ça y est, l’électrique dépasse l’essence en Europe",
       "url": "https://www.journaldugeek.com/2026/12/06/ca-y-est-lelectrique-depasse-lessence-en-europe/",
       "publishedAt": "2026-12-06T14:00:34+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Nova Lake et Raptor Lake NEXT : deux générations de CPU Intel, mais un lancement commun ?",
-      "url": "https://www.clubic.com/actualite-642955-nova-lake-et-raptor-lake-next-deux-generations-de-cpu-intel-mais-un-lancement-commun.html",
-      "publishedAt": "2026-12-06T13:45:00+00:00"
     }
   ]
 }
