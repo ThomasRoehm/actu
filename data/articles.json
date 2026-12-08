@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:01:07.586061+00:00",
+  "generatedAt": "2026-12-08T18:10:38.536633+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:01:07.586061+00:00"
+      "lastSuccessAt": "2026-12-08T18:10:38.536633+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "C'est l'Américain SpaceX d'Elon Musk qui a lancé les nouveaux satellites OneWeb, rival européen de Starlink et Amazon",
+      "url": "https://www.clubic.com/actualite-643420-c-est-l-americain-spacex-d-elon-musk-qui-a-lance-les-nouveaux-satellites-oneweb-rival-europeen-de-starlink-et-amazon.html",
+      "publishedAt": "2026-12-08T18:08:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Une équipe de scientifiques a découvert que Stonehenge cachait encore un mystère vieux de 5 000 ans : malgré un siècle de recherches, il reste toujours entier",
+      "url": "https://www.presse-citron.net/equipe-scientifiques-decouvert-stonehenge-cachait-mystere-vieux-5-000-ans-malgre-siecle-recherches-entier/",
+      "publishedAt": "2026-12-08T18:02:34+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Canva lance Cora, un assistant IA qui fait rimer créativité et rentabilité",
+      "url": "https://www.clubic.com/actualite-643009-canva-lance-cora-un-puissant-nouvel-assistant-ia-qui-fait-rimer-creativite-et-rentabilité.html",
+      "publishedAt": "2026-12-08T18:01:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Canva officialise Cora, son IA gratuite, et encore plus intelligente",
+      "url": "https://www.journaldugeek.com/2026/12/08/canva-officialise-cora-son-ia-gratuite-et-encore-plus-intelligente/",
+      "publishedAt": "2026-12-08T18:00:44+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Les Freebox passent à la 5G pour les foyers privés de fibre sans payer plus cher",
@@ -164,6 +188,12 @@
       "title": "Charlotte Hornets – New York Knicks : paris joueurs, état des blessures et pronostic | NBA",
       "url": "https://www.basketusa.com/news/970412/charlotte-hornets-new-york-knicks-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
       "publishedAt": "2026-12-08T17:38:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Phoenix Suns – Oklahoma City Thunder : paris joueurs, état des blessures et pronostic | NBA",
+      "url": "https://www.basketusa.com/news/970420/phoenix-suns-oklahoma-city-thunder-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
+      "publishedAt": "2026-12-08T17:36:51+00:00"
     },
     {
       "source": "presse",
@@ -886,12 +916,6 @@
       "publishedAt": "2026-12-08T12:14:03+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
-      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
-      "publishedAt": "2026-12-08T12:11:37+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Fusées à la chaîne et data centers en orbite : Blue Origin lève 10 milliards de dollars pour changer de dimension",
       "url": "https://www.clubic.com/actualite-643303-fusees-a-la-chaine-et-data-centers-en-orbite-blue-origin-leve-10-milliards-de-dollars-pour-changer-de-dimension.html",
@@ -1058,6 +1082,12 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
+      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
+      "publishedAt": "2026-12-08T11:11:37+00:00"
     },
     {
       "source": "gnt",
@@ -3590,12 +3620,6 @@
       "title": "La physique standard pourrait expliquer à elle seule la trop mystérieuse énergie noire de l'Univers",
       "url": "https://www.generation-nt.com/actualites/energie-noire-sombre-modele-standard-explication-2085524",
       "publishedAt": "2026-12-06T18:25:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'Œil du Sahara serait 30 millions d'années plus vieux que ce que l'on pensait",
-      "url": "https://www.generation-nt.com/actualites/oeil-sahara-30-millions-annees-plus-vieux-2085556",
-      "publishedAt": "2026-12-06T18:10:01+00:00"
     }
   ]
 }
