@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:30:53.920527+00:00",
+  "generatedAt": "2026-12-08T13:40:39.631895+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T13:30:53.920527+00:00"
+      "lastSuccessAt": "2026-12-08T13:40:39.631895+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Cette alternative gratuite à Microsoft Word et Excel annonce un record de téléchargements : pour LibreOffice, les gens réalisent enfin qu’ils ont fait de “mauvais choix”",
+      "url": "https://www.presse-citron.net/alternative-gratuite-microsoft-word-excel-record-telechargements-libreoffice/",
+      "publishedAt": "2026-12-08T13:30:12+00:00"
+    },
     {
       "source": "numerama",
       "title": "Amazon fait passer le Nothing Headphone (a) sous les 100 €",
       "url": "https://www.numerama.com/tech/2395483-amazon-fait-passer-sous-les-100-e-le-nothing-headphone-a-un-casque-audio-au-design-original.html",
       "publishedAt": "2026-12-08T13:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Face à la montagne Wemby, les Grizzlies n’ont « rien à perdre »",
+      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/",
+      "publishedAt": "2026-12-08T13:26:41+00:00"
     },
     {
       "source": "mac4ever",
@@ -254,6 +266,12 @@
       "title": "OpenAI, Microsoft et Nvidia veulent faciliter le passage d’un agent IA à un autre",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/openai-microsoft-et-nvidia-veulent-faciliter-le-passage-dun-agent-ia-un-autre-312949",
       "publishedAt": "2026-12-08T12:14:03+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
+      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
+      "publishedAt": "2026-12-08T12:11:37+00:00"
     },
     {
       "source": "clubic",
@@ -422,12 +440,6 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
-      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
-      "publishedAt": "2026-12-08T11:11:37+00:00"
     },
     {
       "source": "gnt",
@@ -3188,12 +3200,6 @@
       "title": "Nova Lake et Raptor Lake NEXT : deux générations de CPU Intel, mais un lancement commun ?",
       "url": "https://www.clubic.com/actualite-642955-nova-lake-et-raptor-lake-next-deux-generations-de-cpu-intel-mais-un-lancement-commun.html",
       "publishedAt": "2026-12-06T13:45:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Plus de peur que de mal pour Pelle Larsson ?",
-      "url": "https://www.basketusa.com/news/969591/plus-de-peur-que-de-mal-pour-pelle-larsson/",
-      "publishedAt": "2026-12-06T13:31:02+00:00"
     }
   ]
 }
