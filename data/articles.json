@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:01:07.412195+00:00",
+  "generatedAt": "2026-12-08T15:10:39.893510+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:01:07.412195+00:00"
+      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Intel envisagerait le retour de l'Hyper-Threading avec la génération Hammer Lake, pas avant 2029",
+      "url": "https://www.clubic.com/actualite-643366-intel-envisagerait-le-retour-de-l-hyper-threading-avec-la-generation-hammer-lake-pas-avant-2029.html",
+      "publishedAt": "2026-12-08T15:08:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Le télescope Roman livre ses 7 premières images et dépasse déjà Hubble",
       "url": "https://www.mac4ever.com/divers/199556-le-telescope-roman-livre-ses-7-premieres-images-et-depasse-deja-hubble",
       "publishedAt": "2026-12-08T15:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Temps de travail : si vous êtes aux 35h, on a une bonne nouvelle, votre salaire pourrait bien augmenter",
+      "url": "https://www.presse-citron.net/temps-de-travail-si-vous-etes-aux-35h-on-a-une-bonne-nouvelle-votre-salaire-pourrait-bien-augmenter/",
+      "publishedAt": "2026-12-08T15:00:31+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Ce message vocal piégé suffisait pour pirater les utilisateurs de Telegram : voici la seule façon de vous protéger",
+      "url": "https://www.journaldugeek.com/2026/12/08/ce-message-vocal-piege-suffisait-pour-pirater-les-utilisateurs-de-telegram-voici-la-seule-facon-de-vous-proteger/",
+      "publishedAt": "2026-12-08T15:00:12+00:00"
     },
     {
       "source": "basketusa",
@@ -3296,24 +3314,6 @@
       "title": "OVHcloud et Mistral AI : comment bâtir une souveraineté technologique européenne quand les intérêts de ceux qui la défendent divergent ?",
       "url": "https://www.clubic.com/dossier-642565-ovhcloud-et-mistral-ai-comment-batir-une-souverainete-technologique-europeenne-quand-les-interets-de-ceux-qui-la-defendent-divergent.html",
       "publishedAt": "2026-12-06T15:18:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La Nasa dévoile un modèle BridgeRNA pour la recherche médicale",
-      "url": "https://www.generation-nt.com/actualites/nasa-bridgerna-modele-ia-recherche-medicale-donnees-biologiques-2085450",
-      "publishedAt": "2026-12-06T15:10:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le monde croule sous les batteries usagées et personne ne sait pas quoi en faire",
-      "url": "https://www.journaldugeek.com/2026/12/06/le-monde-croule-sous-les-batteries-usagees-et-personne-ne-sait-pas-quoi-en-faire/",
-      "publishedAt": "2026-12-06T15:02:40+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Retrouvez toutes nos sélections de jeux de l’année 2026",
-      "url": "https://www.iphon.fr/post/selections-meilleurs-jeux-annee-2026",
-      "publishedAt": "2026-12-06T15:01:23+00:00"
     }
   ]
 }
