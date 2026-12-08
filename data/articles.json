@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:30:56.102045+00:00",
+  "generatedAt": "2026-12-08T19:40:36.805662+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T19:30:56.102045+00:00"
+      "lastSuccessAt": "2026-12-08T19:40:36.805662+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Test du FireCuda Forge : le retour des disques durs hybrides n'est pas une bonne idée",
+      "url": "https://www.macg.co/tests/2026/12/test-du-firecuda-forge-le-retour-des-disques-durs-hybrides-nest-pas-une-bonne-idee-312881",
+      "publishedAt": "2026-12-08T19:30:00+00:00"
+    },
     {
       "source": "gnt",
       "title": "Android Auto s'offre enfin un thème clair et des widgets interactifs",
@@ -868,6 +874,12 @@
       "publishedAt": "2026-12-08T13:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Face à la montagne Wemby, les Grizzlies n’ont « rien à perdre »",
+      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/",
+      "publishedAt": "2026-12-08T13:26:41+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Apple Plans gagne encore sept villes françaises en Flyover",
       "url": "https://www.mac4ever.com/divers/199552-apple-plans-gagne-encore-sept-villes-francaises-en-flyover",
@@ -962,12 +974,6 @@
       "title": "Fuite Raptor Lake NEXT mobile : des CPU presque identiques aux Raptor Lake ?",
       "url": "https://www.clubic.com/actualite-643318-fuite-raptor-lake-next-mobile-des-cpu-presque-identiques-aux-raptor-lake.html",
       "publishedAt": "2026-12-08T12:27:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Face à la montagne Wemby, les Grizzlies n’ont « rien à perdre »",
-      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/",
-      "publishedAt": "2026-12-08T12:26:41+00:00"
     },
     {
       "source": "gnt",
@@ -3674,12 +3680,6 @@
       "title": "iOS doit mourir ? Vraiment ? La semaine Apple",
       "url": "https://www.macg.co/aapl/2026/12/ios-doit-mourir-vraiment-la-semaine-apple-312903",
       "publishedAt": "2026-12-06T19:50:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "50 ans d’Apple : merci de la part de toute l'équipe pour votre incroyable soutien !",
-      "url": "https://www.macg.co/macgeneration/2026/12/50-ans-dapple-plus-que-12-heures-pour-soffrir-notre-livre-avant-noel-312901",
-      "publishedAt": "2026-12-06T19:40:00+00:00"
     }
   ]
 }
