@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:40:39.475155+00:00",
+  "generatedAt": "2026-12-08T20:50:37.706729+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T20:40:39.475155+00:00"
+      "lastSuccessAt": "2026-12-08T20:50:37.706729+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Avec Nano Banana 3, Gemini veut marcher sur les plates-bandes de Photoshop",
+      "url": "https://www.macg.co/services/2026/12/avec-nano-banana-3-gemini-veut-marcher-sur-les-plates-bandes-de-photoshop-312965",
+      "publishedAt": "2026-12-08T20:40:44+00:00"
+    },
     {
       "source": "clubic",
       "title": "GTA 6 est jouable sans console sur certaines télés Samsung",
@@ -158,12 +164,6 @@
       "title": "Nothing Ear (note) : la marque dévoile des écouteurs enregistreurs pour les pros",
       "url": "https://www.generation-nt.com/actualites/nothing-ear-note-ecouteurs-ia-transcription-2085770",
       "publishedAt": "2026-12-08T19:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-08T19:37:49+00:00"
     },
     {
       "source": "macg",
@@ -218,6 +218,12 @@
       "title": "Des chercheurs en sécurité analysent une multiprise suspecte et trouvent une caméra cachée dedans",
       "url": "https://www.macg.co/ailleurs/2026/12/des-chercheurs-en-securite-analysent-une-multiprise-suspecte-et-trouvent-une-camera-cachee-dedans-312961",
       "publishedAt": "2026-12-08T18:40:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-08T18:37:49+00:00"
     },
     {
       "source": "jdg",
@@ -922,6 +928,12 @@
       "publishedAt": "2026-12-08T13:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Face à la montagne Wemby, les Grizzlies n’ont « rien à perdre »",
+      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/",
+      "publishedAt": "2026-12-08T13:26:41+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Apple Plans gagne encore sept villes françaises en Flyover",
       "url": "https://www.mac4ever.com/divers/199552-apple-plans-gagne-encore-sept-villes-francaises-en-flyover",
@@ -1018,12 +1030,6 @@
       "publishedAt": "2026-12-08T12:27:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Face à la montagne Wemby, les Grizzlies n’ont « rien à perdre »",
-      "url": "https://www.basketusa.com/news/970293/face-a-la-montagne-wemby-les-grizzlies-nont-vraiment-rien-a-perdre/",
-      "publishedAt": "2026-12-08T12:26:41+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Les Freebox disponibles en 5G pour les foyers non fibrés",
       "url": "https://www.generation-nt.com/actualites/freebox-5g-kit-foyers-non-fibres-free-2085708",
@@ -1046,12 +1052,6 @@
       "title": "OpenAI, Microsoft et Nvidia veulent faciliter le passage d’un agent IA à un autre",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/openai-microsoft-et-nvidia-veulent-faciliter-le-passage-dun-agent-ia-un-autre-312949",
       "publishedAt": "2026-12-08T12:14:03+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
-      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
-      "publishedAt": "2026-12-08T12:11:37+00:00"
     },
     {
       "source": "clubic",
@@ -1220,6 +1220,12 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
+      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
+      "publishedAt": "2026-12-08T11:11:37+00:00"
     },
     {
       "source": "gnt",
