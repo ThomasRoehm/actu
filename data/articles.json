@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:10:39.893510+00:00",
+  "generatedAt": "2026-12-08T15:20:40.135565+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T15:10:39.893510+00:00"
+      "lastSuccessAt": "2026-12-08T15:20:40.135565+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Voilà les villes qui vont accueillir les huit nouveaux EPR2. Bientôt un près de chez vous ?",
+      "url": "https://www.mac4ever.com/ecotech/199563-voila-les-villes-qui-vont-accueillir-les-huit-nouveaux-epr2-bientot-un-pres-de-chez-vous",
+      "publishedAt": "2026-12-08T15:15:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Emmanuel Macron annonce la construction de 8 nouveaux réacteurs nucléaires en France : voici les sites retenus",
+      "url": "https://www.presse-citron.net/emmanuel-macron-annonce-la-construction-de-8-nouveaux-reacteurs-nucleaires-en-france-voici-les-sites-retenus/",
+      "publishedAt": "2026-12-08T15:11:45+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "L'iPad Air M4 en promo : jusqu'à -130€, évitez l'augmentation des prix d'Apple !",
+      "url": "https://www.mac4ever.com/ipad/199564-l-ipad-air-m4-en-promo-jusqu-a-130-evitez-l-augmentation-des-prix-d-apple",
+      "publishedAt": "2026-12-08T15:11:34+00:00"
+    },
     {
       "source": "clubic",
       "title": "Intel envisagerait le retour de l'Hyper-Threading avec la génération Hammer Lake, pas avant 2029",
@@ -3308,12 +3326,6 @@
       "title": "Survie extrême : les tardigrades peuvent résister un millénaire sur Mars à l'abri des radiations",
       "url": "https://www.generation-nt.com/actualites/mars-tardigrades-dessication-survie-mille-ans-2085544",
       "publishedAt": "2026-12-06T15:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "OVHcloud et Mistral AI : comment bâtir une souveraineté technologique européenne quand les intérêts de ceux qui la défendent divergent ?",
-      "url": "https://www.clubic.com/dossier-642565-ovhcloud-et-mistral-ai-comment-batir-une-souverainete-technologique-europeenne-quand-les-interets-de-ceux-qui-la-defendent-divergent.html",
-      "publishedAt": "2026-12-06T15:18:00+00:00"
     }
   ]
 }
