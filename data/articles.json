@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:20:36.968753+00:00",
+  "generatedAt": "2026-12-08T18:30:54.129443+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T18:20:36.968753+00:00"
+      "lastSuccessAt": "2026-12-08T18:30:54.129443+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Lego intègre de véritables mécanismes fonctionnels imprimés en 3D dans ses briques",
+      "url": "https://www.generation-nt.com/actualites/lego-impression-3d-mecanisme-engrenage-horloge-2085748",
+      "publishedAt": "2026-12-08T18:20:01+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Jensen Huang reconnaît que des puces sont passées en Chine illégalement, le scandale NVIDIA s’aggrave, l’action perd 46 %",
+      "url": "https://www.journaldugeek.com/2026/12/08/jensen-huang-reconnait-que-des-puces-sont-passees-en-chine-illegalement-le-scandale-nvidia-saggrave-laction-perd-46/",
+      "publishedAt": "2026-12-08T18:16:07+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Il y a 15 ans, la NBA privait les Lakers du duo Kobe Bryant – Chris Paul",
@@ -164,6 +176,12 @@
       "title": "Canva officialise Cora, son IA gratuite, et encore plus intelligente",
       "url": "https://www.journaldugeek.com/2026/12/08/canva-officialise-cora-son-ia-gratuite-et-encore-plus-intelligente/",
       "publishedAt": "2026-12-08T18:00:44+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "James Russell est mort à 95 ans : il avait posé les bases du CD sans toucher un centime",
+      "url": "https://www.generation-nt.com/actualites/james-russell-mort-95-ans-bases-cd-sans-centime-2085654",
+      "publishedAt": "2026-12-08T18:00:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -3620,12 +3638,6 @@
       "title": "Programme du soir | Devin Booker et Kevin Durant à l’heure européenne",
       "url": "https://www.basketusa.com/news/969754/programme-du-soir-devin-booker-et-kevin-durant-a-lheure-europeenne/",
       "publishedAt": "2026-12-06T18:45:41+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La physique standard pourrait expliquer à elle seule la trop mystérieuse énergie noire de l'Univers",
-      "url": "https://www.generation-nt.com/actualites/energie-noire-sombre-modele-standard-explication-2085524",
-      "publishedAt": "2026-12-06T18:25:01+00:00"
     }
   ]
 }
