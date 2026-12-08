@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:30:52.789605+00:00",
+  "generatedAt": "2026-12-08T08:40:35.712633+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T08:30:52.789605+00:00"
+      "lastSuccessAt": "2026-12-08T08:40:35.712633+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "PhOLED bleu : LORDIN revendique 300 % de durée de vie en plus face à un émetteur de référence",
+      "url": "https://www.clubic.com/actualite-643234-pholed-bleu-lordin-revendique-300-de-duree-de-vie-en-plus-face-a-un-emetteur-de-reference.html",
+      "publishedAt": "2026-12-08T08:35:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "GTA 6 prépare peut-être une surprise pour Noël, et des joueurs ont déjà trouvé des indices",
+      "url": "https://www.numerama.com/pop-culture/2395243-gta-6-prepare-peut-etre-une-surprise-pour-noel-et-des-joueurs-ont-deja-trouve-des-indices.html",
+      "publishedAt": "2026-12-08T08:33:41+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Mauvaise nouvelle pour Elon Musk : les fusées de Jeff Bezos viennent de lever 10 milliards de dollars pour une valorisation de 140 milliards de dollars",
+      "url": "https://www.presse-citron.net/mauvaise-nouvelle-elon-musk-fusees-jeff-bezos-lever-10-milliards-de-dollars/",
+      "publishedAt": "2026-12-08T08:30:22+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Nets rendent une bonne gifle aux Bulls",
@@ -490,16 +508,16 @@
       "publishedAt": "2026-12-08T05:44:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le Heat goûte à la furia de Tyrese Haliburton !",
+      "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
+      "publishedAt": "2026-12-08T05:43:39+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Piratage EduConnect : les données de 3,7 millions d'élèves et de parents diffusées gratuitement en ligne",
       "url": "https://www.generation-nt.com/actualites/piratage-educonnect-donnees-3-7-millions-eleves-parents-gratuites-2085633",
       "publishedAt": "2026-12-08T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Heat goûte à la furia de Tyrese Haliburton !",
-      "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
-      "publishedAt": "2026-12-08T04:43:39+00:00"
     },
     {
       "source": "macg",
@@ -2708,12 +2726,6 @@
       "title": "Sans Cade Cunningham, Ausar Thompson prend ses responsabilités",
       "url": "https://www.basketusa.com/news/969644/sans-cade-cunningham-ausar-thompson-prend-ses-responsabilites/",
       "publishedAt": "2026-12-06T08:43:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un géant des data centers a versé plus de 2 millions d’euros à Marcoussis",
-      "url": "https://www.clubic.com/actualite-642928-data4-marcoussis-mecenat-2-millions-euros-data-centers-bruit.html",
-      "publishedAt": "2026-12-06T08:36:00+00:00"
     },
     {
       "source": "boulet",
