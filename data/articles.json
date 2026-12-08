@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:10:40.405092+00:00",
+  "generatedAt": "2026-12-08T10:20:41.320616+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T10:10:40.405092+00:00"
+      "lastSuccessAt": "2026-12-08T10:20:41.320616+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Les cartes Raspberry Pi 5 gagnent (enfin) un mode veille, avec quelques contraintes",
+      "url": "https://www.macg.co/materiel/2026/12/les-cartes-raspberry-pi-5-gagnent-enfin-un-mode-veille-avec-quelques-contraintes-312945",
+      "publishedAt": "2026-12-08T10:16:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Près de 9 Français sur 10 veulent savoir quand une chanson est faite par une IA",
+      "url": "https://www.clubic.com/actualite-643240-pres-de-9-francais-sur-10-veulent-savoir-quand-une-chanson-est-faite-par-une-ia.html",
+      "publishedAt": "2026-12-08T10:15:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Après le Black Friday, Amazon remet ses Echo et Alexa Tablet à prix fous : 11 offres jusqu’à -63% avant Noël",
+      "url": "https://www.clubic.com/bons-plans-643255-apres-le-black-friday-amazon-remet-ses-echo-et-alexa-tablet-a-prix-fous-11-offres-jusqu-a--63-avant-noel.html",
+      "publishedAt": "2026-12-08T10:13:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "L'Apple TV 4K s'ouvre aux jeux PlayStation 2 sans avoir besoin de la dernière puce d'Apple",
+      "url": "https://www.clubic.com/actualite-643276-l-apple-tv-4k-s-ouvre-aux-jeux-playstation-2-sans-avoir-besoin-de-la-derniere-puce-d-apple.html",
+      "publishedAt": "2026-12-08T10:11:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "RØDE NTH-50 Wireless : le casque de studio sans fil garanti à vie, à 249 dollars",
       "url": "https://www.mac4ever.com/audio/199547-rode-nth-50-wireless-le-casque-de-studio-sans-fil-garanti-a-vie-a-249-dollars",
       "publishedAt": "2026-12-08T10:06:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Après Arcane, Fortiche s’attaque à VALORANT avec un court-métrage dont le premier teaser donne déjà des frissons",
+      "url": "https://www.journaldugeek.com/2026/12/08/apres-arcane-fortiche-sattaque-a-valorant-avec-un-court-metrage-dont-le-premier-teaser-donne-deja-des-frissons/",
+      "publishedAt": "2026-12-08T10:03:42+00:00"
     },
     {
       "source": "basketusa",
@@ -218,6 +248,12 @@
       "title": "Blue Origin lève plus de 10 milliards de dollars pour défier SpaceX",
       "url": "https://www.generation-nt.com/actualites/blue-origin-levee-fonds-10-milliards-dollars-new-glenn-2085689",
       "publishedAt": "2026-12-08T09:35:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "2FAuth - Vos codes 2FA servis par votre propre serveur",
+      "url": "https://korben.info/2fauth.html",
+      "publishedAt": "2026-12-08T09:35:00+00:00"
     },
     {
       "source": "jdg",
