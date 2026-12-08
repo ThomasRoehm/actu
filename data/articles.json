@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:20:41.142656+00:00",
+  "generatedAt": "2026-12-08T11:30:53.817683+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-08T11:20:41.142656+00:00"
+      "lastSuccessAt": "2026-12-08T11:30:53.817683+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Voici la Tensor Robocar, le taxi autonome qui efface volant et pédales dès que la conduite autonome s’active",
+      "url": "https://www.numerama.com/vroom/2395475-voici-la-tensor-robocar-le-taxi-autonome-qui-efface-volant-et-pedales-des-que-la-conduite-autonome-sactive.html",
+      "publishedAt": "2026-12-08T11:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Micron se retire du stockage des smartphones après avoir multiplié par 10 ses ventes de SSD pour les data centers IA",
+      "url": "https://www.clubic.com/actualite-643306-micron-se-retire-du-stockage-des-smartphones-apres-avoir-multiplie-par-10-ses-ventes-de-ssd-pour-les-data-centers-ia.html",
+      "publishedAt": "2026-12-08T11:21:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cette Switch 2 de 256 Go tombe à seulement 385,62€ pour Noël",
       "url": "https://www.clubic.com/bons-plans-643288-cette-switch-2-de-256-go-tombe-a-385-62-chez-aliexpress-pour-noel.html",
       "publishedAt": "2026-12-08T11:19:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Apple ouvre son premier Developer Center européen à Berlin",
+      "url": "https://www.macg.co/aapl/2026/12/apple-ouvre-son-premier-developer-center-europeen-berlin-312947",
+      "publishedAt": "2026-12-08T11:17:31+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Disques durs de 60 To : l'IA trouve l'alliage clé en 14 essais seulement",
+      "url": "https://www.generation-nt.com/actualites/disques-durs-60-to-ia-alliage-2085663",
+      "publishedAt": "2026-12-08T11:15:01+00:00"
     },
     {
       "source": "clubic",
@@ -158,6 +182,12 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'américium-241, le secret nucléaire d'Oklo pour réchauffer les rovers lunaires",
+      "url": "https://www.generation-nt.com/actualites/oklo-americium-241-combustible-nucleaire-rover-lunaire-2085704",
+      "publishedAt": "2026-12-08T11:05:01+00:00"
     },
     {
       "source": "tda",
@@ -412,6 +442,12 @@
       "publishedAt": "2026-12-08T09:31:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Tyrese Haliburton, un doigt d’honneur en guise de soulagement ?",
+      "url": "https://www.basketusa.com/news/970170/tyrese-haliburton-un-doigt-dhonneur-en-guise-de-soulagement/",
+      "publishedAt": "2026-12-08T09:30:43+00:00"
+    },
+    {
       "source": "clubic",
       "title": "TCL C89L : une mise à jour pourrait corriger trois défauts d'affichage en HDR",
       "url": "https://www.clubic.com/actualite-643264-tcl-c89l-une-mise-a-jour-pourrait-corriger-trois-defauts-d-affichage-en-hdr.html",
@@ -590,12 +626,6 @@
       "title": "Lunettes connectées : Xiaomi fait mieux que Meta sur ce point essentiel",
       "url": "https://www.journaldugeek.com/2026/12/08/lunettes-connectees-xiaomi-fait-mieux-que-meta-sur-ce-point-essentiel/",
       "publishedAt": "2026-12-08T08:32:10+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Tyrese Haliburton, un doigt d’honneur en guise de soulagement ?",
-      "url": "https://www.basketusa.com/news/970170/tyrese-haliburton-un-doigt-dhonneur-en-guise-de-soulagement/",
-      "publishedAt": "2026-12-08T08:30:43+00:00"
     },
     {
       "source": "presse",
@@ -3002,12 +3032,6 @@
       "title": "Cet animal minuscule au look de crêpe marine se déplace sans neurones ni muscles",
       "url": "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
       "publishedAt": "2026-12-06T11:31:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les blessures avaient fini par dégoûter Joel Embiid du basket",
-      "url": "https://www.basketusa.com/news/969577/les-blessures-avaient-fini-par-degouter-joel-embiid-du-basket/",
-      "publishedAt": "2026-12-06T11:27:36+00:00"
     }
   ]
 }
