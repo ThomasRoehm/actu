@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:10:43.612436+00:00",
+  "generatedAt": "2026-12-09T10:20:40.371074+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T10:10:43.612436+00:00"
+      "lastSuccessAt": "2026-12-09T10:20:40.371074+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Renault franchit le cap des 500 000 voitures électriques produites à Douai",
+      "url": "https://www.numerama.com/vroom/2396335-renault-franchit-le-cap-des-500-000-voitures-electriques-produites-a-douai.html",
+      "publishedAt": "2026-12-09T10:17:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Un doctorant utilise Claude pour chercher la Planète 9, il trouve une planète naine cachée dans des données astronomiques",
+      "url": "https://www.numerama.com/sciences/2396283-un-doctorant-utilise-claude-pour-chercher-la-planete-9-il-trouve-une-planete-naine-cachee-dans-des-donnees-astronomiques.html",
+      "publishedAt": "2026-12-09T10:16:11+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Deepfakes : l'outil de détection de ressemblance de YouTube arrive sur iPhone et Android",
+      "url": "https://www.clubic.com/actualite-643450-deepfakes-l-outil-de-detection-de-ressemblance-de-youtube-arrive-sur-iphone-et-android.html",
+      "publishedAt": "2026-12-09T10:16:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La foudre s’abat sur la KD 19",
+      "url": "https://www.basketusa.com/news/970443/la-foudre-sabat-sur-la-kd-19/",
+      "publishedAt": "2026-12-09T10:14:16+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+      "url": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
+      "publishedAt": "2026-12-09T10:11:14+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Vous dites « stop », l'agent IA continue puis affirme s'être arrêté, mais une étude a trouvé la parade",
+      "url": "https://www.clubic.com/actualite-643474-vous-dites-stop-l-agent-ia-continue-puis-affirme-s-etre-arrete-mais-une-etude-a-trouve-la-parade.html",
+      "publishedAt": "2026-12-09T10:11:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Lancé à 589,99 €, ce robot laveur Roborock passe sous les 300€ chez Amazon",
@@ -586,12 +622,6 @@
       "publishedAt": "2026-12-09T06:55:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
-      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
-      "publishedAt": "2026-12-09T06:51:01+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet écran portable se branche en un câble USB-C et coûte 59,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643330-cet-ecran-portable-yodoit-se-branche-en-un-cable-usb-c-et-coute-59-99-chez-amazon.html",
@@ -695,9 +725,9 @@
     },
     {
       "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T05:38:59+00:00"
+      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
+      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
+      "publishedAt": "2026-12-09T05:51:01+00:00"
     },
     {
       "source": "gnt",
@@ -710,6 +740,12 @@
       "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
       "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
       "publishedAt": "2026-12-09T04:57:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -740,12 +776,6 @@
       "title": "Nothing Ear (note) : la marque dévoile des écouteurs enregistreurs pour les pros",
       "url": "https://www.generation-nt.com/actualites/nothing-ear-note-ecouteurs-ia-transcription-2085770",
       "publishedAt": "2026-12-08T19:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-08T19:37:49+00:00"
     },
     {
       "source": "macg",
@@ -800,6 +830,12 @@
       "title": "Des chercheurs en sécurité analysent une multiprise suspecte et trouvent une caméra cachée dedans",
       "url": "https://www.macg.co/ailleurs/2026/12/des-chercheurs-en-securite-analysent-une-multiprise-suspecte-et-trouvent-une-camera-cachee-dedans-312961",
       "publishedAt": "2026-12-08T18:40:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-08T18:37:49+00:00"
     },
     {
       "source": "jdg",
@@ -3722,30 +3758,6 @@
       "title": "iOS est prêt pour sa révolution : une seule personne s’y oppose chez Apple",
       "url": "https://www.iphon.fr/post/ios-pret-revolution-une-seule-personne-oppose-apple",
       "publishedAt": "2026-12-07T10:22:23+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Votre iPhone Duo est fissuré ? Mauvaise nouvelle, Apple n’a plus assez d’écrans pour le réparer",
-      "url": "https://www.journaldugeek.com/2026/12/07/votre-iphone-duo-est-fissure-mauvaise-nouvelle-apple-na-plus-assez-decrans-pour-le-reparer/",
-      "publishedAt": "2026-12-07T10:18:04+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Une prouesse technique : Tianwen-2 a réussi à récolter un échantillon sur un astéroïde avec une méthode jamais vue",
-      "url": "https://www.numerama.com/sciences/2394271-une-prouesse-technique-tianwen-2-a-reussi-a-recolter-un-echantillon-sur-un-asteroide-avec-une-methode-jamais-vue.html",
-      "publishedAt": "2026-12-07T10:18:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Microcontrôland, le pays de 120 cerveaux artificiels créé par un Normand pour expliquer l'IA à son fils, a déjà connu deux révolutions",
-      "url": "https://www.clubic.com/actualite-642877-ce-normand-voulait-expliquer-l-ia-a-son-fils-il-a-cree-un-pays-de-120-cerveaux-artificiels-et-deux-revolutions.html",
-      "publishedAt": "2026-12-07T10:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cyberattaque chez LG Energy Solution : la production mondiale de batteries électriques paralysée",
-      "url": "https://www.generation-nt.com/actualites/lg-energy-solution-cyberattaque-production-batteries-electriques-2085618",
-      "publishedAt": "2026-12-07T10:15:01+00:00"
     }
   ]
 }
