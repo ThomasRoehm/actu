@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:10:46.168108+00:00",
+  "generatedAt": "2026-12-09T13:20:42.549306+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:10:46.168108+00:00"
+      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le géant européen ASML s'oppose au MATCH Act et s'inquiète des restrictions pour toute l'industrie des puces",
+      "url": "https://www.clubic.com/actualite-643573-le-geant-europeen-asml-s-oppose-au-match-act-et-s-inquiete-des-restrictions-pour-toute-l-industrie-des-puces.html",
+      "publishedAt": "2026-12-09T13:16:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Apple conteste devant la justice européenne son amende de 1,84 milliard d’euros liée à Spotify",
+      "url": "https://www.clubic.com/actualite-643576-apple-conteste-devant-la-justice-europeenne-son-amende-de-2-milliards-de-dollars-liee-a-spotify.html",
+      "publishedAt": "2026-12-09T13:11:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Recherches Google 2026 : qu’est-ce qui a le plus fait réagir les Français ?",
@@ -3740,24 +3752,6 @@
       "title": "z86 - Le Pentium Pro est de retour sur FPGA",
       "url": "https://korben.info/pentium-pro-fpga-z86.html",
       "publishedAt": "2026-12-07T13:21:56+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La mégafusion Tesla-SpaceX tombe officiellement à l’eau : voici ce qui a tué les négociations",
-      "url": "https://www.presse-citron.net/la-megafusion-tesla-spacex-tombe-officiellement-a-leau-voici-ce-qui-a-tue-les-negociations/",
-      "publishedAt": "2026-12-07T13:19:29+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Mercedes brevette de fausses flammes d'échappement pour ses voitures électriques",
-      "url": "https://www.generation-nt.com/actualites/mercedes-brevette-fausses-flammes-echappement-voitures-electriques-2085603",
-      "publishedAt": "2026-12-07T13:15:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Avengers Doomsday : ce personnage que tout le monde pensait abandonné devrait revenir",
-      "url": "https://www.numerama.com/pop-culture/2394403-un-heros-quon-croyait-abandonne-a-lair-de-revenir-dans-avengers-doomsday.html",
-      "publishedAt": "2026-12-07T13:13:00+00:00"
     }
   ]
 }
