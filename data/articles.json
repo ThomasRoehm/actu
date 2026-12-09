@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:40:38.365011+00:00",
+  "generatedAt": "2026-12-09T13:50:43.032462+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:40:38.365011+00:00"
+      "lastSuccessAt": "2026-12-09T13:50:43.032462+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
+      "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
+      "publishedAt": "2026-12-09T13:50:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Windows 11 pourrait enfin adapter son thème et son fond d'écran à l'heure de la journée",
+      "url": "https://www.clubic.com/actualite-643594-windows-11-pourrait-enfin-adapter-son-theme-et-son-fond-d-ecran-a-l-heure-de-la-journee.html",
+      "publishedAt": "2026-12-09T13:47:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Ligue 1 : beIN Sports rafle tout le championnat, et Disney+ repart bredouille",
+      "url": "https://www.journaldugeek.com/2026/12/09/ligue-1-bein-sports-rafle-tout-le-championnat-et-disney-repart-bredouille/",
+      "publishedAt": "2026-12-09T13:43:37+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "GTA VI jouable sur les TV Samsung sans console, via l'application Xbox",
@@ -502,12 +520,6 @@
       "publishedAt": "2026-12-09T10:52:48+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
-      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
-      "publishedAt": "2026-12-09T10:46:00+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet aspirateur balai Rowenta X-Pert 6.60 passe sous les 100€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643498-cet-aspirateur-balai-rowenta-x-pert-6-60-passe-sous-les-100-chez-amazon.html",
@@ -599,7 +611,7 @@
     },
     {
       "source": "clubic",
-      "title": "Vous dites « stop », l'agent IA continue puis affirme s'être arrêté, mais une étude a trouvé la parade",
+      "title": "Des agents IA continuent de modifier des données après un ordre d’arrêt, selon une étude",
       "url": "https://www.clubic.com/actualite-643474-vous-dites-stop-l-agent-ia-continue-puis-affirme-s-etre-arrete-mais-une-etude-a-trouve-la-parade.html",
       "publishedAt": "2026-12-09T10:11:00+00:00"
     },
@@ -662,6 +674,12 @@
       "title": "OpenAI lance Dotmail, un concurrent de Gmail réservé aux dots (ses agents IA)",
       "url": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html",
       "publishedAt": "2026-12-09T09:48:19+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
+      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
+      "publishedAt": "2026-12-09T09:46:00+00:00"
     },
     {
       "source": "numerama",
@@ -1156,12 +1174,6 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
@@ -1178,6 +1190,12 @@
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
     },
     {
       "source": "macg",
@@ -3746,18 +3764,6 @@
       "title": "Tesla et SpaceX renoncent à leur méga-fusion : même Elon Musk n'a pas réussi à se mettre d'accord avec lui-même",
       "url": "https://www.clubic.com/actualite-643129-tesla-et-spacex-renoncent-a-leur-mega-fusion-meme-elon-musk-n-a-pas-reussi-a-se-mettre-d-accord-avec-lui-meme.html",
       "publishedAt": "2026-12-07T13:52:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Coup de tonnerre pour Elon Musk : la plus grande fusion de l’histoire tombe à l’eau",
-      "url": "https://www.journaldugeek.com/2026/12/07/coup-de-tonnerre-pour-elon-musk-la-plus-grande-fusion-de-lhistoire-tombe-a-leau/",
-      "publishedAt": "2026-12-07T13:46:05+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Une semaine après notre test, la Galaxy Watch9 de Samsung tombe à 359€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-643102-une-semaine-apres-notre-test-la-galaxy-watch9-de-samsung-tombe-a-359-chez-amazon.html",
-      "publishedAt": "2026-12-07T13:45:00+00:00"
     }
   ]
 }
