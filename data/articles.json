@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:10:40.581498+00:00",
+  "generatedAt": "2026-12-09T09:20:39.359827+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T09:10:40.581498+00:00"
+      "lastSuccessAt": "2026-12-09T09:20:39.359827+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Cybersécurité : Londres annonce investir une somme gigantesque, à des années-lumière de Paris",
+      "url": "https://www.clubic.com/actualite-643477-cybersecurite-londres-annonce-investir-une-somme-gigantesque-a-des-annees-lumiere-de-paris.html",
+      "publishedAt": "2026-12-09T09:19:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cartes graphiques : les ventes chutent de 10 % au pire moment, et la facture pourrait encore grimper en 2027",
+      "url": "https://www.clubic.com/actualite-643459-cartes-graphiques-les-ventes-chutent-de-10-au-pire-moment-et-la-facture-pourrait-encore-grimper-en-2027.html",
+      "publishedAt": "2026-12-09T09:16:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Rendre Claude aussi difficile que possible à détourner » : Anthropic décide de brider ses IA haut de gamme et entretient la crainte d’un chiffrement cassé",
+      "url": "https://www.numerama.com/cyberguerre/2396151-rendre-claude-aussi-difficile-que-possible-a-detourner-anthropic-decide-de-brider-ses-ia-haut-de-gamme-et-entretient-la-crainte-dun-chiffrement-casse.html",
+      "publishedAt": "2026-12-09T09:15:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "On a visité le laboratoire secret d’Apple à Grenoble où sont conçus les futurs iPhone",
       "url": "https://www.numerama.com/tech/2395675-on-a-visite-le-laboratoire-secret-dapple-a-grenoble-ou-sont-concus-les-futurs-iphone.html",
       "publishedAt": "2026-12-09T09:10:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Guide d'achat : quel écran pour quel Mac, du MacBook Neo au Mac mini ?",
+      "url": "https://www.macg.co/services/2026/12/guide-dachat-quel-ecran-benq-ma-pour-quel-mac-du-macbook-neo-au-mac-mini-312925",
+      "publishedAt": "2026-12-09T09:05:09+00:00"
     },
     {
       "source": "mac4ever",
@@ -514,12 +538,6 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
@@ -536,6 +554,12 @@
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
     },
     {
       "source": "macg",
@@ -3716,24 +3740,6 @@
       "title": "Luka Doncic a dû serrer les dents sur le parquet du Thunder",
       "url": "https://www.basketusa.com/news/969849/luka-doncic-a-du-serrer-les-dents-sur-le-parquet-du-thunder/",
       "publishedAt": "2026-12-07T09:24:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Avec Shiyan-33, la Chine teste un tir d'arme spatiale contre un missile en vol",
-      "url": "https://www.generation-nt.com/actualites/chine-shiyan-33-satellite-destruction-missile-2085607",
-      "publishedAt": "2026-12-07T09:20:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Vos virements bloqués six jours pendant les fêtes : voici comment éviter le piège",
-      "url": "https://www.journaldugeek.com/2026/12/07/vos-virements-bloques-six-jours-pendant-les-fetes-voici-comment-eviter-le-piege/",
-      "publishedAt": "2026-12-07T09:16:11+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Intel confirme un bug de l'Hyper-Threading sans aucun correctif matériel",
-      "url": "https://www.generation-nt.com/actualites/intel-bug-hyper-threading-sans-correctif-2085589",
-      "publishedAt": "2026-12-07T09:11:57+00:00"
     }
   ]
 }
