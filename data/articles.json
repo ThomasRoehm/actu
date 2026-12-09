@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:30:54.239422+00:00",
+  "generatedAt": "2026-12-09T18:40:36.966207+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:30:54.239422+00:00"
+      "lastSuccessAt": "2026-12-09T18:40:36.966207+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Amazon relance ses robots livreurs, et cette fois ils grimpent vos escaliers",
+      "url": "https://www.mac4ever.com/domotique/199602-amazon-relance-ses-robots-livreurs-et-cette-fois-ils-grimpent-vos-escaliers",
+      "publishedAt": "2026-12-09T18:39:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "MaPrimeRénov’ ne financera plus les travaux au coup par coup",
@@ -1684,12 +1690,6 @@
       "publishedAt": "2026-12-09T06:55:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
-      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
-      "publishedAt": "2026-12-09T06:51:01+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet écran portable se branche en un câble USB-C et coûte 59,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643330-cet-ecran-portable-yodoit-se-branche-en-un-cable-usb-c-et-coute-59-99-chez-amazon.html",
@@ -1784,6 +1784,12 @@
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
       "publishedAt": "2026-12-09T05:55:49+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
+      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
+      "publishedAt": "2026-12-09T05:51:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3788,18 +3794,6 @@
       "title": "iOS 27.3, macOS 27.3 et watchOS 27.3 en approche : les RC sont en ligne",
       "url": "https://www.mac4ever.com/divers/199540-ios-27-3-macos-27-3-et-watchos-27-3-en-approche-les-rc-sont-en-ligne",
       "publishedAt": "2026-12-07T18:45:05+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Divinity : Larian Studios promet un jeu si libre que Baldur's Gate 3 paraîtra « presque linéaire »",
-      "url": "https://www.generation-nt.com/actualites/divinity-larian-studios-jeu-libre-baldurs-gate-3-presque-lineaire-2085604",
-      "publishedAt": "2026-12-07T18:40:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "La chute de l’U.R.S.S. avait été en partie anticipée dans le film Star Trek 6 : Terre inconnue",
-      "url": "https://www.journaldugeek.com/2026/12/07/chute-lu-r-s-s-avait-ete-anticipee-dans-film-star-trek-6-terre-inconnue/",
-      "publishedAt": "2026-12-07T18:33:03+00:00"
     }
   ]
 }
