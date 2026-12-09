@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:30:58.706133+00:00",
+  "generatedAt": "2026-12-09T19:40:39.170178+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T19:30:58.706133+00:00"
+      "lastSuccessAt": "2026-12-09T19:40:39.170178+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Arrêt du permis rose : il ne sera bientôt plus valide, voici la date limite pour le faire changer",
+      "url": "https://www.presse-citron.net/arret-du-permis-rose-il-ne-sera-bientot-plus-valide-voici-la-date-limite-pour-le-faire-changer/",
+      "publishedAt": "2026-12-09T19:35:49+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Jusqu’à 165 000 dollars pour arrêter de jouer à GTA VI : la folie des cures anti-jeux vidéo",
+      "url": "https://www.journaldugeek.com/2026/12/09/jusqua-165-000-dollars-pour-arreter-de-jouer-a-gta-vi-la-folie-des-cures-anti-jeux-video/",
+      "publishedAt": "2026-12-09T19:33:56+00:00"
+    },
     {
       "source": "gnt",
       "title": "Skydance veut rivaliser avec l'audience mondiale de YouTube",
@@ -670,6 +682,12 @@
       "publishedAt": "2026-12-09T14:49:49+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Jalen Brunson désigné sportif de l’année 2026 par « TIME »",
+      "url": "https://www.basketusa.com/news/970665/jalen-brunson-elu-sportif-de-lannee-2026-par-time/",
+      "publishedAt": "2026-12-09T14:47:26+00:00"
+    },
+    {
       "source": "numerama",
       "title": "Harry Potter : Lionel Messi fait officiellement du Quidditch pour la série HBO",
       "url": "https://www.numerama.com/pop-culture/2396709-harry-potter-lionel-messi-fait-officiellement-du-quidditch-pour-la-serie-hbo.html",
@@ -800,12 +818,6 @@
       "title": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
       "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
       "publishedAt": "2026-12-09T13:50:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jalen Brunson désigné sportif de l’année 2026 par « TIME »",
-      "url": "https://www.basketusa.com/news/970665/jalen-brunson-elu-sportif-de-lannee-2026-par-time/",
-      "publishedAt": "2026-12-09T13:47:26+00:00"
     },
     {
       "source": "clubic",
@@ -3800,18 +3812,6 @@
       "title": "Amazon teste les commentaires d’auteur dans son appli Kindle",
       "url": "https://www.clubic.com/actualite-643210-amazon-kindle-notes-auteur-beta-ios.html",
       "publishedAt": "2026-12-07T19:45:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Stephen Curry de retour face aux Pelicans ?",
-      "url": "https://www.basketusa.com/news/970089/programme-du-soir-stephen-curry-de-retour-face-aux-pelicans/",
-      "publishedAt": "2026-12-07T19:37:58+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Les anneaux de pouvoir saison 4 : date de sortie, casting et intrigue… voici tout ce que l’on sait déjà sur le retour de la série",
-      "url": "https://www.journaldugeek.com/dossier/les-anneaux-de-pouvoir-saison-4-date-de-sortie-casting-et-intrigue-voici-tout-ce-que-lon-sait-deja-sur-le-retour-de-la-serie/",
-      "publishedAt": "2026-12-07T19:34:32+00:00"
     }
   ]
 }
