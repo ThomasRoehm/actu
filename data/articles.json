@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:40:40.033986+00:00",
+  "generatedAt": "2026-12-09T14:50:40.611831+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:40:40.033986+00:00"
+      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Idées cadeaux de Noël : 11 appareils Amazon jusqu'à -63 %, de l'Echo Dot à la Kids Tablet 11",
+      "url": "https://www.clubic.com/bons-plans-643255-apres-le-black-friday-amazon-remet-ses-echo-et-alexa-tablet-a-prix-fous-11-offres-jusqu-a--63-avant-noel.html",
+      "publishedAt": "2026-12-09T14:50:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "En visite en France, John Ternus rencontre l’astronaute Sophie Adenot",
+      "url": "https://www.macg.co/aapl/2026/12/en-visite-en-france-john-ternus-rencontre-lastronaute-sophie-adenot-312983",
+      "publishedAt": "2026-12-09T14:46:27+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Harry Potter : Lionel Messi fait officiellement du Quidditch pour la série HBO",
+      "url": "https://www.numerama.com/pop-culture/2396709-harry-potter-lionel-messi-fait-officiellement-du-quidditch-pour-la-serie-hbo.html",
+      "publishedAt": "2026-12-09T14:46:04+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "OWC USB4 Portable Dock : un seul câble pour brancher écrans, Ethernet et SSD sur votre Mac",
@@ -2531,12 +2549,6 @@
     },
     {
       "source": "clubic",
-      "title": "Après le Black Friday, Amazon remet ses Echo et Alexa Tablet à prix fous : 11 offres jusqu’à -63% avant Noël",
-      "url": "https://www.clubic.com/bons-plans-643255-apres-le-black-friday-amazon-remet-ses-echo-et-alexa-tablet-a-prix-fous-11-offres-jusqu-a--63-avant-noel.html",
-      "publishedAt": "2026-12-08T10:13:00+00:00"
-    },
-    {
-      "source": "clubic",
       "title": "L'Apple TV 4K s'ouvre aux jeux PlayStation 2 sans avoir besoin de la dernière puce d'Apple",
       "url": "https://www.clubic.com/actualite-643276-l-apple-tv-4k-s-ouvre-aux-jeux-playstation-2-sans-avoir-besoin-de-la-derniere-puce-d-apple.html",
       "publishedAt": "2026-12-08T10:11:00+00:00"
@@ -3728,30 +3740,6 @@
       "title": "Muse, l’agent IA de Meta, arrive en France, et il peut utiliser votre carte bancaire à votre place",
       "url": "https://www.journaldugeek.com/2026/12/07/muse-lagent-ia-de-meta-arrive-en-france-et-il-peut-utiliser-votre-carte-bancaire-a-votre-place/",
       "publishedAt": "2026-12-07T14:50:41+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Bernard Arnault n'est plus l'homme le plus riche d'Europe. Mais qui lui est passé devant ?",
-      "url": "https://www.mac4ever.com/societe/199531-bernard-arnault-n-est-plus-l-homme-le-plus-riche-d-europe-mais-qui-lui-est-passe-devant",
-      "publishedAt": "2026-12-07T14:48:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "L'IA menace plus de 40 % des emplois selon l'ex-patron de Google en Chine",
-      "url": "https://korben.info/lia-menace-plus-de-40-des-emplois-selon-lex-patron-de-google-en-chine.html",
-      "publishedAt": "2026-12-07T14:47:28+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Brixhub et données personnelles piratées : plusieurs suspects mis en examen",
-      "url": "https://www.generation-nt.com/actualites/brixhub-donnees-personnelles-cybercriminalite-piratage-justice-2085612",
-      "publishedAt": "2026-12-07T14:45:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Taïwan et les États-Unis collaborent pour enquêter sur le trafic de serveurs IA vers la Chine",
-      "url": "https://www.clubic.com/actualite-643093-taiwan-et-les-etats-unis-collaborent-pour-enqueter-sur-le-trafic-de-serveurs-ia-vers-la-chine.html",
-      "publishedAt": "2026-12-07T14:41:00+00:00"
     }
   ]
 }
