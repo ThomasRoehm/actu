@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:01:06.953634+00:00",
+  "generatedAt": "2026-12-09T18:10:41.591697+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T18:01:06.953634+00:00"
+      "lastSuccessAt": "2026-12-09T18:10:41.591697+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Perseverance vient de photographier une formation rocheuse particulièrement étrange à la surface de Mars : rayée comme un zèbre, son origine reste un mystère pour la NASA",
+      "url": "https://www.journaldugeek.com/2026/12/09/perseverance-photographier-formation-rocheuse-etrange-surface-mars-rayee-zebre-origine-mystere-nasa/",
+      "publishedAt": "2026-12-09T18:02:04+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "“Il faut agir maintenant” : pourquoi Spotify licencie 400 personnes malgré des résultats historiques",
+      "url": "https://www.presse-citron.net/il-faut-agir-maintenant-pourquoi-spotify-licencie-400-personnes-malgre-des-resultats-historiques/",
+      "publishedAt": "2026-12-09T18:00:05+00:00"
+    },
     {
       "source": "gnt",
       "title": "Reddit généralise la prédiction d'âge pour filtrer les mineurs",
@@ -1096,6 +1108,12 @@
       "publishedAt": "2026-12-09T10:52:48+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
+      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
+      "publishedAt": "2026-12-09T10:46:00+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Cet aspirateur balai Rowenta X-Pert 6.60 passe sous les 100€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643498-cet-aspirateur-balai-rowenta-x-pert-6-60-passe-sous-les-100-chez-amazon.html",
@@ -1250,12 +1268,6 @@
       "title": "OpenAI lance Dotmail, un concurrent de Gmail réservé aux dots (ses agents IA)",
       "url": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html",
       "publishedAt": "2026-12-09T09:48:19+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
-      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
-      "publishedAt": "2026-12-09T09:46:00+00:00"
     },
     {
       "source": "numerama",
@@ -3764,24 +3776,6 @@
       "title": "Meta lance l'agent Muse en Europe et en France",
       "url": "https://www.generation-nt.com/actualites/meta-agent-ia-personnel-muse-europe-france-2085667",
       "publishedAt": "2026-12-07T18:20:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Quand Nikola Jokic se jette au sol pour remobiliser les Nuggets",
-      "url": "https://www.basketusa.com/news/969876/quand-nikola-jokic-se-jette-au-sol-pour-remobiliser-les-nuggets/",
-      "publishedAt": "2026-12-07T18:08:29+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Google double les tarifs de deux modèles Gemini 4, un coup dur pour les développeurs",
-      "url": "https://www.clubic.com/actualite-643186-google-double-les-tarifs-de-deux-modeles-gemini-4-un-coup-dur-pour-les-developpeurs.html",
-      "publishedAt": "2026-12-07T18:05:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Pour la première fois, un avion de ligne a été certifié pour décoller de manière autonome, une future révolution pour l’aviation commerciale",
-      "url": "https://www.presse-citron.net/premiere-fois-avion-ligne-certifie-decoller-maniere-autonome-future-revolution-laviation-commerciale/",
-      "publishedAt": "2026-12-07T18:02:34+00:00"
     }
   ]
 }
