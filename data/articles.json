@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:50:40.611831+00:00",
+  "generatedAt": "2026-12-09T15:01:07.114540+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T14:50:40.611831+00:00"
+      "lastSuccessAt": "2026-12-09T15:01:07.114540+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Un magasin jette sa RTX 5090 envoyée en réparation : NVIDIA lui en revend une neuve au prix d'origine",
+      "url": "https://www.clubic.com/actualite-643609-un-magasin-jette-sa-rtx-5090-envoyee-en-reparation-nvidia-lui-en-revend-une-neuve-au-prix-d-origine.html",
+      "publishedAt": "2026-12-09T14:58:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Bon plan Noël : l’enceinte portable JBL Xtreme 5 s’affiche en promotion à la Fnac",
+      "url": "https://www.generation-nt.com/actualites/fnac-noel-enceinte-portable-bluetooth-pas-cher-sans-fil-jbl-xtreme-5-amazon-cdiscount-darty-boulanger-2085806",
+      "publishedAt": "2026-12-09T14:55:02+00:00"
+    },
     {
       "source": "clubic",
       "title": "Idées cadeaux de Noël : 11 appareils Amazon jusqu'à -63 %, de l'Echo Dot à la Kids Tablet 11",
@@ -142,16 +154,28 @@
       "publishedAt": "2026-12-09T14:50:00+00:00"
     },
     {
-      "source": "macg",
-      "title": "En visite en France, John Ternus rencontre l’astronaute Sophie Adenot",
-      "url": "https://www.macg.co/aapl/2026/12/en-visite-en-france-john-ternus-rencontre-lastronaute-sophie-adenot-312983",
-      "publishedAt": "2026-12-09T14:46:27+00:00"
+      "source": "presse",
+      "title": "Arrêt du permis rose : il ne sera bientôt plus valide, voici la date limite pour le changer",
+      "url": "https://www.presse-citron.net/arret-du-permis-rose-il-ne-sera-bientot-plus-valide-voici-la-date-limite-pour-le-changer-2/",
+      "publishedAt": "2026-12-09T14:49:49+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jalen Brunson désigné sportif de l’année 2026 par « TIME »",
+      "url": "https://www.basketusa.com/news/970665/jalen-brunson-elu-sportif-de-lannee-2026-par-time/",
+      "publishedAt": "2026-12-09T14:47:26+00:00"
     },
     {
       "source": "numerama",
       "title": "Harry Potter : Lionel Messi fait officiellement du Quidditch pour la série HBO",
       "url": "https://www.numerama.com/pop-culture/2396709-harry-potter-lionel-messi-fait-officiellement-du-quidditch-pour-la-serie-hbo.html",
       "publishedAt": "2026-12-09T14:46:04+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "En visite en France, John Ternus rencontre l’astronaute Sophie Adenot",
+      "url": "https://www.macg.co/aapl/2026/12/en-visite-en-france-john-ternus-rencontre-lastronaute-sophie-adenot-312983",
+      "publishedAt": "2026-12-09T14:46:00+00:00"
     },
     {
       "source": "mac4ever",
@@ -164,6 +188,12 @@
       "title": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
       "url": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
       "publishedAt": "2026-12-09T14:35:06+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Google prépare l'arrivée de la publicité ciblée dans Gemini",
+      "url": "https://www.generation-nt.com/actualites/google-prepare-publicite-ciblee-gemini-2085742",
+      "publishedAt": "2026-12-09T14:35:01+00:00"
     },
     {
       "source": "jdg",
@@ -1108,6 +1138,12 @@
       "publishedAt": "2026-12-09T07:43:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Isaiah Stewart pète encore un plomb",
+      "url": "https://www.basketusa.com/news/970475/isaiah-stewart-pete-encore-un-plomb/",
+      "publishedAt": "2026-12-09T07:42:40+00:00"
+    },
+    {
       "source": "presse",
       "title": "Vous foulez chaque jour un trésor de 325 000 milliards de dollars sans même vous en rendre compte",
       "url": "https://www.presse-citron.net/vous-foulez-chaque-jour-tresor-325-000-milliards-dollars-meme-vous-rendre-compte/",
@@ -1198,22 +1234,10 @@
       "publishedAt": "2026-12-09T06:55:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
-      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
-      "publishedAt": "2026-12-09T06:51:01+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet écran portable se branche en un câble USB-C et coûte 59,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643330-cet-ecran-portable-yodoit-se-branche-en-un-cable-usb-c-et-coute-59-99-chez-amazon.html",
       "publishedAt": "2026-12-09T06:44:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Isaiah Stewart pète encore un plomb",
-      "url": "https://www.basketusa.com/news/970475/isaiah-stewart-pete-encore-un-plomb/",
-      "publishedAt": "2026-12-09T06:42:40+00:00"
     },
     {
       "source": "presse",
@@ -1313,15 +1337,21 @@
     },
     {
       "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T05:38:59+00:00"
+      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
+      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
+      "publishedAt": "2026-12-09T05:51:01+00:00"
     },
     {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -1352,12 +1382,6 @@
       "title": "Nothing Ear (note) : la marque dévoile des écouteurs enregistreurs pour les pros",
       "url": "https://www.generation-nt.com/actualites/nothing-ear-note-ecouteurs-ia-transcription-2085770",
       "publishedAt": "2026-12-08T19:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-08T19:37:49+00:00"
     },
     {
       "source": "macg",
@@ -1412,6 +1436,12 @@
       "title": "Des chercheurs en sécurité analysent une multiprise suspecte et trouvent une caméra cachée dedans",
       "url": "https://www.macg.co/ailleurs/2026/12/des-chercheurs-en-securite-analysent-une-multiprise-suspecte-et-trouvent-une-camera-cachee-dedans-312961",
       "publishedAt": "2026-12-08T18:40:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-08T18:37:49+00:00"
     },
     {
       "source": "jdg",
@@ -3692,54 +3722,6 @@
       "title": "Les 10 meilleurs jeux de société à faire en famille (ou entre amis) en 2026",
       "url": "https://www.numerama.com/pop-culture/2239737-quel-jeu-de-societe-choisir-pour-jouer-en-famille-notre-top-10.html",
       "publishedAt": "2026-12-07T15:04:22+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Podcast] Debrief S13 : Les Patriots, bêtes noires de Buffalo !",
-      "url": "https://touchdownactu.com/362288/podcast-debrief-s13-les-patriots-betes-noires-de-buffalo/",
-      "publishedAt": "2026-12-07T15:00:38+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Noël Boulanger : 200 € de remise immédiate sur le vidéoprojecteur nomade Hisense P1 (2K, Triple Laser)",
-      "url": "https://www.generation-nt.com/actualites/boulanger-noel-promos-mini-projecteur-hisense-p1-2k-triple-laser-2085636",
-      "publishedAt": "2026-12-07T15:00:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Zelda Ocarina of Time redevient le jeu le mieux noté de l’histoire et les fans de GTA ne sont pas contents",
-      "url": "https://www.numerama.com/pop-culture/2394147-zelda-ocarina-of-time-redevient-le-jeu-le-mieux-note-de-lhistoire-et-les-fans-de-gta-ne-sont-pas-contents.html",
-      "publishedAt": "2026-12-07T14:55:38+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Android 18 veut en finir avec les applis qui redémarrent sans cesse",
-      "url": "https://korben.info/android-18-veut-en-finir-avec-les-applis-qui-redemarrent-sans-cesse.html",
-      "publishedAt": "2026-12-07T14:53:55+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les 90 secondes cauchemardesques de Brandon Ingram",
-      "url": "https://www.basketusa.com/news/969819/les-90-secondes-cauchemardesques-de-brandon-ingram/",
-      "publishedAt": "2026-12-07T14:53:04+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le « Mozart des maths » a tenté une expérience : lire une preuve IA de Claude en direct pour l’expliquer (et la comprendre)",
-      "url": "https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html",
-      "publishedAt": "2026-12-07T14:52:06+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Picard : pour faire des économies, choisissez ces jours de la semaine pour faire vos courses",
-      "url": "https://www.presse-citron.net/picard-pour-faire-des-economies-choisissez-ces-jours-de-la-semaine-pour-faire-vos-courses/",
-      "publishedAt": "2026-12-07T14:51:47+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Muse, l’agent IA de Meta, arrive en France, et il peut utiliser votre carte bancaire à votre place",
-      "url": "https://www.journaldugeek.com/2026/12/07/muse-lagent-ia-de-meta-arrive-en-france-et-il-peut-utiliser-votre-carte-bancaire-a-votre-place/",
-      "publishedAt": "2026-12-07T14:50:41+00:00"
     }
   ]
 }
