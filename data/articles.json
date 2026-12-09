@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:10:36.225760+00:00",
+  "generatedAt": "2026-12-09T08:20:38.739153+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:10:36.225760+00:00"
+      "lastSuccessAt": "2026-12-09T08:20:38.739153+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Temps de travail : si vous êtes aux 35h, on a une excellente nouvelle, votre salaire pourrait bien augmenter",
+      "url": "https://www.presse-citron.net/temps-de-travail-si-vous-etes-aux-35h-on-a-une-excellente-nouvelle-votre-salaire-pourrait-bien-augmenter/",
+      "publishedAt": "2026-12-09T08:17:31+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cette enceinte Bose SoundLink Flex 2 perd 80€ chez Amazon et passe sous les 100€ pour Noël",
+      "url": "https://www.clubic.com/bons-plans-643339-cette-enceinte-bose-soundlink-flex-2-perd-80-chez-amazon-et-passe-sous-les-100-pour-noel.html",
+      "publishedAt": "2026-12-09T08:15:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Du Magic au Fever, le nouveau défi de Becky Bonner",
+      "url": "https://www.basketusa.com/news/970438/du-magic-au-fever-le-nouveau-defi-de-becky-bonner/",
+      "publishedAt": "2026-12-09T08:05:52+00:00"
+    },
     {
       "source": "numerama",
       "title": "David Lisnard, Teddy Riner, « ensuquer »… Le classement des recherches Google France en 2026 dévoilé",
@@ -152,6 +170,12 @@
       "title": "On sait qui diffusera les matchs de la Ligue 1 de 2027 à 2032",
       "url": "https://www.presse-citron.net/on-sait-qui-diffusera-les-matchs-de-la-ligue-1-de-2027-a-2032/",
       "publishedAt": "2026-12-09T08:00:17+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "NFS III - Les courses-poursuites de 1998 sur PS3, Vita et PC récent",
+      "url": "https://korben.info/nfs3-hot-pursuit-recompile-natif.html",
+      "publishedAt": "2026-12-09T08:00:00+00:00"
     },
     {
       "source": "mac4ever",
@@ -217,6 +241,12 @@
       "source": "clubic",
       "title": "Stupéfiant, un aéroport a réduit jusqu'à 65 % son temps de réaction aux alertes météo à l'aide d'un agent IA",
       "url": "https://www.clubic.com/actualite-643435-stupefiant-un-aeroport-a-reduit-jusqu-a-65-son-temps-de-reaction-aux-alertes-meteo-a-l-aide-d-un-agent-ia.html",
+      "publishedAt": "2026-12-09T07:12:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Le VPN gratuit de Firefox arrive sur iPhone",
+      "url": "https://korben.info/firefox-vpn-gratuit-ios.html",
       "publishedAt": "2026-12-09T07:12:00+00:00"
     },
     {
@@ -364,28 +394,28 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
       "publishedAt": "2026-12-09T05:55:49+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T05:38:59+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -1306,12 +1336,6 @@
       "publishedAt": "2026-12-08T12:14:03+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
-      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
-      "publishedAt": "2026-12-08T12:11:37+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Fusées à la chaîne et data centers en orbite : Blue Origin lève 10 milliards de dollars pour changer de dimension",
       "url": "https://www.clubic.com/actualite-643303-fusees-a-la-chaine-et-data-centers-en-orbite-blue-origin-leve-10-milliards-de-dollars-pour-changer-de-dimension.html",
@@ -1478,6 +1502,12 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
+      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
+      "publishedAt": "2026-12-08T11:11:37+00:00"
     },
     {
       "source": "gnt",
@@ -3704,12 +3734,6 @@
       "title": "Zimbra - Changer de mot de passe ne ferme pas la porte",
       "url": "https://korben.info/zimbra-failles-boites-mail.html",
       "publishedAt": "2026-12-07T08:21:29+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Mission Tianwen-2 : la Chine réussit son premier prélèvement sur l'astéroïde Kamo'oalewa !",
-      "url": "https://www.generation-nt.com/actualites/tianwen-2-mission-chine-echantillon-asteroide-2085581",
-      "publishedAt": "2026-12-07T08:20:01+00:00"
     }
   ]
 }
