@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:40:37.521246+00:00",
+  "generatedAt": "2026-12-09T17:50:39.625199+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:40:37.521246+00:00"
+      "lastSuccessAt": "2026-12-09T17:50:39.625199+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "La hausse des prix mémoire touche-t-elle à sa fin ? Les puces commencent enfin à baisser",
+      "url": "https://www.clubic.com/actualite-643660-la-hausse-des-prix-memoire-touche-t-elle-a-sa-fin-les-puces-commencent-enfin-a-baisser.html",
+      "publishedAt": "2026-12-09T17:46:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
+      "url": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
+      "publishedAt": "2026-12-09T17:45:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Apple TV décroche 16 nominations aux Golden Globes 2027 avec huit séries",
+      "url": "https://www.mac4ever.com/tv/199595-apple-tv-decroche-16-nominations-aux-golden-globes-2027-avec-huit-series",
+      "publishedAt": "2026-12-09T17:45:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Arnaques sur WhatsApp : cette nouvelle alerte va changer la donne",
@@ -1696,28 +1714,28 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T05:57:27+00:00"
+    },
+    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
       "publishedAt": "2026-12-09T05:55:49+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T05:38:59+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T04:57:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -3752,24 +3770,6 @@
       "title": "Tchernobyl : ce champignon noir qui se nourrit des radiations inspire des boucliers spatiaux à la NASA",
       "url": "https://www.generation-nt.com/actualites/tchernobyl-champignon-noir-radiations-boucliers-spatiaux-nasa-2085597",
       "publishedAt": "2026-12-07T18:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Core 7 2700 et Core 5 2650K mènent la gamme Raptor Lake NEXT desktop d'Intel : pas de Core 9 au programme",
-      "url": "https://www.clubic.com/actualite-643126-core-7-2700-et-core-5-2650k-menent-la-gamme-raptor-lake-next-desktop-d-intel-pas-de-core-9-au-programme.html",
-      "publishedAt": "2026-12-07T17:49:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Interview Olivier Sarr : « Le Real Madrid, ça ne se refuse pas »",
-      "url": "https://www.basketusa.com/news/969772/interview-olivier-sarr-le-real-madrid-ca-ne-se-refuse-pas/",
-      "publishedAt": "2026-12-07T17:45:32+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Atlanta Hawks – Boston Celtics : paris joueurs, état des blessures et pronostic | NBA",
-      "url": "https://www.basketusa.com/news/970073/atlanta-hawks-boston-celtics-paris-joueurs-etat-des-blessures-et-pronostic-nba/",
-      "publishedAt": "2026-12-07T17:41:52+00:00"
     }
   ]
 }
