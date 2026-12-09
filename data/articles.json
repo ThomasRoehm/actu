@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:10:36.052097+00:00",
+  "generatedAt": "2026-12-09T07:20:37.516095+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T07:10:36.052097+00:00"
+      "lastSuccessAt": "2026-12-09T07:20:37.516095+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Stupéfiant, un aéroport a réduit jusqu'à 65 % son temps de réaction aux alertes météo à l'aide d'un agent IA",
+      "url": "https://www.clubic.com/actualite-643435-stupefiant-un-aeroport-a-reduit-jusqu-a-65-son-temps-de-reaction-aux-alertes-meteo-a-l-aide-d-un-agent-ia.html",
+      "publishedAt": "2026-12-09T07:12:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Le HomeView d'Apple avec un bras robotisé pour 2027 ? Mais sera-t-il pour nous ?",
@@ -280,12 +286,6 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
@@ -296,6 +296,12 @@
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
     },
     {
       "source": "basketusa",
@@ -1222,6 +1228,12 @@
       "publishedAt": "2026-12-08T12:14:03+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
+      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
+      "publishedAt": "2026-12-08T12:11:37+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Fusées à la chaîne et data centers en orbite : Blue Origin lève 10 milliards de dollars pour changer de dimension",
       "url": "https://www.clubic.com/actualite-643303-fusees-a-la-chaine-et-data-centers-en-orbite-blue-origin-leve-10-milliards-de-dollars-pour-changer-de-dimension.html",
@@ -1388,12 +1400,6 @@
       "title": "iPadOS 27.3 : ce nouveau geste pourrait devenir un incontournable rapidement",
       "url": "https://www.iphon.fr/post/ipados-27-3-ce-nouveau-geste-pourrait-devenir-un-incontournable-rapidement",
       "publishedAt": "2026-12-08T11:13:20+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Rudy Gobert, admiratif de Victor Wembanyama mais pas résigné",
-      "url": "https://www.basketusa.com/news/970267/rudy-gobert-admiratif-de-victor-wembanyama-mais-pas-resigne/",
-      "publishedAt": "2026-12-08T11:11:37+00:00"
     },
     {
       "source": "gnt",
@@ -3692,30 +3698,6 @@
       "title": "USB-C, 144 Hz et webcam : cet écran MSI tombe à 159,14€ chez Boulanger",
       "url": "https://www.clubic.com/bons-plans-642823-hz-et-webcam-integree-l-ecran-msi-de-24-pouces-tombe-a-159-14.html",
       "publishedAt": "2026-12-07T07:24:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le cours du bitcoin chute vers 40 000 dollars face aux avancées de la cryptographie automatisée",
-      "url": "https://www.generation-nt.com/actualites/bitcoin-valeur-chute-40-000-dollars-risque-blockchain-cryptographie-2085582",
-      "publishedAt": "2026-12-07T07:20:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La coûteuse boulette d’Alex Caruso",
-      "url": "https://www.basketusa.com/news/969820/la-couteuse-boulette-dalex-caruso/",
-      "publishedAt": "2026-12-07T07:16:05+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Voici le film et la série à voir impérativement avant Avengers: Doomsday, selon Joe Russo",
-      "url": "https://www.numerama.com/pop-culture/2393217-voici-le-film-et-la-serie-a-voir-imperativement-avant-avengers-doomsday-selon-joe-russo.html",
-      "publishedAt": "2026-12-07T07:12:06+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Noël 2026 : le loup d’Intermarché est de retour ! Recette d'un succès sans IA",
-      "url": "https://www.mac4ever.com/divers/199515-noel-2026-le-loup-d-intermarche-est-de-retour-recette-d-un-succes-sans-ia",
-      "publishedAt": "2026-12-07T07:11:00+00:00"
     }
   ]
 }
