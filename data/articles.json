@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:20:42.549306+00:00",
+  "generatedAt": "2026-12-09T13:31:00.700357+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T13:20:42.549306+00:00"
+      "lastSuccessAt": "2026-12-09T13:31:00.700357+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Remplacé par l’iMac M6, l’iMac M4 passe sous les 1 400 € sur Amazon",
+      "url": "https://www.numerama.com/tech/2396357-remplace-par-limac-m6-limac-m4-passe-sous-les-1-400-e-sur-amazon.html",
+      "publishedAt": "2026-12-09T13:28:03+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "36 secondes pour recharger sa voiture électrique : un fabricant chinois annonce l’impossible et c’est sûrement vrai",
+      "url": "https://www.numerama.com/vroom/2396475-36-secondes-pour-recharger-sa-voiture-electrique-un-fabricant-chinois-annonce-limpossible-et-cest-surement-vrai.html",
+      "publishedAt": "2026-12-09T13:27:35+00:00"
+    },
     {
       "source": "clubic",
       "title": "Le géant européen ASML s'oppose au MATCH Act et s'inquiète des restrictions pour toute l'industrie des puces",
       "url": "https://www.clubic.com/actualite-643573-le-geant-europeen-asml-s-oppose-au-match-act-et-s-inquiete-des-restrictions-pour-toute-l-industrie-des-puces.html",
       "publishedAt": "2026-12-09T13:16:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Ukraine : des batteries semi-solides pour drones gardent 90 % d'autonomie à -20 °C",
+      "url": "https://www.generation-nt.com/actualites/ukraine-batteries-semi-solides-drones-90-autonomie-20c-2085756",
+      "publishedAt": "2026-12-09T13:15:01+00:00"
     },
     {
       "source": "clubic",
@@ -152,6 +170,12 @@
       "title": "Recherches Google 2026 : qu’est-ce qui a le plus fait réagir les Français ?",
       "url": "https://www.mac4ever.com/divers/199582-recherches-google-quelles-sont-les-recherches-qui-ont-marque-la-france-en-2026",
       "publishedAt": "2026-12-09T13:07:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Pourquoi la vente de SFR à Orange, Free et Bouygues Telecom n'est toujours pas signée",
+      "url": "https://www.generation-nt.com/actualites/sfr-vente-cession-altice-report-signature-2085802",
+      "publishedAt": "2026-12-09T13:05:01+00:00"
     },
     {
       "source": "clubic",
@@ -1006,12 +1030,6 @@
       "publishedAt": "2026-12-09T06:55:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
-      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
-      "publishedAt": "2026-12-09T06:51:01+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet écran portable se branche en un câble USB-C et coûte 59,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643330-cet-ecran-portable-yodoit-se-branche-en-un-cable-usb-c-et-coute-59-99-chez-amazon.html",
@@ -1115,15 +1133,21 @@
     },
     {
       "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T05:38:59+00:00"
+      "title": "Victor Wembanyama décrypte son dunk monstrueux sur Cedric Coward",
+      "url": "https://www.basketusa.com/news/970458/victor-wembanyama-decrypte-son-dunk-monstrueux-sur-cedric-coward/",
+      "publishedAt": "2026-12-09T05:51:01+00:00"
     },
     {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -1154,12 +1178,6 @@
       "title": "Nothing Ear (note) : la marque dévoile des écouteurs enregistreurs pour les pros",
       "url": "https://www.generation-nt.com/actualites/nothing-ear-note-ecouteurs-ia-transcription-2085770",
       "publishedAt": "2026-12-08T19:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-08T19:37:49+00:00"
     },
     {
       "source": "macg",
@@ -1214,6 +1232,12 @@
       "title": "Des chercheurs en sécurité analysent une multiprise suspecte et trouvent une caméra cachée dedans",
       "url": "https://www.macg.co/ailleurs/2026/12/des-chercheurs-en-securite-analysent-une-multiprise-suspecte-et-trouvent-une-camera-cachee-dedans-312961",
       "publishedAt": "2026-12-08T18:40:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama et les Spurs en finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970429/programme-du-soir-victor-wembanyama-et-les-spurs-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-08T18:37:49+00:00"
     },
     {
       "source": "jdg",
@@ -3716,42 +3740,6 @@
       "title": "Larry Bird a 70 ans | Le génie inégalé des Celtics",
       "url": "https://www.basketusa.com/news/87632/portrait-larry-bird-indiana-state-boston-celtics-pacers/",
       "publishedAt": "2026-12-07T13:32:30+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Oubliez l’App Store : Apple pourrait lancer une seconde boutique dédiée à l’IA pour l’iPhone",
-      "url": "https://www.presse-citron.net/oubliez-lapp-store-apple-pourrait-lancer-une-seconde-boutique-dediee-a-lia-pour-liphone/",
-      "publishedAt": "2026-12-07T13:30:25+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "YouTube décide de démonétiser la musique par IA",
-      "url": "https://www.generation-nt.com/actualites/youtube-demonetiser-musique-ia-royalties-deepfake-2085609",
-      "publishedAt": "2026-12-07T13:30:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "TapePal, RetroMac, Paintiano et Rotara, les apps des lecteurs du jour",
-      "url": "https://www.mac4ever.com/mac/199528-tapepal-retromac-paintiano-et-rotara-les-apps-des-lecteurs-du-jour",
-      "publishedAt": "2026-12-07T13:27:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Une faille de gravité maximale pousse TeamViewer à bloquer certaines connexions, mettez vite le logiciel à jour",
-      "url": "https://www.clubic.com/actualite-643099-une-faille-de-gravite-maximale-pousse-teamviewer-a-bloquer-certaines-connexions-mettez-vite-le-logiciel-a-jour.html",
-      "publishedAt": "2026-12-07T13:24:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "IA : Dario Amodei (Anthropic) veut toujours un ralentissement... mais seulement si la Chine suit",
-      "url": "https://www.clubic.com/actualite-643069-ia-dario-amodei-anthropic-veut-toujours-un-ralentissement-mais-seulement-si-la-chine-suit.html",
-      "publishedAt": "2026-12-07T13:22:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "z86 - Le Pentium Pro est de retour sur FPGA",
-      "url": "https://korben.info/pentium-pro-fpga-z86.html",
-      "publishedAt": "2026-12-07T13:21:56+00:00"
     }
   ]
 }
