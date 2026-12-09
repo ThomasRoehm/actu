@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:20:37.932583+00:00",
+  "generatedAt": "2026-12-09T17:30:55.871183+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,52 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T17:20:37.932583+00:00"
+      "lastSuccessAt": "2026-12-09T17:30:55.871183+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "6G en France : les opérateurs estiment le déploiement à au moins 5 milliards d’euros, sans compter le prix des fréquences",
+      "url": "https://www.clubic.com/actualite-643663-g-en-france-les-operateurs-estiment-le-deploiement-a-au-moins-5-milliards-d-euros-sans-compter-le-prix-des-frequences.html",
+      "publishedAt": "2026-12-09T17:30:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Les apps des lecteurs : Sidekick, Blokk, SudoKoum et Tandeméo",
+      "url": "https://www.mac4ever.com/divers/199600-les-apps-des-lecteurs-sidekick-blokk-sudokoum-et-tandemeo",
+      "publishedAt": "2026-12-09T17:29:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Les centres de données dédiés à l'IA polluent énormément et ça se voit depuis l'espace",
+      "url": "https://www.generation-nt.com/actualites/etude-mit-pollution-datacenter-espace-colossus-2-2085813",
+      "publishedAt": "2026-12-09T17:25:01+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Après Arcane, Fortiche s’attaque à VALORANT avec un court-métrage dont le premier teaser donne déjà des frissons",
+      "url": "https://www.journaldugeek.com/2026/12/09/apres-arcane-fortiche-sattaque-a-valorant-avec-un-court-metrage-dont-le-premier-teaser-donne-deja-des-frissons/",
+      "publishedAt": "2026-12-09T17:24:42+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ce centre névralgique de la NASA a perdu 40 % de ses équipes : la sécurité des missions est menacée",
+      "url": "https://www.clubic.com/actualite-643621-ce-centre-nevralgique-de-la-nasa-a-perdu-40-de-ses-equipes-la-securite-des-missions-est-menacee.html",
+      "publishedAt": "2026-12-09T17:22:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "John Ternus visite l'Apple Store Opéra de Paris",
+      "url": "https://www.macg.co/aapl/2026/12/john-ternus-visite-lapple-store-opera-de-paris-312989",
+      "publishedAt": "2026-12-09T17:18:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Onimusha: Way of the Sword franchit les deux millions de ventes",
+      "url": "https://www.generation-nt.com/actualites/onimusha-way-sword-deux-millions-ventes-2085731",
+      "publishedAt": "2026-12-09T17:15:01+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Canva dévoile Cora, une nouvelle IA qui continue de travailler même si vous fermez votre Mac !",
@@ -1000,6 +1042,12 @@
       "publishedAt": "2026-12-09T10:52:48+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
+      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
+      "publishedAt": "2026-12-09T10:46:00+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Cet aspirateur balai Rowenta X-Pert 6.60 passe sous les 100€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643498-cet-aspirateur-balai-rowenta-x-pert-6-60-passe-sous-les-100-chez-amazon.html",
@@ -1154,12 +1202,6 @@
       "title": "OpenAI lance Dotmail, un concurrent de Gmail réservé aux dots (ses agents IA)",
       "url": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html",
       "publishedAt": "2026-12-09T09:48:19+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
-      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
-      "publishedAt": "2026-12-09T09:46:00+00:00"
     },
     {
       "source": "numerama",
@@ -1642,6 +1684,12 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T05:57:27+00:00"
+    },
+    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
@@ -1654,22 +1702,16 @@
       "publishedAt": "2026-12-09T05:51:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T05:38:59+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T04:57:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -3740,12 +3782,6 @@
       "title": "Cadeau de Noël à moins de 115€ : l'Alexa Tablet 8 d'Amazon repasse à moitié prix, à 114,99€",
       "url": "https://www.clubic.com/bons-plans-643111-cadeau-de-noel-a-moins-de-115-l-alexa-tablet-8-d-amazon-repasse-a-moitie-prix-a-114-99.html",
       "publishedAt": "2026-12-07T17:33:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Test Attack on Titan 3 sur PS5 : jeu trop colossal pour son propre bien ?",
-      "url": "https://www.journaldugeek.com/test/test-attack-on-titan-3-sur-ps5-jeu-trop-colossal-pour-son-propre-bien/",
-      "publishedAt": "2026-12-07T17:30:37+00:00"
     }
   ]
 }
