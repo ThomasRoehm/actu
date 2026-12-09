@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:10:48.586657+00:00",
+  "generatedAt": "2026-12-09T15:20:38.899428+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T15:10:48.586657+00:00"
+      "lastSuccessAt": "2026-12-09T15:20:38.899428+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
+      "url": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
+      "publishedAt": "2026-12-09T15:20:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Anthropic interdit désormais d'utiliser Claude pour développer de nouvelles attaques contre les systèmes cryptographiques",
+      "url": "https://www.clubic.com/actualite-643636-anthropic-interdit-desormais-d-utiliser-claude-pour-developper-de-nouvelles-attaques-contre-les-systemes-cryptographiques.html",
+      "publishedAt": "2026-12-09T15:17:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "L'iMac M4 en promotion à 1 400 €, une bonne alternative au M6 et son prix élevé",
+      "url": "https://www.macg.co/mac/2026/12/limac-m4-en-promotion-1-400-eu-une-bonne-alternative-au-m6-et-son-prix-eleve-312985",
+      "publishedAt": "2026-12-09T15:15:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Recharge Qi : Apple devra verser 100 millions de dollars remboursables",
+      "url": "https://www.mac4ever.com/iphone/199586-recharge-qi-apple-devra-verser-100-millions-de-dollars-remboursables",
+      "publishedAt": "2026-12-09T15:11:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Firefox déploie son VPN gratuit sur iPhone et iPad, sans inscription mais avec quelques restrictions",
@@ -176,12 +200,6 @@
       "title": "Arrêt du permis rose : il ne sera bientôt plus valide, voici la date limite pour le changer",
       "url": "https://www.presse-citron.net/arret-du-permis-rose-il-ne-sera-bientot-plus-valide-voici-la-date-limite-pour-le-changer-2/",
       "publishedAt": "2026-12-09T14:49:49+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jalen Brunson désigné sportif de l’année 2026 par « TIME »",
-      "url": "https://www.basketusa.com/news/970665/jalen-brunson-elu-sportif-de-lannee-2026-par-time/",
-      "publishedAt": "2026-12-09T14:47:26+00:00"
     },
     {
       "source": "numerama",
@@ -314,6 +332,12 @@
       "title": "Contre les cyberattaques, Kodak relance le microfilm, une technologie vieille d'un siècle",
       "url": "https://www.clubic.com/actualite-643588-contre-les-cyberattaques-kodak-relance-le-microfilm-une-technologie-vieille-d-un-siecle.html",
       "publishedAt": "2026-12-09T13:50:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jalen Brunson désigné sportif de l’année 2026 par « TIME »",
+      "url": "https://www.basketusa.com/news/970665/jalen-brunson-elu-sportif-de-lannee-2026-par-time/",
+      "publishedAt": "2026-12-09T13:47:26+00:00"
     },
     {
       "source": "clubic",
@@ -3704,18 +3728,6 @@
       "title": "Les cinq majeurs de la semaine | Victor Wembanyama et Alperen Sengun régalent à l’Ouest",
       "url": "https://www.basketusa.com/news/970015/les-cinq-majeurs-de-la-semaine-victor-wembanyama-et-alperen-sengun-regalent-a-louest/",
       "publishedAt": "2026-12-07T15:29:25+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "RAM DDR5 : un analyste pense que les prix vont baisser en 2028",
-      "url": "https://www.mac4ever.com/mac/199532-ram-ddr5-un-analyste-pense-que-les-prix-vont-baisser-en-2028",
-      "publishedAt": "2026-12-07T15:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "iPhone des 20 ans : pourquoi Apple renonce finalement à l'écran sans aucune bordure",
-      "url": "https://www.generation-nt.com/actualites/iphone-20-ans-apple-renonce-ecran-sans-bordure-2085594",
-      "publishedAt": "2026-12-07T15:15:01+00:00"
     }
   ]
 }
