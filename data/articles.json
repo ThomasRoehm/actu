@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:01:10.968627+00:00",
+  "generatedAt": "2026-12-09T16:10:42.762483+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T16:01:10.968627+00:00"
+      "lastSuccessAt": "2026-12-09T16:10:42.762483+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ce lot de 4 prises Zigbee Sonoff passe à 38,39€ sur AliExpress jusqu’à dimanche, avant Noël",
+      "url": "https://www.clubic.com/bons-plans-643513-ce-lot-de-4-prises-zigbee-sonoff-passe-a-38-39-sur-aliexpress-jusqu-a-dimanche-avant-noel.html",
+      "publishedAt": "2026-12-09T16:10:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Le passe Navigo dépasse la barre symbolique des 1 000 euros par an : est-il encore rentable ?",
+      "url": "https://www.presse-citron.net/le-passe-navigo-depasse-la-barre-symbolique-des-1-000-euros-par-an-est-il-encore-rentable/",
+      "publishedAt": "2026-12-09T16:05:42+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Après seulement deux semaines de malbouffe ou d’aliments ultra-transformés, votre cerveau subit des modifications inquiétantes",
+      "url": "https://www.presse-citron.net/apres-deux-semaines-malbouffe-daliments-ultra-transformes-cerveau-subit-modifications-inquietantes/",
+      "publishedAt": "2026-12-09T16:02:51+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Apple contre Spotify : deux milliards d’euros toujours en jeu !",
       "url": "https://www.mac4ever.com/iphone/199593-apple-contre-spotify-deux-milliards-d-euros-toujours-en-jeu",
       "publishedAt": "2026-12-09T16:01:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Wrap-Up PlayStation 2026 : votre récap de l’année est dispo ici (et GTA 6 va sûrement tout écraser)",
+      "url": "https://www.journaldugeek.com/2026/12/09/wrap-up-playstation-2026/",
+      "publishedAt": "2026-12-09T15:57:19+00:00"
     },
     {
       "source": "gnt",
@@ -3734,18 +3758,6 @@
       "title": "Le Dyson V8 Origin repasse à 229 € chez Amazon, 150€ sous son prix conseillé",
       "url": "https://www.clubic.com/bons-plans-643108-le-dyson-v8-origin-repasse-a-229-chez-amazon-150-sous-son-prix-conseille-de-379.html",
       "publishedAt": "2026-12-07T16:11:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Vous aimez Presse-citron ? Ce nouveau réglage Google vous permet de ne plus rater nos articles",
-      "url": "https://www.presse-citron.net/vous-aimez-presse-citron-ce-nouveau-reglage-google-vous-permet-de-ne-plus-rater-nos-articles/",
-      "publishedAt": "2026-12-07T16:10:02+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 – Une référence au clip Smooth Criminal de Michael Jackson, voici comme faire la tenue",
-      "url": "https://www.journaldugeek.com/2026/12/07/gta-6-une-reference-au-clip-smooth-criminal-de-michael-jackson-voici-comme-faire-la-tenue/",
-      "publishedAt": "2026-12-07T16:02:11+00:00"
     }
   ]
 }
