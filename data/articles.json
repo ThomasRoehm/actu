@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:50:40.658217+00:00",
+  "generatedAt": "2026-12-09T09:01:15.020242+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T08:50:40.658217+00:00"
+      "lastSuccessAt": "2026-12-09T09:01:15.020242+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Test Samsung Music Studio 7 : belle, musicale… et pensée pour l'écosystème Samsung",
+      "url": "https://www.clubic.com/test-produit-642619-test-samsung-music-studio-7-belle-musicale-et-pensee-pour-l-ecosysteme-samsung.html",
+      "publishedAt": "2026-12-09T09:00:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "AMD prépare sa réponse au DLSS 5 et promet de ne pas oublier les anciennes Radeon",
@@ -146,6 +152,12 @@
       "title": "Orange suspend la commercialisation de son répéteur Wi-Fi 7",
       "url": "https://www.macg.co/services/2026/12/orange-suspend-la-commercialisation-de-son-repeteur-wi-fi-7-312973",
       "publishedAt": "2026-12-09T08:45:31+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Google lance Nano Banana 3 avec gestion des calques et transparence",
+      "url": "https://www.generation-nt.com/actualites/google-nano-banana-3-calques-2085769",
+      "publishedAt": "2026-12-09T08:45:02+00:00"
     },
     {
       "source": "iphon",
@@ -3704,48 +3716,6 @@
       "title": "3 pour le prix d’un : cette station de charge sans fil en promo s’occupe de vos iPhone, Apple Watch et AirPods",
       "url": "https://www.iphon.fr/post/3-prix-1-station-charge-sans-fil-promo-iphone-apple-watch-airpods",
       "publishedAt": "2026-12-07T09:03:27+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "ChatGPT et Claude annoncent une mise à jour urgente vers le chiffrement post-quantique : ce qui est sécurisé aujourd’hui ne le sera peut-être plus demain",
-      "url": "https://www.presse-citron.net/chatgpt-claude-mise-a-jour-urgente-chiffrement-post-quantique/",
-      "publishedAt": "2026-12-07T09:00:37+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Pas de PS5 sous le sapin ? Le rétrogaming a la cote",
-      "url": "https://www.journaldugeek.com/2026/12/07/pas-de-ps5-sous-le-sapin-le-retrogaming-a-la-cote/",
-      "publishedAt": "2026-12-07T09:00:19+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Claude Code gaspille vos tokens pour signaler ses propres bugs à Anthropic, sans même vous le demander",
-      "url": "https://www.clubic.com/actualite-643021-claude-code-gaspille-vos-tokens-pour-signaler-ses-propres-bugs-a-anthropic-sans-meme-vous-le-demander.html",
-      "publishedAt": "2026-12-07T08:58:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le retour de la Air Jordan 10 « Sacramento »",
-      "url": "https://www.basketusa.com/news/969760/le-retour-de-la-air-jordan-10-sacramento/",
-      "publishedAt": "2026-12-07T08:57:57+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Sentinel sera « ce que les fans veulent » : un fan atteint d’un cancer a joué à The Elder Scrolls VI avant tout le monde",
-      "url": "https://www.numerama.com/pop-culture/2393227-sentinel-sera-ce-que-les-fans-veulent-un-fan-atteint-dun-cancer-a-joue-a-the-elder-scrolls-vi-avant-tout-le-monde.html",
-      "publishedAt": "2026-12-07T08:52:41+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Siri pourrait changer un réflexe sur l’iPhone : ouvrir une appli",
-      "url": "https://www.clubic.com/actualite-643015-siri-pourrait-changer-un-reflexe-sur-l-iphone-ouvrir-une-appli.html",
-      "publishedAt": "2026-12-07T08:52:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "L’IA menace-t-elle le chiffrement de nos données ? OpenAI et Anthropic ne rassurent pas vraiment...",
-      "url": "https://www.mac4ever.com/securite/199517-l-ia-menace-t-elle-le-chiffrement-de-nos-donnees-openai-et-anthropic-ne-rassurent-pas-vraiment",
-      "publishedAt": "2026-12-07T08:51:00+00:00"
     }
   ]
 }
