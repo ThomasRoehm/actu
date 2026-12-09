@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:10:36.834769+00:00",
+  "generatedAt": "2026-12-09T06:20:37.290773+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-09T06:10:36.834769+00:00"
+      "lastSuccessAt": "2026-12-09T06:20:37.290773+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Google lance Nano Banana 3 pour retoucher vos images dans Gemini",
+      "url": "https://www.clubic.com/actualite-643444-google-nano-banana-3-retouche-images-gemini-calques.html",
+      "publishedAt": "2026-12-09T06:15:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Fin des jeux PlayStation sur disque : Sony ne reviendra pas en arrière",
@@ -160,16 +166,22 @@
       "publishedAt": "2026-12-09T05:55:49+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
-      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
-      "publishedAt": "2026-12-09T05:38:59+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Cup : Victor Wembanyama et les Spurs s’offrent une nouvelle finale !",
+      "url": "https://www.basketusa.com/news/970450/nba-cup-victor-wembanyama-et-les-spurs-soffrent-une-nouvelle-finale/",
+      "publishedAt": "2026-12-09T04:38:59+00:00"
     },
     {
       "source": "macg",
@@ -3662,18 +3674,6 @@
       "title": "Apple veut faire des accessoires en... cuir de champignon !",
       "url": "https://www.mac4ever.com/divers/199514-apple-veut-faire-des-accessoires-en-cuir-de-champignon",
       "publishedAt": "2026-12-07T06:25:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jonathan Kuminga et Rudy Gobert crucifient les Clippers",
-      "url": "https://www.basketusa.com/news/969808/jonathan-kuminga-rudy-gobert-crucifient-clippers/",
-      "publishedAt": "2026-12-07T06:16:53+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un escroc détourne son numéro et lui vole près de 11 000 euros",
-      "url": "https://www.clubic.com/actualite-642994-sim-swapping-buraliste-la-bassee-credit-agricole-refuse-rembourser.html",
-      "publishedAt": "2026-12-07T06:15:00+00:00"
     }
   ]
 }
