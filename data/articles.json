@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:20:46.992207+00:00",
+  "generatedAt": "2026-12-10T05:30:52.842020+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
+      "lastSuccessAt": "2026-12-10T05:30:52.842020+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Proton refuse de livrer vos données en direct à l'Europe",
+      "url": "https://www.generation-nt.com/actualites/proton-refuse-livrer-donnees-europe-2085819",
+      "publishedAt": "2026-12-10T05:30:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "Critique Dune 3 : un grain de sable dans la trilogie ?",
@@ -1888,12 +1894,6 @@
       "publishedAt": "2026-12-09T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
       "source": "macg",
       "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
       "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
@@ -1910,6 +1910,12 @@
       "title": "Bug logiciel ou erreur d'IA : les éditeurs sont désormais considérés responsables",
       "url": "https://www.generation-nt.com/actualites/bug-logiciel-erreur-ia-editeurs-responsables-sans-faute-9-decembre-2085721",
       "publishedAt": "2026-12-09T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
+      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-09T04:57:27+00:00"
     },
     {
       "source": "macg",
@@ -3806,12 +3812,6 @@
       "title": "Le Heat goûte à la furia de Tyrese Haliburton !",
       "url": "https://www.basketusa.com/news/970121/miami-goute-a-la-furia-de-tyrese-haliburton/",
       "publishedAt": "2026-12-08T05:43:39+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Piratage EduConnect : les données de 3,7 millions d'élèves et de parents diffusées gratuitement en ligne",
-      "url": "https://www.generation-nt.com/actualites/piratage-educonnect-donnees-3-7-millions-eleves-parents-gratuites-2085633",
-      "publishedAt": "2026-12-08T05:30:01+00:00"
     },
     {
       "source": "boulet",
