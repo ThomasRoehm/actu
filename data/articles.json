@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:10:44.227516+00:00",
+  "generatedAt": "2026-12-10T13:20:40.211267+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T13:10:44.227516+00:00"
+      "lastSuccessAt": "2026-12-10T13:20:40.211267+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Les Wizards voient Alex Sarr comme un « role player » d’élite",
+      "url": "https://www.basketusa.com/news/970864/les-wizards-voient-alex-sarr-comme-un-role-player-delite/",
+      "publishedAt": "2026-12-10T13:06:19+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vivaldi lance son service de webradios, sans algorithme ni IA",
@@ -3716,12 +3722,6 @@
       "title": "Projet Starmind : les scientifiques s'organisent pour empêcher SpaceX de lancer 1 million de satellites IA",
       "url": "https://www.clubic.com/actualite-643345-projet-starmind-les-scientifiques-s-organisent-pour-empecher-spacex-de-lancer-1-million-de-satellites-ia.html",
       "publishedAt": "2026-12-08T13:21:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Californie : fini les chatbots sans issue, un conseiller humain imposé en 15 min",
-      "url": "https://www.generation-nt.com/actualites/californie-fini-chatbots-conseiller-humain-15-min-2085659",
-      "publishedAt": "2026-12-08T13:15:01+00:00"
     },
     {
       "source": "boulet",
