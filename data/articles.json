@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:40:38.471421+00:00",
+  "generatedAt": "2026-12-10T08:50:35.939778+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:40:38.471421+00:00"
+      "lastSuccessAt": "2026-12-10T08:50:35.939778+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "La Star Academy et Incroyable Talent dans la même appli ? TF1 veut racheter M6 pour 1,9 milliard d'euros",
+      "url": "https://www.clubic.com/actualite-643723-la-star-academy-et-incroyable-talent-dans-la-meme-appli-tf1-veut-racheter-m6-pour-1-9-milliard-d-euros.html",
+      "publishedAt": "2026-12-10T08:47:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "New York utilise Claude pour traquer 516 règles obsolètes ou redondantes dans son administration",
+      "url": "https://www.clubic.com/actualite-643630-new-york-utilise-claude-pour-traquer-516-regles-obsoletes-ou-redondantes-dans-son-administration.html",
+      "publishedAt": "2026-12-10T08:43:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone 20 Pro : des surprises et des choix forts, pour un smartphone historique",
+      "url": "https://www.iphon.fr/post/photos-autonomie-surprises-iphone-20",
+      "publishedAt": "2026-12-10T08:41:16+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Claude dévoile Explore, une galerie d’applications créées par IA",
@@ -3686,42 +3704,6 @@
       "title": "Juridique, RH, santé, finance : selon une étude, Claude ignorerait sans le dire des instructions dans 42,8 % des requêtes",
       "url": "https://www.clubic.com/actualite-643237-juridique-rh-sante-finance-claude-ignorerait-des-instructions-sans-le-dire-dans-42-8-des-requetes.html",
       "publishedAt": "2026-12-08T08:52:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Trump menace l’Ukraine de couper toute aide américaine face à la Russie : un chantage destiné à faire plier ses adversaires au Congrès",
-      "url": "https://www.presse-citron.net/trump-menace-lukraine-couper-aide-americaine-face-russie-chantage-faire-plier-adversaires-congres/",
-      "publishedAt": "2026-12-08T08:47:26+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Pénurie de PS5 : à court de stock après GTA 6, Sony vend du reconditionné",
-      "url": "https://www.generation-nt.com/actualites/penurie-ps5-court-stock-gta-6-sony-vend-reconditionne-2085648",
-      "publishedAt": "2026-12-08T08:45:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "La nouvelle ère du gigantesque Starship démarre : SpaceX envoie le Super Heavy en Floride",
-      "url": "https://www.numerama.com/sciences/2395261-la-nouvelle-ere-du-gigantesque-starship-demarre-spacex-envoie-le-super-heavy-en-floride.html",
-      "publishedAt": "2026-12-08T08:44:27+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Plus de 560 000 dollars pour la première couverture NBA de Michael Jordan !",
-      "url": "https://www.basketusa.com/news/970103/la-premiere-couverture-nba-de-michael-jordan-vendue-a-plus-de-560-000-dollars/",
-      "publishedAt": "2026-12-08T08:44:20+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Brave commence à purger son index des médias qui le dérangent un peu trop",
-      "url": "https://www.clubic.com/actualite-643204-brave-commence-a-censurer-les-medias-qui-le-derangent-un-peu-trop.html",
-      "publishedAt": "2026-12-08T08:44:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iPadOS 27.3 : Apple réserve une surprise aux utilisateurs de l'Apple Pencil !",
-      "url": "https://www.mac4ever.com/ipad/199545-ipados-27-3-apple-reserve-une-surprise-aux-utilisateurs-de-l-apple-pencil",
-      "publishedAt": "2026-12-08T08:42:00+00:00"
     },
     {
       "source": "boulet",
