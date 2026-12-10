@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:50:37.322990+00:00",
+  "generatedAt": "2026-12-10T12:01:08.488767+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
+      "lastSuccessAt": "2026-12-10T12:01:08.488767+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Cette clé Xiaomi TV Stick 4K 2e génération (Google TV) est à 75,68€ sur AliExpress",
+      "url": "https://www.clubic.com/bons-plans-643774-cette-cle-xiaomi-tv-stick-4k-2e-generation-google-tv-est-a-75-68-sur-aliexpress-avec-le-code-12csfr05.html",
+      "publishedAt": "2026-12-10T11:59:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "David Adelman écarte l’idée d’utiliser Aaron Gordon en sortie de banc",
+      "url": "https://www.basketusa.com/news/970815/david-adelman-ecarte-lidee-dutiliser-aaron-gordon-en-sortie-de-banc/",
+      "publishedAt": "2026-12-10T11:48:34+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Le « cinquième âge de la guerre » : Emmanuel Macron appelle à de nouvelles dépenses dans la défense pour tenir face au chamboulement de l’IA",
+      "url": "https://www.presse-citron.net/le-cinquieme-age-de-la-guerre-emmanuel-macron-appelle-a-de-nouvelles-depenses-dans-la-defense-pour-tenir-face-au-chamboulement-de-lia/",
+      "publishedAt": "2026-12-10T11:45:14+00:00"
+    },
     {
       "source": "numerama",
       "title": "Avengers Doomsday : un autre héros confirme sa présence juste avant la sortie",
@@ -146,6 +164,12 @@
       "title": "Bouton Chat, réglages, icône Gemini Live : Google revoit discrètement l'interface de Gemini",
       "url": "https://www.clubic.com/actualite-643714-bouton-chat-reglages-icone-gemini-live-google-revoit-discretement-l-interface-de-gemini.html",
       "publishedAt": "2026-12-10T11:42:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Noël 2026 : Reolink brade ses caméras de sécurité jusqu'à -33 % pour les fêtes",
+      "url": "https://www.generation-nt.com/actualites/camera-surveillance-exterieur-securite-reolink-noel-projecteur-eclairage-wifi-sonnette-video-panneau-solaire-trackmix-argus-2085855",
+      "publishedAt": "2026-12-10T11:40:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -160,6 +184,12 @@
       "publishedAt": "2026-12-10T11:39:18+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Noël en mouvement : la console de jeu sans manette PlayPop 8 de Blackview à -40 %",
+      "url": "https://www.generation-nt.com/actualites/playpop-8-console-sans-manette-noel-blackview-2085854",
+      "publishedAt": "2026-12-10T11:35:01+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Mobland : c’est confirmé, ces cinq personnages ne seront pas dans la saison 3 ! (Et c’est bien dommage)",
       "url": "https://www.journaldugeek.com/2026/12/10/mobland-cest-confirme-ces-cinq-personnages-ne-seront-pas-dans-la-saison-3-et-cest-bien-dommage/",
@@ -170,6 +200,12 @@
       "title": "Miss France 2027 : cette IA a déjà élu la grande gagnante",
       "url": "https://www.presse-citron.net/miss-france-2027-cette-ia-a-deja-elu-la-grande-gagnante/",
       "publishedAt": "2026-12-10T11:30:04+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Tencent investit 450 millions d'euros dans Ubisoft",
+      "url": "https://www.generation-nt.com/actualites/tencent-investissement-ubisoft-450-millions-euros-vantage-studios-2085866",
+      "publishedAt": "2026-12-10T11:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -664,6 +700,12 @@
       "publishedAt": "2026-12-10T08:30:36+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Interview TJ Warren : « Paris me revenait constamment en tête »",
+      "url": "https://www.basketusa.com/news/970709/interview-tj-warren-paris-me-revenait-constamment-en-tete/",
+      "publishedAt": "2026-12-10T08:30:13+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Vevo ferme mais les clips restent sur YouTube",
       "url": "https://www.journaldugeek.com/2026/12/10/vevo-ferme-mais-les-clips-restent-sur-youtube/",
@@ -776,12 +818,6 @@
       "title": "Tyreek Hill est libre… mais suspendu : les 5 infos NFL du 10 décembre",
       "url": "https://touchdownactu.com/362430/tyreek-hill-est-libre-mais-suspendu-les-5-infos-nfl-du-10-decembre/",
       "publishedAt": "2026-12-10T07:32:19+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Interview TJ Warren : « Paris me revenait constamment en tête »",
-      "url": "https://www.basketusa.com/news/970709/interview-tj-warren-paris-me-revenait-constamment-en-tete/",
-      "publishedAt": "2026-12-10T07:30:13+00:00"
     },
     {
       "source": "clubic",
@@ -3686,36 +3722,6 @@
       "title": "En 1976, il achète 1150 bandes de la NASA pour 217 dollars, trois d’entre elles valaient 1,82 million",
       "url": "https://www.journaldugeek.com/2026/12/08/en-1976-il-achete-1150-bandes-de-la-nasa-pour-217-dollars-trois-dentre-elles-valaient-182-million/",
       "publishedAt": "2026-12-08T12:02:34+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "NFL : la grande ligue à l’épreuve de la virilité",
-      "url": "https://touchdownactu.com/362232/nfl-la-grande-ligue-a-lepreuve-de-la-virilite/",
-      "publishedAt": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Des années après Apple, Microsoft va supprimer Telnet de Windows",
-      "url": "https://www.macg.co/ailleurs/2026/12/des-annees-apres-apple-microsoft-va-supprimer-telnet-de-windows-312951",
-      "publishedAt": "2026-12-08T12:00:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Chrome va bloquer les certificats HTTPS P-256 en mars 2027 : un quart du web menacé",
-      "url": "https://www.generation-nt.com/actualites/chrome-bloquer-certificats-https-p-256-mars-2027-quart-web-2085660",
-      "publishedAt": "2026-12-08T11:55:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Un iPad à 223 € : qui dit mieux ? Personne évidemment !",
-      "url": "https://www.iphon.fr/post/ipad-215-euros-bon-plan",
-      "publishedAt": "2026-12-08T11:52:05+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le pack de 4 AirTags 2 bradé à -30% : une bonne idée cadeau pour les utilisateurs d'iPhone !",
-      "url": "https://www.mac4ever.com/iphone/199553-le-pack-de-4-airtags-2-brade-a-30-une-bonne-idee-cadeau-pour-les-utilisateurs-d-iphone",
-      "publishedAt": "2026-12-08T11:51:40+00:00"
     },
     {
       "source": "boulet",
