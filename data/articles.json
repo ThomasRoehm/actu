@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:01:09.535043+00:00",
+  "generatedAt": "2026-12-10T15:10:39.179008+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T15:01:09.535043+00:00"
+      "lastSuccessAt": "2026-12-10T15:10:39.179008+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Les patrons d'une IA jugée nuisible pourraient aller en prison : l'idée de cette sénatrice américaine est radicale",
+      "url": "https://www.clubic.com/actualite-643861-les-patrons-d-une-ia-jugee-nuisible-pourraient-aller-en-prison-l-idee-de-cette-senatrice-americaine-est-radicale.html",
+      "publishedAt": "2026-12-10T15:09:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
+      "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
+      "publishedAt": "2026-12-10T15:06:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "L’hémorragie continue : la faille NemesIIS de Microsoft a déjà touché plus de 2 000 serveurs, et l’ombre des agents IA plane",
+      "url": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html",
+      "publishedAt": "2026-12-10T15:05:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "À force de jouer les médecins, l'IA de Google déborde les services d’urgence français",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/force-de-jouer-les-medecins-lia-de-google-deborde-les-services-durgence-francais-313015",
+      "publishedAt": "2026-12-10T15:01:20+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Podcast] Les gardes du corps : les meilleurs tackles de 2027",
+      "url": "https://touchdownactu.com/362333/podcast-les-gardes-du-corps-la-cuvee-de-tackles-offensifs-de-la-draft-2027/",
+      "publishedAt": "2026-12-10T15:00:12+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Elon Musk a son idée pour sauver l’humanité de l’extinction en cas de catastrophe mondiale et elle est … lunaire",
+      "url": "https://www.journaldugeek.com/2026/12/10/elon-musk-a-son-idee-pour-sauver-lhumanite-de-lextinction-en-cas-de-catastrophe-mondiale-et-elle-est-lunaire/",
+      "publishedAt": "2026-12-10T15:00:05+00:00"
+    },
     {
       "source": "clubic",
       "title": "TV 4K : face à l'upscaling, les spectateurs préfèrent largement la 4K HDR native",
@@ -442,6 +478,12 @@
       "publishedAt": "2026-12-10T12:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le jour où Carmelo Anthony a planté 33 points en un quart-temps !",
+      "url": "https://www.basketusa.com/news/141263/carmelo-anthony-33-points-en-un-quart-temps/",
+      "publishedAt": "2026-12-10T12:29:11+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Facturation électronique : ce « Non » dans l'annuaire officiel inquiète des entreprises à tort",
       "url": "https://www.clubic.com/actualite-643804-facturation-electronique-ce-non-dans-l-annuaire-officiel-inquiete-des-entreprises-a-tort.html",
@@ -566,12 +608,6 @@
       "title": "Tencent investit 450 millions d'euros dans Ubisoft",
       "url": "https://www.generation-nt.com/actualites/tencent-investissement-ubisoft-450-millions-euros-vantage-studios-2085866",
       "publishedAt": "2026-12-10T11:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le jour où Carmelo Anthony a planté 33 points en un quart-temps !",
-      "url": "https://www.basketusa.com/news/141263/carmelo-anthony-33-points-en-un-quart-temps/",
-      "publishedAt": "2026-12-10T11:29:11+00:00"
     },
     {
       "source": "clubic",
@@ -3722,12 +3758,6 @@
       "title": "L'iPad Air M4 en promo : jusqu'à -130€, évitez l'augmentation des prix d'Apple !",
       "url": "https://www.mac4ever.com/ipad/199564-l-ipad-air-m4-en-promo-jusqu-a-130-evitez-l-augmentation-des-prix-d-apple",
       "publishedAt": "2026-12-08T15:11:34+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Intel envisagerait le retour de l'Hyper-Threading avec la génération Hammer Lake, pas avant 2029",
-      "url": "https://www.clubic.com/actualite-643366-intel-envisagerait-le-retour-de-l-hyper-threading-avec-la-generation-hammer-lake-pas-avant-2029.html",
-      "publishedAt": "2026-12-08T15:08:00+00:00"
     },
     {
       "source": "boulet",
