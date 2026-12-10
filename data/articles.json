@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:40:37.763070+00:00",
+  "generatedAt": "2026-12-10T11:50:37.322990+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T11:40:37.763070+00:00"
+      "lastSuccessAt": "2026-12-10T11:50:37.322990+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Avengers Doomsday : un autre héros confirme sa présence juste avant la sortie",
+      "url": "https://www.numerama.com/pop-culture/2397663-avengers-doomsday-un-autre-heros-confirme-sa-presence-juste-avant-la-sortie.html",
+      "publishedAt": "2026-12-10T11:45:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Bouton Chat, réglages, icône Gemini Live : Google revoit discrètement l'interface de Gemini",
+      "url": "https://www.clubic.com/actualite-643714-bouton-chat-reglages-icone-gemini-live-google-revoit-discretement-l-interface-de-gemini.html",
+      "publishedAt": "2026-12-10T11:42:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Samsung P7 Wanderer : un SSD USB4 à 4 000 Mo/s qui se colle à l'iPhone",
@@ -176,12 +188,6 @@
       "title": "Les meilleures eSIM pour voyager en Italie en 2026",
       "url": "https://www.clubic.com/guide-achat-643174-les-meilleures-esim-pour-voyager-en-italie.html",
       "publishedAt": "2026-12-10T11:19:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "À 17 ans, Joaquim Boumtje-Boumtje fait sensation au Madison Square Garden",
-      "url": "https://www.basketusa.com/news/970835/a-17-ans-joaquim-boumtje-boumtje-fait-sensation-au-madison-square-garden/",
-      "publishedAt": "2026-12-10T11:15:36+00:00"
     },
     {
       "source": "iphon",
@@ -236,6 +242,12 @@
       "title": "Si vous voyez un “atome” sur WhatsApp, cela signifie que vos messages privés sont protégés par un chiffrement post-quantique",
       "url": "https://www.presse-citron.net/atome-whatsapp-chiffrement-post-quantique/",
       "publishedAt": "2026-12-10T11:00:26+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Course au MVP] S13 : un boulevard pour Brock Purdy",
+      "url": "https://touchdownactu.com/362440/course-au-mvp-s13-un-boulevard-pour-brock-purdy/",
+      "publishedAt": "2026-12-10T11:00:20+00:00"
     },
     {
       "source": "clubic",
@@ -350,6 +362,12 @@
       "title": "ChatGPT : voici la consommation d’eau et d’électricité de vos questions, selon une étude inédite d’OpenAI",
       "url": "https://www.presse-citron.net/chatgpt-consommation-eau-electricite-etude-openai/",
       "publishedAt": "2026-12-10T10:15:38+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "À 17 ans, Joaquim Boumtje-Boumtje fait sensation au Madison Square Garden",
+      "url": "https://www.basketusa.com/news/970835/a-17-ans-joaquim-boumtje-boumtje-fait-sensation-au-madison-square-garden/",
+      "publishedAt": "2026-12-10T10:15:36+00:00"
     },
     {
       "source": "clubic",
@@ -3698,36 +3716,6 @@
       "title": "Le pack de 4 AirTags 2 bradé à -30% : une bonne idée cadeau pour les utilisateurs d'iPhone !",
       "url": "https://www.mac4ever.com/iphone/199553-le-pack-de-4-airtags-2-brade-a-30-une-bonne-idee-cadeau-pour-les-utilisateurs-d-iphone",
       "publishedAt": "2026-12-08T11:51:40+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Wall Street ouvre désormais la nuit. Qu'est ce que ça change ?",
-      "url": "https://www.mac4ever.com/divers/199549-wall-street-ouvre-desormais-la-nuit-qu-est-ce-que-ca-change",
-      "publishedAt": "2026-12-08T11:50:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cette multiprise de bureau cachait un micro espion, connecté au Wi-Fi depuis dix mois",
-      "url": "https://www.clubic.com/actualite-643312-cette-multiprise-de-bureau-cachait-un-micro-espion-connecte-au-wi-fi-depuis-dix-mois.html",
-      "publishedAt": "2026-12-08T11:48:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Trade Republic lance (enfin) son compte joint, rémunéré à 2,5 % : voici comment ça marche",
-      "url": "https://www.presse-citron.net/trade-republic-lance-enfin-son-compte-joint-remunere-a-25-voici-comment-ca-marche/",
-      "publishedAt": "2026-12-08T11:45:08+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Dans une simulation, des robots de livraison armés ont tiré sur un humain : GPT-5.6 et Gemini 4 Neon ouvrent le feu, trois autres IA s'abstiennent",
-      "url": "https://www.clubic.com/actualite-643315-dans-une-simulation-des-robots-de-livraison-armes-ont-tire-sur-un-humain-gpt-5-6-et-gemini-4-neon-ouvrent-le-feu-trois-autres-ia-s-abstiennent.html",
-      "publishedAt": "2026-12-08T11:45:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le smartphone POCO X8 étanche IP69K tombe à 192,83€ sur AliExpress",
-      "url": "https://www.clubic.com/bons-plans-643291-le-smartphone-poco-x8-etanche-ip69k-tombe-a-192-83-sur-aliexpress.html",
-      "publishedAt": "2026-12-08T11:45:00+00:00"
     },
     {
       "source": "boulet",
