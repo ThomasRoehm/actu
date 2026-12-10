@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:10:37.449919+00:00",
+  "generatedAt": "2026-12-10T05:20:46.992207+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T05:10:37.449919+00:00"
+      "lastSuccessAt": "2026-12-10T05:20:46.992207+00:00"
     }
   ],
   "articles": [
@@ -526,12 +526,6 @@
       "publishedAt": "2026-12-09T16:10:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le 9 décembre 2004, Tracy McGrady entrait dans la légende avec 13 points en 35 secondes",
-      "url": "https://www.basketusa.com/news/24930/tracy-mcgrady-decembre-2004-13-points-35-secondes/",
-      "publishedAt": "2026-12-09T16:06:31+00:00"
-    },
-    {
       "source": "presse",
       "title": "Le passe Navigo dépasse la barre symbolique des 1 000 euros par an : est-il encore rentable ?",
       "url": "https://www.presse-citron.net/le-passe-navigo-depasse-la-barre-symbolique-des-1-000-euros-par-an-est-il-encore-rentable/",
@@ -692,6 +686,12 @@
       "title": "Firefox déploie son VPN gratuit sur iPhone et iPad, sans inscription mais avec quelques restrictions",
       "url": "https://www.clubic.com/actualite-643624-firefox-deploie-son-vpn-gratuit-sur-iphone-et-ipad-sans-inscription-mais-avec-quelques-restrictions.html",
       "publishedAt": "2026-12-09T15:10:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le 9 décembre 2004, Tracy McGrady entrait dans la légende avec 13 points en 35 secondes",
+      "url": "https://www.basketusa.com/news/24930/tracy-mcgrady-decembre-2004-13-points-35-secondes/",
+      "publishedAt": "2026-12-09T15:06:31+00:00"
     },
     {
       "source": "clubic",
@@ -1246,12 +1246,6 @@
       "publishedAt": "2026-12-09T10:52:48+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
-      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
-      "publishedAt": "2026-12-09T10:46:00+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cet aspirateur balai Rowenta X-Pert 6.60 passe sous les 100€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643498-cet-aspirateur-balai-rowenta-x-pert-6-60-passe-sous-les-100-chez-amazon.html",
@@ -1406,6 +1400,12 @@
       "title": "OpenAI lance Dotmail, un concurrent de Gmail réservé aux dots (ses agents IA)",
       "url": "https://www.numerama.com/tech/2396171-openai-lance-dotmail-un-concurrent-de-gmail-reserve-aux-dots-ses-agents-ia.html",
       "publishedAt": "2026-12-09T09:48:19+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Adam Silver rêve de rencontres NBA à la sauce GTA VI",
+      "url": "https://www.basketusa.com/news/970569/adam-silver-reve-de-retransmissions-nba-a-la-sauce-gta-vi/",
+      "publishedAt": "2026-12-09T09:46:00+00:00"
     },
     {
       "source": "numerama",
