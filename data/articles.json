@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:10:38.237804+00:00",
+  "generatedAt": "2026-12-10T08:20:36.611920+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-10T08:10:38.237804+00:00"
+      "lastSuccessAt": "2026-12-10T08:20:36.611920+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Plus besoin de tout refaire : Claude vous laisse chiper les créations de vos collègues avec Explore",
+      "url": "https://www.numerama.com/tech/2397045-plus-besoin-de-tout-refaire-claude-vous-laisse-chiper-les-creations-de-vos-collegues-avec-explore.html",
+      "publishedAt": "2026-12-10T08:10:47+00:00"
+    },
     {
       "source": "jdg",
       "title": "Gibert est en faillite : le premier libraire indépendant de France a jusqu’au 18 janvier pour trouver un sauveur",
@@ -244,6 +250,12 @@
       "publishedAt": "2026-12-10T07:18:24+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Des défaites, mais toujours aucune pression sur Will Hardy",
+      "url": "https://www.basketusa.com/news/970748/des-defaites-mais-toujours-aucune-pression-sur-will-hardy/",
+      "publishedAt": "2026-12-10T07:18:06+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Bitwarden amorce sa transition post-quantique et prévoit d'abandonner RSA en 2027",
       "url": "https://www.clubic.com/actualite-643654-bitwarden-amorce-sa-transition-post-quantique-et-prevoit-d-abandonner-rsa-en-2027.html",
@@ -338,12 +350,6 @@
       "title": "App Store : quelles sont les applications les plus téléchargées sur iPhone et iPad en 2026 ?",
       "url": "https://www.mac4ever.com/iphone/199603-app-store-quelles-sont-les-applications-les-plus-telechargees-sur-iphone-et-ipad-en-2026",
       "publishedAt": "2026-12-10T06:21:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Des défaites, mais toujours aucune pression sur Will Hardy",
-      "url": "https://www.basketusa.com/news/970748/des-defaites-mais-toujours-aucune-pression-sur-will-hardy/",
-      "publishedAt": "2026-12-10T06:18:06+00:00"
     },
     {
       "source": "presse",
@@ -3728,24 +3734,6 @@
       "title": "Les Nets rendent une bonne gifle aux Bulls",
       "url": "https://www.basketusa.com/news/970157/les-nets-rendent-une-bonne-gifle-aux-bulls/",
       "publishedAt": "2026-12-08T08:21:43+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Chine : quand une chute d'eau de 700 mètres sert de batterie géante aux énergies vertes",
-      "url": "https://www.generation-nt.com/actualites/chine-roue-motrice-500-mw-energie-hydroelectrique-2085676",
-      "publishedAt": "2026-12-08T08:20:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "12 000 € perdus en achetant sa voiture : c’est quoi cette arnaque au garage fantôme qui fait un carnage en France ?",
-      "url": "https://www.presse-citron.net/12-000-e-perdus-en-achetant-sa-voiture-cest-quoi-cette-arnaque-au-garage-fantome-qui-fait-un-carnage-en-france/",
-      "publishedAt": "2026-12-08T08:18:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Anker perd contre Philips : ses chargeurs sans fil Qi2 et MagSafe interdits de vente en France",
-      "url": "https://www.clubic.com/actualite-643228-anker-perd-contre-philips-ses-chargeurs-sans-fil-qi2-et-magsafe-interdits-de-vente-en-france.html",
-      "publishedAt": "2026-12-08T08:11:00+00:00"
     },
     {
       "source": "boulet",
