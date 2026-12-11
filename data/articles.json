@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:20:37.632266+00:00",
+  "generatedAt": "2026-12-11T09:30:59.141207+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T09:20:37.632266+00:00"
+      "lastSuccessAt": "2026-12-11T09:30:59.141207+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "60 000 km au compteur d’un « véhicule révisé » : que peut-on vérifier avant d’aller voir une voiture d’occasion ? [Sponso]",
+      "url": "https://www.numerama.com/vroom/2391545-60-000-km-au-compteur-dun-vehicule-revise-que-peut-on-verifier-avant-daller-voir-une-voiture-doccasion.html",
+      "publishedAt": "2026-12-11T09:28:03+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Windows : deux jours après le Patch Tuesday, Microsoft corrige en urgence une faille déjà exploitée",
+      "url": "https://www.clubic.com/actualite-643963-windows-deux-jours-apres-le-patch-tuesday-microsoft-corrige-en-urgence-une-faille-deja-exploitee.html",
+      "publishedAt": "2026-12-11T09:24:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le patron d'Anthropic a-t-il directement supervisé le téléchargement illégal pour nourrir l'IA ?",
+      "url": "https://www.generation-nt.com/actualites/anthropic-proces-dario-amodei-droits-musique-2085916",
+      "publishedAt": "2026-12-11T09:20:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Joe Russo parle enfin de la grosse incohérence d’Avengers: Endgame Extended",
@@ -152,6 +170,12 @@
       "title": "Relais privé iCloud ou VPN : ce que votre iPhone et votre Mac ne protègent pas vraiment",
       "url": "https://www.macg.co/services/2026/12/relais-prive-icloud-ou-vpn-ce-que-votre-iphone-et-votre-mac-ne-protegent-pas-vraiment-312939",
       "publishedAt": "2026-12-11T09:13:22+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Top 3 du jour : realme 16 Pro 256Go à 239€, Lenovo IdeaPad Slim 5 OLED à 1140€, mini PC SOYO S5 Air à 285€",
+      "url": "https://www.generation-nt.com/actualites/realme-16-pro-5g-smartphone-lenovo-ideapad-slim-5-16imh10-pc-portable-soyo-s5-air-mini-pc-promos-pas-cher-2085935",
+      "publishedAt": "2026-12-11T09:10:01+00:00"
     },
     {
       "source": "clubic",
@@ -178,6 +202,12 @@
       "publishedAt": "2026-12-11T09:00:04+00:00"
     },
     {
+      "source": "gnt",
+      "title": "AFERIY SunNest 2500 Pro : le système solaire de balcon de 2500 W et jusqu'à 20 kWh",
+      "url": "https://www.generation-nt.com/actualites/aferiy-sunnest-2500-pro-systeme-solaire-balcon-station-energie-2085677",
+      "publishedAt": "2026-12-11T09:00:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Amazon prépare une nouvelle génération d’appareils dopés à Alexa, selon des fuites",
       "url": "https://www.clubic.com/actualite-643951-amazon-prepare-une-nouvelle-generation-d-appareils-dopes-a-alexa-selon-des-fuites.html",
@@ -188,6 +218,12 @@
       "title": "La Air Jordan 11 « Space Jam » pour terminer 2026 en beauté",
       "url": "https://www.basketusa.com/news/970975/la-air-jordan-11-space-jam-pour-terminer-2026-en-beaute/",
       "publishedAt": "2026-12-11T08:56:26+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "GTA VI - Manni L. Perez primée après des années de silence",
+      "url": "https://korben.info/gta-vi-acteurs-secret-manni-perez.html",
+      "publishedAt": "2026-12-11T08:51:22+00:00"
     },
     {
       "source": "mac4ever",
@@ -266,12 +302,6 @@
       "title": "Selon OpenAI, préparer une cafetière consomme autant d’électricité que 40 requêtes moyennes sur ChatGPT",
       "url": "https://www.clubic.com/actualite-643942-selon-openai-preparer-une-cafetiere-consomme-autant-d-electricite-que-40-requetes-moyennes-sur-chatgpt.html",
       "publishedAt": "2026-12-11T08:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T08:27:00+00:00"
     },
     {
       "source": "clubic",
@@ -416,6 +446,12 @@
       "title": "Knights of the Old Republic : le remake du jeu Star Wars culte se montre enfin aux Game Awards",
       "url": "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html",
       "publishedAt": "2026-12-11T07:28:28+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T07:27:00+00:00"
     },
     {
       "source": "gnt",
@@ -616,12 +652,6 @@
       "publishedAt": "2026-12-11T06:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le Thunder gâche les débuts de Dejounte Murray à Phoenix",
-      "url": "https://www.basketusa.com/news/971006/le-thunder-gache-les-debuts-de-dejounte-murray-a-phoenix/",
-      "publishedAt": "2026-12-11T05:58:05+00:00"
-    },
-    {
       "source": "presse",
       "title": "Crèches et bus gratuits : le maire de New York révolutionne sa ville en taxant les riches",
       "url": "https://www.presse-citron.net/creches-et-bus-gratuits-le-maire-de-new-york-revolutionne-sa-ville-en-taxant-les-riches/",
@@ -668,6 +698,12 @@
       "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
       "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
       "publishedAt": "2026-12-11T05:06:55+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Thunder gâche les débuts de Dejounte Murray à Phoenix",
+      "url": "https://www.basketusa.com/news/971006/le-thunder-gache-les-debuts-de-dejounte-murray-a-phoenix/",
+      "publishedAt": "2026-12-11T04:58:05+00:00"
     },
     {
       "source": "numerama",
@@ -3734,54 +3770,6 @@
       "title": "Panne générale chez Apple : que s’est-il vraiment passé à Cupertino ?",
       "url": "https://www.iphon.fr/post/panne-apple-cupertino-services",
       "publishedAt": "2026-12-09T09:31:22+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Le Journal des Rookies] S13 : Carnell Tate en mode Jaxon Smith-Njigba",
-      "url": "https://touchdownactu.com/362395/le-journal-des-rookies-s13-carnell-tate-en-mode-jaxon-smith-njigba/",
-      "publishedAt": "2026-12-09T09:30:56+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 : pour faire sortir les poubelles à son copain, elle a dû inventer une application inspirée du jeu",
-      "url": "https://www.journaldugeek.com/2026/12/09/gta-6-pour-faire-sortir-les-poubelles-a-son-copain-elle-a-du-inventer-une-application-inspiree-du-jeu/",
-      "publishedAt": "2026-12-09T09:30:22+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La surprise de Xbox : GTA 6 devient jouable sans console, à condition d’avoir une TV compatible",
-      "url": "https://www.presse-citron.net/xbox-gta-6-jouable-sans-console-tv/",
-      "publishedAt": "2026-12-09T09:30:18+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Xbox : plus besoin de compte Microsoft, votre identifiant Apple ou Google suffit",
-      "url": "https://www.mac4ever.com/gaming/199576-xbox-plus-besoin-de-compte-microsoft-votre-identifiant-apple-ou-google-suffit",
-      "publishedAt": "2026-12-09T09:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Des Grizzlies admiratifs et impuissants face à Wemby",
-      "url": "https://www.basketusa.com/news/970514/des-grizzlies-admiratifs-et-impuissants-face-a-wemby/",
-      "publishedAt": "2026-12-09T09:27:16+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Xbox et Minecraft : un compte Google ou Apple suffit désormais pour jouer",
-      "url": "https://www.generation-nt.com/actualites/xbox-minecraft-compte-google-apple-suffit-jouer-2085745",
-      "publishedAt": "2026-12-09T09:25:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "On a GTA 6 sur les téléviseurs Samsung avant de l’avoir sur PC",
-      "url": "https://www.numerama.com/pop-culture/2396155-on-a-gta-6-sur-les-televiseurs-samsung-avant-de-lavoir-sur-pc.html",
-      "publishedAt": "2026-12-09T09:24:57+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "La Ligue 1 passe chez beIN Sports en 2027. Que deviennent les abonnements Ligue 1+ ?",
-      "url": "https://www.clubic.com/actualite-643468-la-ligue-1-passe-chez-bein-sports-en-2027-que-deviennent-les-abonnements-ligue-1.html",
-      "publishedAt": "2026-12-09T09:23:00+00:00"
     },
     {
       "source": "boulet",
