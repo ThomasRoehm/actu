@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:50:44.510827+00:00",
+  "generatedAt": "2026-12-11T17:01:13.470155+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-11T16:40:39.341465+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T16:50:44.510827+00:00"
+      "lastSuccessAt": "2026-12-11T17:01:13.470155+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Clubic Awards 2026 : découvrez nos 22 produits tech de l'année, et ceux que vous avez préférés",
+      "url": "https://www.clubic.com/actualite-643885-clubic-awards-2026-decouvrez-nos-22-produits-tech-de-l-annee-et-ceux-que-vous-avez-preferes.html",
+      "publishedAt": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "En attendant Avengers: Doomsday, on vous résume Black Panther: Wakanda Forever",
+      "url": "https://www.numerama.com/pop-culture/2399315-en-attendant-avengers-doomsday-on-vous-resume-black-panther-wakanda-forever.html",
+      "publishedAt": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Précommande The Duskbloods : le nouveau FromSoftware et sa Switch 2 édition limitée peuvent déjà être réservés",
+      "url": "https://www.numerama.com/pop-culture/2399559-precommande-the-duskbloods-le-nouveau-fromsoftware-et-sa-switch-2-edition-limitee-peuvent-deja-etre-reserves.html",
+      "publishedAt": "2026-12-11T16:57:36+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Karl-Anthony Towns a sonné la révolte",
+      "url": "https://www.basketusa.com/news/971149/karl-anthony-towns-a-sonne-la-revolte/",
+      "publishedAt": "2026-12-11T16:52:04+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "OpenAI s'implante en Chine, mais ce n'est pas pour ChatGPT",
+      "url": "https://www.generation-nt.com/actualites/openai-chine-materiel-hardware-logistique-2085963",
+      "publishedAt": "2026-12-11T16:50:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "L’enceinte-réveil connectée Amazon Echo Spot est à 44,99 €, son prix le plus bas sur Amazon",
@@ -158,6 +188,12 @@
       "title": "Le HCDP 2.x, qui protège les vidéos 4K, vulnérable à cause de mise à jour de firmware d'écrans",
       "url": "https://www.macg.co/logiciels/2026/12/le-hcdp-2x-qui-protege-les-videos-4k-vulnerable-cause-de-mise-jour-de-firmware-decrans-313063",
       "publishedAt": "2026-12-11T16:38:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'Italie va bâtir le premier habitat humain sur la Lune",
+      "url": "https://www.generation-nt.com/actualites/italie-batir-premier-habitat-humain-lune-2085895",
+      "publishedAt": "2026-12-11T16:35:01+00:00"
     },
     {
       "source": "clubic",
@@ -772,6 +808,12 @@
       "publishedAt": "2026-12-11T10:55:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
+      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
+      "publishedAt": "2026-12-11T10:45:38+00:00"
+    },
+    {
       "source": "gnt",
       "title": "SpaceX décroche un feu vert pour son méga-complexe IA en Arizona",
       "url": "https://www.generation-nt.com/actualites/spacex-colossus-arizona-datacenter-ia-feu-vert-colossus-3-2085947",
@@ -884,12 +926,6 @@
       "title": "Muse s’installe en tête des App Store de l’UE : Meta tient-il son grand succès dans l’IA ?",
       "url": "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html",
       "publishedAt": "2026-12-11T09:48:23+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
-      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
-      "publishedAt": "2026-12-11T09:45:38+00:00"
     },
     {
       "source": "numerama",
@@ -1378,6 +1414,12 @@
       "publishedAt": "2026-12-11T06:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Kevin Durant et les Rockets reçus sept sur sept",
+      "url": "https://www.basketusa.com/news/971027/kevin-durant-et-les-rockets-recus-sept-sur-sept/",
+      "publishedAt": "2026-12-11T06:29:13+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Un paiement en retard et votre iPhone peut vous fermer l’accès à des apps",
       "url": "https://www.journaldugeek.com/2026/12/11/un-paiement-en-retard-et-votre-iphone-peut-vous-fermer-lacces-a-des-apps/",
@@ -1496,12 +1538,6 @@
       "title": "Des agents IA ont dérobé près de 738 000 cartes bancaires pour 230$ de tokens",
       "url": "https://www.generation-nt.com/actualites/agents-ia-derobent-738000-cartes-bancaires-230-2085924",
       "publishedAt": "2026-12-11T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Kevin Durant et les Rockets reçus sept sur sept",
-      "url": "https://www.basketusa.com/news/971027/kevin-durant-et-les-rockets-recus-sept-sur-sept/",
-      "publishedAt": "2026-12-11T05:29:13+00:00"
     },
     {
       "source": "basketusa",
@@ -3542,36 +3578,6 @@
       "title": "Même en vendant moins d’iPhone, les revenus d’Apple augmentent (+17%)",
       "url": "https://www.iphon.fr/post/iphone-revenus-apple-vente",
       "publishedAt": "2026-12-09T17:01:59+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Un cadeau de Noël pour les utilisateurs d’iPhone : un VPN gratuit qui offre 5 Go par mois vient juste d’arriver",
-      "url": "https://www.presse-citron.net/iphone-vpn-gratuit-5-go-par-mois/",
-      "publishedAt": "2026-12-09T17:00:30+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "En attendant Avengers: Doomsday, on vous résume Spider-Man No Way Home",
-      "url": "https://www.numerama.com/pop-culture/2395959-en-attendant-avengers-doomsday-on-vous-resume-spider-man-no-way-home.html",
-      "publishedAt": "2026-12-09T17:00:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Des jeux Switch 2 tournent désormais sur la première Switch grâce à un hack",
-      "url": "https://www.generation-nt.com/actualites/switch-hack-ounce2nx-nintendo-performances-2085832",
-      "publishedAt": "2026-12-09T16:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "L'agent Gemini avec sa propre adresse arrive dans Gmail, et il continue de travailler une fois l'ordinateur fermé",
-      "url": "https://www.clubic.com/actualite-643648-agent-gemini-avec-sa-propre-adresse-arrive-dans-gmail-et-il-continue-de-travailler-une-fois-ordinateur-ferme.html",
-      "publishedAt": "2026-12-09T16:55:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "John Ternus est en France : mais que peut bien y faire le CEO d’Apple ?",
-      "url": "https://www.mac4ever.com/iphone/199598-john-ternus-est-en-france-mais-que-peut-bien-y-faire-le-ceo-d-apple",
-      "publishedAt": "2026-12-09T16:54:00+00:00"
     },
     {
       "source": "boulet",
