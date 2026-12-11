@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:20:36.300497+00:00",
+  "generatedAt": "2026-12-11T11:30:59.747615+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Western Digital va permettre de choisir entre performances et capacité sur ses disques durs avec TrackFlex",
+      "url": "https://www.macg.co/materiel/2026/12/western-digital-va-permettre-de-choisir-entre-performances-et-capacite-sur-ses-disques-durs-avec-trackflex-313047",
+      "publishedAt": "2026-12-11T11:23:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "La tierlist des voitures électriques de 2026 est à découvrir à 15h dans notre live Vroom x Survoltés",
+      "url": "https://www.numerama.com/vroom/2394965-la-tierlist-des-voitures-electriques-de-2026-est-a-decouvrir-a-15h-dans-notre-live-vroom-x-survoltes.html",
+      "publishedAt": "2026-12-11T11:20:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "Apple relance l’iPhone Duo avec une nouvelle publicité (vidéo)",
       "url": "https://www.iphon.fr/post/apple-vante-les-capacites-de-liphone-duo-dans-cette-nouvelle-video",
       "publishedAt": "2026-12-11T11:11:25+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'Union européenne s'attaque aux licenciements gérés par IA",
+      "url": "https://www.generation-nt.com/actualites/union-europeenne-interdiction-licenciement-algorithme-2085938",
+      "publishedAt": "2026-12-11T11:05:01+00:00"
     },
     {
       "source": "clubic",
@@ -905,6 +923,12 @@
     },
     {
       "source": "basketusa",
+      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
+      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
+      "publishedAt": "2026-12-11T05:25:32+00:00"
+    },
+    {
+      "source": "basketusa",
       "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
       "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
       "publishedAt": "2026-12-11T05:06:55+00:00"
@@ -920,12 +944,6 @@
       "title": "Patriots – Vikings (9-10) : Minnesota peut encore remercier sa défense !",
       "url": "https://touchdownactu.com/362477/patriots-vikings-9-10-minnesota-peut-encore-remercier-sa-defense/",
       "publishedAt": "2026-12-11T04:26:58+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
-      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
-      "publishedAt": "2026-12-11T04:25:32+00:00"
     },
     {
       "source": "jdg",
@@ -3650,60 +3668,6 @@
       "title": "SpaceX prépare le premier lancement de Starship depuis la Floride au lieu du Texas",
       "url": "https://www.generation-nt.com/actualites/spacex-starship-booster-super-heavy-floride-2085800",
       "publishedAt": "2026-12-09T11:40:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’univers Star Wars s’agrandit avec une collaboration que tous les fans attendaient !",
-      "url": "https://www.journaldugeek.com/2026/12/09/lunivers-star-wars-sagrandit-avec-une-collaboration-que-tous-les-fans-attendaient/",
-      "publishedAt": "2026-12-09T11:30:56+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« L’IA échappe au contrôle humain » : le président de Microsoft tire la sonnette d’alarme et appelle à légiférer",
-      "url": "https://www.presse-citron.net/lia-echappe-au-controle-humain-le-president-de-microsoft-tire-la-sonnette-dalarme-et-appelle-a-legiferer/",
-      "publishedAt": "2026-12-09T11:30:52+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Un nouveau statut, mais toujours le même Austin Reaves",
-      "url": "https://www.basketusa.com/news/970533/un-nouveau-statut-mais-toujours-le-meme-austin-reaves/",
-      "publishedAt": "2026-12-09T11:30:46+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "C'est Noël chez Orange : frais de mise en service offerts sur toute la gamme Livebox",
-      "url": "https://www.generation-nt.com/actualites/box-fibre-pas-cher-orange-livebox-classic-wifi-7-haut-debit-decodeur-tv-lite-max-up-mise-service-offerte-2085794",
-      "publishedAt": "2026-12-09T11:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Téléviseurs LG : le géant chinois BOE dément à son tour les rumeurs de rachat",
-      "url": "https://www.clubic.com/actualite-643546-televiseurs-lg-le-geant-chinois-boe-dement-a-son-tour-les-rumeurs-de-rachat.html",
-      "publishedAt": "2026-12-09T11:30:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Google Photos Recap 2026 : enfin la possibilité d'effacer quelqu'un de vos souvenirs",
-      "url": "https://www.mac4ever.com/web/199579-google-photos-recap-2026-enfin-la-possibilite-d-effacer-quelqu-un-de-vos-souvenirs",
-      "publishedAt": "2026-12-09T11:28:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "WhatsApp prépare une IA embarquée sur Android pour trier et effacer les captures d'écran",
-      "url": "https://www.clubic.com/actualite-643453-whatsapp-prepare-une-ia-embarquee-sur-android-pour-trier-et-effacer-les-captures-d-ecran.html",
-      "publishedAt": "2026-12-09T11:27:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 18 Pro et Duo : 2 technologies mises au point dans ce labo français",
-      "url": "https://www.iphon.fr/post/apple-laboratoire-grenoble-iphone-18-pro",
-      "publishedAt": "2026-12-09T11:26:53+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Carte live - Où poser vos relais Meshtastic et MeshCore",
-      "url": "https://korben.info/live-mesh-map-meshtastic-meshcore.html",
-      "publishedAt": "2026-12-09T11:21:09+00:00"
     },
     {
       "source": "boulet",
