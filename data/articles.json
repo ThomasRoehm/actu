@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:10:37.841550+00:00",
+  "generatedAt": "2026-12-11T10:20:37.267937+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T10:10:37.841550+00:00"
+      "lastSuccessAt": "2026-12-11T10:20:37.267937+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "WNBA | James Wade à la relance au New York Liberty !",
+      "url": "https://www.basketusa.com/news/970984/wnba-james-wade-a-la-relance-au-new-york-liberty/",
+      "publishedAt": "2026-12-11T10:14:48+00:00"
+    },
     {
       "source": "numerama",
       "title": "L’Allemagne réforme sa loi sur la conduite autonome, mais l’Europe reste le vrai obstacle",
@@ -448,6 +454,12 @@
       "publishedAt": "2026-12-11T08:05:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Lakers ont encore sabordé une fin de match",
+      "url": "https://www.basketusa.com/news/971105/les-lakers-ont-encore-saborde-une-fin-de-match/",
+      "publishedAt": "2026-12-11T08:03:43+00:00"
+    },
+    {
       "source": "jdg",
       "title": "BioShock : 2 nouveaux jeux annoncés",
       "url": "https://www.journaldugeek.com/2026/12/11/bioshock-2-nouveaux-jeux-annonces/",
@@ -586,12 +598,6 @@
       "publishedAt": "2026-12-11T07:04:27+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les Lakers ont encore sabordé une fin de match",
-      "url": "https://www.basketusa.com/news/971105/les-lakers-ont-encore-saborde-une-fin-de-match/",
-      "publishedAt": "2026-12-11T07:03:43+00:00"
-    },
-    {
       "source": "clubic",
       "title": "L'armée française fait voler un drone sans batterie lithium, grâce à une pile thermique venue des missiles",
       "url": "https://www.clubic.com/actualite-643921-l-armee-francaise-fait-voler-un-drone-sans-batterie-lithium-grace-a-une-pile-thermique-venue-des-missiles.html",
@@ -706,12 +712,6 @@
       "publishedAt": "2026-12-11T06:15:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le Heat gifle les Cavaliers : +50 !",
-      "url": "https://www.basketusa.com/news/971024/le-heat-gifle-les-cavaliers-50/",
-      "publishedAt": "2026-12-11T06:14:46+00:00"
-    },
-    {
       "source": "numerama",
       "title": "The Witcher 4 : Geralt de retour, Lady Gaga au casting, une bande-annonce spectaculaire aux Game Awards",
       "url": "https://www.numerama.com/pop-culture/2268985-the-witcher-4-geralt-de-retour-lady-gaga-au-casting-une-bande-annonce-spectaculaire-aux-game-awards.html",
@@ -800,6 +800,12 @@
       "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
       "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
       "publishedAt": "2026-12-11T05:25:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Heat gifle les Cavaliers : +50 !",
+      "url": "https://www.basketusa.com/news/971024/le-heat-gifle-les-cavaliers-50/",
+      "publishedAt": "2026-12-11T05:14:46+00:00"
     },
     {
       "source": "basketusa",
@@ -3728,48 +3734,6 @@
       "title": "Quel iPad choisir en 2026 ? Le meilleur choix entre l’iPad Air, Pro, 11 et Mini",
       "url": "https://www.numerama.com/tech/723969-quel-ipad-choisir.html",
       "publishedAt": "2026-12-09T10:21:13+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Renault franchit le cap des 500 000 voitures électriques produites à Douai",
-      "url": "https://www.numerama.com/vroom/2396335-renault-franchit-le-cap-des-500-000-voitures-electriques-produites-a-douai.html",
-      "publishedAt": "2026-12-09T10:17:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Un doctorant utilise Claude pour chercher la Planète 9, il trouve une planète naine cachée dans des données astronomiques",
-      "url": "https://www.numerama.com/sciences/2396283-un-doctorant-utilise-claude-pour-chercher-la-planete-9-il-trouve-une-planete-naine-cachee-dans-des-donnees-astronomiques.html",
-      "publishedAt": "2026-12-09T10:16:11+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Deepfakes : l'outil de détection de ressemblance de YouTube arrive sur iPhone et Android",
-      "url": "https://www.clubic.com/actualite-643450-deepfakes-l-outil-de-detection-de-ressemblance-de-youtube-arrive-sur-iphone-et-android.html",
-      "publishedAt": "2026-12-09T10:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "100 000 drones à réaction Cloud Shadow par an : l'industrie militaire chinoise passe à la cadence automobile !",
-      "url": "https://www.generation-nt.com/actualites/chine-drone-essai-cloud-shadow-production-industrielle-2085795",
-      "publishedAt": "2026-12-09T10:15:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La foudre s’abat sur la KD 19",
-      "url": "https://www.basketusa.com/news/970443/la-foudre-sabat-sur-la-kd-19/",
-      "publishedAt": "2026-12-09T10:14:16+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
-      "url": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
-      "publishedAt": "2026-12-09T10:11:14+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Des agents IA continuent de modifier des données après un ordre d’arrêt, selon une étude",
-      "url": "https://www.clubic.com/actualite-643474-vous-dites-stop-l-agent-ia-continue-puis-affirme-s-etre-arrete-mais-une-etude-a-trouve-la-parade.html",
-      "publishedAt": "2026-12-09T10:11:00+00:00"
     },
     {
       "source": "boulet",
