@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:50:38.102799+00:00",
+  "generatedAt": "2026-12-11T15:01:06.291481+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T14:50:38.102799+00:00"
+      "lastSuccessAt": "2026-12-11T15:01:06.291481+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Nvidia va désormais surveiller ses clients (et les puces vendues)",
+      "url": "https://www.mac4ever.com/ia/199642-nvidia-va-desormais-surveiller-ses-clients-et-les-puces-vendues",
+      "publishedAt": "2026-12-11T14:59:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "God of War Laufey : Voilà où précommander la prochaine grosse exclusivité PS5 au meilleur prix",
@@ -142,10 +148,22 @@
       "publishedAt": "2026-12-11T14:50:01+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Muse de Meta s'intègre à Adobe, HubSpot et d'autres",
+      "url": "https://www.generation-nt.com/actualites/muse-meta-adobe-hubspot-entreprises-2085930",
+      "publishedAt": "2026-12-11T14:50:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Après le départ de Quad9 de France, NymVPN revoit ses DNS et affine ses outils anticensure",
       "url": "https://www.clubic.com/actualite-644059-apres-le-depart-de-quad9-de-france-nymvpn-revoit-ses-dns-et-affine-ses-outils-anticensure.html",
       "publishedAt": "2026-12-11T14:49:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Des débuts prometteurs pour Dejounte Murray à Phoenix",
+      "url": "https://www.basketusa.com/news/971125/des-debuts-prometteurs-pour-dejounte-murray-a-phoenix/",
+      "publishedAt": "2026-12-11T14:47:41+00:00"
     },
     {
       "source": "macg",
@@ -158,6 +176,12 @@
       "title": "Vous cherchez encore un cadeau geek ? Voici notre grosse sélection des meilleures idées pour Noël 2026",
       "url": "https://www.journaldugeek.com/dossier/vous-cherchez-encore-un-cadeau-geek-voici-notre-grosse-selection-des-meilleures-idees-pour-noel-2026/",
       "publishedAt": "2026-12-11T14:38:22+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Counter-Strike 2 : une IA bat les bots Elite sans voir l'écran ni tricher",
+      "url": "https://www.generation-nt.com/actualites/counter-strike-2-ia-bat-bots-elite-sans-voir-ecran-2085910",
+      "publishedAt": "2026-12-11T14:35:01+00:00"
     },
     {
       "source": "jdg",
@@ -1240,6 +1264,12 @@
       "publishedAt": "2026-12-11T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le Thunder gâche les débuts de Dejounte Murray à Phoenix",
+      "url": "https://www.basketusa.com/news/971006/le-thunder-gache-les-debuts-de-dejounte-murray-a-phoenix/",
+      "publishedAt": "2026-12-11T05:58:05+00:00"
+    },
+    {
       "source": "presse",
       "title": "Crèches et bus gratuits : le maire de New York révolutionne sa ville en taxant les riches",
       "url": "https://www.presse-citron.net/creches-et-bus-gratuits-le-maire-de-new-york-revolutionne-sa-ville-en-taxant-les-riches/",
@@ -1286,12 +1316,6 @@
       "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
       "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
       "publishedAt": "2026-12-11T05:06:55+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Thunder gâche les débuts de Dejounte Murray à Phoenix",
-      "url": "https://www.basketusa.com/news/971006/le-thunder-gache-les-debuts-de-dejounte-murray-a-phoenix/",
-      "publishedAt": "2026-12-11T04:58:05+00:00"
     },
     {
       "source": "numerama",
@@ -3614,24 +3638,6 @@
       "title": "MSI enquête sur un possible piratage de ses comptes clients : mieux vaut changer votre mot de passe",
       "url": "https://www.clubic.com/actualite-643579-msi-enquete-sur-un-possible-piratage-de-ses-comptes-clients-mieux-vaut-changer-votre-mot-de-passe.html",
       "publishedAt": "2026-12-09T15:05:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Livres piratés : Anthropic verse 7,2 millions de livres sterling à l’éditeur de Harry Potter, et ce n’est que le début",
-      "url": "https://www.journaldugeek.com/2026/12/09/livres-pirates-anthropic-verse-72-millions-de-livres-sterling-a-lediteur-de-harry-potter-et-ce-nest-que-le-debut/",
-      "publishedAt": "2026-12-09T15:00:50+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un magasin jette sa RTX 5090 envoyée en réparation : NVIDIA lui en revend une neuve au prix d'origine",
-      "url": "https://www.clubic.com/actualite-643609-un-magasin-jette-sa-rtx-5090-envoyee-en-reparation-nvidia-lui-en-revend-une-neuve-au-prix-d-origine.html",
-      "publishedAt": "2026-12-09T14:58:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Bon plan Noël : l’enceinte portable JBL Xtreme 5 s’affiche en promotion à la Fnac",
-      "url": "https://www.generation-nt.com/actualites/fnac-noel-enceinte-portable-bluetooth-pas-cher-sans-fil-jbl-xtreme-5-amazon-cdiscount-darty-boulanger-2085806",
-      "publishedAt": "2026-12-09T14:55:02+00:00"
     },
     {
       "source": "boulet",
