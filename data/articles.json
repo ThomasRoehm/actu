@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:20:37.534186+00:00",
+  "generatedAt": "2026-12-11T12:31:04.128513+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
+      "lastSuccessAt": "2026-12-11T12:31:04.128513+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "OpenAI ouvre sa première filiale en Chine",
+      "url": "https://www.clubic.com/actualite-644020-openai-ouvre-sa-premiere-filiale-en-chine.html",
+      "publishedAt": "2026-12-11T12:29:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "BYD implante sa recharge ultra-rapide Flash Charging de 1 500 kW en Norvège",
+      "url": "https://www.generation-nt.com/actualites/byd-flash-charging-charge-ultra-rapide-europe-norvege-2085942",
+      "publishedAt": "2026-12-11T12:15:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Brandin Podziemski et Yaxel Lendeborg veulent soulager Stephen Curry",
       "url": "https://www.basketusa.com/news/971126/brandin-podziemski-et-yaxel-lendeborg-veulent-soulager-stephen-curry/",
       "publishedAt": "2026-12-11T12:08:29+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Nvidia Reflex 2 : jusqu'à 74 % de latence en moins sur toutes les RTX",
+      "url": "https://www.generation-nt.com/actualites/nvidia-reflex-2-74-latence-toutes-rtx-2085886",
+      "publishedAt": "2026-12-11T12:05:01+00:00"
     },
     {
       "source": "presse",
@@ -3644,18 +3662,6 @@
       "title": "Ce SUV électrique 7 places bat un record du monde avec 1 002 km sans recharge sur les routes françaises",
       "url": "https://www.generation-nt.com/actualites/suv-electrique-7-places-record-monde-1002-km-sans-recharge-france-2085755",
       "publishedAt": "2026-12-09T12:35:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Oubliez les AirPods d’Apple : Nothing propose des écouteurs qui vous font gagner du temps au travail",
-      "url": "https://www.presse-citron.net/oubliez-les-airpods-dapple-nothing-propose-des-ecouteurs-qui-vous-font-gagner-du-temps-au-travail/",
-      "publishedAt": "2026-12-09T12:30:15+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Ryzen 7 9850X3D passe à 356,17€ sur AliExpress, 128 € sous le prix d’Amazon",
-      "url": "https://www.clubic.com/bons-plans-643525-le-ryzen-7-9850x3d-passe-a-356-17-sur-aliexpress-128-sous-le-prix-d-amazon.html",
-      "publishedAt": "2026-12-09T12:25:00+00:00"
     },
     {
       "source": "boulet",
