@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:30:59.747615+00:00",
+  "generatedAt": "2026-12-11T11:40:36.886261+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:30:59.747615+00:00"
+      "lastSuccessAt": "2026-12-11T11:40:36.886261+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Les nouvelles alertes de sécurité de macOS 27.3 donnent du fil à retordre aux développeurs",
+      "url": "https://www.macg.co/macos/2026/12/les-nouvelles-alertes-de-securite-de-macos-273-donnent-du-fil-retordre-aux-developpeurs-313049",
+      "publishedAt": "2026-12-11T11:34:06+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Bouygues Telecom veut mettre fin au code SMS de vérification grâce à la carte SIM, et s'allie à Nokia pour cela",
+      "url": "https://www.clubic.com/actualite-643966-bouygues-telecom-veut-mettre-fin-au-code-sms-de-verification-grace-a-la-carte-sim-et-s-allie-a-nokia-pour-cela.html",
+      "publishedAt": "2026-12-11T11:34:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Le Mac Studio M5 Max déjà en promo : économisez 300€ par rapport à l'Apple Store !",
+      "url": "https://www.mac4ever.com/mac/199639-le-mac-studio-m5-max-deja-en-promo-economisez-300-par-rapport-a-l-apple-store",
+      "publishedAt": "2026-12-11T11:32:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
+      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
+      "publishedAt": "2026-12-11T11:29:34+00:00"
+    },
     {
       "source": "macg",
       "title": "Western Digital va permettre de choisir entre performances et capacité sur ses disques durs avec TrackFlex",
@@ -176,6 +200,12 @@
       "title": "Plus de 2 mètres, 100 kilos sur la balance : ce robot chinois a la carrure d’un rugbyman",
       "url": "https://www.presse-citron.net/plus-de-2-metres-100-kilos-sur-la-balance-ce-robot-chinois-a-la-carrure-dun-rugbyman/",
       "publishedAt": "2026-12-11T11:00:57+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "Demain c’est loin : les stars de la saison NCAA 2027",
+      "url": "https://touchdownactu.com/362227/demain-cest-loin-les-stars-de-la-saison-ncaa-2027/",
+      "publishedAt": "2026-12-11T11:00:21+00:00"
     },
     {
       "source": "gnt",
@@ -3662,12 +3692,6 @@
       "title": "Pour se mettre au sport, cette montre GPS CMF by Nothing à 34,62€ sur AliExpress est le cadeau de Noël parfait",
       "url": "https://www.clubic.com/bons-plans-643510-pour-se-mettre-au-sport-cette-montre-gps-cmf-by-nothing-a-34-62-sur-aliexpress-est-le-cadeau-de-noel-parfait.html",
       "publishedAt": "2026-12-09T11:42:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "SpaceX prépare le premier lancement de Starship depuis la Floride au lieu du Texas",
-      "url": "https://www.generation-nt.com/actualites/spacex-starship-booster-super-heavy-floride-2085800",
-      "publishedAt": "2026-12-09T11:40:01+00:00"
     },
     {
       "source": "boulet",
