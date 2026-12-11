@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:10:39.299069+00:00",
+  "generatedAt": "2026-12-11T12:20:37.534186+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-11T12:01:02.827743+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T12:10:39.299069+00:00"
+      "lastSuccessAt": "2026-12-11T12:20:37.534186+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Brandin Podziemski et Yaxel Lendeborg veulent soulager Stephen Curry",
+      "url": "https://www.basketusa.com/news/971126/brandin-podziemski-et-yaxel-lendeborg-veulent-soulager-stephen-curry/",
+      "publishedAt": "2026-12-11T12:08:29+00:00"
+    },
     {
       "source": "presse",
       "title": "« Parce que votre satisfaction est notre priorité » : Orange augmente encore ses prix et peine à se justifier",
@@ -152,6 +158,18 @@
       "title": "Moins cher que le 17, l’iPhone Air est la nouvelle égérie Apple sur Amazon (-350 €)",
       "url": "https://www.iphon.fr/post/moins-cher-17-iphone-air-nouvelle-egerie-appel-amazon",
       "publishedAt": "2026-12-11T11:59:59+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Kodak relance le format microfilm... Mais pourquoi ?",
+      "url": "https://korben.info/kodak-relance-le-format-microfilm-mais-pourquoi.html",
+      "publishedAt": "2026-12-11T11:55:53+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
+      "url": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html",
+      "publishedAt": "2026-12-11T11:55:34+00:00"
     },
     {
       "source": "jdg",
@@ -916,6 +934,12 @@
       "publishedAt": "2026-12-11T06:08:07+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Keyonte George punit les Lakers à la dernière seconde !",
+      "url": "https://www.basketusa.com/news/971054/keyonte-george-punit-les-lakers-a-la-derniere-seconde/",
+      "publishedAt": "2026-12-11T06:05:28+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Passeports et visas : six pays ont exposé des millions de dossiers en ligne",
       "url": "https://www.generation-nt.com/actualites/passeports-visas-six-pays-expose-millions-dossiers-2085906",
@@ -989,15 +1013,15 @@
     },
     {
       "source": "basketusa",
-      "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
-      "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
-      "publishedAt": "2026-12-11T05:06:55+00:00"
+      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
+      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
+      "publishedAt": "2026-12-11T05:25:32+00:00"
     },
     {
       "source": "basketusa",
-      "title": "Keyonte George punit les Lakers à la dernière seconde !",
-      "url": "https://www.basketusa.com/news/971054/keyonte-george-punit-les-lakers-a-la-derniere-seconde/",
-      "publishedAt": "2026-12-11T05:05:28+00:00"
+      "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
+      "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
+      "publishedAt": "2026-12-11T05:06:55+00:00"
     },
     {
       "source": "numerama",
@@ -1010,12 +1034,6 @@
       "title": "Patriots – Vikings (9-10) : Minnesota peut encore remercier sa défense !",
       "url": "https://touchdownactu.com/362477/patriots-vikings-9-10-minnesota-peut-encore-remercier-sa-defense/",
       "publishedAt": "2026-12-11T04:26:58+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
-      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
-      "publishedAt": "2026-12-11T04:25:32+00:00"
     },
     {
       "source": "jdg",
@@ -3638,30 +3656,6 @@
       "title": "Le Ryzen 7 9850X3D passe à 356,17€ sur AliExpress, 128 € sous le prix d’Amazon",
       "url": "https://www.clubic.com/bons-plans-643525-le-ryzen-7-9850x3d-passe-a-356-17-sur-aliexpress-128-sous-le-prix-d-amazon.html",
       "publishedAt": "2026-12-09T12:25:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Bon plan Fnac : -50 % sur le 2e accessoire pendant la Samsung IA Week + bonus reprise et ODR",
-      "url": "https://www.generation-nt.com/actualites/fnac-samsung-ia-week-galaxy-s26-fe-plus-ultra-z-fold8-ultra-flip8-2085801",
-      "publishedAt": "2026-12-09T12:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Rachat de SFR : la signature définitive repoussée, les trois opérateurs visent « la fin de l'année »",
-      "url": "https://www.clubic.com/actualite-643564-rachat-de-sfr-la-signature-definitive-repoussee-les-trois-operateurs-visent-la-fin-de-l-annee.html",
-      "publishedAt": "2026-12-09T12:19:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Plus petit, plus simple, redessiné : c’est quoi le SMR Nuward, l’autre réacteur nucléaire d’EDF ?",
-      "url": "https://www.numerama.com/sciences/2396447-plus-petit-plus-simple-redessine-cest-quoi-le-smr-nuward-lautre-reacteur-nucleaire-dedf.html",
-      "publishedAt": "2026-12-09T12:15:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "GTA 6 : un vétéran du jeu vidéo craint des chutes à 30 FPS sur PC, même avec du matériel haut de gamme",
-      "url": "https://www.clubic.com/actualite-643558-gta-6-un-veteran-du-jeu-video-craint-des-chutes-a-30-fps-sur-pc-meme-avec-du-materiel-haut-de-gamme.html",
-      "publishedAt": "2026-12-09T12:13:00+00:00"
     },
     {
       "source": "boulet",
