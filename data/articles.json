@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:10:36.538280+00:00",
+  "generatedAt": "2026-12-11T11:20:36.300497+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T11:10:36.538280+00:00"
+      "lastSuccessAt": "2026-12-11T11:20:36.300497+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Apple relance l’iPhone Duo avec une nouvelle publicité (vidéo)",
+      "url": "https://www.iphon.fr/post/apple-vante-les-capacites-de-liphone-duo-dans-cette-nouvelle-video",
+      "publishedAt": "2026-12-11T11:11:25+00:00"
+    },
     {
       "source": "clubic",
       "title": "RED by SFR frappe fort : son forfait Voyage passe à 350 Go en 5G sans augmenter son prix de 15,99 €/mois !",
@@ -899,12 +905,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
-      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
-      "publishedAt": "2026-12-11T05:25:32+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Les Nets envoient Michael Porter Jr. aux Pelicans contre Trey Murphy III et Jordan Poole !",
       "url": "https://www.basketusa.com/news/971010/les-nets-envoient-michael-porter-jr-aux-pelicans-contre-trey-murphy-iii-et-jordan-poole/",
       "publishedAt": "2026-12-11T05:06:55+00:00"
@@ -920,6 +920,12 @@
       "title": "Patriots – Vikings (9-10) : Minnesota peut encore remercier sa défense !",
       "url": "https://touchdownactu.com/362477/patriots-vikings-9-10-minnesota-peut-encore-remercier-sa-defense/",
       "publishedAt": "2026-12-11T04:26:58+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Même diminués, les Pistons donnent une leçon aux Sixers !",
+      "url": "https://www.basketusa.com/news/971023/meme-diminues-les-pistons-donnent-une-lecon-aux-sixers/",
+      "publishedAt": "2026-12-11T04:25:32+00:00"
     },
     {
       "source": "jdg",
@@ -3698,24 +3704,6 @@
       "title": "Carte live - Où poser vos relais Meshtastic et MeshCore",
       "url": "https://korben.info/live-mesh-map-meshtastic-meshcore.html",
       "publishedAt": "2026-12-09T11:21:09+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Moins de 30€ pour ce compresseur Xiaomi, 13€ sous le prix d’Amazon, sur AliExpress",
-      "url": "https://www.clubic.com/bons-plans-643507-moins-de-30-pour-ce-compresseur-xiaomi-13-sous-le-prix-d-amazon-sur-aliexpress.html",
-      "publishedAt": "2026-12-09T11:19:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "PlayStation Portal 8.0.0 : les enfants accèdent enfin au cloud gaming sans monopoliser la PS5",
-      "url": "https://www.generation-nt.com/actualites/playstation-portal-8-0-0-enfants-cloud-gaming-sans-ps5-2085736",
-      "publishedAt": "2026-12-09T11:15:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "FRITZ!Box 4690 - Le routeur qui donne des ailes à votre box #sponso",
-      "url": "https://korben.info/fritz-box-4690-test.html",
-      "publishedAt": "2026-12-09T11:12:08+00:00"
     },
     {
       "source": "boulet",
