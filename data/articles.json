@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:50:41.643102+00:00",
+  "generatedAt": "2026-12-11T06:01:03.506596+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-11T05:40:38.095972+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T05:50:41.643102+00:00"
+      "lastSuccessAt": "2026-12-11T06:01:03.506596+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le Cyber Command américain piraté par un adversaire étranger",
+      "url": "https://www.clubic.com/actualite-643939-cyber-command-americain-pirate-adversaire-etranger-pentagone.html",
+      "publishedAt": "2026-12-11T06:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "À 15 jours de Noël, la montre Ice-Watch Ice Smart Junior 3.0 Find My pour enfant passe à 43,95 € chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-643873-a-quinze-jours-de-noel-la-montre-ice-watch-ice-smart-junior-3-0-find-my-pour-enfant-passe-a-43-95-chez-amazon.html",
+      "publishedAt": "2026-12-11T06:00:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Crèches et bus gratuits : le maire de New York révolutionne sa ville en taxant les riches",
+      "url": "https://www.presse-citron.net/creches-et-bus-gratuits-le-maire-de-new-york-revolutionne-sa-ville-en-taxant-les-riches/",
+      "publishedAt": "2026-12-11T05:52:12+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Warriors en démonstration face à de tristes Nuggets…",
+      "url": "https://www.basketusa.com/news/971001/les-warriors-en-demonstration-face-a-de-tristes-nuggets/",
+      "publishedAt": "2026-12-11T05:50:18+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Au bout du suspense, Trae Young refroidit les Pacers",
@@ -146,6 +170,12 @@
       "title": "Orange augmente encore ses tarifs, pour son offre Open Up Fibre",
       "url": "https://www.clubic.com/actualite-643918-orange-augmente-encore-ses-tarifs-pour-son-offre-open-up-fibre.html",
       "publishedAt": "2026-12-11T05:44:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Des agents IA ont dérobé près de 738 000 cartes bancaires pour 230$ de tokens",
+      "url": "https://www.generation-nt.com/actualites/agents-ia-derobent-738000-cartes-bancaires-230-2085924",
+      "publishedAt": "2026-12-11T05:30:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3668,24 +3698,6 @@
       "title": "Que signifie l’expression “d’humeur rococo” qu’on voit partout sur les réseaux sociaux ?",
       "url": "https://www.presse-citron.net/que-signifie-lexpression-humeur-rococo-quon-voit-partout-sur-les-reseaux-sociaux/",
       "publishedAt": "2026-12-09T06:02:30+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Microsoft veut interdire les IA capables de casser le chiffrement",
-      "url": "https://www.clubic.com/actualite-643447-microsoft-brad-smith-tests-obligatoires-ia-de-pointe.html",
-      "publishedAt": "2026-12-09T06:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jayson Tatum propulse les Celtics en finale de la NBA Cup",
-      "url": "https://www.basketusa.com/news/970253/jayson-tatum-propulse-les-celtics-en-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-09T05:57:27+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "En Allemagne, John Ternus se plie au jeu des influenceurs",
-      "url": "https://www.macg.co/galerie/2026/12/en-allemagne-john-ternus-se-plie-au-jeu-des-influenceurs-312967",
-      "publishedAt": "2026-12-09T05:55:49+00:00"
     },
     {
       "source": "boulet",
