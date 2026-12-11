@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:10:39.313123+00:00",
+  "generatedAt": "2026-12-11T07:20:37.061708+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-11T07:10:39.313123+00:00"
+      "lastSuccessAt": "2026-12-11T07:20:37.061708+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Adobe veut que toutes les IA utilisent Photoshop ! A qui le tour ?",
+      "url": "https://www.mac4ever.com/ia/199630-adobe-veut-que-toutes-les-ia-utilisent-photoshop-a-qui-le-tour",
+      "publishedAt": "2026-12-11T07:11:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Avengers Doomsday : tous nos articles pour comprendre l’événement Marvel au cinéma",
+      "url": "https://www.journaldugeek.com/dossier/avengers-doomsday-tous-nos-articles-pour-comprendre-levenement-marvel-au-cinema/",
+      "publishedAt": "2026-12-11T07:04:27+00:00"
+    },
     {
       "source": "clubic",
       "title": "L'armée française fait voler un drone sans batterie lithium, grâce à une pile thermique venue des missiles",
@@ -218,12 +230,6 @@
       "title": "Emmanuel Macron appelle les Européens à soutenir Mistral AI",
       "url": "https://www.clubic.com/actualite-643930-emmanuel-macron-appelle-europeens-soutenir-mistral-ai.html",
       "publishedAt": "2026-12-11T06:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Kevin Durant et les Rockets reçus sept sur sept",
-      "url": "https://www.basketusa.com/news/971027/kevin-durant-et-les-rockets-recus-sept-sur-sept/",
-      "publishedAt": "2026-12-11T06:29:13+00:00"
     },
     {
       "source": "jdg",
@@ -338,6 +344,12 @@
       "title": "Des agents IA ont dérobé près de 738 000 cartes bancaires pour 230$ de tokens",
       "url": "https://www.generation-nt.com/actualites/agents-ia-derobent-738000-cartes-bancaires-230-2085924",
       "publishedAt": "2026-12-11T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Kevin Durant et les Rockets reçus sept sur sept",
+      "url": "https://www.basketusa.com/news/971027/kevin-durant-et-les-rockets-recus-sept-sur-sept/",
+      "publishedAt": "2026-12-11T05:29:13+00:00"
     },
     {
       "source": "basketusa",
@@ -3692,30 +3704,6 @@
       "title": "Game Awards 2026 : à quelles annonces s’attendre ? Voici ce qui a déjà fuité",
       "url": "https://www.journaldugeek.com/2026/12/09/game-awards-2026-a-quelles-annonces-sattendre-voici-ce-qui-a-deja-fuite/",
       "publishedAt": "2026-12-09T07:27:41+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Microsoft réclame une interdiction légale de l'IA autonome avant 2027",
-      "url": "https://www.generation-nt.com/actualites/microsoft-brad-smith-intelligence-artificielle-developpement-autonome-interdiction-2085759",
-      "publishedAt": "2026-12-09T07:20:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "À Toronto, le cauchemar se répète pour Kawhi Leonard",
-      "url": "https://www.basketusa.com/news/970460/a-toronto-le-cauchemar-se-repete-pour-kawhi-leonard/",
-      "publishedAt": "2026-12-09T07:16:40+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Stupéfiant, un aéroport a réduit jusqu'à 65 % son temps de réaction aux alertes météo à l'aide d'un agent IA",
-      "url": "https://www.clubic.com/actualite-643435-stupefiant-un-aeroport-a-reduit-jusqu-a-65-son-temps-de-reaction-aux-alertes-meteo-a-l-aide-d-un-agent-ia.html",
-      "publishedAt": "2026-12-09T07:12:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Le VPN gratuit de Firefox arrive sur iPhone",
-      "url": "https://korben.info/firefox-vpn-gratuit-ios.html",
-      "publishedAt": "2026-12-09T07:12:00+00:00"
     },
     {
       "source": "boulet",
