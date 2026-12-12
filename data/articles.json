@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:30:50.716582+00:00",
+  "generatedAt": "2026-12-12T08:40:34.335663+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:30:50.716582+00:00"
+      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Informatique quantique et IA : comment les VPN anticipent les nouvelles menaces cryptographiques",
+      "url": "https://www.clubic.com/dossier-540725-informatique-quantique-et-ia-comment-les-vpn-anticipent-les-nouvelles-menaces-cryptographiques.html",
+      "publishedAt": "2026-12-12T08:32:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Le nouveau PS Portal embarque 128 Go de stockage... mais personne ne sait vraiment à quoi ils vont servir",
@@ -202,6 +208,12 @@
       "publishedAt": "2026-12-12T07:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Jayson Tatum refuse l’idée d’une bannière pour la NBA Cup",
+      "url": "https://www.basketusa.com/news/971291/jayson-tatum-ne-veut-pas-de-banniere-au-td-garden/",
+      "publishedAt": "2026-12-12T07:20:39+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Le ministère du Travail et de la Santé a subi une cyberattaque",
       "url": "https://www.clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html",
@@ -244,6 +256,12 @@
       "publishedAt": "2026-12-12T07:00:55+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
+      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
+      "publishedAt": "2026-12-12T06:57:19+00:00"
+    },
+    {
       "source": "clubic",
       "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
       "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
@@ -269,21 +287,9 @@
     },
     {
       "source": "basketusa",
-      "title": "Jayson Tatum refuse l’idée d’une bannière pour la NBA Cup",
-      "url": "https://www.basketusa.com/news/971291/jayson-tatum-ne-veut-pas-de-banniere-au-td-garden/",
-      "publishedAt": "2026-12-12T06:20:39+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
       "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
       "publishedAt": "2026-12-12T06:08:41+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
-      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
-      "publishedAt": "2026-12-12T05:57:19+00:00"
     },
     {
       "source": "basketusa",
@@ -301,7 +307,7 @@
       "source": "basketusa",
       "title": "NBA Cup : Boston étouffe les Spurs et prive encore Victor Wembanyama de trophée !",
       "url": "https://www.basketusa.com/news/971267/nba-cup-boston-etouffe-les-spurs-et-prive-encore-victor-wembanyama-de-trophee/",
-      "publishedAt": "2026-12-12T04:20:52+00:00"
+      "publishedAt": "2026-12-12T05:20:52+00:00"
     },
     {
       "source": "macg",
@@ -314,6 +320,12 @@
       "title": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/openai-presente-gpt-63-astra-toujours-plus-intelligent-en-principe-313065",
       "publishedAt": "2026-12-11T20:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T19:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -332,12 +344,6 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -398,6 +404,12 @@
       "title": "Hack du FBI : plus de 100 000 victimes, dont des juges et des personnels de la Maison-Blanche",
       "url": "https://www.clubic.com/actualite-644095-hack-du-fbi-plus-de-100-000-victimes-dont-des-juges-et-la-maison-blanche.html",
       "publishedAt": "2026-12-11T17:51:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La NBA Cup, une première validation du pari Paul George ?",
+      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
+      "publishedAt": "2026-12-11T17:43:38+00:00"
     },
     {
       "source": "clubic",
@@ -512,12 +524,6 @@
       "title": "iPhone 20 Pro et Pro Max : deux versions au programme pour chaque modèle",
       "url": "https://www.clubic.com/actualite-644065-iphone-20-pro-et-pro-max-deux-versions-au-programme-pour-chaque-modele.html",
       "publishedAt": "2026-12-11T16:44:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La NBA Cup, une première validation du pari Paul George ?",
-      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
-      "publishedAt": "2026-12-11T16:43:38+00:00"
     },
     {
       "source": "mac4ever",
@@ -886,6 +892,12 @@
       "publishedAt": "2026-12-11T13:52:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
+      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
+      "publishedAt": "2026-12-11T13:51:57+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Noël Fnac : le pack Samsung Galaxy Tab A11+ et enceinte JBL Clip 5 passe à 279,99 €",
       "url": "https://www.generation-nt.com/actualites/fnac-promos-noel-tablette-samsung-galaxy-tab-a11-plus-mini-enceinte-portable-jbl-clip-5-2085951",
@@ -956,12 +968,6 @@
       "title": "« L’écosystème est en danger » : pourquoi ce géant de Wall Street tire la sonnette d’alarme sur NVIDIA",
       "url": "https://www.presse-citron.net/lecosysteme-est-en-danger-pourquoi-ce-geant-de-wall-street-tire-la-sonnette-dalarme-sur-nvidia/",
       "publishedAt": "2026-12-11T13:00:14+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
-      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
-      "publishedAt": "2026-12-11T12:51:57+00:00"
     },
     {
       "source": "numerama",
@@ -1096,6 +1102,12 @@
       "publishedAt": "2026-12-11T11:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
+      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
+      "publishedAt": "2026-12-11T11:29:34+00:00"
+    },
+    {
       "source": "macg",
       "title": "Western Digital va permettre de choisir entre performances et capacité sur ses disques durs avec TrackFlex",
       "url": "https://www.macg.co/materiel/2026/12/western-digital-va-permettre-de-choisir-entre-performances-et-capacite-sur-ses-disques-durs-avec-trackflex-313047",
@@ -1144,6 +1156,12 @@
       "publishedAt": "2026-12-11T10:55:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
+      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
+      "publishedAt": "2026-12-11T10:45:38+00:00"
+    },
+    {
       "source": "gnt",
       "title": "SpaceX décroche un feu vert pour son méga-complexe IA en Arizona",
       "url": "https://www.generation-nt.com/actualites/spacex-colossus-arizona-datacenter-ia-feu-vert-colossus-3-2085947",
@@ -1178,12 +1196,6 @@
       "title": "Orange : 138 € de remise sur l'achat d'un smartphone grâce au Forfait Voyage 260 Go 5G+",
       "url": "https://www.generation-nt.com/actualites/forfait-mobile-orange-voyage-260-go-5g-plus-international-smartphone-pas-cher-europe-usa-canada-japon-asie-2085878",
       "publishedAt": "2026-12-11T10:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
-      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
-      "publishedAt": "2026-12-11T10:29:34+00:00"
     },
     {
       "source": "iphon",
@@ -1262,12 +1274,6 @@
       "title": "Muse s’installe en tête des App Store de l’UE : Meta tient-il son grand succès dans l’IA ?",
       "url": "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html",
       "publishedAt": "2026-12-11T09:48:23+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
-      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
-      "publishedAt": "2026-12-11T09:45:38+00:00"
     },
     {
       "source": "numerama",
@@ -3326,24 +3332,6 @@
       "title": "iPhone 20 Pro : des surprises et des choix forts, pour un smartphone historique",
       "url": "https://www.iphon.fr/post/photos-autonomie-surprises-iphone-20",
       "publishedAt": "2026-12-10T08:41:16+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Claude dévoile Explore, une galerie d’applications créées par IA",
-      "url": "https://www.mac4ever.com/ia/199605-claude-devoile-explore-une-galerie-d-applications-creees-par-ia",
-      "publishedAt": "2026-12-10T08:37:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "ExpressVPN étend son réseau à 126 pays et lance son gestionnaire de mots de passe sur Windows",
-      "url": "https://www.clubic.com/actualite-643726-expressvpn-etend-son-reseau-a-126-pays-et-lance-son-gestionnaire-de-mots-de-passe-sur-windows.html",
-      "publishedAt": "2026-12-10T08:36:00+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Preview] Semaine 14 (jeudi) : un nouvel espoir",
-      "url": "https://touchdownactu.com/362293/preview-semaine-14-jeudi-un-nouvel-espoir/",
-      "publishedAt": "2026-12-10T08:30:59+00:00"
     },
     {
       "source": "boulet",
