@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:40:39.960833+00:00",
+  "generatedAt": "2026-12-12T17:50:33.394045+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:40:39.960833+00:00"
+      "lastSuccessAt": "2026-12-12T17:50:33.394045+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "korben",
+      "title": "Faille Ledger - Certains comptes Taproot doivent déménager",
+      "url": "https://korben.info/ledger-faille-signature-applis-crypto.html",
+      "publishedAt": "2026-12-12T17:39:22+00:00"
+    },
     {
       "source": "clubic",
       "title": "Ce mini projecteur TCL C1 perd plus de 100€ chez Amazon : Google TV, 8 W et pivot à 285° pour 199€",
@@ -376,6 +382,12 @@
       "publishedAt": "2026-12-12T13:27:38+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Baylor Scheierman, comme chez lui au Hinkle Fieldhouse",
+      "url": "https://www.basketusa.com/news/971382/baylor-scheierman-comme-chez-lui-au-hinkle-fieldhouse/",
+      "publishedAt": "2026-12-12T13:11:42+00:00"
+    },
+    {
       "source": "gnt",
       "title": "L'incroyable explosion de la supernova de Tycho en 30 secondes",
       "url": "https://www.generation-nt.com/actualites/supernova-tycho-naine-blanche-chandra-2085767",
@@ -422,12 +434,6 @@
       "title": "Les bons points de Charles Lee font sourire les fans des Hornets",
       "url": "https://www.basketusa.com/news/971405/les-bons-points-de-charles-lee-font-sourire-les-fans-des-hornets/",
       "publishedAt": "2026-12-12T12:24:03+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Baylor Scheierman, comme chez lui au Hinkle Fieldhouse",
-      "url": "https://www.basketusa.com/news/971382/baylor-scheierman-comme-chez-lui-au-hinkle-fieldhouse/",
-      "publishedAt": "2026-12-12T12:11:42+00:00"
     },
     {
       "source": "gnt",
@@ -2576,24 +2582,6 @@
       "title": "La folie GTA 6 offre un cadre parfait pour les arnaques : gare à vos données et votre argent !",
       "url": "https://www.generation-nt.com/actualites/gta-6-arnaque-scam-protection-securisation-bitdefender-2085156",
       "publishedAt": "2026-12-10T17:51:48+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Isaiah Stewart écope de 60 000 dollars d’amende… mais échappe à une suspension",
-      "url": "https://www.basketusa.com/news/970965/isaiah-stewart-ecope-de-60-000-dollars-damende-mais-echappe-a-une-suspension/",
-      "publishedAt": "2026-12-10T17:48:56+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Mode Dieu à la frontière » : parti d’une simple recherche Bing, il pirate les systèmes qui délivrent les visas et passeports de plusieurs États",
-      "url": "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
-      "publishedAt": "2026-12-10T17:47:55+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Données jamais effacées, alertes ignorées… la CNIL étrille le fisc après le piratage de la DGFiP",
-      "url": "https://www.clubic.com/actualite-643915-donnees-jamais-effacees-alertes-ignorees-la-cnil-etrille-le-fisc-apres-le-piratage-de-la-dgfip.html",
-      "publishedAt": "2026-12-10T17:42:00+00:00"
     }
   ]
 }
