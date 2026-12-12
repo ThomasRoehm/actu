@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:01:03.102893+00:00",
+  "generatedAt": "2026-12-12T07:10:36.935337+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:01:03.102893+00:00"
+      "lastSuccessAt": "2026-12-12T07:10:36.935337+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Que signifie l’expression “lock in” qu’on voit partout sur les réseaux sociaux ?",
+      "url": "https://www.presse-citron.net/que-signifie-lexpression-lock-in-quon-voit-partout-sur-les-reseaux-sociaux/",
+      "publishedAt": "2026-12-12T07:03:08+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Mercedes veut ajouter des (fausses) flammes à l'échappement de ses voitures électriques",
+      "url": "https://www.clubic.com/actualite-643351-mercedes-veut-ajouter-des-fausses-flammes-a-l-echappement-de-ses-voitures-electriques.html",
+      "publishedAt": "2026-12-12T07:02:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Apple pourrait totalement arrêter cette gamme d’iPhone",
+      "url": "https://www.iphon.fr/post/iphone-air-rumeur-arret-gamme-apple-2028",
+      "publishedAt": "2026-12-12T07:01:51+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Sortie de veille : que retenir du passage de John Ternus en France ?",
+      "url": "https://www.macg.co/podcasts/2026/12/sortie-de-veille-que-retenir-du-passage-de-john-ternus-en-france-313051",
+      "publishedAt": "2026-12-12T07:00:55+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
+      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
+      "publishedAt": "2026-12-12T06:57:19+00:00"
+    },
     {
       "source": "clubic",
       "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
@@ -196,6 +226,12 @@
       "publishedAt": "2026-12-11T20:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T19:50:13+00:00"
+    },
+    {
       "source": "gnt",
       "title": "LibreOffice franchit le cap des six millions de téléchargements mensuels",
       "url": "https://www.generation-nt.com/actualites/libreoffice-franchit-cap-six-millions-telechargements-mensuels-2085968",
@@ -212,12 +248,6 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -976,6 +1006,12 @@
       "publishedAt": "2026-12-11T11:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
+      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
+      "publishedAt": "2026-12-11T11:29:34+00:00"
+    },
+    {
       "source": "macg",
       "title": "Western Digital va permettre de choisir entre performances et capacité sur ses disques durs avec TrackFlex",
       "url": "https://www.macg.co/materiel/2026/12/western-digital-va-permettre-de-choisir-entre-performances-et-capacite-sur-ses-disques-durs-avec-trackflex-313047",
@@ -1064,12 +1100,6 @@
       "title": "Orange : 138 € de remise sur l'achat d'un smartphone grâce au Forfait Voyage 260 Go 5G+",
       "url": "https://www.generation-nt.com/actualites/forfait-mobile-orange-voyage-260-go-5g-plus-international-smartphone-pas-cher-europe-usa-canada-japon-asie-2085878",
       "publishedAt": "2026-12-11T10:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
-      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
-      "publishedAt": "2026-12-11T10:29:34+00:00"
     },
     {
       "source": "iphon",
@@ -1372,6 +1402,12 @@
       "publishedAt": "2026-12-11T08:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T08:27:00+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Les meilleures eSIM pour voyager en Chine en 2026",
       "url": "https://www.clubic.com/guide-achat-643807-les-meilleures-esim-pour-voyager-en-chine.html",
@@ -1514,12 +1550,6 @@
       "title": "Knights of the Old Republic : le remake du jeu Star Wars culte se montre enfin aux Game Awards",
       "url": "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html",
       "publishedAt": "2026-12-11T07:28:28+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T07:27:00+00:00"
     },
     {
       "source": "gnt",
@@ -3386,18 +3416,6 @@
       "title": "Bitwarden amorce sa transition post-quantique et prévoit d'abandonner RSA en 2027",
       "url": "https://www.clubic.com/actualite-643654-bitwarden-amorce-sa-transition-post-quantique-et-prevoit-d-abandonner-rsa-en-2027.html",
       "publishedAt": "2026-12-10T07:14:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iPhone Duo : enfin du stock pour Noël ?",
-      "url": "https://www.mac4ever.com/iphone/199604-iphone-duo-enfin-du-stock-pour-noel",
-      "publishedAt": "2026-12-10T07:10:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Spotify a une drôle de manière de célébrer sa bonne santé",
-      "url": "https://www.journaldugeek.com/2026/12/10/spotify-a-une-drole-de-maniere-de-celebrer-sa-bonne-sante/",
-      "publishedAt": "2026-12-10T07:02:54+00:00"
     },
     {
       "source": "boulet",
