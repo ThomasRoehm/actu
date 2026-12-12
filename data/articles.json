@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:20:32.412432+00:00",
+  "generatedAt": "2026-12-12T17:30:49.790031+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T17:20:32.412432+00:00"
+      "lastSuccessAt": "2026-12-12T17:30:49.790031+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Les VPN doivent-ils être tenus responsables du piratage sportif ?",
+      "url": "https://www.macg.co/services/2026/12/les-vpn-doivent-ils-etre-tenus-responsables-du-piratage-sportif-313075",
+      "publishedAt": "2026-12-12T17:18:39+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "War Thunder ferme son forum officiel et supprime 10 ans d'archives pour Discord",
+      "url": "https://www.generation-nt.com/actualites/war-thunder-ferme-forum-officiel-supprime-10-ans-archives-discord-2085776",
+      "publishedAt": "2026-12-12T17:10:01+00:00"
+    },
     {
       "source": "iphon",
       "title": "Apple TV+ est à la fête : notre sélection de séries et films de Noël",
@@ -712,6 +724,12 @@
       "publishedAt": "2026-12-12T07:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Jayson Tatum refuse l’idée d’une bannière pour la NBA Cup",
+      "url": "https://www.basketusa.com/news/971291/jayson-tatum-ne-veut-pas-de-banniere-au-td-garden/",
+      "publishedAt": "2026-12-12T07:20:39+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Le ministère du Travail et de la Santé a subi une cyberattaque",
       "url": "https://www.clubic.com/actualite-644101-cyberattaque-ministere-travail-sante-anssi.html",
@@ -782,12 +800,6 @@
       "title": "Il est l’heure de faire les cadeaux : voici 15 bons plans tech pour le week-end, dès 38,39€",
       "url": "https://www.clubic.com/bons-plans-644038-il-est-l-heure-de-faire-les-cadeaux-voici-15-bons-plans-tech-pour-le-week-end-des-38-39.html",
       "publishedAt": "2026-12-12T06:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jayson Tatum refuse l’idée d’une bannière pour la NBA Cup",
-      "url": "https://www.basketusa.com/news/971291/jayson-tatum-ne-veut-pas-de-banniere-au-td-garden/",
-      "publishedAt": "2026-12-12T06:20:39+00:00"
     },
     {
       "source": "basketusa",
@@ -2594,24 +2606,6 @@
       "title": "Dragons 2 dévoile une bande-annonce qui réalise un rêve",
       "url": "https://www.journaldugeek.com/2026/12/10/dragons-2-devoile-une-bande-annonce-en-forme-de-vrai-bonbon-pour-les-fans-meme-si-le-film-est-toujours-inutile/",
       "publishedAt": "2026-12-10T17:30:53+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Combien d'eau et d'électricité consomme vraiment une requête ChatGPT ?",
-      "url": "https://www.generation-nt.com/actualites/openai-intelligence-artificielle-consommation-eau-electricite-2085881",
-      "publishedAt": "2026-12-10T17:25:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Et si Amazon préparait bien un smartphone pour 2027",
-      "url": "https://www.mac4ever.com/iphone/199627-et-si-amazon-preparait-bien-un-smartphone-pour-2027",
-      "publishedAt": "2026-12-10T17:22:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Keldon Johnson sur la touche pour plusieurs semaines",
-      "url": "https://www.basketusa.com/news/970947/keldon-johnson-sur-la-touche-pour-plusieurs-semaines/",
-      "publishedAt": "2026-12-10T17:21:43+00:00"
     }
   ]
 }
