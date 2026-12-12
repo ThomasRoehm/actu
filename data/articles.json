@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:30:50.531721+00:00",
+  "generatedAt": "2026-12-12T12:40:33.590846+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T12:30:50.531721+00:00"
+      "lastSuccessAt": "2026-12-12T12:40:33.590846+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "NVIDIA veut dorénavant louer plutôt que vendre ses GPU pour les data centers à l'étranger",
+      "url": "https://www.clubic.com/actualite-644110-nvidia-veut-dorenavant-louer-plutot-que-vendre-ses-gpu-pour-les-data-centers-a-l-etranger.html",
+      "publishedAt": "2026-12-12T12:33:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Cadeaux tech de 2026 Épisode 2⎜ORLM-611",
       "url": "https://www.mac4ever.com/mac/199648-cadeaux-tech-de-2026-episode-2-orlm-611",
       "publishedAt": "2026-12-12T12:26:12+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les bons points de Charles Lee font sourire les fans des Hornets",
+      "url": "https://www.basketusa.com/news/971405/les-bons-points-de-charles-lee-font-sourire-les-fans-des-hornets/",
+      "publishedAt": "2026-12-12T12:24:03+00:00"
     },
     {
       "source": "gnt",
@@ -2954,30 +2966,6 @@
       "title": "Ce smartphone Samsung Galaxy A57 à écran AMOLED 120 Hz passe à 343,96€ sur AliExpress avec un code",
       "url": "https://www.clubic.com/bons-plans-643777-ce-smartphone-samsung-galaxy-a57-a-ecran-amoled-120-hz-passe-a-343-96-sur-aliexpress-avec-un-code.html",
       "publishedAt": "2026-12-10T12:42:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Spotify supprime 400 emplois malgré des revenus records",
-      "url": "https://www.generation-nt.com/actualites/spotify-supprime-400-emplois-revenus-records-2085826",
-      "publishedAt": "2026-12-10T12:40:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "La Wii a 20 ans, quand est-ce que ses jeux seront disponibles sur Switch 2 ?",
-      "url": "https://www.journaldugeek.com/2026/12/10/la-wii-a-20-ans-quand-est-ce-que-ses-jeux-seront-disponibles-sur-switch-2/",
-      "publishedAt": "2026-12-10T12:39:50+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Auto : un extincteur bientôt obligatoire dans chaque voiture en France, ça se précise",
-      "url": "https://www.presse-citron.net/auto-un-extincteur-bientot-obligatoire-dans-chaque-voiture-en-france-ca-se-precise/",
-      "publishedAt": "2026-12-10T12:33:16+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Spaceballs 2 au cinéma en avril 2027 : Rick Moranis ressort le casque de Dark Helmet",
-      "url": "https://www.mac4ever.com/culture/199617-spaceballs-2-au-cinema-en-avril-2027-rick-moranis-ressort-le-casque-de-dark-helmet",
-      "publishedAt": "2026-12-10T12:33:00+00:00"
     }
   ]
 }
