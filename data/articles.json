@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:40:34.335663+00:00",
+  "generatedAt": "2026-12-12T08:50:42.229087+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
     },
     {
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T08:40:34.335663+00:00"
+      "lastSuccessAt": "2026-12-12T08:50:42.229087+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+      "url": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+      "publishedAt": "2026-12-12T08:49:05+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "“On l’appelle le bouton magique” : Dacia et Renault ont ajouté un nouveau bouton dans leurs voitures, les automobilistes l’adorent",
+      "url": "https://www.presse-citron.net/on-lappelle-le-bouton-magique-dacia-et-renault-ont-ajoute-un-nouveau-bouton-dans-leurs-voitures-les-automobilistes-ladorent/",
+      "publishedAt": "2026-12-12T08:46:38+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Mike Conley Jr, la mascotte des Celtics",
+      "url": "https://www.basketusa.com/news/971333/mike-conley-la-mascotte-des-celtics/",
+      "publishedAt": "2026-12-12T08:39:59+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "25 % des élèves français de moins de 12 ans ne comprennent toujours pas cette expression posée lors d’un examen officiel",
+      "url": "https://www.presse-citron.net/25-des-eleves-francais-de-moins-de-12-ans-ne-comprennent-toujours-pas-cette-expression-posee-lors-dun-examen-officiel/",
+      "publishedAt": "2026-12-12T08:36:19+00:00"
+    },
     {
       "source": "clubic",
       "title": "Informatique quantique et IA : comment les VPN anticipent les nouvelles menaces cryptographiques",
       "url": "https://www.clubic.com/dossier-540725-informatique-quantique-et-ia-comment-les-vpn-anticipent-les-nouvelles-menaces-cryptographiques.html",
       "publishedAt": "2026-12-12T08:32:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+      "url": "https://korben.info/olo-bureau-linux-beos-rust.html",
+      "publishedAt": "2026-12-12T08:31:50+00:00"
     },
     {
       "source": "clubic",
@@ -163,7 +193,13 @@
       "source": "mac4ever",
       "title": "Les tops et flops de l’année de Nicolas",
       "url": "https://www.mac4ever.com/iphone/199574-les-tops-et-flops-de-l-annee-de-nicolas",
-      "publishedAt": "2026-12-12T08:13:50+00:00"
+      "publishedAt": "2026-12-12T08:13:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+      "url": "https://korben.info/ryanair-fuite-donnees-apexx.html",
+      "publishedAt": "2026-12-12T08:12:42+00:00"
     },
     {
       "source": "gnt",
@@ -3308,30 +3344,6 @@
       "title": "Fini l’ouverture à 8h30 : Lidl change les horaires dans ses magasins, les clients vont apprécier",
       "url": "https://www.presse-citron.net/fini-louverture-a-8h30-lidl-change-les-horaires-dans-ses-magasins-les-clients-vont-apprecier/",
       "publishedAt": "2026-12-10T08:54:11+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "La Star Academy et Incroyable Talent dans la même appli ? TF1 veut racheter M6 pour 1,9 milliard d'euros",
-      "url": "https://www.clubic.com/actualite-643723-la-star-academy-et-incroyable-talent-dans-la-meme-appli-tf1-veut-racheter-m6-pour-1-9-milliard-d-euros.html",
-      "publishedAt": "2026-12-10T08:47:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apple conteste son amende de 1,84 milliard devant l'Europe",
-      "url": "https://www.generation-nt.com/actualites/apple-conteste-amende-record-europe-2085843",
-      "publishedAt": "2026-12-10T08:45:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "New York utilise Claude pour traquer 516 règles obsolètes ou redondantes dans son administration",
-      "url": "https://www.clubic.com/actualite-643630-new-york-utilise-claude-pour-traquer-516-regles-obsoletes-ou-redondantes-dans-son-administration.html",
-      "publishedAt": "2026-12-10T08:43:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 20 Pro : des surprises et des choix forts, pour un smartphone historique",
-      "url": "https://www.iphon.fr/post/photos-autonomie-surprises-iphone-20",
-      "publishedAt": "2026-12-10T08:41:16+00:00"
     },
     {
       "source": "boulet",
