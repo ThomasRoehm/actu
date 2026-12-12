@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:10:35.341830+00:00",
+  "generatedAt": "2026-12-12T06:20:45.308256+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
+      "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
+      "publishedAt": "2026-12-12T06:08:41+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Le vainqueur du Dunk Contest 2027 recevra un million de dollars… en carte à collectionner !",
@@ -160,6 +166,12 @@
       "publishedAt": "2026-12-11T20:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T19:50:13+00:00"
+    },
+    {
       "source": "gnt",
       "title": "LibreOffice franchit le cap des six millions de téléchargements mensuels",
       "url": "https://www.generation-nt.com/actualites/libreoffice-franchit-cap-six-millions-telechargements-mensuels-2085968",
@@ -176,12 +188,6 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -242,6 +248,12 @@
       "title": "Hack du FBI : plus de 100 000 victimes, dont des juges et des personnels de la Maison-Blanche",
       "url": "https://www.clubic.com/actualite-644095-hack-du-fbi-plus-de-100-000-victimes-dont-des-juges-et-la-maison-blanche.html",
       "publishedAt": "2026-12-11T17:51:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La NBA Cup, une première validation du pari Paul George ?",
+      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
+      "publishedAt": "2026-12-11T17:43:38+00:00"
     },
     {
       "source": "clubic",
@@ -356,12 +368,6 @@
       "title": "iPhone 20 Pro et Pro Max : deux versions au programme pour chaque modèle",
       "url": "https://www.clubic.com/actualite-644065-iphone-20-pro-et-pro-max-deux-versions-au-programme-pour-chaque-modele.html",
       "publishedAt": "2026-12-11T16:44:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La NBA Cup, une première validation du pari Paul George ?",
-      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
-      "publishedAt": "2026-12-11T16:43:38+00:00"
     },
     {
       "source": "mac4ever",
@@ -730,6 +736,12 @@
       "publishedAt": "2026-12-11T13:52:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
+      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
+      "publishedAt": "2026-12-11T13:51:57+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Noël Fnac : le pack Samsung Galaxy Tab A11+ et enceinte JBL Clip 5 passe à 279,99 €",
       "url": "https://www.generation-nt.com/actualites/fnac-promos-noel-tablette-samsung-galaxy-tab-a11-plus-mini-enceinte-portable-jbl-clip-5-2085951",
@@ -800,12 +812,6 @@
       "title": "« L’écosystème est en danger » : pourquoi ce géant de Wall Street tire la sonnette d’alarme sur NVIDIA",
       "url": "https://www.presse-citron.net/lecosysteme-est-en-danger-pourquoi-ce-geant-de-wall-street-tire-la-sonnette-dalarme-sur-nvidia/",
       "publishedAt": "2026-12-11T13:00:14+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
-      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
-      "publishedAt": "2026-12-11T12:51:57+00:00"
     },
     {
       "source": "numerama",
@@ -994,6 +1000,12 @@
       "publishedAt": "2026-12-11T10:55:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
+      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
+      "publishedAt": "2026-12-11T10:45:38+00:00"
+    },
+    {
       "source": "gnt",
       "title": "SpaceX décroche un feu vert pour son méga-complexe IA en Arizona",
       "url": "https://www.generation-nt.com/actualites/spacex-colossus-arizona-datacenter-ia-feu-vert-colossus-3-2085947",
@@ -1106,12 +1118,6 @@
       "title": "Muse s’installe en tête des App Store de l’UE : Meta tient-il son grand succès dans l’IA ?",
       "url": "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html",
       "publishedAt": "2026-12-11T09:48:23+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joe Mazzulla rêve d’une NBA Cup sans frontières",
-      "url": "https://www.basketusa.com/news/970998/joe-mazzulla-reve-dune-nba-cup-sans-frontieres/",
-      "publishedAt": "2026-12-11T09:45:38+00:00"
     },
     {
       "source": "numerama",
@@ -3440,18 +3446,6 @@
       "title": "App Store : quelles sont les applications les plus téléchargées sur iPhone et iPad en 2026 ?",
       "url": "https://www.mac4ever.com/iphone/199603-app-store-quelles-sont-les-applications-les-plus-telechargees-sur-iphone-et-ipad-en-2026",
       "publishedAt": "2026-12-10T06:21:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Placer une feuille d’aluminium derrière le radiateur : cette astuce japonaise permet de faire de belles économies",
-      "url": "https://www.presse-citron.net/placer-une-feuille-daluminium-derriere-votre-radiateur-cette-astuce-japonaise-permet-de-faire-de-belles-economies/",
-      "publishedAt": "2026-12-10T06:17:08+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le Sénat garde 600 euros sans impôt pour la recharge payée par votre employeur",
-      "url": "https://www.clubic.com/actualite-643690-senat-budget-2027-recharge-employeur-600-euros-sans-impot.html",
-      "publishedAt": "2026-12-10T06:15:00+00:00"
     },
     {
       "source": "boulet",
