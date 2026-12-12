@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:30:50.457091+00:00",
+  "generatedAt": "2026-12-12T09:40:33.393328+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T09:30:50.457091+00:00"
+      "lastSuccessAt": "2026-12-12T09:40:33.393328+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Waze tient compte de vos anciens trajets pour vous guider",
+      "url": "https://www.clubic.com/actualite-644104-waze-navigation-personnalisee-anciens-trajets-desactiver.html",
+      "publishedAt": "2026-12-12T09:34:00+00:00"
+    },
     {
       "source": "gnt",
       "title": "NRJ Mobile 200 Go 5G à 13,99 €/mois : une enveloppe XXL en France et 35 Go dans plus de 160 destinations",
@@ -365,6 +371,12 @@
     },
     {
       "source": "basketusa",
+      "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
+      "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
+      "publishedAt": "2026-12-12T06:08:41+00:00"
+    },
+    {
+      "source": "basketusa",
       "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
       "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
       "publishedAt": "2026-12-12T05:57:19+00:00"
@@ -380,12 +392,6 @@
       "title": "Victor Wembanyama devra encore attendre pour gagner une finale",
       "url": "https://www.basketusa.com/news/971278/victor-wembanyama-devra-encore-attendre-pour-gagner-une-finale/",
       "publishedAt": "2026-12-12T05:34:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
-      "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
-      "publishedAt": "2026-12-12T05:08:41+00:00"
     },
     {
       "source": "basketusa",
@@ -406,6 +412,12 @@
       "publishedAt": "2026-12-11T20:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T19:50:13+00:00"
+    },
+    {
       "source": "gnt",
       "title": "LibreOffice franchit le cap des six millions de téléchargements mensuels",
       "url": "https://www.generation-nt.com/actualites/libreoffice-franchit-cap-six-millions-telechargements-mensuels-2085968",
@@ -422,12 +434,6 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -488,6 +494,12 @@
       "title": "Hack du FBI : plus de 100 000 victimes, dont des juges et des personnels de la Maison-Blanche",
       "url": "https://www.clubic.com/actualite-644095-hack-du-fbi-plus-de-100-000-victimes-dont-des-juges-et-la-maison-blanche.html",
       "publishedAt": "2026-12-11T17:51:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La NBA Cup, une première validation du pari Paul George ?",
+      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
+      "publishedAt": "2026-12-11T17:43:38+00:00"
     },
     {
       "source": "clubic",
@@ -602,12 +614,6 @@
       "title": "iPhone 20 Pro et Pro Max : deux versions au programme pour chaque modèle",
       "url": "https://www.clubic.com/actualite-644065-iphone-20-pro-et-pro-max-deux-versions-au-programme-pour-chaque-modele.html",
       "publishedAt": "2026-12-11T16:44:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La NBA Cup, une première validation du pari Paul George ?",
-      "url": "https://www.basketusa.com/news/971183/la-nba-cup-une-premiere-validation-du-pari-paul-george/",
-      "publishedAt": "2026-12-11T16:43:38+00:00"
     },
     {
       "source": "mac4ever",
@@ -976,6 +982,12 @@
       "publishedAt": "2026-12-11T13:52:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
+      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
+      "publishedAt": "2026-12-11T13:51:57+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Noël Fnac : le pack Samsung Galaxy Tab A11+ et enceinte JBL Clip 5 passe à 279,99 €",
       "url": "https://www.generation-nt.com/actualites/fnac-promos-noel-tablette-samsung-galaxy-tab-a11-plus-mini-enceinte-portable-jbl-clip-5-2085951",
@@ -1046,12 +1058,6 @@
       "title": "« L’écosystème est en danger » : pourquoi ce géant de Wall Street tire la sonnette d’alarme sur NVIDIA",
       "url": "https://www.presse-citron.net/lecosysteme-est-en-danger-pourquoi-ce-geant-de-wall-street-tire-la-sonnette-dalarme-sur-nvidia/",
       "publishedAt": "2026-12-11T13:00:14+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
-      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
-      "publishedAt": "2026-12-11T12:51:57+00:00"
     },
     {
       "source": "numerama",
@@ -3236,48 +3242,6 @@
       "title": "Le PlayStation Wrap-Up de 2026 est disponible : votre récap gaming de l’année sur PS5",
       "url": "https://www.numerama.com/pop-culture/2397101-le-playstation-wrap-up-de-2026-est-disponible-votre-recap-gaming-de-lannee-sur-ps5.html",
       "publishedAt": "2026-12-10T09:42:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Rivian dévoile le D2, un robotaxi électrique exclusivement réservé à Uber !",
-      "url": "https://www.mac4ever.com/auto/199611-rivian-devoile-le-d2-un-robotaxi-electrique-exclusivement-reserve-a-uber",
-      "publishedAt": "2026-12-10T09:38:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Avengers Doomsday : certains de vos super-héros préférés vont mourir",
-      "url": "https://www.numerama.com/pop-culture/2397137-avengers-doomsday-certains-de-vos-super-heros-preferes-vont-mourir.html",
-      "publishedAt": "2026-12-10T09:36:48+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Réseaux sociaux aux moins de 16 ans : TikTok sanctionné d'une amende en Australie",
-      "url": "https://www.generation-nt.com/actualites/tiktok-australie-amende-esafety-interdiction-moins-16-ans-2085869",
-      "publishedAt": "2026-12-10T09:35:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Jouez à Call of Duty: Black Ops II en 60 fps sur Mac Silicon",
-      "url": "https://korben.info/bo2-mac-black-ops-2-apple-silicon.html",
-      "publishedAt": "2026-12-10T09:34:07+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone Duo : peut-il encore arriver à temps pour Noël ?",
-      "url": "https://www.iphon.fr/post/iphone-duo-peut-encore-arriver-a-temps-noel",
-      "publishedAt": "2026-12-10T09:33:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Spotify prépare une fonction attendue de longue date : choisir la playlist où atterrissent les morceaux enregistrés",
-      "url": "https://www.clubic.com/actualite-643711-spotify-prepare-une fonction-attendue-de-longue-date-choisir-la-playlist-ou-atterrissent-les-morceaux-enregistres.html",
-      "publishedAt": "2026-12-10T09:33:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "KOTOR Remake : la bande annonce fuite avant les Game Awards, les joueurs Xbox vont être favorisés",
-      "url": "https://www.journaldugeek.com/2026/12/10/kotor-remake-la-bande-annonce-fuite-avant-les-game-awards-les-joueurs-xbox-vont-etre-favorises/",
-      "publishedAt": "2026-12-10T09:30:57+00:00"
     },
     {
       "source": "boulet",
