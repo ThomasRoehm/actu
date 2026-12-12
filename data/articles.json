@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T10:50:33.910043+00:00",
+  "generatedAt": "2026-12-12T11:01:07.045940+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T10:50:33.910043+00:00"
+      "lastSuccessAt": "2026-12-12T11:01:07.045940+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Les 3 bonnes nouvelles de la semaine",
+      "url": "https://www.presse-citron.net/les-3-bonnes-nouvelles-de-la-semaine-140/",
+      "publishedAt": "2026-12-12T10:45:56+00:00"
+    },
     {
       "source": "macg",
       "title": "Avec Phoenix, Discord tourne la page d’Electron et votre RAM lui dit merci",
@@ -3080,42 +3086,6 @@
       "title": "Apple propose des fonds d'écran et des stickers pour fêter l'ouverture d'un Apple Store indien",
       "url": "https://www.macg.co/galerie/2026/12/apple-propose-des-fonds-decran-et-des-stickers-pour-feter-louverture-dun-apple-store-indien-313005",
       "publishedAt": "2026-12-10T11:03:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Ce jeu indé va être adapté par les Obama, et c’est tout à fait logique",
-      "url": "https://www.journaldugeek.com/2026/12/10/ce-jeu-inde-va-etre-adapte-par-les-obama-et-cest-tout-a-fait-logique/",
-      "publishedAt": "2026-12-10T11:00:35+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Si vous voyez un “atome” sur WhatsApp, cela signifie que vos messages privés sont protégés par un chiffrement post-quantique",
-      "url": "https://www.presse-citron.net/atome-whatsapp-chiffrement-post-quantique/",
-      "publishedAt": "2026-12-10T11:00:26+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Course au MVP] S13 : un boulevard pour Brock Purdy",
-      "url": "https://touchdownactu.com/362440/course-au-mvp-s13-un-boulevard-pour-brock-purdy/",
-      "publishedAt": "2026-12-10T11:00:20+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Avec une seule consigne, Claude déniche une possible planète naine aux confins du Système solaire",
-      "url": "https://www.clubic.com/actualite-643750-avec-une-seule-consigne-claude-deniche-une-possible-planete-naine-aux-confins-du-systeme-solaire.html",
-      "publishedAt": "2026-12-10T11:00:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Ce chargeur USB-C de 65 W avec 3 ports est à prix fou sur Amazon",
-      "url": "https://www.iphon.fr/post/chargeur-usb-c-65-w-3-ports-prix-fou-amazon",
-      "publishedAt": "2026-12-10T10:59:35+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Un nouveau service de streaming gratuit en France : TF1 et M6 retentent le rapprochement pour créer une nouvelle offre",
-      "url": "https://www.presse-citron.net/un-nouveau-service-de-streaming-gratuit-en-france-tf1-et-m6-retentent-le-rapprochement-pour-creer-une-nouvelle-offre/",
-      "publishedAt": "2026-12-10T10:50:35+00:00"
     }
   ]
 }
