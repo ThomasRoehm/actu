@@ -30,3 +30,10 @@ test('external links reject scripts and embedded credentials',()=>{
  for(const url of ['javascript:alert(1)','data:text/html,test','https://user:password@example.com/']) assert.equal(vm.runInContext(`safeUrl(${JSON.stringify(url)})`,context),null);
  assert.equal(vm.runInContext('safeUrl("https://example.com/a")',context),'https://example.com/a');
 });
+
+test('invalid chapter metadata is rejected before rendering',()=>{
+ const manga={title:'Test',url:'https://example.com/chapter'};
+ assert.equal(context.validManga(manga),true);
+ assert.equal(context.validManga({...manga,recentChapters:[null]}),false);
+ assert.equal(context.validManga({...manga,publishedDate:['2026-10-25']}),false);
+});

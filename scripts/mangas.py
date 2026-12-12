@@ -40,36 +40,6 @@ def otl_chapters(content, manga):
     return [chapter for _, chapter in sorted(candidates, key=lambda candidate: candidate[0], reverse=True)]
 
 
-def gdscans_chapters(content, manga):
-    page_url = manga["pageUrl"].rstrip("/") + "/"
-    chapter_path = re.escape(page_url) + r"(?:volume-\d+/)?(?:chapter|ch)-(\d+)(?:[-.](\d+))?/?"
-    candidates = []
-    for item in re.split(r"<li\b", content.decode("utf-8", "replace"), flags=re.I)[1:]:
-        attributes, _, row = item.partition(">")
-        row = row.split("</li>", 1)[0]
-        classes = re.search(r'\bclass=[\'\"]([^\'\"]+)', attributes)
-        if not classes or "wp-manga-chapter" not in classes[1].split():
-            continue
-        link = re.search(r'<a\b[^>]*\bhref=[\'\"]([^\'\"]+)[\'\"][^>]*>(.*?)</a>', row, re.S | re.I)
-        if not link:
-            continue
-        url = urljoin(page_url, html.unescape(link[1]))
-        number = re.fullmatch(chapter_path, url)
-        chapter = clean_title(link[2])
-        if not number or not chapter:
-            continue
-        date_markup = re.search(r'class=[\'\"]chapter-release-date[\'\"][^>]*>(.*?)</span>', row, re.S | re.I)
-        published = None
-        if date_markup:
-            try:
-                published = datetime.datetime.strptime(clean_title(date_markup[1]), "%B %d, %Y").date().isoformat()
-            except ValueError:
-                pass
-        rank = Decimal(f"{number[1]}.{number[2] or '0'}")
-        candidates.append((rank, {"chapter": chapter, "url": url, "publishedDate": published}))
-    return [chapter for _, chapter in sorted(candidates, key=lambda candidate: candidate[0], reverse=True)]
-
-
 def mangakatana_chapters(content, manga):
     chapter_path = re.compile(re.escape(BASE + manga["slug"]) + r"/c\d+(?:\.\d+)*(?:[a-z])?")
     chapters = []
@@ -94,7 +64,7 @@ def mangakatana_chapters(content, manga):
 
 
 def chapter_list(content, manga):
-    parser = {"otl": otl_chapters, "gdscans": gdscans_chapters}.get(manga.get("source"), mangakatana_chapters)
+    parser = otl_chapters if manga.get("source") == "otl" else mangakatana_chapters
     chapters = parser(content, manga)
     if not chapters:
         raise ValueError("Aucun lien de chapitre reconnu")
@@ -123,26 +93,25 @@ def recent_observations(chapters, previous, now):
     return recent
 
 
+def recently_checked(manga, previous, now):
+    if previous.get("pageUrl") and previous["pageUrl"] != manga.get("pageUrl", BASE + manga["slug"]):
+        return False
+    checked = parse_date(previous.get("checkedAt"))
+    return checked is not None and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30)
+
+
 def collect_manga(manga, previous, now, otl_dates=None):
     item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga.get("pageUrl", BASE + manga["slug"]), "source": manga.get("source", "mangakatana")}
-    if manga.get("readingUrl"):
-        item["readingUrl"] = manga["readingUrl"]
     previous = dict(previous)
-    previous.pop("readingUrl", None)
     if previous.get("pageUrl") and previous["pageUrl"] != item["pageUrl"]:
         previous = {}
     # Migration : dernière observation réussie du chapitre déjà enregistré.
     if previous.get("url") and not previous.get("firstSeenAt") and parse_date(previous.get("lastSuccessAt")):
         previous["firstSeenAt"] = previous["lastSuccessAt"]
-    checked = parse_date(previous.get("checkedAt"))
-    if checked and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30):
+    if recently_checked(manga, previous, now):
         return dict(previous, **item)
     try:
-        if item["source"] == "gdscans":
-            url = item["pageUrl"].rstrip("/") + "/ajax/chapters/?t=1"
-            content = fetch(url, data=b"")
-        else:
-            content = fetch(item["pageUrl"])
+        content = fetch(item["pageUrl"])
         chapters = chapter_list(content, manga)
         previous_url = previous.get("url", "").rstrip("/")
         if item["source"] == "otl":
@@ -173,7 +142,7 @@ def main():
     items = []
     selection = json.loads((ROOT / "mangas.json").read_text())
     otl_dates = {}
-    if any(manga.get("source") == "otl" for manga in selection):
+    if any(m.get("source") == "otl" and not recently_checked(m, saved.get(m["slug"], {}), now) for m in selection):
         try:
             otl_dates = otl_publication_dates(fetch("https://otl.moe/"))
         except Exception:

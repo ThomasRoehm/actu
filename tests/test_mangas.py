@@ -3,7 +3,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts.collect import merge_articles
-from scripts.mangas import chapter_list, collect_manga, otl_publication_dates
+from scripts.mangas import chapter_list, collect_manga, otl_publication_dates, recently_checked
 
 
 class MangaTests(unittest.TestCase):
@@ -19,24 +19,6 @@ class MangaTests(unittest.TestCase):
     def test_unrelated_links_are_rejected(self):
         with self.assertRaises(ValueError):
             chapter_list(b'<tr><a href="https://evil.example/c99">Chapter 99</a></tr>', self.manga)
-
-    def test_gdscans_uses_latest_chapter_in_public_list_with_its_date(self):
-        manga = dict(self.manga, source="gdscans", pageUrl="https://gdscans.com/manga/example/")
-        content = b'''
-          <li class="volume"><ul>
-            <li class="wp-manga-chapter"><a href="volume-8/ch-98-5/">Ch.98.5</a>
-              <span class="chapter-release-date"><i>November 10, 2026</i></span></li>
-            <li class="wp-manga-chapter"><a href="volume-8/ch-98/">Ch.98</a></li>
-            <li class="wp-manga-chapter"><a href="/manga/unrelated/chapter-100/">Chapter 100</a></li>
-          </ul></li>'''
-        now = datetime.datetime(2026, 11, 18, tzinfo=datetime.timezone.utc)
-        with patch("scripts.mangas.fetch", return_value=content) as request:
-            result = collect_manga(manga, {}, now)
-        request.assert_called_once_with(manga["pageUrl"] + "ajax/chapters/?t=1", data=b"")
-        self.assertTrue(result["ok"])
-        self.assertEqual(result["chapter"], "Ch.98.5")
-        self.assertEqual(result["publishedDate"], "2026-11-10")
-        self.assertEqual(result["url"], "https://gdscans.com/manga/example/volume-8/ch-98-5/")
 
     def test_otl_selects_highest_chapter_in_either_order(self):
         manga = dict(self.manga, source="otl", pageUrl="https://otl.moe/series/example/")
@@ -76,25 +58,19 @@ class MangaTests(unittest.TestCase):
         self.assertNotIn("url", result)
         self.assertEqual(result["source"], "otl")
 
-    def test_reading_link_does_not_replace_automatic_chapter_detection(self):
-        manga = dict(self.manga, readingUrl="https://inkedscans.com/example")
-        previous = dict(manga, pageUrl=manga["readingUrl"], source="inkedscans", pageOnly=True, ok=False)
-        content = b'<tr><td><a href="/wrong">Wrong</a><a href="https://mangakatana.com/manga/example.123/c12">Chapter 12</a></td></tr>'
-        with patch("scripts.mangas.fetch", return_value=content) as request:
-            result = collect_manga(manga, previous, self.now)
-        request.assert_called_once_with("https://mangakatana.com/manga/example.123")
-        self.assertTrue(result["ok"])
-        self.assertEqual(result["chapter"], "Chapter 12")
-        self.assertEqual(result["readingUrl"], manga["readingUrl"])
-        self.assertEqual(result["source"], "mangakatana")
-        self.assertNotIn("pageOnly", result)
-
     def test_failed_collection_preserves_last_known_chapter(self):
         previous = {"chapter": "Chapter 12", "url": "https://mangakatana.com/manga/example.123/c12"}
         with patch("scripts.mangas.fetch", side_effect=ValueError("Indisponible")):
             result = collect_manga(self.manga, previous, self.now)
         self.assertFalse(result["ok"])
         self.assertEqual(result["chapter"], previous["chapter"])
+
+    def test_otl_check_interval_and_source_change(self):
+        manga = dict(self.manga, source="otl", pageUrl="https://otl.moe/series/example/")
+        previous = dict(manga, checkedAt=self.now.isoformat())
+        self.assertTrue(recently_checked(manga, previous, self.now + datetime.timedelta(minutes=29)))
+        self.assertFalse(recently_checked(manga, previous, self.now + datetime.timedelta(minutes=30)))
+        self.assertFalse(recently_checked(manga, dict(previous, pageUrl="https://example.com/"), self.now))
 
     def test_recent_check_does_not_request_site(self):
         previous = {"checkedAt": self.now.isoformat(), "chapter": "Chapter 12", "ok": True}

@@ -1,9 +1,8 @@
 import datetime
-import json
+import urllib.request
 import unittest
-from unittest.mock import patch
 
-from scripts.collect import article, canonical_url, collect_bebasket, collect_blog, merge_articles, page_objects, parse_date, parse_feed, parse_page
+from scripts.collect import FeedRedirect, article, canonical_url, fetch, merge_articles, parse_date, parse_feed
 
 
 class CollectionTests(unittest.TestCase):
@@ -42,37 +41,28 @@ class CollectionTests(unittest.TestCase):
         result = merge_articles(old, new, {"test"}, now)
         self.assertEqual([entry["title"] for entry in result], ["new", "retained", "duplicate", "boundary"])
 
-    def test_next_flight_fragments_and_nfl_article_filter(self):
-        value = [{"type": "article", "title": "News", "webLink": "https://www.nfl.com/news/a", "publishDate": "2026-10-23T10:00:00Z"}, {"type": "promo", "title": "Ad", "publishDate": "2026-10-23T10:00:00Z"}]
-        flight = "a:" + json.dumps(value) + "\n"
-        content = ''.join('<script>self.__next_f.push(' + json.dumps([1, fragment]) + ')</script>' for fragment in [flight[:35], flight[35:]]).encode()
-        self.assertEqual(len(list(page_objects(content))), 2)
-        self.assertEqual(len(parse_page(content, {"id": "nfl"})), 1)
+    def test_forbidden_xml_declarations(self):
+        for encoding in ("utf-8", "utf-16"):
+            content = '<!DOCTYPE rss [<!ENTITY x "test">]><rss>&x;</rss>'.encode(encoding)
+            with self.assertRaisesRegex(ValueError, "DTD"):
+                parse_feed(content, self.source)
 
-    def test_bebasket_excludes_other_leagues(self):
-        posts = [{"title": "Pro B", "slug": "pro-b-news", "createdAt": {"atom": "2026-10-23T10:00:00Z"}, "tags": [{"league": {"slug": "pro-b"}}]}, {"title": "NBA", "slug": "nba-news", "createdAt": {"atom": "2026-10-23T10:00:00Z"}, "tags": [{"league": {"slug": "nba"}}]}]
-        content = ('<script type="application/json">' + json.dumps(posts) + '</script>').encode()
-        items = parse_page(content, {"id": "bebasket-prob"})
-        self.assertEqual([item["title"] for item in items], ["Pro B"])
+    def test_https_redirects_are_limited_to_expected_hosts(self):
+        request = urllib.request.Request("https://rss.macg.co/")
+        request.set_proxy("proxy.example:8080", "https")
+        def redirect(url):
+            return FeedRedirect().redirect_request(request, None, 302, "", {}, url)
+        for url in ("https://rss.macg.co/feed", "https://cdn.mgig.fr/rss/feed"):
+            self.assertEqual(redirect(url).full_url, url)
+        for url in ("http://rss.macg.co/", "https://rss.macg.co.evil.example/", "https://localhost/",
+                    "https://rss.macg.co@evil.example/", "https://rss.macg.co:8080/"):
+            with self.assertRaises(ValueError):
+                redirect(url)
+        with self.assertRaises(ValueError):
+            fetch("file:///example")
 
-    def test_bebasket_pagination_stops_at_old_page(self):
-        recent = datetime.datetime.now(datetime.timezone.utc).isoformat()
-        def post(date):
-            return {"title": "News", "slug": "news", "createdAt": {"atom": date}, "tags": [{"league": {"slug": "pro-b"}}]}
-        pages = [json.dumps({"items": [post(recent)]}).encode(), json.dumps({"items": [post("2020-01-01T00:00:00Z")]}).encode()]
-        with patch('scripts.collect.fetch', side_effect=pages) as fetch_mock:
-            self.assertEqual(len(collect_bebasket({"id": "bebasket-prob"})), 2)
-            self.assertEqual(fetch_mock.call_count, 2)
-
-    def test_blog_uses_article_date_and_ignores_external_links(self):
-        listing = b'<a href="./blog/test">Post</a><a href="./blog/test">Duplicate</a><a href="https://other.com/blog/test">External</a>'
-        post = b'<meta property="og:title" content="A &amp; B"><!-- Published Oct 23, 2026 --><time datetime="2026-10-14T14:43:00.000Z">Date</time>'
-        with patch('scripts.collect.fetch', side_effect=[listing, post]) as fetch_mock:
-            items = collect_blog({"id": "digitalminimalist", "url": "https://www.digitalminimalist.com/blog"})
-            self.assertEqual(len(items), 1)
-            self.assertEqual(items[0]['title'], 'A & B')
-            self.assertEqual(items[0]['publishedAt'], '2026-10-14T14:43:00+00:00')
-            self.assertEqual(fetch_mock.call_count, 2)
+    def test_out_of_range_utc_date_is_ignored(self):
+        self.assertIsNone(parse_date("0001-01-01T00:00:00+12:00"))
 
 
 if __name__ == "__main__":

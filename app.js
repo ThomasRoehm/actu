@@ -7,9 +7,7 @@ const tabs = [...document.querySelectorAll('[data-group]')];
 const mangaSources = new Map([
   ['mangakatana', { id: 'mangakatana', name: 'MangaKatana' }],
   ['otl', { id: 'otl', name: 'OTL' }],
-  ['gdscans', { id: 'gdscans', name: 'GD Scans' }],
 ]);
-const inkedScans = { name: 'Inked Scans', initials: 'IS' };
 const byId = (id) => document.getElementById(id);
 const dateFormat = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
 const clockFormat = new Intl.DateTimeFormat('fr-FR', { hour: '2-digit', minute: '2-digit' });
@@ -22,7 +20,11 @@ function validArticle(article) {
   return article && typeof article.source === 'string' && typeof article.title === 'string' && !!safeUrl(article.url) && Number.isFinite(Date.parse(article.publishedAt));
 }
 function validManga(manga) {
-  return manga && typeof manga.title === 'string' && !!(safeUrl(manga.url) || safeUrl(manga.pageUrl));
+  return manga && typeof manga.title === 'string'
+    && (manga.publishedDate == null || typeof manga.publishedDate === 'string')
+    && (manga.recentChapters == null || (Array.isArray(manga.recentChapters)
+      && manga.recentChapters.every(chapter => typeof chapter?.firstSeenAt === 'string')))
+    && !!(safeUrl(manga.url) || safeUrl(manga.pageUrl));
 }
 
 function mangaDate(manga) {
@@ -60,8 +62,7 @@ function icon(source) {
   const wrapper = document.createElement('span');
   wrapper.className = 'site-icon';
   wrapper.setAttribute('aria-hidden', 'true');
-  wrapper.textContent = source.initials || source.name.charAt(0);
-  if (source.initials) return wrapper;
+  wrapper.textContent = source.name.charAt(0);
   const image = document.createElement('img');
   const path = source.icon || `icons/${source.id}.png`;
   if (!/^icons\/[a-z0-9-]+\.(png|jpg)$/.test(path)) return wrapper;
@@ -156,18 +157,16 @@ function articleLink(entry, sources, previous) {
   const link = element('a', manga ? 'article manga-article' : 'article');
   link.dataset.key = key;
   rowSignatures.set(link, signature);
-  const readingUrl = safeUrl(manga?.readingUrl);
-  const destination = readingUrl && new URL(readingUrl).hostname === 'inkedscans.com' ? inkedScans : source;
-  link.href = readingUrl || safeUrl(article.url) || safeUrl(article.pageUrl);
+  link.href = safeUrl(article.url) || safeUrl(article.pageUrl);
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  const label = destination.name + (manga && !manga.ok ? ' · à vérifier' : '');
+  const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
   const time = element(manga ? 'span' : 'time', 'article-time', manga ? (displayed ? displayed.date.toLocaleDateString('fr-FR') : 'Date inconnue') : clockFormat.format(entry.date));
   if (!manga) time.dateTime = article.publishedAt;
   if (displayed?.observed) time.title = `Date annoncée par ${source.name} : ${manga.publishedDate}. Chapitre déjà disponible lors de la collecte.`;
-  link.title = manga ? (readingUrl ? 'Ouvrir la fiche Inked Scans' : manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;
+  link.title = manga ? (manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;
   const metadata = element('div', 'article-metadata');
-  metadata.append(icon(destination), element('span', 'article-source', label), time);
+  metadata.append(icon(source), element('span', 'article-source', label), time);
   const title = manga ? `${manga.title} — ${manga.chapter || 'Chapitre indisponible'}` : article.title;
   const titleNode = element('span', 'article-title', title);
   link.append(metadata);
@@ -189,14 +188,13 @@ function articleLink(entry, sources, previous) {
 }
 
 async function fetchData(path) {
-  const response = await fetch(`data/${path}.json`, { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
+  const response = await fetch(`data/${path}.json`, { cache: 'no-cache', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
 }
 
 // Les articles sont déjà triés. Seuls les mangas doivent être intercalés.
-function feedEntries(articles, mangaEntries) {
-  const entries = articles.map((article) => ({ article, date: new Date(article.publishedAt) }));
+function feedEntries(entries, mangaEntries) {
   if (!mangaEntries.length) return entries;
   return entries.concat(mangaEntries).sort((first, second) => (second.date?.getTime() ?? -Infinity) - (first.date?.getTime() ?? -Infinity));
 }
@@ -271,16 +269,18 @@ function viewModel(now) {
       if (expires <= now) continue;
       until = Math.min(until, expires);
     }
-    dated.push({ article, time });
+    dated.push({ article, date: new Date(time), group: source.group });
   }
-  const articles = dated.sort((a, b) => b.time - a.time).map(item => item.article);
+  dated.sort((a, b) => b.date - a.date);
+  const articles = [];
   const today = new Date(now).toLocaleDateString('fr-FR');
   const counts = { BD: 0, Sport: 0, Tech: 0 };
   const groups = { BD: [], Sport: [], Tech: [] };
-  for (const article of articles) {
-    const group = sources.get(article.source).group;
-    groups[group].push(article);
-    if (new Date(article.publishedAt).toLocaleDateString('fr-FR') === today) counts[group]++;
+  for (const entry of dated) {
+    const { article, group, date } = entry;
+    articles.push(article);
+    groups[group].push(entry);
+    if (date.toLocaleDateString('fr-FR') === today) counts[group]++;
   }
   const mangaEntries = (state.mangas || []).map(manga => {
     const observed = Date.parse(manga.firstSeenAt || manga.lastSuccessAt);
