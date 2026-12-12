@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:20:45.308256+00:00",
+  "generatedAt": "2026-12-12T06:30:53.633316+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-12T06:10:35.341830+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T06:20:45.308256+00:00"
+      "lastSuccessAt": "2026-12-12T06:30:53.633316+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Il est l’heure de faire les cadeaux : voici 15 bons plans tech pour le week-end, dès 38,39€",
+      "url": "https://www.clubic.com/bons-plans-644038-il-est-l-heure-de-faire-les-cadeaux-voici-15-bons-plans-tech-pour-le-week-end-des-38-39.html",
+      "publishedAt": "2026-12-12T06:30:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
@@ -1342,12 +1348,6 @@
       "publishedAt": "2026-12-11T08:30:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T08:27:00+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Les meilleures eSIM pour voyager en Chine en 2026",
       "url": "https://www.clubic.com/guide-achat-643807-les-meilleures-esim-pour-voyager-en-chine.html",
@@ -1490,6 +1490,12 @@
       "title": "Knights of the Old Republic : le remake du jeu Star Wars culte se montre enfin aux Game Awards",
       "url": "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html",
       "publishedAt": "2026-12-11T07:28:28+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T07:27:00+00:00"
     },
     {
       "source": "gnt",
@@ -3410,42 +3416,6 @@
       "title": "Dune 3 : on a vu l’ultime adieu de Denis Villeneuve à l’univers de Herbert (avis sans spoiler)",
       "url": "https://www.numerama.com/pop-culture/2396817-dune-3-on-a-vu-lultime-adieu-de-denis-villeneuve-a-lunivers-de-herbert-avis-sans-spoiler.html",
       "publishedAt": "2026-12-10T06:45:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Vol autonome : un hélicoptère Black Hawk vole et atterrit sans pilote en Alabama",
-      "url": "https://www.generation-nt.com/actualites/helicoptere-black-hawk-uh-60l-vol-autonome-sans-pilote-2085829",
-      "publishedAt": "2026-12-10T06:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Rivian défie le FSD de Tesla avec la conduite mains libres en ville",
-      "url": "https://www.clubic.com/actualite-643693-rivian-conduite-mains-libres-ville-robotaxi-d2-uber.html",
-      "publishedAt": "2026-12-10T06:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Shark AquaReach : le nouvel aspirateur laveur modulable dès 314,99 € avec le code exclusif Clubic",
-      "url": "https://www.clubic.com/actualite-640579-shark-aquareach-le-nouvel-aspirateur-laveur-modulable-des-314-99-avec-le-code-exclusif-clubic.html",
-      "publishedAt": "2026-12-10T06:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Paris sportifs : Malik Beasley avoue avoir truqué ses performances",
-      "url": "https://www.basketusa.com/news/970739/paris-sportifs-malik-beasley-avoue-avoir-truque-ses-performances/",
-      "publishedAt": "2026-12-10T06:29:32+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "En attendant la fibre, Free branche ses Freebox sur la 5G",
-      "url": "https://www.journaldugeek.com/2026/12/10/en-attendant-la-fibre-free-branche-ses-freebox-sur-la-5g/",
-      "publishedAt": "2026-12-10T06:28:16+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "App Store : quelles sont les applications les plus téléchargées sur iPhone et iPad en 2026 ?",
-      "url": "https://www.mac4ever.com/iphone/199603-app-store-quelles-sont-les-applications-les-plus-telechargees-sur-iphone-et-ipad-en-2026",
-      "publishedAt": "2026-12-10T06:21:00+00:00"
     },
     {
       "source": "boulet",
