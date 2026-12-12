@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:40:38.622516+00:00",
+  "generatedAt": "2026-12-12T07:50:33.884400+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T07:40:38.622516+00:00"
+      "lastSuccessAt": "2026-12-12T07:50:33.884400+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ryanair alerte 500 000 clients après une fuite chez APEXX, son prestataire de paiement",
+      "url": "https://www.clubic.com/actualite-644098-ryanair-fuite-donnees-apexx-500-000-passagers.html",
+      "publishedAt": "2026-12-12T07:48:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Votre VPN est-il vraiment actif ? Trois vérifications à faire en deux minutes",
@@ -143,7 +149,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Jayson Tatum ne veut pas de bannière au TD Garden pour la NBA Cup",
+      "title": "Jayson Tatum refuse l’idée d’une bannière pour la NBA Cup",
       "url": "https://www.basketusa.com/news/971291/jayson-tatum-ne-veut-pas-de-banniere-au-td-garden/",
       "publishedAt": "2026-12-12T07:20:39+00:00"
     },
@@ -256,6 +262,12 @@
       "publishedAt": "2026-12-11T20:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T19:50:13+00:00"
+    },
+    {
       "source": "gnt",
       "title": "LibreOffice franchit le cap des six millions de téléchargements mensuels",
       "url": "https://www.generation-nt.com/actualites/libreoffice-franchit-cap-six-millions-telechargements-mensuels-2085968",
@@ -272,12 +284,6 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -1036,6 +1042,12 @@
       "publishedAt": "2026-12-11T11:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
+      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
+      "publishedAt": "2026-12-11T11:29:34+00:00"
+    },
+    {
       "source": "macg",
       "title": "Western Digital va permettre de choisir entre performances et capacité sur ses disques durs avec TrackFlex",
       "url": "https://www.macg.co/materiel/2026/12/western-digital-va-permettre-de-choisir-entre-performances-et-capacite-sur-ses-disques-durs-avec-trackflex-313047",
@@ -1124,12 +1136,6 @@
       "title": "Orange : 138 € de remise sur l'achat d'un smartphone grâce au Forfait Voyage 260 Go 5G+",
       "url": "https://www.generation-nt.com/actualites/forfait-mobile-orange-voyage-260-go-5g-plus-international-smartphone-pas-cher-europe-usa-canada-japon-asie-2085878",
       "publishedAt": "2026-12-11T10:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James redoutait cette longue coupure pour les Sixers",
-      "url": "https://www.basketusa.com/news/971102/lebron-james-redoutait-cette-longue-coupure-pour-les-sixers/",
-      "publishedAt": "2026-12-11T10:29:34+00:00"
     },
     {
       "source": "iphon",
@@ -3350,30 +3356,6 @@
       "title": "Comme Steve Jobs en son temps, Jensen Huang aura un salaire d’un dollar symbolique !",
       "url": "https://www.mac4ever.com/ia/199606-comme-steve-jobs-en-son-temps-jensen-huang-aura-un-salaire-d-un-dollar-symbolique",
       "publishedAt": "2026-12-10T07:55:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "GTA VI : déjà 60 millions de ventes et 5 milliards de dollars !",
-      "url": "https://www.generation-nt.com/actualites/gta-vi-60-millions-ventes-5-milliards-dollars-2085818",
-      "publishedAt": "2026-12-10T07:50:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple dévoile 2 IA pour le jeu vidéo que personne n’a vues venir",
-      "url": "https://www.iphon.fr/post/apple-devoile-modeles-ia-jeu-video-fast-frames",
-      "publishedAt": "2026-12-10T07:49:06+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Hornets déjà prêts à tourner la page Naz Reid ?",
-      "url": "https://www.basketusa.com/news/970749/les-hornets-deja-prets-a-se-separer-de-naz-reid/",
-      "publishedAt": "2026-12-10T07:43:04+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Tuta Drive : le stockage chiffré post-quantique de Tuta ouvre sa bêta publique",
-      "url": "https://www.clubic.com/actualite-643246-tuta-drive-le-stockage-chiffre-post-quantique-de-tuta-ouvre-sa-beta-publique.html",
-      "publishedAt": "2026-12-10T07:43:00+00:00"
     },
     {
       "source": "boulet",
