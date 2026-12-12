@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:50:35.398873+00:00",
+  "generatedAt": "2026-12-12T04:00:59.307498+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -8,8 +8,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/gnt.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
       "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
     },
     {
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-12T03:40:34.629682+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-12T03:50:35.398873+00:00"
+      "lastSuccessAt": "2026-12-12T04:00:59.307498+00:00"
     }
   ],
   "articles": [
@@ -146,12 +146,6 @@
       "title": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/openai-presente-gpt-63-astra-toujours-plus-intelligent-en-principe-313065",
       "publishedAt": "2026-12-11T20:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
-      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T19:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -170,6 +164,12 @@
       "title": "Que sait-on du remake de Resident Evil Veronica depuis les Game Awards ?",
       "url": "https://www.journaldugeek.com/2026/12/11/que-sait-on-du-remake-de-resident-evil-veronica-depuis-les-game-awards/",
       "publishedAt": "2026-12-11T19:01:13+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Victor Wembanyama à la conquête de la NBA Cup !",
+      "url": "https://www.basketusa.com/news/971241/programme-du-soir-victor-wembanyama-a-la-conquete-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T18:50:13+00:00"
     },
     {
       "source": "gnt",
@@ -1324,12 +1324,6 @@
       "publishedAt": "2026-12-11T08:30:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
-      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
-      "publishedAt": "2026-12-11T08:27:00+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Les meilleures eSIM pour voyager en Chine en 2026",
       "url": "https://www.clubic.com/guide-achat-643807-les-meilleures-esim-pour-voyager-en-chine.html",
@@ -1472,6 +1466,12 @@
       "title": "Knights of the Old Republic : le remake du jeu Star Wars culte se montre enfin aux Game Awards",
       "url": "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html",
       "publishedAt": "2026-12-11T07:28:28+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et Dylan Harper joueront-ils la finale de la NBA Cup ?",
+      "url": "https://www.basketusa.com/news/970991/victor-wembanyama-et-dylan-harper-joueront-ils-la-finale-de-la-nba-cup/",
+      "publishedAt": "2026-12-11T07:27:00+00:00"
     },
     {
       "source": "gnt",
