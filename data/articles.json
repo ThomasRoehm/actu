@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:30:48.999513+00:00",
+  "generatedAt": "2026-12-13T08:40:33.541609+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Batterie centrale et passagers dos à la route, cette drôle d'idée qui veut changer l'avenir des petites voitures électriques",
+      "url": "https://www.clubic.com/actualite-643954-batterie-centrale-et-sieges-inverses-cette-drole-d-idee-pourrait-changer-l-avenir-des-petites-voitures-electriques.html",
+      "publishedAt": "2026-12-13T08:34:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Ce bouton présent sur votre box internet est une porte ouverte aux pirates, il est recommandé de le désactiver tout de suite !",
+      "url": "https://www.journaldugeek.com/2026/12/13/ce-bouton-present-sur-votre-box-internet-est-une-porte-ouverte-aux-pirates-lanssi-recommande-de-le-desactiver-tout-de-suite/",
+      "publishedAt": "2026-12-13T08:29:04+00:00"
+    },
     {
       "source": "presse",
       "title": "« On n’a jamais vu un truc pareil » : ce phénomène climatique exceptionnel risque de faire exploser les températures en 2027",
@@ -2174,48 +2186,6 @@
       "title": "Anthropic lance Claude Duet, son agent IA, dans 150 pays… sauf en Europe",
       "url": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html",
       "publishedAt": "2026-12-11T08:44:21+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Au Japon, un robot a imprimé une gare en 3D assemblée en une nuit sans bloquer aucun train",
-      "url": "https://www.generation-nt.com/actualites/japon-robot-imprime-gare-3d-assemblee-nuit-sans-bloquer-train-2085899",
-      "publishedAt": "2026-12-11T08:40:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après Uber, Revolut Pay s'invite chez Bolt avec un très gros avantage pour séduire les clients et utilisateurs",
-      "url": "https://www.clubic.com/actualite-643948-apres-uber-revolut-pay-s-invite-chez-bolt-avec-un-tres-gros-avantage-pour-seduire-les-clients-et-utilisateurs.html",
-      "publishedAt": "2026-12-11T08:40:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Ce giga powerbank de l’espace a droit à une remise de folie (200 W, 25k mAh, 3 ports)",
-      "url": "https://www.iphon.fr/post/giga-powerbank-espace-remise-zinzin",
-      "publishedAt": "2026-12-11T08:39:15+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Pratiquement zéro » : l’ancien patron de VW prédit une chute brutale de la valeur des électriques chinoises",
-      "url": "https://www.numerama.com/vroom/2398857-pratiquement-zero-lancien-patron-de-vw-predit-une-chute-brutale-de-la-valeur-des-electriques-chinoises.html",
-      "publishedAt": "2026-12-11T08:34:58+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "The Witcher IV dévoile son nouveau trailer avec Lady Gaga",
-      "url": "https://www.journaldugeek.com/2026/12/11/the-witcher-iv-devoile-son-nouveau-trailer-avec-lady-gaga/",
-      "publishedAt": "2026-12-11T08:32:57+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Game Awards 2026 : GTA VI sacré jeu de l'année et récompensé pour sa narration, sa mise en scène et sa musique",
-      "url": "https://www.clubic.com/actualite-643945-gta-vi-triomphe-aux-game-awards-2026-avec-le-prix-du-jeu-de-l-annee.html",
-      "publishedAt": "2026-12-11T08:31:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le premier PC d’Elon Musk était un Comodore : cette marque mythique revient avec un téléphone qui vous déconnecte des réseaux sociaux et du boulot",
-      "url": "https://www.presse-citron.net/comodore-marque-mythique-telephone/",
-      "publishedAt": "2026-12-11T08:30:50+00:00"
     }
   ]
 }
