@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:40:39.127895+00:00",
+  "generatedAt": "2026-12-13T07:50:35.050394+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "korben",
@@ -96,9 +96,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/korben.jpg",
-      "ok": false,
-      "error": "HTTP Error 406: Not Acceptable",
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
+      "lastSuccessAt": "2026-12-13T07:50:35.050394+00:00"
     }
   ],
   "articles": [
@@ -334,6 +334,12 @@
       "publishedAt": "2026-12-12T16:30:02+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Cade Cunningham bientôt à court de jokers pour les trophées individuels",
+      "url": "https://www.basketusa.com/news/970989/cade-cunningham-bientot-a-court-de-jokers-pour-les-trophees-individuels/",
+      "publishedAt": "2026-12-12T16:15:42+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Terres rares purifiées à 99,5 % sans solvants par des protéines, l'offensive américaine face à la Chine",
       "url": "https://www.generation-nt.com/actualites/terres-rares-purifiees-99-5-proteines-offensive-americaine-chine-2085764",
@@ -404,12 +410,6 @@
       "title": "Le bracelet connecté Xiaomi Smart Band 11 figure parmi les meilleures ventes d'Amazon à 54,99€",
       "url": "https://www.clubic.com/bons-plans-643990-le-bracelet-connecte-xiaomi-smart-band-11-figure-parmi-les-meilleures-ventes-d-amazon-54-99.html",
       "publishedAt": "2026-12-12T15:21:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Cade Cunningham bientôt à court de jokers pour les trophées individuels",
-      "url": "https://www.basketusa.com/news/970989/cade-cunningham-bientot-a-court-de-jokers-pour-les-trophees-individuels/",
-      "publishedAt": "2026-12-12T15:15:42+00:00"
     },
     {
       "source": "clubic",
@@ -2252,18 +2252,6 @@
       "title": "Joyeux anniversaire à cet écran qu’Apple ne vend plus (beaucoup le regrettent)",
       "url": "https://www.iphon.fr/post/anniversaire-7ans-pro-display-xdr-ecran-mac-apple",
       "publishedAt": "2026-12-11T07:52:34+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "GTA 6 sur PC : une sortie dès début 2027 se précise malgré les fausses rumeurs",
-      "url": "https://www.generation-nt.com/actualites/gta-6-pc-sortie-debut-2027-fausses-rumeurs-2085889",
-      "publishedAt": "2026-12-11T07:50:02+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Et si les Hackintosh n’étaient pas morts ?",
-      "url": "https://www.macg.co/mac/2026/12/et-si-les-hackintosh-netaient-pas-mort-313037",
-      "publishedAt": "2026-12-11T07:49:00+00:00"
     }
   ]
 }
