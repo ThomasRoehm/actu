@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:40:33.514134+00:00",
+  "generatedAt": "2026-12-13T11:50:42.507760+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Meilleure attaque de la NBA, le Heat retrouve le goût de la défense",
+      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
+      "publishedAt": "2026-12-13T11:39:16+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "GPT-6.3 Astra révèle la dépendance économique d’OpenAI au lancement de nouveaux modèles",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/gpt-63-astra-revele-la-dependance-economique-dopenai-au-lancement-de-nouveaux-modeles-313077",
+      "publishedAt": "2026-12-13T11:38:07+00:00"
+    },
     {
       "source": "numerama",
       "title": "Guerre froide chez DC : James Gunn voulait absorber le Batman de Robert Pattinson, Matt Reeves a vu rouge",
@@ -2006,12 +2018,6 @@
       "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
       "url": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html",
       "publishedAt": "2026-12-11T11:55:34+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Vous n’avez pas encore la fibre, votre Freebox est désormais disponibles en 5G",
-      "url": "https://www.journaldugeek.com/2026/12/11/les-freebox-desormais-disponibles-en-5g/",
-      "publishedAt": "2026-12-11T11:48:16+00:00"
     }
   ]
 }
