@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:20:33.658188+00:00",
+  "generatedAt": "2026-12-13T16:30:49.996496+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:20:33.658188+00:00"
+      "lastSuccessAt": "2026-12-13T16:30:49.996496+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Un étudiant découvre une nouvelle planète naine grâce à Claude en cinq heures",
+      "url": "https://www.generation-nt.com/actualites/anthropic-claude-intelligence-artificielle-decouverte-planete-naine-2085883",
+      "publishedAt": "2026-12-13T16:25:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Les Géminides ont leur pic cette nuit et la Lune se couche dès 21 heures",
@@ -1772,18 +1778,6 @@
       "title": "Apple a construit cet adorable village de Noël : saurez-vous trouver les références à ses séries ?",
       "url": "https://www.mac4ever.com/divers/199645-apple-a-construit-cet-adorable-village-de-noel-inspire-de-ses-series",
       "publishedAt": "2026-12-11T16:31:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Vous n’en avez pas fini avec Cyberpunk : Netflix annonce une nouvelle série pas comme les autres",
-      "url": "https://www.journaldugeek.com/2026/12/11/vous-nen-avez-pas-fini-avec-cyberpunk-netflix-annonce-une-nouvelle-serie-pas-comme-les-autres/",
-      "publishedAt": "2026-12-11T16:30:17+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Livret, compte à terme, assurance vie : les produits à choisir pour une épargne équilibrée",
-      "url": "https://www.clubic.com/actualite-641953-livret-compte-a-terme-assurance-vie-les-produits-a-choisir-pour-une-epargne-equilibree.html",
-      "publishedAt": "2026-12-11T16:30:00+00:00"
     }
   ]
 }
