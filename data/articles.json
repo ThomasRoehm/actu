@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:40:33.541609+00:00",
+  "generatedAt": "2026-12-13T08:50:35.710920+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-13T08:30:48.999513+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T08:40:33.541609+00:00"
+      "lastSuccessAt": "2026-12-13T08:50:35.710920+00:00"
     }
   ],
   "articles": [
@@ -323,12 +323,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Tous les records de Victor Wembanyama en NBA",
-      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
-      "publishedAt": "2026-12-12T18:06:40+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Les Sixers n’ont pas oublié Kevin Love",
       "url": "https://www.basketusa.com/news/971467/les-sixers-nont-pas-oublie-kevin-love/",
       "publishedAt": "2026-12-12T17:42:25+00:00"
@@ -368,6 +362,12 @@
       "title": "War Thunder ferme son forum officiel et supprime 10 ans d'archives pour Discord",
       "url": "https://www.generation-nt.com/actualites/war-thunder-ferme-forum-officiel-supprime-10-ans-archives-discord-2085776",
       "publishedAt": "2026-12-12T17:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Tous les records de Victor Wembanyama en NBA",
+      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
+      "publishedAt": "2026-12-12T17:06:40+00:00"
     },
     {
       "source": "iphon",
@@ -2162,30 +2162,6 @@
       "title": "YouTube ressuscite ses anciennes icônes sur l’iPhone (mais il faudra payer !)",
       "url": "https://www.mac4ever.com/tv/199632-youtube-ressuscite-ses-anciennes-icones-sur-l-iphone-mais-il-faudra-payer",
       "publishedAt": "2026-12-11T08:51:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Amazon Leo s'offre au moins 70 lancements sur la fusée inédite Terran R",
-      "url": "https://www.generation-nt.com/actualites/amazon-leo-relativity-space-terran-fusee-lancement-satellites-2085934",
-      "publishedAt": "2026-12-11T08:50:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "macOS 27 tente de contacter Apple même quand on refuse de partager ses données d’analyse",
-      "url": "https://www.macg.co/macos/2026/12/macos-27-le-mac-tente-de-contacter-apple-meme-quand-refuse-de-partager-ses-donnees-danalyse-313039",
-      "publishedAt": "2026-12-11T08:46:02+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le Seigneur des Anneaux : un mystérieux jeu centré sur Legolas dévoilé aux Game Awards",
-      "url": "https://www.numerama.com/pop-culture/2398913-le-seigneur-des-anneaux-un-mysterieux-jeu-centre-sur-legolas-devoile-aux-game-awards.html",
-      "publishedAt": "2026-12-11T08:45:51+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Anthropic lance Claude Duet, son agent IA, dans 150 pays… sauf en Europe",
-      "url": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html",
-      "publishedAt": "2026-12-11T08:44:21+00:00"
     }
   ]
 }
