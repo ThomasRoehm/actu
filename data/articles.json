@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:50:33.549066+00:00",
+  "generatedAt": "2026-12-13T10:00:57.320220+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T09:50:33.549066+00:00"
+      "lastSuccessAt": "2026-12-13T10:00:57.320220+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Comment un œuf peut-il être à la fois si solide et si fragile ?",
+      "url": "https://www.generation-nt.com/actualites/coquille-oeuf-secret-biomecanique-2085853",
+      "publishedAt": "2026-12-13T10:00:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Le poignant hommage de Taylor Jenkins à Brandon Clarke",
@@ -146,6 +152,12 @@
       "title": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
       "url": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html",
       "publishedAt": "2026-12-13T09:31:04+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Surveiller notre cerveau sans IRM grâce à un capteur en diamant",
+      "url": "https://www.generation-nt.com/actualites/surveiller-cerveau-sans-irm-capteur-diamant-2085723",
+      "publishedAt": "2026-12-13T09:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -2054,24 +2066,6 @@
       "title": "Coupe du Monde, GTA VI, intelligence artificielle : ce que les Français ont le plus cherché sur Google en 2026",
       "url": "https://www.presse-citron.net/coupe-du-monde-gta-vi-intelligence-artificielle-ce-que-les-francais-ont-le-plus-cherche-sur-google-en-2026/",
       "publishedAt": "2026-12-11T10:02:58+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Secret Level : ces jeux légendaires auront droit à leur épisode dans la saison 2 de la série Amazon",
-      "url": "https://www.journaldugeek.com/2026/12/11/secret-level-ces-jeux-legendaires-auront-droit-a-leur-episode-dans-la-saison-2-de-la-serie-amazon/",
-      "publishedAt": "2026-12-11T10:00:23+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Luciole - Le LLM ouvert qui cause français",
-      "url": "https://korben.info/openllm-france-luciole-llm.html",
-      "publishedAt": "2026-12-11T10:00:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Withings : ces balances vous permettent de faire le point sur votre santé en 90 secondes !",
-      "url": "https://www.mac4ever.com/domotique/199635-withings-ces-balances-vous-permettent-de-faire-le-point-sur-votre-sante-en-90-secondes",
-      "publishedAt": "2026-12-11T09:54:00+00:00"
     }
   ]
 }
