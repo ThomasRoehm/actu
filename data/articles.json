@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:30:46.856466+00:00",
+  "generatedAt": "2026-12-13T14:40:36.945880+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:30:46.856466+00:00"
+      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+      "url": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+      "publishedAt": "2026-12-13T14:31:00+00:00"
+    },
     {
       "source": "gnt",
       "title": "Microsoft alerte sur des IA qui communiquent sans mots et réclame une loi",
@@ -176,6 +182,12 @@
       "title": "Une développeuse transforme les corvées en missions de GTA 6",
       "url": "https://www.generation-nt.com/actualites/developpeuse-transforme-corvees-missions-gta-6-2085812",
       "publishedAt": "2026-12-13T13:30:02+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Kyrie Irving va continuer à jouer malgré une fracture du pouce",
+      "url": "https://www.basketusa.com/news/971476/kyrie-irving-va-continuer-a-jouer-malgre-une-fracture-du-pouce/",
+      "publishedAt": "2026-12-13T13:20:04+00:00"
     },
     {
       "source": "gnt",
@@ -238,12 +250,6 @@
       "publishedAt": "2026-12-13T12:26:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Kyrie Irving va continuer à jouer malgré une fracture du pouce",
-      "url": "https://www.basketusa.com/news/971476/kyrie-irving-va-continuer-a-jouer-malgre-une-fracture-du-pouce/",
-      "publishedAt": "2026-12-13T12:20:04+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Wikipédia ouvre un calendrier de l'Avent pour nettoyer ses sources générées par IA",
       "url": "https://www.clubic.com/actualite-644149-wikipedia-noel-sans-ia-sites-generes-par-ia-sources.html",
@@ -272,12 +278,6 @@
       "title": "La carte Vitale dématérialisée est disponible pour tous ! Comment l’installer rapidement sur votre smartphone ?",
       "url": "https://www.journaldugeek.com/2026/12/13/la-carte-vitale-dematerialisee-est-disponible-pour-tous-comment-linstaller-rapidement-sur-votre-smartphone/",
       "publishedAt": "2026-12-13T12:02:04+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
-      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
-      "publishedAt": "2026-12-13T11:39:16+00:00"
     },
     {
       "source": "macg",
@@ -344,6 +344,12 @@
       "title": "RED by SFR enrichit son offre Voyage : 350 Go en 5G sans hausse de prix !",
       "url": "https://www.generation-nt.com/actualites/red-by-sfr-forfait-mobile-voyage-350-go-5g-sans-engagement-international-2085950",
       "publishedAt": "2026-12-13T10:40:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
+      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
+      "publishedAt": "2026-12-13T10:39:16+00:00"
     },
     {
       "source": "clubic",
@@ -514,12 +520,6 @@
       "publishedAt": "2026-12-13T08:22:27+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
-      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
-      "publishedAt": "2026-12-13T08:21:56+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Essai BMW i3 sur autoroute : autonomie incroyable, conduite semi-autonome devant Tesla ?",
       "url": "https://www.mac4ever.com/auto/199629-essai-bmw-i3-sur-autoroute-autonomie-incroyable-conduite-semi-autonome-devant-tesla",
@@ -584,6 +584,12 @@
       "title": "Voyager 1 envoie de nouveau des données à la Terre",
       "url": "https://www.generation-nt.com/actualites/voyager-1-envoie-donnees-terre-2085960",
       "publishedAt": "2026-12-13T07:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
+      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
+      "publishedAt": "2026-12-13T07:21:56+00:00"
     },
     {
       "source": "gnt",
@@ -1856,42 +1862,6 @@
       "title": "Bons plans : la Fnac offre 30 € tous les 200 € d’achat sur les Mac et les iPad",
       "url": "https://www.macg.co/materiel/2026/12/bons-plans-la-fnac-offre-30-eu-tous-les-200-eu-dachat-sur-les-mac-meme-en-promotion-313053",
       "publishedAt": "2026-12-11T14:40:49+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Vous cherchez encore un cadeau geek ? Voici notre grosse sélection des meilleures idées pour Noël 2026",
-      "url": "https://www.journaldugeek.com/dossier/vous-cherchez-encore-un-cadeau-geek-voici-notre-grosse-selection-des-meilleures-idees-pour-noel-2026/",
-      "publishedAt": "2026-12-11T14:38:22+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Counter-Strike 2 : une IA bat les bots Elite sans voir l'écran ni tricher",
-      "url": "https://www.generation-nt.com/actualites/counter-strike-2-ia-bat-bots-elite-sans-voir-ecran-2085910",
-      "publishedAt": "2026-12-11T14:35:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "SpaceX veut construire en 18 mois autant de centres de données que Google en 27 ans",
-      "url": "https://www.journaldugeek.com/2026/12/11/spacex-veut-construire-en-18-mois-autant-de-centres-de-donnees-que-google-en-27-ans/",
-      "publishedAt": "2026-12-11T14:33:24+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un PC de la taille d'un livre de poche pour 388,04€ : le GMKtec M3S est en promo chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-644014-un-pc-de-la-taille-d-un-livre-de-poche-pour-388-04-le-gmktec-m3s-chez-amazon.html",
-      "publishedAt": "2026-12-11T14:32:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Voyager dos à la route pour gagner en autonomie : l’étrange prototype de Prism",
-      "url": "https://www.numerama.com/vroom/2399103-voyager-dos-a-la-route-pour-gagner-en-autonomie-letrange-prototype-de-prism.html",
-      "publishedAt": "2026-12-11T14:31:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "The Witcher 4, BioShock 4, God of War : voici les annonces phares des Game Awards",
-      "url": "https://www.presse-citron.net/the-witcher-4-bioshock-4-god-of-war-voici-les-annonces-phares-des-game-awards/",
-      "publishedAt": "2026-12-11T14:30:48+00:00"
     }
   ]
 }
