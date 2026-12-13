@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:50:40.303141+00:00",
+  "generatedAt": "2026-12-13T15:01:06.939489+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
+      "lastSuccessAt": "2026-12-13T15:01:06.939489+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Un artiste piège les pirates avec 600 millions de fausses données",
+      "url": "https://www.generation-nt.com/actualites/artiste-piege-pirates-fausses-donnees-honeypot-2085967",
+      "publishedAt": "2026-12-13T15:00:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Kevin Porter Jr, une bouffée d’air frais pour le Magic",
+      "url": "https://www.basketusa.com/news/971640/kevin-porter-jr-une-bouffee-dair-frais-pour-le-magic/",
+      "publishedAt": "2026-12-13T14:48:28+00:00"
+    },
     {
       "source": "clubic",
       "title": "Send Him GTA Missions transforme vos corvées en missions de GTA 6",
@@ -286,6 +298,12 @@
       "publishedAt": "2026-12-13T12:02:04+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
+      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
+      "publishedAt": "2026-12-13T11:39:16+00:00"
+    },
+    {
       "source": "macg",
       "title": "GPT-6.3 Astra révèle la dépendance économique d’OpenAI au lancement de nouveaux modèles",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/gpt-63-astra-revele-la-dependance-economique-dopenai-au-lancement-de-nouveaux-modeles-313077",
@@ -350,12 +368,6 @@
       "title": "RED by SFR enrichit son offre Voyage : 350 Go en 5G sans hausse de prix !",
       "url": "https://www.generation-nt.com/actualites/red-by-sfr-forfait-mobile-voyage-350-go-5g-sans-engagement-international-2085950",
       "publishedAt": "2026-12-13T10:40:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
-      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
-      "publishedAt": "2026-12-13T10:39:16+00:00"
     },
     {
       "source": "clubic",
@@ -1826,18 +1838,6 @@
       "title": "Dunesday : Dune 3 contre Avengers Doomsday, le vrai match des chiffres en dit long",
       "url": "https://www.journaldugeek.com/2026/12/11/dunesday-dune-3-contre-avengers-doomsday-le-vrai-match-des-chiffres-en-dit-long/",
       "publishedAt": "2026-12-11T15:03:46+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "ChatGPT l’a sauvé : l’IA devine qu’il fait un AVC sans utiliser le moindre capteur",
-      "url": "https://www.presse-citron.net/chatgpt-la-sauve-lia-devine-quil-fait-un-avc-sans-utiliser-le-moindre-capteur/",
-      "publishedAt": "2026-12-11T15:00:11+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Nvidia va désormais surveiller ses clients (et les puces vendues)",
-      "url": "https://www.mac4ever.com/ia/199642-nvidia-va-desormais-surveiller-ses-clients-et-les-puces-vendues",
-      "publishedAt": "2026-12-11T14:59:00+00:00"
     }
   ]
 }
