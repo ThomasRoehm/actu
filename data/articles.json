@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:50:33.328534+00:00",
+  "generatedAt": "2026-12-13T17:01:00.683623+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
+      "lastSuccessAt": "2026-12-13T17:01:00.683623+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "En attendant Avengers: Doomsday, on vous résume Captain America: Brave New World",
+      "url": "https://www.numerama.com/pop-culture/2399343-en-attendant-avengers-doomsday-on-vous-resume-captain-america-brave-new-world.html",
+      "publishedAt": "2026-12-13T17:00:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone et iPad : les promos App Store apps et jeux à ne pas manquer ce week-end",
+      "url": "https://www.iphon.fr/post/apps-gratuites-iphone-ipad-ios",
+      "publishedAt": "2026-12-13T16:58:06+00:00"
+    },
     {
       "source": "gnt",
       "title": "Un étudiant découvre une nouvelle planète naine grâce à Claude en cinq heures",
@@ -1700,36 +1712,6 @@
       "title": "Voici 4 films à voir absolument au ciné ce week-end",
       "url": "https://www.presse-citron.net/voici-4-films-a-voir-absolument-au-cine-ce-week-end-78/",
       "publishedAt": "2026-12-11T17:03:03+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Labubu, Pokémon, Funko Pop… pourquoi les blind box cartonnent à Noël ?",
-      "url": "https://www.journaldugeek.com/dossier/labubu-pokemon-funko-pop-pourquoi-les-blind-box-cartonnent-a-noel/",
-      "publishedAt": "2026-12-11T17:00:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Clubic Awards 2026 : découvrez nos 22 produits tech de l'année, et ceux que vous avez préférés",
-      "url": "https://www.clubic.com/actualite-643885-clubic-awards-2026-decouvrez-nos-22-produits-tech-de-l-annee-et-ceux-que-vous-avez-preferes.html",
-      "publishedAt": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "En attendant Avengers: Doomsday, on vous résume Black Panther: Wakanda Forever",
-      "url": "https://www.numerama.com/pop-culture/2399315-en-attendant-avengers-doomsday-on-vous-resume-black-panther-wakanda-forever.html",
-      "publishedAt": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Précommande The Duskbloods : le nouveau FromSoftware et sa Switch 2 édition limitée peuvent déjà être réservés",
-      "url": "https://www.numerama.com/pop-culture/2399559-precommande-the-duskbloods-le-nouveau-fromsoftware-et-sa-switch-2-edition-limitee-peuvent-deja-etre-reserves.html",
-      "publishedAt": "2026-12-11T16:57:36+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Karl-Anthony Towns a sonné la révolte",
-      "url": "https://www.basketusa.com/news/971149/karl-anthony-towns-a-sonne-la-revolte/",
-      "publishedAt": "2026-12-11T16:52:04+00:00"
     }
   ]
 }
