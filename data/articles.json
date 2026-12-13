@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:50:32.455418+00:00",
+  "generatedAt": "2026-12-13T14:00:57.689147+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:50:32.455418+00:00"
+      "lastSuccessAt": "2026-12-13T14:00:57.689147+00:00"
     }
   ],
   "articles": [
     {
       "source": "presse",
+      "title": "Arrêt de la carte d’invalidité : elle ne sera plus valable en 2027, voici la date limite officielle pour la remplacer",
+      "url": "https://www.presse-citron.net/arret-de-la-carte-dinvalidite-elle-ne-sera-plus-valable-en-2027-voici-la-date-limite-officielle-pour-la-remplacer/",
+      "publishedAt": "2026-12-13T13:53:19+00:00"
+    },
+    {
+      "source": "presse",
       "title": "La Chine laisse tout le monde sur le carreau : son avion 100 % électrique a réalisé un vol historique",
       "url": "https://www.presse-citron.net/la-chine-laisse-tout-le-monde-sur-le-carreau-son-avion-100-electrique-a-realise-un-vol-historique/",
       "publishedAt": "2026-12-13T13:32:40+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Une développeuse transforme les corvées en missions de GTA 6",
+      "url": "https://www.generation-nt.com/actualites/developpeuse-transforme-corvees-missions-gta-6-2085812",
+      "publishedAt": "2026-12-13T13:30:02+00:00"
     },
     {
       "source": "basketusa",
@@ -1922,42 +1934,6 @@
       "title": "Anthropic vient de lancer sa nouvelle application Claude Duet, mais on a une mauvaise nouvelle pour les Européens",
       "url": "https://www.journaldugeek.com/2026/12/11/anthropic-vient-de-lancer-sa-nouvelle-application-claude-duet-mais-on-a-une-mauvaise-nouvelle-pour-les-europeens/",
       "publishedAt": "2026-12-11T14:01:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "C’est quoi ce laser vert tiré entre Meudon et Paris qui va traverser le ciel ce dimanche ?",
-      "url": "https://www.numerama.com/sciences/2396295-cest-quoi-ce-laser-vert-tire-entre-meudon-et-paris-qui-va-traverser-le-ciel-ce-dimanche.html",
-      "publishedAt": "2026-12-11T14:00:53+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Et vous, l’avez-vous déjà essayé ? Ce chiffre confirme l’ascension fulgurante de Claude en 2026",
-      "url": "https://www.presse-citron.net/ce-chiffre-confirme-lascension-fulgurante-de-claude-en-2026/",
-      "publishedAt": "2026-12-11T14:00:37+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Il empile 14 pads thermiques sur son SSD et gagne 36 °C",
-      "url": "https://www.generation-nt.com/actualites/empile-14-pads-thermiques-ssd-gagne-36-degres-boitier-2085946",
-      "publishedAt": "2026-12-11T13:55:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Coup de tonnerre à Hollywood : James Cameron tourne la page Avatar et signe un deal historique avec Skydance",
-      "url": "https://www.numerama.com/pop-culture/2399171-coup-de-tonnerre-a-hollywood-james-cameron-tourne-la-page-avatar-et-signe-un-deal-historique-avec-skydance.html",
-      "publishedAt": "2026-12-11T13:55:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "OpenAI pourrait lancer GPT‑6.3 Astra aujourd’hui",
-      "url": "https://www.clubic.com/actualite-644029-openai-pourrait-lancer-gpt-6-3-astra-aujourd-hui.html",
-      "publishedAt": "2026-12-11T13:52:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Quand la NBA Cup rencontre la légende du Hinkle Fieldhouse",
-      "url": "https://www.basketusa.com/news/971137/quand-la-nba-cup-rencontre-la-legende-du-hinkle-fieldhouse/",
-      "publishedAt": "2026-12-11T13:51:57+00:00"
     }
   ]
 }
