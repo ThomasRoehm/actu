@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:10:33.186635+00:00",
+  "generatedAt": "2026-12-13T13:20:32.888405+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
+      "lastSuccessAt": "2026-12-13T13:20:32.888405+00:00"
     }
   ],
   "articles": [
@@ -220,6 +220,12 @@
       "publishedAt": "2026-12-13T12:02:04+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
+      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
+      "publishedAt": "2026-12-13T11:39:16+00:00"
+    },
+    {
       "source": "macg",
       "title": "GPT-6.3 Astra révèle la dépendance économique d’OpenAI au lancement de nouveaux modèles",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/gpt-63-astra-revele-la-dependance-economique-dopenai-au-lancement-de-nouveaux-modeles-313077",
@@ -284,12 +290,6 @@
       "title": "RED by SFR enrichit son offre Voyage : 350 Go en 5G sans hausse de prix !",
       "url": "https://www.generation-nt.com/actualites/red-by-sfr-forfait-mobile-voyage-350-go-5g-sans-engagement-international-2085950",
       "publishedAt": "2026-12-13T10:40:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
-      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
-      "publishedAt": "2026-12-13T10:39:16+00:00"
     },
     {
       "source": "clubic",
@@ -629,6 +629,12 @@
     },
     {
       "source": "basketusa",
+      "title": "Tous les records de Victor Wembanyama en NBA",
+      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
+      "publishedAt": "2026-12-12T18:06:40+00:00"
+    },
+    {
+      "source": "basketusa",
       "title": "Les Sixers n’ont pas oublié Kevin Love",
       "url": "https://www.basketusa.com/news/971467/les-sixers-nont-pas-oublie-kevin-love/",
       "publishedAt": "2026-12-12T17:42:25+00:00"
@@ -668,12 +674,6 @@
       "title": "War Thunder ferme son forum officiel et supprime 10 ans d'archives pour Discord",
       "url": "https://www.generation-nt.com/actualites/war-thunder-ferme-forum-officiel-supprime-10-ans-archives-discord-2085776",
       "publishedAt": "2026-12-12T17:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Tous les records de Victor Wembanyama en NBA",
-      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
-      "publishedAt": "2026-12-12T17:06:40+00:00"
     },
     {
       "source": "iphon",
@@ -1964,30 +1964,6 @@
       "title": "Galaxy S27 : avant-même la sortie du smartphone, les cûts des réparations se dévoilent et augmentent",
       "url": "https://www.clubic.com/actualite-644032-galaxy-s27-avant-meme-la-sortie-du-smartphone-les-cuts-des-reparations-se-devoilent-et-augmentent.html",
       "publishedAt": "2026-12-11T13:25:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Publicité : Disney, Google et Yahoo financent, sans doute à leur insu, les fermes de contenus générés par IA",
-      "url": "https://www.clubic.com/actualite-643957-publicite-disney-google-et-yahoo-financent-sans-doute-a-leur-insu-les-fermes-de-contenus-generes-par-ia.html",
-      "publishedAt": "2026-12-11T13:20:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "IA : pour le patron d'Anthropic, Jensen Huang et Mark Zuckerberg ne comprennent pas les défis posés par l'IA",
-      "url": "https://www.clubic.com/actualite-644023-ia-pour-le-patron-d-anthropic-jensen-huang-et-mark-zuckerberg-ne-comprennent-pas-les-defis-poses-par-l-ia.html",
-      "publishedAt": "2026-12-11T13:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Un élu américain veut geler les centres de données d'IA pendant un an",
-      "url": "https://www.generation-nt.com/actualites/elu-americain-gel-centres-donnees-ia-2085894",
-      "publishedAt": "2026-12-11T13:15:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "L’IA surpasserait les meilleurs cerveaux humains : Claude a même la date !",
-      "url": "https://www.mac4ever.com/ia/199640-l-ia-surpasserait-les-meilleurs-cerveaux-humains-claude-a-meme-la-date",
-      "publishedAt": "2026-12-11T13:11:00+00:00"
     }
   ]
 }
