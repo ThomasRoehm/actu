@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:50:34.108231+00:00",
+  "generatedAt": "2026-12-13T18:01:03.218957+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Pour Oscar Robertson, une statue comme revanche sur l’histoire",
+      "url": "https://www.basketusa.com/news/971690/pour-oscar-robertson-une-statue-en-guise-de-revanche-sur-lhistoire/",
+      "publishedAt": "2026-12-13T17:50:51+00:00"
+    },
     {
       "source": "numerama",
       "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
@@ -322,6 +328,12 @@
       "publishedAt": "2026-12-13T14:25:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Ryan Conwell, un rookie sans complexe au milieu des stars du Heat",
+      "url": "https://www.basketusa.com/news/971630/ryan-conwell-un-rookie-sans-complexe-au-milieu-des-stars-du-heat/",
+      "publishedAt": "2026-12-13T14:05:18+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Mosimann et la Dream Track de John Ternus : saurez-vous reconnaître toutes les références à Apple ?",
       "url": "https://www.mac4ever.com/audio/199651-mosimann-et-la-dream-track-de-john-ternus-saurez-vous-reconnaitre-toutes-les-references-a-apple",
@@ -362,12 +374,6 @@
       "title": "Le secret de l'endurance des chevaux réside dans un gaz nauséabond",
       "url": "https://www.generation-nt.com/actualites/mutation-genetique-endurance-cheval-soufre-2085919",
       "publishedAt": "2026-12-13T13:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Ryan Conwell, un rookie sans complexe au milieu des stars du Heat",
-      "url": "https://www.basketusa.com/news/971630/ryan-conwell-un-rookie-sans-complexe-au-milieu-des-stars-du-heat/",
-      "publishedAt": "2026-12-13T13:05:18+00:00"
     },
     {
       "source": "mac4ever",
@@ -1670,18 +1676,6 @@
       "title": "Des chercheurs viennent de créer une peau artificielle qui permet aux robots de ressentir le monde presque comme les humains",
       "url": "https://www.journaldugeek.com/2026/12/11/chercheurs-viennent-peau-artificielle-robots-ressentir-monde-comme-humains/",
       "publishedAt": "2026-12-11T18:02:27+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Kodak relance le microfilm en 2027 pour protéger les archives pendant 500 ans",
-      "url": "https://www.generation-nt.com/actualites/kodak-relance-microfilm-2027-archives-500-ans-2085907",
-      "publishedAt": "2026-12-11T17:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Hack du FBI : plus de 100 000 victimes, dont des juges et des personnels de la Maison-Blanche",
-      "url": "https://www.clubic.com/actualite-644095-hack-du-fbi-plus-de-100-000-victimes-dont-des-juges-et-la-maison-blanche.html",
-      "publishedAt": "2026-12-11T17:51:00+00:00"
     }
   ]
 }
