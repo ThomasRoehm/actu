@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:50:42.507760+00:00",
+  "generatedAt": "2026-12-13T12:00:57.934067+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-13T11:40:33.514134+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T11:50:42.507760+00:00"
+      "lastSuccessAt": "2026-12-13T12:00:57.934067+00:00"
     }
   ],
   "articles": [
@@ -376,12 +376,6 @@
       "publishedAt": "2026-12-13T08:22:27+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
-      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
-      "publishedAt": "2026-12-13T08:21:56+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Essai BMW i3 sur autoroute : autonomie incroyable, conduite semi-autonome devant Tesla ?",
       "url": "https://www.mac4ever.com/auto/199629-essai-bmw-i3-sur-autoroute-autonomie-incroyable-conduite-semi-autonome-devant-tesla",
@@ -448,6 +442,12 @@
       "publishedAt": "2026-12-13T07:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
+      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
+      "publishedAt": "2026-12-13T07:21:56+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Mises à jour et téléchargements de la semaine",
       "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085969",
@@ -497,27 +497,27 @@
     },
     {
       "source": "basketusa",
-      "title": "Bones Hyland prend feu, les Suns prennent l’eau",
-      "url": "https://www.basketusa.com/news/971519/bones-hyland-prend-feu-les-suns-prennent-leau/",
-      "publishedAt": "2026-12-13T06:23:42+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Giannis Antetokounmpo et le Heat font replonger les Knicks",
       "url": "https://www.basketusa.com/news/971520/giannis-antetokounmpo-et-le-heat-enfoncent-les-knicks/",
       "publishedAt": "2026-12-13T05:45:56+00:00"
     },
     {
       "source": "basketusa",
-      "title": "Le Magic fait tomber les Sixers… mais perd Franz Wagner",
-      "url": "https://www.basketusa.com/news/971496/le-magic-gagne-en-patron-a-philadelphie-mais-perd-franz-wagner/",
-      "publishedAt": "2026-12-13T05:11:44+00:00"
+      "title": "Bones Hyland prend feu, les Suns prennent l’eau",
+      "url": "https://www.basketusa.com/news/971519/bones-hyland-prend-feu-les-suns-prennent-leau/",
+      "publishedAt": "2026-12-13T05:23:42+00:00"
     },
     {
       "source": "basketusa",
       "title": "Les Warriors enfoncent toujours plus les Cavs dans la crise",
       "url": "https://www.basketusa.com/news/971501/les-warriors-enfoncent-un-peu-plus-les-cavs-dans-la-crise/",
       "publishedAt": "2026-12-13T05:02:21+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Magic fait tomber les Sixers… mais perd Franz Wagner",
+      "url": "https://www.basketusa.com/news/971496/le-magic-gagne-en-patron-a-philadelphie-mais-perd-franz-wagner/",
+      "publishedAt": "2026-12-13T04:11:44+00:00"
     },
     {
       "source": "basketusa",
@@ -628,12 +628,6 @@
       "publishedAt": "2026-12-12T16:30:02+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Cade Cunningham bientôt à court de jokers pour les trophées individuels",
-      "url": "https://www.basketusa.com/news/970989/cade-cunningham-bientot-a-court-de-jokers-pour-les-trophees-individuels/",
-      "publishedAt": "2026-12-12T16:15:42+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Terres rares purifiées à 99,5 % sans solvants par des protéines, l'offensive américaine face à la Chine",
       "url": "https://www.generation-nt.com/actualites/terres-rares-purifiees-99-5-proteines-offensive-americaine-chine-2085764",
@@ -704,6 +698,12 @@
       "title": "Le bracelet connecté Xiaomi Smart Band 11 figure parmi les meilleures ventes d'Amazon à 54,99€",
       "url": "https://www.clubic.com/bons-plans-643990-le-bracelet-connecte-xiaomi-smart-band-11-figure-parmi-les-meilleures-ventes-d-amazon-54-99.html",
       "publishedAt": "2026-12-12T15:21:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Cade Cunningham bientôt à court de jokers pour les trophées individuels",
+      "url": "https://www.basketusa.com/news/970989/cade-cunningham-bientot-a-court-de-jokers-pour-les-trophees-individuels/",
+      "publishedAt": "2026-12-12T15:15:42+00:00"
     },
     {
       "source": "clubic",
@@ -1988,36 +1988,6 @@
       "title": "Nvidia Reflex 2 : jusqu'à 74 % de latence en moins sur toutes les RTX",
       "url": "https://www.generation-nt.com/actualites/nvidia-reflex-2-74-latence-toutes-rtx-2085886",
       "publishedAt": "2026-12-11T12:05:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« Parce que votre satisfaction est notre priorité » : Orange augmente encore ses prix et peine à se justifier",
-      "url": "https://www.presse-citron.net/parce-que-votre-satisfaction-est-notre-priorite-orange-augmente-encore-ses-prix-et-peine-a-se-justifier/",
-      "publishedAt": "2026-12-11T12:00:22+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’Europe impose son portefeuille d’identité numérique à partir du 24 décembre : voici ce qui change",
-      "url": "https://www.journaldugeek.com/2026/12/11/leurope-impose-son-portefeuille-didentite-numerique-a-partir-du-24-decembre-voici-ce-qui-change/",
-      "publishedAt": "2026-12-11T12:00:21+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Moins cher que le 17, l’iPhone Air est la nouvelle égérie Apple sur Amazon (-350 €)",
-      "url": "https://www.iphon.fr/post/moins-cher-17-iphone-air-nouvelle-egerie-appel-amazon",
-      "publishedAt": "2026-12-11T11:59:59+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Kodak relance le format microfilm... Mais pourquoi ?",
-      "url": "https://korben.info/kodak-relance-le-format-microfilm-mais-pourquoi.html",
-      "publishedAt": "2026-12-11T11:55:53+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Une belle fuite dans HDCP 2.x mais pas de quoi enregistrer Netflix pour autant",
-      "url": "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html",
-      "publishedAt": "2026-12-11T11:55:34+00:00"
     }
   ]
 }
