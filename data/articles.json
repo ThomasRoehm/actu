@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:01:12.557899+00:00",
+  "generatedAt": "2026-12-13T13:10:33.186635+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-13T12:50:40.331594+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T13:01:12.557899+00:00"
+      "lastSuccessAt": "2026-12-13T13:10:33.186635+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Mais que fait Elon Musk avec Tesla ?",
+      "url": "https://www.mac4ever.com/mobilite/199608-mais-que-fait-elon-musk-avec-tesla",
+      "publishedAt": "2026-12-13T13:05:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "À télécharger : de magnifiques fonds d’écran de saison pour Mac, iPhone et iPad",
+      "url": "https://www.iphon.fr/post/fonds-ecran-exclusifs-iphone-mac-apple-store",
+      "publishedAt": "2026-12-13T13:03:44+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "App Store Awards 2026 : Things 3, PowerWash Simulator… voici les meilleurs apps et jeux de l’année, selon Apple",
+      "url": "https://www.presse-citron.net/app-store-awards-2026/",
+      "publishedAt": "2026-12-13T13:02:24+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Lenova va faire tourner les têtes avec ce futur portable dont l’écran pivote à 90 degrés",
+      "url": "https://www.journaldugeek.com/2026/12/13/lenova-va-faire-tourner-les-tetes-avec-ce-futur-portable-dont-lecran-pivote-a-90-degres/",
+      "publishedAt": "2026-12-13T13:01:52+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Le jour où des employés de la Nasa ont dérobé pour 21 millions de dollars de roches lunaires",
+      "url": "https://www.numerama.com/sciences/2397841-le-jour-ou-des-employes-de-la-nasa-ont-derobe-pour-21-millions-de-dollars-de-roches-lunaires.html",
+      "publishedAt": "2026-12-13T13:01:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Enfin une victoire déclic pour les Nuggets ?",
@@ -188,12 +218,6 @@
       "title": "La carte Vitale dématérialisée est disponible pour tous ! Comment l’installer rapidement sur votre smartphone ?",
       "url": "https://www.journaldugeek.com/2026/12/13/la-carte-vitale-dematerialisee-est-disponible-pour-tous-comment-linstaller-rapidement-sur-votre-smartphone/",
       "publishedAt": "2026-12-13T12:02:04+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
-      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
-      "publishedAt": "2026-12-13T11:39:16+00:00"
     },
     {
       "source": "macg",
@@ -260,6 +284,12 @@
       "title": "RED by SFR enrichit son offre Voyage : 350 Go en 5G sans hausse de prix !",
       "url": "https://www.generation-nt.com/actualites/red-by-sfr-forfait-mobile-voyage-350-go-5g-sans-engagement-international-2085950",
       "publishedAt": "2026-12-13T10:40:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Après l’attaque, le Heat hausse désormais le ton en défense",
+      "url": "https://www.basketusa.com/news/971621/meilleure-attaque-de-la-nba-le-heat-retrouve-le-gout-de-la-defense/",
+      "publishedAt": "2026-12-13T10:39:16+00:00"
     },
     {
       "source": "clubic",
@@ -599,12 +629,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Tous les records de Victor Wembanyama en NBA",
-      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
-      "publishedAt": "2026-12-12T18:06:40+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Les Sixers n’ont pas oublié Kevin Love",
       "url": "https://www.basketusa.com/news/971467/les-sixers-nont-pas-oublie-kevin-love/",
       "publishedAt": "2026-12-12T17:42:25+00:00"
@@ -644,6 +668,12 @@
       "title": "War Thunder ferme son forum officiel et supprime 10 ans d'archives pour Discord",
       "url": "https://www.generation-nt.com/actualites/war-thunder-ferme-forum-officiel-supprime-10-ans-archives-discord-2085776",
       "publishedAt": "2026-12-12T17:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Tous les records de Victor Wembanyama en NBA",
+      "url": "https://www.basketusa.com/news/970433/records-victor-wembanyama/",
+      "publishedAt": "2026-12-12T17:06:40+00:00"
     },
     {
       "source": "iphon",
@@ -1958,12 +1988,6 @@
       "title": "L’IA surpasserait les meilleurs cerveaux humains : Claude a même la date !",
       "url": "https://www.mac4ever.com/ia/199640-l-ia-surpasserait-les-meilleurs-cerveaux-humains-claude-a-meme-la-date",
       "publishedAt": "2026-12-11T13:11:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Xiaomi serait le premier contructeur à intégrer la puce IA Firewheel de Qualcomm",
-      "url": "https://www.clubic.com/actualite-644026-xiaomi-serait-le-premier-contructeur-a-integrer-la-puce-ia-firewheel-de-qualcomm.html",
-      "publishedAt": "2026-12-11T13:10:00+00:00"
     }
   ]
 }
