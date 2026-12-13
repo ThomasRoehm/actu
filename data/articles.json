@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:20:31.128002+00:00",
+  "generatedAt": "2026-12-13T21:30:53.536408+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T21:20:31.128002+00:00"
+      "lastSuccessAt": "2026-12-13T21:30:53.536408+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "Bengals – Chiefs (30-20) : Cincinnati savoure les erreurs de Kansas City",
+      "url": "https://touchdownactu.com/362537/bengals-chiefs-23-20-cincinnati-savoure-les-erreurs-de-kansas-city/",
+      "publishedAt": "2026-12-13T21:29:14+00:00"
+    },
     {
       "source": "tda",
       "title": "NFL semaine 14 : les Eagles honteux, feu d’artifice à Carolina",
@@ -244,6 +250,12 @@
       "publishedAt": "2026-12-13T16:18:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le 13 décembre 1983, Nuggets et Pistons jouaient le match de tous les records !",
+      "url": "https://www.basketusa.com/news/374373/13-decembre-1983-detroit-denver-le-match-tous-records/",
+      "publishedAt": "2026-12-13T16:12:08+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "[Dernière chance] Jeu-concours : un écran BenQ MA270UP à gagner sur Mac4Ever",
       "url": "https://www.mac4ever.com/mac/199568-derniere-chance-jeu-concours-un-ecran-benq-ma270up-a-gagner-sur-mac4ever",
@@ -302,12 +314,6 @@
       "title": "Il y a 20 ans, Nintendo surprenait l’industrie du jeu vidéo avec la Wii",
       "url": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
       "publishedAt": "2026-12-13T15:25:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le 13 décembre 1983, Nuggets et Pistons jouaient le match de tous les records !",
-      "url": "https://www.basketusa.com/news/374373/13-decembre-1983-detroit-denver-le-match-tous-records/",
-      "publishedAt": "2026-12-13T15:12:08+00:00"
     },
     {
       "source": "iphon",
