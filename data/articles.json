@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:30:47.151370+00:00",
+  "generatedAt": "2026-12-13T07:40:39.127895+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "korben",
@@ -96,8 +96,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/korben.jpg",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP Error 406: Not Acceptable",
       "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
+      "lastSuccessAt": "2026-12-13T07:40:39.127895+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "La meilleure voiture électrique n’est pas toujours la dernière sortie",
+      "url": "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html",
+      "publishedAt": "2026-12-13T07:38:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Joel Embiid, entre frustration et remise en question",
+      "url": "https://www.basketusa.com/news/971558/joel-embiid-entre-frustration-et-remise-en-question/",
+      "publishedAt": "2026-12-13T07:32:30+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Insolite : 14 pads thermiques émpilés sur un SSD M.2 pour tester la chute de température",
+      "url": "https://www.clubic.com/actualite-644137-insolite-14-pads-thermiques-empiles-sur-un-ssd-m-2-pour-tester-la-chute-de-temperature.html",
+      "publishedAt": "2026-12-13T07:32:00+00:00"
+    },
     {
       "source": "gnt",
       "title": "Mises à jour et téléchargements de la semaine",
@@ -436,6 +454,12 @@
       "publishedAt": "2026-12-12T15:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "À mi-distance, Jaden McDaniels a des airs de Kevin Durant",
+      "url": "https://www.basketusa.com/news/971391/a-mi-distance-jaden-mcdaniels-a-des-airs-de-kevin-durant/",
+      "publishedAt": "2026-12-12T14:50:53+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Députés et sénateurs ont trouvé un accord sur le texte NIS 2",
       "url": "https://www.clubic.com/actualite-644122-nis-2-accord-deputes-senateurs-loi-resilience.html",
@@ -470,12 +494,6 @@
       "title": "L’IA pourrait-elle venir à bout des protections cryptographiques les plus avancées ?",
       "url": "https://www.journaldugeek.com/2026/12/12/lia-pourrait-elle-venir-a-bout-des-protections-cryptographiques-les-plus-avancees/",
       "publishedAt": "2026-12-12T14:02:33+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "À mi-distance, Jaden McDaniels a des airs de Kevin Durant",
-      "url": "https://www.basketusa.com/news/971391/a-mi-distance-jaden-mcdaniels-a-des-airs-de-kevin-durant/",
-      "publishedAt": "2026-12-12T13:50:53+00:00"
     },
     {
       "source": "clubic",
@@ -2246,30 +2264,6 @@
       "title": "Et si les Hackintosh n’étaient pas morts ?",
       "url": "https://www.macg.co/mac/2026/12/et-si-les-hackintosh-netaient-pas-mort-313037",
       "publishedAt": "2026-12-11T07:49:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Earth 64 - Votre quartier en niveau Mario 64, gore compris",
-      "url": "https://korben.info/earth-64-lieux-reels-mario-64.html",
-      "publishedAt": "2026-12-11T07:39:53+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Humiliés à Miami, les Cavaliers ont-ils touché le fond ?",
-      "url": "https://www.basketusa.com/news/971061/humilies-a-miami-les-cavaliers-ont-ils-touche-le-fond/",
-      "publishedAt": "2026-12-11T07:38:49+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’Italie va loger les astronautes de la NASA sur la Lune",
-      "url": "https://www.journaldugeek.com/2026/12/11/litalie-va-loger-les-astronautes-de-la-nasa-sur-la-lune/",
-      "publishedAt": "2026-12-11T07:32:58+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "C’est une première dans l’histoire de l’astronomie : James Webb vient peut-être de découvrir les premières lunes jamais observées en dehors du Système solaire",
-      "url": "https://www.journaldugeek.com/2026/12/11/premiere-lhistoire-lastronomie-james-webb-decouvrir-premieres-lunes-jamais-observees-en-dehors-systeme-solaire/",
-      "publishedAt": "2026-12-11T07:32:21+00:00"
     }
   ]
 }
