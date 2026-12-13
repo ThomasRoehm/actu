@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:10:32.314198+00:00",
+  "generatedAt": "2026-12-13T01:20:36.101004+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T01:10:32.314198+00:00"
+      "lastSuccessAt": "2026-12-13T01:20:36.101004+00:00"
     }
   ],
   "articles": [
@@ -670,6 +670,12 @@
       "publishedAt": "2026-12-12T09:10:11+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Adam Silver ne veut pas précipiter l’expansion de la NBA",
+      "url": "https://www.basketusa.com/news/971308/adam-silver-ne-veut-pas-precipiter-lexpansion-de-la-nba/",
+      "publishedAt": "2026-12-12T09:04:37+00:00"
+    },
+    {
       "source": "gnt",
       "title": "ISS : un astronaute boucle un marathon en apesanteur à 28 000 km/h",
       "url": "https://www.generation-nt.com/actualites/iss-astronaute-boucle-marathon-apesanteur-28000-kmh-2085630",
@@ -746,12 +752,6 @@
       "title": "Épave de 1583 : un scanner médical perce le code secret d'un cadenas vieux de 443 ans",
       "url": "https://www.generation-nt.com/actualites/epave-1583-scanner-medical-perce-code-secret-cadenas-443-ans-2085629",
       "publishedAt": "2026-12-12T08:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Adam Silver ne veut pas précipiter l’expansion de la NBA",
-      "url": "https://www.basketusa.com/news/971308/adam-silver-ne-veut-pas-precipiter-lexpansion-de-la-nba/",
-      "publishedAt": "2026-12-12T08:04:37+00:00"
     },
     {
       "source": "macg",
@@ -838,6 +838,12 @@
       "publishedAt": "2026-12-12T07:00:55+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
+      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
+      "publishedAt": "2026-12-12T06:57:19+00:00"
+    },
+    {
       "source": "clubic",
       "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
       "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
@@ -866,12 +872,6 @@
       "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
       "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
       "publishedAt": "2026-12-12T06:08:41+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
-      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
-      "publishedAt": "2026-12-12T05:57:19+00:00"
     },
     {
       "source": "basketusa",
