@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:40:35.460107+00:00",
+  "generatedAt": "2026-12-13T16:50:33.328534+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T16:40:35.460107+00:00"
+      "lastSuccessAt": "2026-12-13T16:50:33.328534+00:00"
     }
   ],
   "articles": [
@@ -1730,30 +1730,6 @@
       "title": "Karl-Anthony Towns a sonné la révolte",
       "url": "https://www.basketusa.com/news/971149/karl-anthony-towns-a-sonne-la-revolte/",
       "publishedAt": "2026-12-11T16:52:04+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "OpenAI s'implante en Chine, mais ce n'est pas pour ChatGPT",
-      "url": "https://www.generation-nt.com/actualites/openai-chine-materiel-hardware-logistique-2085963",
-      "publishedAt": "2026-12-11T16:50:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "L’enceinte-réveil connectée Amazon Echo Spot est à 44,99 €, son prix le plus bas sur Amazon",
-      "url": "https://www.numerama.com/tech/2399155-lenceinte-reveil-connectee-amazon-echo-spot-est-a-4499-e-son-prix-le-plus-bas-sur-amazon.html",
-      "publishedAt": "2026-12-11T16:45:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "iPhone 20 Pro et Pro Max : deux versions au programme pour chaque modèle",
-      "url": "https://www.clubic.com/actualite-644065-iphone-20-pro-et-pro-max-deux-versions-au-programme-pour-chaque-modele.html",
-      "publishedAt": "2026-12-11T16:44:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Trois trottinettes électriques Ninebot Segway en promo : une bonne idée cadeau !",
-      "url": "https://www.mac4ever.com/mobilite/199647-trois-trottinettes-electriques-ninebot-segway-en-promo-une-bonne-idee-cadeau",
-      "publishedAt": "2026-12-11T16:41:38+00:00"
     }
   ]
 }
