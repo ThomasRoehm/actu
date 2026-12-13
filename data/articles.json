@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:40:36.945880+00:00",
+  "generatedAt": "2026-12-13T14:50:40.303141+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T14:40:36.945880+00:00"
+      "lastSuccessAt": "2026-12-13T14:50:40.303141+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Send Him GTA Missions transforme vos corvées en missions de GTA 6",
+      "url": "https://www.clubic.com/actualite-644158-gta-6-send-him-gta-missions-corvees-partenaire.html",
+      "publishedAt": "2026-12-13T14:45:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
@@ -520,6 +526,12 @@
       "publishedAt": "2026-12-13T08:22:27+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
+      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
+      "publishedAt": "2026-12-13T08:21:56+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Essai BMW i3 sur autoroute : autonomie incroyable, conduite semi-autonome devant Tesla ?",
       "url": "https://www.mac4ever.com/auto/199629-essai-bmw-i3-sur-autoroute-autonomie-incroyable-conduite-semi-autonome-devant-tesla",
@@ -584,12 +596,6 @@
       "title": "Voyager 1 envoie de nouveau des données à la Terre",
       "url": "https://www.generation-nt.com/actualites/voyager-1-envoie-donnees-terre-2085960",
       "publishedAt": "2026-12-13T07:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Une faim de loup pour Zyon Pullin à Phoenix",
-      "url": "https://www.basketusa.com/news/971540/une-faim-de-loup-pour-zyon-pullin-a-phoenix/",
-      "publishedAt": "2026-12-13T07:21:56+00:00"
     },
     {
       "source": "gnt",
@@ -1832,36 +1838,6 @@
       "title": "Nvidia va désormais surveiller ses clients (et les puces vendues)",
       "url": "https://www.mac4ever.com/ia/199642-nvidia-va-desormais-surveiller-ses-clients-et-les-puces-vendues",
       "publishedAt": "2026-12-11T14:59:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "God of War Laufey : voilà où précommander la prochaine grosse exclusivité PS5 au meilleur prix",
-      "url": "https://www.numerama.com/pop-culture/2342729-god-of-war-laufey-voila-ou-precommander-la-prochaine-grosse-exclusivite-ps5-au-meilleur-prix.html",
-      "publishedAt": "2026-12-11T14:50:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Muse de Meta s'intègre à Adobe, HubSpot et d'autres",
-      "url": "https://www.generation-nt.com/actualites/muse-meta-adobe-hubspot-entreprises-2085930",
-      "publishedAt": "2026-12-11T14:50:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après le départ de Quad9 de France, NymVPN revoit ses DNS et affine ses outils anticensure",
-      "url": "https://www.clubic.com/actualite-644059-apres-le-depart-de-quad9-de-france-nymvpn-revoit-ses-dns-et-affine-ses-outils-anticensure.html",
-      "publishedAt": "2026-12-11T14:49:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Des débuts prometteurs pour Dejounte Murray à Phoenix",
-      "url": "https://www.basketusa.com/news/971125/des-debuts-prometteurs-pour-dejounte-murray-a-phoenix/",
-      "publishedAt": "2026-12-11T14:47:41+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Bons plans : la Fnac offre 30 € tous les 200 € d’achat sur les Mac et les iPad",
-      "url": "https://www.macg.co/materiel/2026/12/bons-plans-la-fnac-offre-30-eu-tous-les-200-eu-dachat-sur-les-mac-meme-en-promotion-313053",
-      "publishedAt": "2026-12-11T14:40:49+00:00"
     }
   ]
 }
