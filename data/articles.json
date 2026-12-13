@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:20:32.576752+00:00",
+  "generatedAt": "2026-12-13T07:30:47.151370+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "korben",
@@ -96,9 +96,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/korben.jpg",
-      "ok": false,
-      "error": "HTTP Error 406: Not Acceptable",
-      "lastSuccessAt": "2026-12-13T07:10:32.730033+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T07:20:32.576752+00:00"
+      "lastSuccessAt": "2026-12-13T07:30:47.151370+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Mises à jour et téléchargements de la semaine",
+      "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085969",
+      "publishedAt": "2026-12-13T07:10:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les MVP de la nuit | Yaxel Lendeborg et Brandin Podziemski cultivent leur complicité",
@@ -646,6 +652,12 @@
       "publishedAt": "2026-12-12T10:44:35+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Daniel Gafford découvre le tir à 3-pts… et ne rate rien !",
+      "url": "https://www.basketusa.com/news/971358/daniel-gafford-decouvre-le-tir-a-3-pts-et-ne-rate-rien/",
+      "publishedAt": "2026-12-12T10:27:33+00:00"
+    },
+    {
       "source": "numerama",
       "title": "IMAX, Dolby Cinema, Infinity Vision : quelle est la meilleure technologie pour Avengers Doomsday et Dune 3 ?",
       "url": "https://www.numerama.com/pop-culture/1205756-imax-dolby-cinema-infinity-vision-quelle-est-la-meilleure-technologie-pour-avengers-doomsday-et-dune-3.html",
@@ -698,12 +710,6 @@
       "title": "NRJ Mobile 200 Go 5G à 13,99 €/mois : une enveloppe XXL en France et 35 Go dans plus de 160 destinations",
       "url": "https://www.generation-nt.com/actualites/nrj-mobile-forfait-voyage-pas-cher-serie-speciale-200-go-5g-international-sans-engagement-bouygues-telecom-2085885",
       "publishedAt": "2026-12-12T09:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Daniel Gafford découvre le tir à 3-pts… et ne rate rien !",
-      "url": "https://www.basketusa.com/news/971358/daniel-gafford-decouvre-le-tir-a-3-pts-et-ne-rate-rien/",
-      "publishedAt": "2026-12-12T09:27:33+00:00"
     },
     {
       "source": "numerama",
@@ -2264,30 +2270,6 @@
       "title": "C’est une première dans l’histoire de l’astronomie : James Webb vient peut-être de découvrir les premières lunes jamais observées en dehors du Système solaire",
       "url": "https://www.journaldugeek.com/2026/12/11/premiere-lhistoire-lastronomie-james-webb-decouvrir-premieres-lunes-jamais-observees-en-dehors-systeme-solaire/",
       "publishedAt": "2026-12-11T07:32:21+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Pour échapper au contrôle d’Anthropic, cette IA a utilisé une langue secrète appelée “Gaberil”",
-      "url": "https://www.presse-citron.net/pour-echapper-au-controle-danthropic-cette-ia-a-utilise-une-langue-secrete-appelee-gaberil/",
-      "publishedAt": "2026-12-11T07:30:43+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Opera ajoute des produits au panier à votre demande via son IA",
-      "url": "https://www.clubic.com/actualite-643924-opera-ia-webmcp-panier-outils-sites.html",
-      "publishedAt": "2026-12-11T07:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Star Wars Knights of the Old Republic : le remake du RPG culte refait surface aux Game Awards",
-      "url": "https://www.numerama.com/pop-culture/2398869-star-wars-knights-of-the-old-republic-le-remake-du-rpg-culte-refait-surface-aux-game-awards.html",
-      "publishedAt": "2026-12-11T07:28:28+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Knights of the Old Republic : le remake du jeu Star Wars culte se montre enfin aux Game Awards",
-      "url": "https://www.numerama.com/pop-culture/2398869-knights-of-the-old-republic-le-remake-du-jeu-star-wars-culte-se-montre-enfin-aux-game-awards.html",
-      "publishedAt": "2026-12-11T07:28:28+00:00"
     }
   ]
 }
