@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:01:03.218957+00:00",
+  "generatedAt": "2026-12-13T18:10:33.305217+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-13T17:50:34.108231+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T18:01:03.218957+00:00"
+      "lastSuccessAt": "2026-12-13T18:10:33.305217+00:00"
     }
   ],
   "articles": [
@@ -328,12 +328,6 @@
       "publishedAt": "2026-12-13T14:25:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Ryan Conwell, un rookie sans complexe au milieu des stars du Heat",
-      "url": "https://www.basketusa.com/news/971630/ryan-conwell-un-rookie-sans-complexe-au-milieu-des-stars-du-heat/",
-      "publishedAt": "2026-12-13T14:05:18+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Mosimann et la Dream Track de John Ternus : saurez-vous reconnaître toutes les références à Apple ?",
       "url": "https://www.mac4ever.com/audio/199651-mosimann-et-la-dream-track-de-john-ternus-saurez-vous-reconnaitre-toutes-les-references-a-apple",
@@ -374,6 +368,12 @@
       "title": "Le secret de l'endurance des chevaux réside dans un gaz nauséabond",
       "url": "https://www.generation-nt.com/actualites/mutation-genetique-endurance-cheval-soufre-2085919",
       "publishedAt": "2026-12-13T13:10:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Ryan Conwell, un rookie sans complexe au milieu des stars du Heat",
+      "url": "https://www.basketusa.com/news/971630/ryan-conwell-un-rookie-sans-complexe-au-milieu-des-stars-du-heat/",
+      "publishedAt": "2026-12-13T13:05:18+00:00"
     },
     {
       "source": "mac4ever",
@@ -1658,24 +1658,6 @@
       "title": "Les Wizards dévoilent leur version du « blockorama »",
       "url": "https://www.basketusa.com/news/971206/les-wizards-devoilent-leur-version-du-blockorama/",
       "publishedAt": "2026-12-11T18:19:31+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Google a de nouveaux modèles Gemini pour la transcription audio",
-      "url": "https://www.generation-nt.com/actualites/gemini-transcribe-1-live-transcription-audio-2085931",
-      "publishedAt": "2026-12-11T18:10:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Votre Mac est menacé : ce malware macOS peut contrôler vos comptes sans que vous le sachiez",
-      "url": "https://www.iphon.fr/post/mac-menace-malware-macos-controler-comptes-sans-que-vous-sachiez",
-      "publishedAt": "2026-12-11T18:05:31+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Des chercheurs viennent de créer une peau artificielle qui permet aux robots de ressentir le monde presque comme les humains",
-      "url": "https://www.journaldugeek.com/2026/12/11/chercheurs-viennent-peau-artificielle-robots-ressentir-monde-comme-humains/",
-      "publishedAt": "2026-12-11T18:02:27+00:00"
     }
   ]
 }
