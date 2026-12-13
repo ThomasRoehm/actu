@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:10:32.947138+00:00",
+  "generatedAt": "2026-12-13T17:20:43.397136+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-13T17:10:32.947138+00:00"
+      "lastSuccessAt": "2026-12-13T17:20:43.397136+00:00"
     }
   ],
   "articles": [
@@ -1682,30 +1682,6 @@
       "title": "BoursoBank propose-t-elle le PER en ligne le moins cher en gestion pilotée ?",
       "url": "https://www.clubic.com/actualite-642712-boursobank-propose-t-elle-le-per-en-ligne-le-moins-cher-en-gestion-pilotee.html",
       "publishedAt": "2026-12-11T17:30:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Savez-vous combien d’eau et d’électricité consomme réellement ChatGPT ?",
-      "url": "https://www.mac4ever.com/ia/199644-savez-vous-combien-d-eau-et-d-electricite-consomme-reellement-chatgpt",
-      "publishedAt": "2026-12-11T17:18:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Star Wars KOTOR Remake officialisé sur Xbox, PS5 et Switch 2",
-      "url": "https://www.generation-nt.com/actualites/star-wars-kotor-remake-officialise-xbox-ps5-switch-2-2085888",
-      "publishedAt": "2026-12-11T17:15:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "À 26 milliards de km, la Nasa sauve Voyager 1 en ressortant de vieilles archives de 1981",
-      "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
-      "publishedAt": "2026-12-11T17:15:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 21 : qu’est-ce que la Privacy Island, qui doit remplacer Dynamic Island en 2028 ?",
-      "url": "https://www.iphon.fr/post/iphone-21-privacy-island-doit-remplacer-dynamic-island-2028",
-      "publishedAt": "2026-12-11T17:13:18+00:00"
     }
   ]
 }
