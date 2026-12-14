@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:40:48.012014+00:00",
+  "generatedAt": "2026-12-14T13:50:45.123871+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T13:40:48.012014+00:00"
+      "lastSuccessAt": "2026-12-14T13:50:45.123871+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le hackintosh plus facile que jamais : macOS 27 fonctionne nativement sur un PC avec une puce Snapdragon",
+      "url": "https://www.clubic.com/actualite-644314-le-hackintosh-plus-facile-que-jamais-macos-27-fonctionne-nativement-sur-un-pc-avec-une-puce-snapdragon.html",
+      "publishedAt": "2026-12-14T13:50:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Voici la liste des 15 métiers les plus menacés d’ici 2032, selon le Forum économique mondial",
+      "url": "https://www.presse-citron.net/voici-la-liste-des-15-metiers-les-plus-menaces-dici-2032-selon-le-forum-economique-mondial/",
+      "publishedAt": "2026-12-14T13:42:35+00:00"
+    },
     {
       "source": "jdg",
       "title": "C’est quoi le problème avec les Stabilo vendus sur Vinted jusqu’à 100 euros ?",
@@ -1048,6 +1060,12 @@
       "publishedAt": "2026-12-14T06:28:48+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
+      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
+      "publishedAt": "2026-12-14T06:23:51+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "iOS 28 : l’iPhone pourrait enfin emprunter l’une des meilleures fonctions de l’iPad !",
       "url": "https://www.mac4ever.com/iphone/199653-ios-28-l-iphone-pourrait-enfin-emprunter-l-une-des-meilleures-fonctions-de-l-ipad",
@@ -1112,12 +1130,6 @@
       "title": "Windows 11 bloque les appels Bluetooth après une mise à jour",
       "url": "https://www.generation-nt.com/actualites/windows-11-bloque-appels-bluetooth-mise-jour-2086002",
       "publishedAt": "2026-12-14T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
-      "publishedAt": "2026-12-14T05:23:51+00:00"
     },
     {
       "source": "presse",
@@ -2156,12 +2168,6 @@
       "title": "L’IA pourrait-elle venir à bout des protections cryptographiques les plus avancées ?",
       "url": "https://www.journaldugeek.com/2026/12/12/lia-pourrait-elle-venir-a-bout-des-protections-cryptographiques-les-plus-avancees/",
       "publishedAt": "2026-12-12T14:02:33+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Anthropic : un modèle invente un langage secret pour ne pas être compris des chercheurs",
-      "url": "https://www.clubic.com/actualite-644116-anthropic-un-modele-invente-un-langage-secret-pour-ne-pas-etre-compris-des-chercheurs.html",
-      "publishedAt": "2026-12-12T13:44:00+00:00"
     },
     {
       "source": "boulet",
