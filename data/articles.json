@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:01:09.136755+00:00",
+  "generatedAt": "2026-12-14T17:10:51.577341+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Amazon propose 30 idées cadeaux, de la Switch 2 au Kindle Colorsoft, jusqu'à -67% pour Noël",
+      "url": "https://www.clubic.com/bons-plans-644323-amazon-propose-30-idees-cadeaux-de-la-switch-2-au-kindle-colorsoft-jusqu-a--67-pour-noel.html",
+      "publishedAt": "2026-12-14T17:08:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Les créateurs du loup d’Intermarché dévoilent les premières images de leur long métrage",
+      "url": "https://www.mac4ever.com/tv/199668-les-createurs-du-loup-d-intermarche-devoilent-les-premieres-images-de-leur-long-metrage",
+      "publishedAt": "2026-12-14T17:05:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "3 nouveaux iPad dès le printemps 2027 ? Apple s’y prépare",
+      "url": "https://www.iphon.fr/post/3-ipad-pro-air-basique-oled-2027",
+      "publishedAt": "2026-12-14T17:01:44+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Salaire : votre bulletin de paie va beaucoup changer dès le 1er janvier 2027, voici comment",
+      "url": "https://www.presse-citron.net/salaire-votre-bulletin-de-paie-va-beaucoup-changer-des-le-1er-janvier-2027-voici-comment/",
+      "publishedAt": "2026-12-14T17:00:39+00:00"
+    },
     {
       "source": "numerama",
       "title": "En attendant Avengers: Doomsday, on vous résume Thunderbolts*",
@@ -2366,18 +2390,6 @@
       "title": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
       "url": "https://korben.info/reticulating-splines-simcity-2000.html",
       "publishedAt": "2026-12-12T17:13:57+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "War Thunder ferme son forum officiel et supprime 10 ans d'archives pour Discord",
-      "url": "https://www.generation-nt.com/actualites/war-thunder-ferme-forum-officiel-supprime-10-ans-archives-discord-2085776",
-      "publishedAt": "2026-12-12T17:10:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple TV+ est à la fête : notre sélection de séries et films de Noël",
-      "url": "https://www.iphon.fr/post/apple-tv-plus-films-series-noel",
-      "publishedAt": "2026-12-12T17:03:06+00:00"
     },
     {
       "source": "boulet",
