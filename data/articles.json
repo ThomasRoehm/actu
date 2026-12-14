@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:20:32.723078+00:00",
+  "generatedAt": "2026-12-14T12:30:53.260023+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T12:20:32.723078+00:00"
+      "lastSuccessAt": "2026-12-14T12:30:53.260023+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "OpenAI fait face à un net ralentissement de sa croissance",
+      "url": "https://www.generation-nt.com/actualites/openai-resultats-financiers-ralentissement-croissance-revenus-2086027",
+      "publishedAt": "2026-12-14T12:20:01+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Apple Plans active discrètement le survol Flyover 3D de Calais",
       "url": "https://www.mac4ever.com/web/199663-apple-plans-active-discretement-le-survol-flyover-3d-de-calais",
       "publishedAt": "2026-12-14T12:20:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le porte-avions chinois Fujian active sa troisième catapulte électromagnétique",
+      "url": "https://www.generation-nt.com/actualites/fujian-troisieme-catapulte-electromagnetique-2086029",
+      "publishedAt": "2026-12-14T12:10:02+00:00"
     },
     {
       "source": "basketusa",
@@ -170,6 +182,12 @@
       "title": "Lunettes connectées, iPhone révolutionnaire, MacBook surpuissant : voici ce qu’Apple prépare pour 2027",
       "url": "https://www.presse-citron.net/lunettes-connectees-iphone-revolutionnaire-macbook-surpuissant-voici-ce-quapple-prepare-pour-2027/",
       "publishedAt": "2026-12-14T12:00:32+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Discord Phoenix abandonne Electron pour Rust et consomme jusqu'à 10 fois moins de RAM",
+      "url": "https://www.generation-nt.com/actualites/discord-phoenix-abandonne-electron-rust-10-fois-moins-ram-2085996",
+      "publishedAt": "2026-12-14T12:00:01+00:00"
     },
     {
       "source": "presse",
@@ -2054,18 +2072,6 @@
       "title": "NVIDIA veut dorénavant louer plutôt que vendre ses GPU pour les data centers à l'étranger",
       "url": "https://www.clubic.com/actualite-644110-nvidia-veut-dorenavant-louer-plutot-que-vendre-ses-gpu-pour-les-data-centers-a-l-etranger.html",
       "publishedAt": "2026-12-12T12:33:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Cadeaux tech de 2026 Épisode 2⎜ORLM-611",
-      "url": "https://www.mac4ever.com/mac/199648-cadeaux-tech-de-2026-episode-2-orlm-611",
-      "publishedAt": "2026-12-12T12:26:12+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les bons points de Charles Lee font sourire les fans des Hornets",
-      "url": "https://www.basketusa.com/news/971405/les-bons-points-de-charles-lee-font-sourire-les-fans-des-hornets/",
-      "publishedAt": "2026-12-12T12:24:03+00:00"
     },
     {
       "source": "boulet",
