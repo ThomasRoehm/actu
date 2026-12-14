@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:40:33.986450+00:00",
+  "generatedAt": "2026-12-14T06:50:39.460763+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
     }
   ],
   "articles": [
@@ -164,12 +164,6 @@
       "title": "Française des Jeux : voici les 10 jeux où il y a le plus de gagnants",
       "url": "https://www.presse-citron.net/francaise-des-jeux-voici-les-10-jeux-ou-il-y-a-le-plus-de-gagnants/",
       "publishedAt": "2026-12-14T06:28:48+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
-      "publishedAt": "2026-12-14T06:23:51+00:00"
     },
     {
       "source": "mac4ever",
@@ -238,6 +232,12 @@
       "publishedAt": "2026-12-14T05:30:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
+      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
+      "publishedAt": "2026-12-14T05:23:51+00:00"
+    },
+    {
       "source": "presse",
       "title": "Bercy confirme une cyberattaque contre le Trésor, deux autres ministères ont aussi été touchés",
       "url": "https://www.presse-citron.net/bercy-confirme-une-cyberattaque-contre-le-tresor-deux-autres-ministeres-ont-aussi-ete-touches/",
@@ -259,7 +259,7 @@
       "source": "basketusa",
       "title": "Un quart-temps de feu pour les Celtics et Jayson Tatum",
       "url": "https://www.basketusa.com/news/971711/un-quart-temps-de-feu-pour-jayson-tatum-et-les-celtics/",
-      "publishedAt": "2026-12-13T23:43:04+00:00"
+      "publishedAt": "2026-12-13T22:43:04+00:00"
     },
     {
       "source": "tda",
@@ -610,6 +610,12 @@
       "publishedAt": "2026-12-13T12:15:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Trey Murphy III et Jordan Poole très attendus à Brooklyn",
+      "url": "https://www.basketusa.com/news/971490/trey-murphy-iii-et-jordan-poole-tres-attendus-a-brooklyn/",
+      "publishedAt": "2026-12-13T12:11:22+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Ces deux trous noirs supermassifs finiront par fusionner",
       "url": "https://www.generation-nt.com/actualites/trous-noirs-supermassifs-fusion-chandra-2085917",
@@ -650,12 +656,6 @@
       "title": "Commodore lance un téléphone à clapet qui bloque les réseaux sociaux",
       "url": "https://www.generation-nt.com/actualites/commodore-lance-telephone-clapet-bloque-reseaux-sociaux-2085743",
       "publishedAt": "2026-12-13T11:15:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Trey Murphy III et Jordan Poole très attendus à Brooklyn",
-      "url": "https://www.basketusa.com/news/971490/trey-murphy-iii-et-jordan-poole-tres-attendus-a-brooklyn/",
-      "publishedAt": "2026-12-13T11:11:22+00:00"
     },
     {
       "source": "basketusa",
@@ -1712,12 +1712,6 @@
       "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
       "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
       "publishedAt": "2026-12-12T06:57:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "343 808 € perdus en moyenne : les entreprises françaises subissent des pertes folles à cause des retards des systèmes bancaires",
-      "url": "https://www.presse-citron.net/343-808-e-perdus-en-moyenne-les-entreprises-francaises-subissent-des-pertes-folles-a-cause-des-retards-des-systemes-bancaires/",
-      "publishedAt": "2026-12-12T06:45:23+00:00"
     },
     {
       "source": "boulet",
