@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:01:02.094299+00:00",
+  "generatedAt": "2026-12-14T11:10:33.678030+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     },
     {
       "id": "boulet",
@@ -131,14 +131,32 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:01:02.094299+00:00"
+      "lastSuccessAt": "2026-12-14T11:10:33.678030+00:00"
     }
   ],
   "articles": [
     {
+      "source": "jdg",
+      "title": "GTA 6 : où trouver la grotte de Stranger Things ?",
+      "url": "https://www.journaldugeek.com/2026/12/14/gta-6-ou-trouver-la-grotte-de-stranger-things/",
+      "publishedAt": "2026-12-14T11:04:19+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Clubic Awards 2026 : pourquoi j'ai préféré un téléviseur LCD à l'OLED et donné 10/10 à un vidéoprojecteur DLP",
+      "url": "https://www.clubic.com/actualite-644218-clubic-awards-2026-pourquoi-j-ai-prefere-un-televiseur-lcd-a-l-oled-et-donne-10-10-a-un-videoprojecteur-dlp.html",
+      "publishedAt": "2026-12-14T11:02:00+00:00"
+    },
+    {
       "source": "clubic",
       "title": "OpenAI : derrière la course aux nouveaux modèles d'IA, une urgence commerciale que GPT-6.2 Astra a rendue visible",
       "url": "https://www.clubic.com/actualite-644227-openai-derriere-la-course-aux-nouveaux-modeles-d-ia-une-urgence-commerciale-que-gpt-6-2-astra-a-rendue-visible.html",
+      "publishedAt": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ventes Flash Amazon : TOP 15 des meilleures offres tech de la semaine pour préparer Noël",
+      "url": "https://www.clubic.com/bons-plans-644038-il-est-l-heure-de-faire-les-cadeaux-voici-15-bons-plans-tech-pour-le-week-end-des-38-39.html",
       "publishedAt": "2026-12-14T11:00:00+00:00"
     },
     {
@@ -634,12 +652,6 @@
       "publishedAt": "2026-12-14T07:20:02+00:00"
     },
     {
-      "source": "clubic",
-      "title": "Ventes Flash Amazon : notre TOP 15 des meilleures offres tech de la semaine, du Roborock Qrevo S Pro à l’Echo Show 8",
-      "url": "https://www.clubic.com/bons-plans-644038-il-est-l-heure-de-faire-les-cadeaux-voici-15-bons-plans-tech-pour-le-week-end-des-38-39.html",
-      "publishedAt": "2026-12-14T07:13:00+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Votre MacBook a un nouvel écran : et si vous changiez aussi de fauteuil ?",
       "url": "https://www.mac4ever.com/mac/199636-votre-macbook-a-un-nouvel-ecran-et-si-vous-changiez-aussi-de-fauteuil",
@@ -928,6 +940,12 @@
       "publishedAt": "2026-12-13T16:18:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le 13 décembre 1983, Nuggets et Pistons jouaient le match de tous les records !",
+      "url": "https://www.basketusa.com/news/374373/13-decembre-1983-detroit-denver-le-match-tous-records/",
+      "publishedAt": "2026-12-13T16:12:08+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "[Dernière chance] Jeu-concours : un écran BenQ MA270UP à gagner sur Mac4Ever",
       "url": "https://www.mac4ever.com/mac/199568-derniere-chance-jeu-concours-un-ecran-benq-ma270up-a-gagner-sur-mac4ever",
@@ -986,12 +1004,6 @@
       "title": "Il y a 20 ans, Nintendo surprenait l’industrie du jeu vidéo avec la Wii",
       "url": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
       "publishedAt": "2026-12-13T15:25:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le 13 décembre 1983, Nuggets et Pistons jouaient le match de tous les records !",
-      "url": "https://www.basketusa.com/news/374373/13-decembre-1983-detroit-denver-le-match-tous-records/",
-      "publishedAt": "2026-12-13T15:12:08+00:00"
     },
     {
       "source": "iphon",
@@ -1946,36 +1958,6 @@
       "title": "Les Grizzlies privés de Ty Jerome jusqu’en 2027",
       "url": "https://www.basketusa.com/news/970982/les-grizzlies-prives-de-ty-jerome-2027/",
       "publishedAt": "2026-12-12T11:11:06+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Aux États-Unis, l'IA qui rédige les rapports de police invente des faits et trompe la justice",
-      "url": "https://www.generation-nt.com/actualites/etats-unis-ia-rapports-police-invente-faits-justice-2085860",
-      "publishedAt": "2026-12-12T11:10:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Comment les jeunes chimpanzés apprennent-ils les codes sociaux ?",
-      "url": "https://www.generation-nt.com/actualites/chimpanzes-adolescence-apprentissage-codes-sociaux-2085681",
-      "publishedAt": "2026-12-12T11:05:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Bons plans : le Magic Trackpad à 117 € en noir et 104 € en blanc",
-      "url": "https://www.macg.co/materiel/2026/12/bons-plans-le-magic-trackpad-117-eu-en-noir-et-104-eu-en-blanc-313071",
-      "publishedAt": "2026-12-12T11:04:04+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Sorties jeux iPhone : 6 nouvelles pépites à découvrir cette semaine",
-      "url": "https://www.iphon.fr/post/meilleurs-jeux-iphone-ipad-semaines-50-2026",
-      "publishedAt": "2026-12-12T11:03:58+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Mosimann a composé un morceau pour le patron d’Apple (et c’est très cool)",
-      "url": "https://www.numerama.com/tech/2399905-mosimann-a-compose-un-morceau-pour-le-patron-dapple-et-cest-tres-cool.html",
-      "publishedAt": "2026-12-12T11:02:00+00:00"
     },
     {
       "source": "boulet",
