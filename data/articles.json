@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:40:33.400119+00:00",
+  "generatedAt": "2026-12-14T11:50:34.031375+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:40:33.400119+00:00"
+      "lastSuccessAt": "2026-12-14T11:50:34.031375+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Tyronn Lue : « On refait les mêmes erreurs, encore et encore »",
+      "url": "https://www.basketusa.com/news/971873/tyronn-lue-on-refait-les-memes-erreurs-encore-et-encore/",
+      "publishedAt": "2026-12-14T11:45:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Panneaux solaires : des chercheurs d’Oxford ont peut-être trouvé la clé pour améliorer leur rendement",
+      "url": "https://www.clubic.com/actualite-644260-panneaux-solaires-des-chercheurs-d-oxford-ont-peut-etre-trouve-la-cle-pour-ameliorer-leur-rendement.html",
+      "publishedAt": "2026-12-14T11:44:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Ce smartphone Xiaomi 17T Pro (Dimensity 9500, 144 Hz) est à 555,33€ sur AliExpress, sous la barre des 600€",
@@ -2012,18 +2024,6 @@
       "title": "Disney+ va diffuser un documentaire sur le back-to-back du PSG : voici la date de sortie",
       "url": "https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html",
       "publishedAt": "2026-12-12T11:55:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Une statue de LeBron James aux Lakers ? Robert Horry dit non",
-      "url": "https://www.basketusa.com/news/971255/pour-robert-horry-lebron-james-ne-merite-pas-de-statue-des-lakers/",
-      "publishedAt": "2026-12-12T11:46:46+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Un projet abandonné, puis une classe dans trois jeux : la drôle de trajectoire de Welsh & Shedar, la nouvelle série d’Ankama",
-      "url": "https://www.numerama.com/pop-culture/2399481-un-projet-abandonne-puis-une-classe-dans-trois-jeux-la-drole-de-trajectoire-de-welsh-shedar-la-nouvelle-serie-dankama.html",
-      "publishedAt": "2026-12-12T11:45:00+00:00"
     },
     {
       "source": "boulet",
