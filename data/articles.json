@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:20:40.594968+00:00",
+  "generatedAt": "2026-12-14T11:31:00.687767+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T11:20:40.594968+00:00"
+      "lastSuccessAt": "2026-12-14T11:31:00.687767+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Des internautes demandent à ChatGPT de leur tirer le portrait",
+      "url": "https://www.generation-nt.com/actualites/internautes-demandent-chatgpt-tirer-portrait-2085981",
+      "publishedAt": "2026-12-14T11:30:01+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Trois semaines et une IA pour écrire Bad Boys 5 : les fans de cinéma voient rouge",
+      "url": "https://www.numerama.com/pop-culture/2400911-trois-semaines-et-une-ia-pour-ecrire-bad-boys-5-les-fans-de-cinema-voient-rouge.html",
+      "publishedAt": "2026-12-14T11:30:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "La « dream track » de John Ternus est forcément pleine de références à Apple",
+      "url": "https://www.macg.co/video/2026/12/la-dream-track-de-john-ternus-est-forcement-pleine-de-references-apple-313095",
+      "publishedAt": "2026-12-14T11:23:09+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Google Workspace déploie les minis, des agents Gemini qui bossent pour vous",
+      "url": "https://korben.info/google-workspace-deploie-les-minis-des-agents-gemini-qui-bossent-pour-vous.html",
+      "publishedAt": "2026-12-14T11:21:07+00:00"
+    },
     {
       "source": "clubic",
       "title": "Android 18 prépare l'arrivée de l'AV2, le codec qui promet des vidéos YouTube 30 % plus légères",
@@ -164,6 +188,12 @@
       "title": "Sims, fossiles et casse-tête : ces jeux de société vont occuper toute la famille à Noël",
       "url": "https://www.journaldugeek.com/dossier/sims-fossiles-et-casse-tete-6-jeux-de-societe-pour-occuper-toute-la-famille-a-noel/",
       "publishedAt": "2026-12-14T11:07:03+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "La sonde Hera réussit sa première manœuvre autonome sans intervention humaine dans l'espace lointain",
+      "url": "https://www.generation-nt.com/actualites/hera-manoeuvre-autonome-espace-2086008",
+      "publishedAt": "2026-12-14T11:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -809,7 +839,7 @@
     },
     {
       "source": "presse",
-      "title": "500 000 passagers Rayanair sont concernés par cette cyberattaque : vos données ont-elles été volées ?",
+      "title": "500 000 passagers Ryanair sont concernés par cette cyberattaque : vos données ont-elles été volées ?",
       "url": "https://www.presse-citron.net/500-000-passagers-rayanair-sont-concernes-par-cette-cyberattaque-vos-donnees-ont-elles-ete-volees/",
       "publishedAt": "2026-12-14T06:00:13+00:00"
     },
