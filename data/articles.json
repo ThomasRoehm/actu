@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:50:39.460763+00:00",
+  "generatedAt": "2026-12-14T07:01:06.090249+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-14T06:40:33.986450+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T06:50:39.460763+00:00"
+      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "OpenAI lance GPT-6.3 Astra : une IA qui voit, écoute et travaille 24 heures d'affilée",
+      "url": "https://www.generation-nt.com/actualites/openai-lance-gpt-6-3-astra-travaille-24h-quotas-2085992",
+      "publishedAt": "2026-12-14T06:55:01+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Instagram, WhatsApp, Facebook : Meta victime d’une importante panne mondiale !",
+      "url": "https://www.mac4ever.com/divers/199655-instagram-whatsapp-facebook-meta-victime-d-une-importante-panne-mondiale-ce-lundi-matin",
+      "publishedAt": "2026-12-14T06:43:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
       "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
       "publishedAt": "2026-12-14T06:36:38+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Tesla et TSMC pillent les ingénieurs de Samsung au Texas",
+      "url": "https://www.generation-nt.com/actualites/tesla-tsmc-pillent-ingenieurs-samsung-texas-2085958",
+      "publishedAt": "2026-12-14T06:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -164,6 +182,12 @@
       "title": "Française des Jeux : voici les 10 jeux où il y a le plus de gagnants",
       "url": "https://www.presse-citron.net/francaise-des-jeux-voici-les-10-jeux-ou-il-y-a-le-plus-de-gagnants/",
       "publishedAt": "2026-12-14T06:28:48+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
+      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
+      "publishedAt": "2026-12-14T06:23:51+00:00"
     },
     {
       "source": "mac4ever",
@@ -230,12 +254,6 @@
       "title": "Windows 11 bloque les appels Bluetooth après une mise à jour",
       "url": "https://www.generation-nt.com/actualites/windows-11-bloque-appels-bluetooth-mise-jour-2086002",
       "publishedAt": "2026-12-14T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
-      "publishedAt": "2026-12-14T05:23:51+00:00"
     },
     {
       "source": "presse",
@@ -1069,7 +1087,7 @@
       "source": "macg",
       "title": "Les VPN doivent-ils être tenus responsables du piratage sportif ?",
       "url": "https://www.macg.co/services/2026/12/les-vpn-doivent-ils-etre-tenus-responsables-du-piratage-sportif-313075",
-      "publishedAt": "2026-12-12T17:18:39+00:00"
+      "publishedAt": "2026-12-12T17:18:00+00:00"
     },
     {
       "source": "korben",
@@ -1630,16 +1648,16 @@
       "publishedAt": "2026-12-12T08:10:01+00:00"
     },
     {
-      "source": "macg",
-      "title": "Les produits qui ont marqué l’équipe de MacGeneration en 2026",
-      "url": "https://www.macg.co/macgeneration/2026/12/les-produits-qui-ont-marque-lequipe-de-macgeneration-en-2026-313061",
-      "publishedAt": "2026-12-12T08:00:20+00:00"
-    },
-    {
       "source": "presse",
       "title": "J’ai testé CleanYourTV : grâce à l’IA, j’ai retiré toutes les cochonneries de mon boîtier TV multimédia",
       "url": "https://www.presse-citron.net/jai-teste-cleanyourtv-grace-a-lia-jai-retire-toutes-les-cochonneries-de-mon-boitier-tv-multimedia/",
       "publishedAt": "2026-12-12T08:00:01+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Les produits qui ont marqué l’équipe de MacGeneration en 2026",
+      "url": "https://www.macg.co/macgeneration/2026/12/les-produits-qui-ont-marque-lequipe-de-macgeneration-en-2026-313061",
+      "publishedAt": "2026-12-12T08:00:00+00:00"
     },
     {
       "source": "numerama",
@@ -1700,18 +1718,6 @@
       "title": "Apple pourrait totalement arrêter cette gamme d’iPhone",
       "url": "https://www.iphon.fr/post/iphone-air-rumeur-arret-gamme-apple-2028",
       "publishedAt": "2026-12-12T07:01:51+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Sortie de veille : que retenir du passage de John Ternus en France ?",
-      "url": "https://www.macg.co/podcasts/2026/12/sortie-de-veille-que-retenir-du-passage-de-john-ternus-en-france-313051",
-      "publishedAt": "2026-12-12T07:00:55+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "ChatGPT et Claude à vie à 23,06€ : le Black Friday est fini, mais 1min.AI Pro reste sous les 24€ chez StackSocial",
-      "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
-      "publishedAt": "2026-12-12T06:57:00+00:00"
     },
     {
       "source": "boulet",
