@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:01:11.957084+00:00",
+  "generatedAt": "2026-12-14T09:10:33.163842+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-14T08:50:35.301846+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:01:11.957084+00:00"
+      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "L'iPhone Duo survit à un million de pliages, mais sa charnière a lâché bien avant",
+      "url": "https://www.mac4ever.com/iphone/199657-l-iphone-duo-survit-a-un-million-de-pliages-mais-sa-charniere-a-lache-bien-avant",
+      "publishedAt": "2026-12-14T09:10:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Les casques et écouteurs Shokz restent à prix Black Friday juste avant Noël",
+      "url": "https://www.iphon.fr/post/casques-ecouteurs-shokz-prix-black-friday-juste-avant-noel",
+      "publishedAt": "2026-12-14T09:07:45+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Disneyland Paris propose une ribambelle de nouveautés pour ses 35 ans, les fans de Vaiana vont être aux anges",
+      "url": "https://www.journaldugeek.com/2026/12/14/disneyland-paris-propose-une-ribambelle-de-nouveautes-pour-ses-35-ans-les-fans-de-vaiana-vont-etre-aux-anges/",
+      "publishedAt": "2026-12-14T09:05:16+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Aday Mara a déjà gagné la confiance de Shai Gilgeous-Alexander",
+      "url": "https://www.basketusa.com/news/971831/aday-mara-a-deja-gagne-la-confiance-de-shai-gilgeous-alexander/",
+      "publishedAt": "2026-12-14T09:03:03+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "“L’IA peut soigner des maladies” : le patron d’Anthropic promet d’importantes découvertes à venir et révèle comment Claude est déjà utilisé par l’industrie pharmaceutique",
+      "url": "https://www.presse-citron.net/ia-soigner-maladies-anthropic-claude-industrie-pharmaceutique/",
+      "publishedAt": "2026-12-14T09:00:14+00:00"
+    },
     {
       "source": "gnt",
       "title": "Apple Pay accueille le paiement en plusieurs fois de PayPal",
@@ -262,6 +292,12 @@
       "publishedAt": "2026-12-14T07:50:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Michael Porter Jr. à l’aise d’entrée avec Zion Williamson et les Pelicans",
+      "url": "https://www.basketusa.com/news/971791/michael-porter-jr-a-laise-dentree-avec-zion-williamson-et-les-pelicans/",
+      "publishedAt": "2026-12-14T07:46:45+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Multitâche sur iPhone : Apple plancherait sur une refonte pour iOS 28, avec l'iPhone Duo en ligne de mire",
       "url": "https://www.clubic.com/actualite-644167-multitache-sur-iphone-apple-plancherait-sur-une-refonte-pour-ios-28-avec-l-iphone-duo-en-ligne-de-mire.html",
@@ -352,16 +388,16 @@
       "publishedAt": "2026-12-14T06:47:05+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Michael Porter Jr. à l’aise d’entrée avec Zion Williamson et les Pelicans",
-      "url": "https://www.basketusa.com/news/971791/michael-porter-jr-a-laise-dentree-avec-zion-williamson-et-les-pelicans/",
-      "publishedAt": "2026-12-14T06:46:45+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Instagram, WhatsApp, Facebook : Meta victime d’une importante panne mondiale !",
       "url": "https://www.mac4ever.com/divers/199655-instagram-whatsapp-facebook-meta-victime-d-une-importante-panne-mondiale-ce-lundi-matin",
       "publishedAt": "2026-12-14T06:43:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
+      "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
+      "publishedAt": "2026-12-14T06:36:38+00:00"
     },
     {
       "source": "gnt",
@@ -458,12 +494,6 @@
       "title": "Avec 46 points, 15 rebonds et 8 passes, Victor Wembanyama sort les Spurs de l’enfer !",
       "url": "https://www.basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer/",
       "publishedAt": "2026-12-14T05:37:45+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
-      "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
-      "publishedAt": "2026-12-14T05:36:38+00:00"
     },
     {
       "source": "gnt",
@@ -1766,18 +1796,6 @@
       "title": "Un écran pour la cuisine ou la chambre : l'Echo Show 8 à 109,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643981-un-ecran-pour-la-cuisine-ou-la-chambre-l-echo-show-8-a-109-99-chez-amazon.html",
       "publishedAt": "2026-12-12T09:15:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "700 € gagnés par an : c’est quoi faire ses courses « à l’envers », la méthode qui vous rapporte gros ?",
-      "url": "https://www.presse-citron.net/700-e-gagnes-par-an-cest-quoi-faire-ses-courses-a-lenvers-la-methode-qui-vous-rapporte-gros/",
-      "publishedAt": "2026-12-12T09:10:11+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Adam Silver ne veut pas précipiter l’expansion de la NBA",
-      "url": "https://www.basketusa.com/news/971308/adam-silver-ne-veut-pas-precipiter-lexpansion-de-la-nba/",
-      "publishedAt": "2026-12-12T09:04:37+00:00"
     },
     {
       "source": "boulet",
