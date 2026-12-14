@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:10:51.577341+00:00",
+  "generatedAt": "2026-12-14T17:20:37.586418+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-14T17:01:09.136755+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T17:10:51.577341+00:00"
+      "lastSuccessAt": "2026-12-14T17:20:37.586418+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Avec 420€ de remise chez Amazon, le robot aspirateur laveur MOVA P70 Pro Ultra tombe à 279€",
+      "url": "https://www.clubic.com/bons-plans-644251-avec-420-de-remise-chez-amazon-le-robot-aspirateur-laveur-mova-p70-pro-ultra-tombe-a-279.html",
+      "publishedAt": "2026-12-14T17:17:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Le chargeur MagSafe d'Apple chute à -32% : un cadeau de Noël qui fera vraiment plaisir !",
+      "url": "https://www.mac4ever.com/iphone/199671-le-chargeur-magsafe-d-apple-chute-a-32-un-cadeau-de-noel-qui-fera-vraiment-plaisir",
+      "publishedAt": "2026-12-14T17:15:07+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "PodTunes fait revivre l'iPod de 2001 à 2007 sur iPhone, avec la molette qui clique et quatre générations de baladeurs à retrouver",
+      "url": "https://www.clubic.com/actualite-644362-podtunes-ressuscite-l-ipod-sur-iphone-avec-quatre-generations-de-la-molette-cliquable.html",
+      "publishedAt": "2026-12-14T17:12:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Amazon propose 30 idées cadeaux, de la Switch 2 au Kindle Colorsoft, jusqu'à -67% pour Noël",
@@ -146,6 +164,12 @@
       "title": "Les créateurs du loup d’Intermarché dévoilent les premières images de leur long métrage",
       "url": "https://www.mac4ever.com/tv/199668-les-createurs-du-loup-d-intermarche-devoilent-les-premieres-images-de-leur-long-metrage",
       "publishedAt": "2026-12-14T17:05:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Apple changerait les puces de ses serveurs d'IA en 2027",
+      "url": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html",
+      "publishedAt": "2026-12-14T17:02:04+00:00"
     },
     {
       "source": "iphon",
@@ -164,6 +188,12 @@
       "title": "En attendant Avengers: Doomsday, on vous résume Thunderbolts*",
       "url": "https://www.numerama.com/pop-culture/2401233-en-attendant-avengers-doomsday-on-vous-resume-thunderbolts.html",
       "publishedAt": "2026-12-14T17:00:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "iFixit Workbench, un carnet d'entretien gratuit pour vos appareils et votre voiture",
+      "url": "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html",
+      "publishedAt": "2026-12-14T16:55:56+00:00"
     },
     {
       "source": "gnt",
@@ -2378,18 +2408,6 @@
       "title": "Nouvelle intrusion informatique à Bercy, une faille Microsoft en cause !",
       "url": "https://www.generation-nt.com/actualites/fisc-bercy-cyberattaque-intrusion-faille-microsoft-2085970",
       "publishedAt": "2026-12-12T17:35:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Les VPN doivent-ils être tenus responsables du piratage sportif ?",
-      "url": "https://www.macg.co/services/2026/12/les-vpn-doivent-ils-etre-tenus-responsables-du-piratage-sportif-313075",
-      "publishedAt": "2026-12-12T17:18:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Reticulating Splines - Rejouer à SimCity 2000 sans le jeu",
-      "url": "https://korben.info/reticulating-splines-simcity-2000.html",
-      "publishedAt": "2026-12-12T17:13:57+00:00"
     },
     {
       "source": "boulet",
