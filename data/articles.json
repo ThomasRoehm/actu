@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:20:34.945622+00:00",
+  "generatedAt": "2026-12-14T15:30:51.078808+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T15:20:34.945622+00:00"
+      "lastSuccessAt": "2026-12-14T15:30:51.078808+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Comment le réseau électrique britannique a frôlé le black-out face aux hackers russes",
+      "url": "https://www.generation-nt.com/actualites/londres-accuse-moscou-cyberattaque-energie-2086034",
+      "publishedAt": "2026-12-14T15:25:01+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Journée mouvementée chez Microsoft : l’entreprise reconnaît un problème réseau sur Microsoft 365 après une journée de signalements",
+      "url": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html",
+      "publishedAt": "2026-12-14T15:22:41+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "iLovePDF victime d’un piratage : voici les données concernées et ce qu’il faut surveiller",
+      "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html",
+      "publishedAt": "2026-12-14T15:22:19+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "John Ternus dévoile sa vision de l’IA pour Apple",
+      "url": "https://www.mac4ever.com/ia/199666-john-ternus-devoile-sa-vision-de-l-ia-pour-apple",
+      "publishedAt": "2026-12-14T15:21:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Yann LeCun pour l’avenir de l’IA",
@@ -148,10 +172,22 @@
       "publishedAt": "2026-12-14T15:17:24+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Fini Uber Eats ? Ce robot livre vos repas sans frais en roulant à 40 km/h",
+      "url": "https://www.generation-nt.com/actualites/fin-uber-eats-robot-livre-repas-sans-frais-40-kmh-2085993",
+      "publishedAt": "2026-12-14T15:15:01+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Noël 2026 : voici les dernières dates pour commander sur Amazon, Cdiscount, ou envoyer un colis",
       "url": "https://www.journaldugeek.com/2026/12/14/noel-2026-voici-les-dernieres-dates-pour-commander-sur-amazon-cdiscount-ou-envoyer-un-colis/",
       "publishedAt": "2026-12-14T15:03:24+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Windows 11 affiche une vitesse de processeur erronée dans le Gestionnaire des tâches",
+      "url": "https://www.generation-nt.com/actualites/windows-11-gestionnaire-taches-vitesse-processeur-bug-2086037",
+      "publishedAt": "2026-12-14T15:00:01+00:00"
     },
     {
       "source": "presse",
@@ -2216,30 +2252,6 @@
       "title": "Cyberattaque : deux ministères français piratés en quelques jours !",
       "url": "https://www.mac4ever.com/securite/199649-cyberattaque-deux-ministeres-francais-pirates-en-quelques-jours",
       "publishedAt": "2026-12-12T15:31:29+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Des physiciens du MIT réussissent à figer un objet microscopique aux portes du monde quantique",
-      "url": "https://www.generation-nt.com/actualites/mit-etat-quantique-objet-microscopique-experimentation-2085675",
-      "publishedAt": "2026-12-12T15:30:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Game Awards 2026, Avengers : Endgame Extended gratuit, le recap Pop Culture de la semaine",
-      "url": "https://www.numerama.com/pop-culture/2399683-game-awards-2026-avengers-endgame-extended-gratuit-le-recap-pop-culture-de-la-semaine.html",
-      "publishedAt": "2026-12-12T15:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "L’interception décisive de Jusuf Nurkic face aux Lakers était illégale",
-      "url": "https://www.basketusa.com/news/971435/linterception-decisive-de-jusuf-nurkic-face-aux-lakers-etait-illegale/",
-      "publishedAt": "2026-12-12T15:28:10+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le bracelet connecté Xiaomi Smart Band 11 figure parmi les meilleures ventes d'Amazon à 54,99€",
-      "url": "https://www.clubic.com/bons-plans-643990-le-bracelet-connecte-xiaomi-smart-band-11-figure-parmi-les-meilleures-ventes-d-amazon-54-99.html",
-      "publishedAt": "2026-12-12T15:21:00+00:00"
     },
     {
       "source": "boulet",
