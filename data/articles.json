@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:50:39.876143+00:00",
+  "generatedAt": "2026-12-14T06:01:01.835090+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T05:50:39.876143+00:00"
+      "lastSuccessAt": "2026-12-14T06:01:01.835090+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le détail de vos courses Super U et Hyper U a pu fuiter chez un prestataire d'avis",
+      "url": "https://www.clubic.com/actualite-644185-super-u-courses-u-fuite-donnees-bazaarvoice.html",
+      "publishedAt": "2026-12-14T06:00:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Avec 46 points, 15 rebonds et 8 passes, Victor Wembanyama sort les Spurs de l’enfer !",
       "url": "https://www.basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer/",
       "publishedAt": "2026-12-14T05:37:45+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Windows 11 bloque les appels Bluetooth après une mise à jour",
+      "url": "https://www.generation-nt.com/actualites/windows-11-bloque-appels-bluetooth-mise-jour-2086002",
+      "publishedAt": "2026-12-14T05:30:01+00:00"
     },
     {
       "source": "presse",
@@ -1640,12 +1652,6 @@
       "title": "Le MVP de la nuit | Paul George n’avait jamais rien gagné !",
       "url": "https://www.basketusa.com/news/971275/le-mvp-de-la-nuit-paul-george-navait-jamais-rien-gagne/",
       "publishedAt": "2026-12-12T06:08:41+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La finale de la NBA Cup maintenue dans des salles universitaires ?",
-      "url": "https://www.basketusa.com/news/971264/la-finale-de-la-nba-cup-maintenue-dans-des-salles-universitaires/",
-      "publishedAt": "2026-12-12T05:57:19+00:00"
     },
     {
       "source": "boulet",
