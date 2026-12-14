@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:01:06.090249+00:00",
+  "generatedAt": "2026-12-14T07:10:33.445031+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:01:06.090249+00:00"
+      "lastSuccessAt": "2026-12-14T07:10:33.445031+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Votre MacBook a un nouvel écran : et si vous changiez aussi de fauteuil ?",
+      "url": "https://www.mac4ever.com/mac/199636-votre-macbook-a-un-nouvel-ecran-et-si-vous-changiez-aussi-de-fauteuil",
+      "publishedAt": "2026-12-14T07:09:15+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Silencieux et autonomes, des planeurs sous-marins français vont aider la Marine à mieux détecter les sous-marins",
+      "url": "https://www.clubic.com/actualite-644173-silencieux-et-autonomes-des-planeurs-sous-marins-francais-vont-aider-la-marine-a-mieux-detecter-les-sous-marins.html",
+      "publishedAt": "2026-12-14T07:02:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Tetris, Space Invaders ou Breakout peuvent arrêter des cyberattaques : ils utilisent des jeux vidéo pour distraire l’IA, un modèle a complètement oublié son objectif",
+      "url": "https://www.presse-citron.net/tetris-space-invaders-breakout-arreter-cyberattaques-ia/",
+      "publishedAt": "2026-12-14T07:00:33+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Donovan Mitchell désamorce les rumeurs de tensions avec James Harden",
+      "url": "https://www.basketusa.com/news/971713/donovan-mitchell-desamorce-les-rumeurs-de-tensions-avec-james-harden/",
+      "publishedAt": "2026-12-14T06:59:16+00:00"
+    },
     {
       "source": "gnt",
       "title": "OpenAI lance GPT-6.3 Astra : une IA qui voit, écoute et travaille 24 heures d'affilée",
@@ -277,7 +301,7 @@
       "source": "basketusa",
       "title": "Un quart-temps de feu pour les Celtics et Jayson Tatum",
       "url": "https://www.basketusa.com/news/971711/un-quart-temps-de-feu-pour-jayson-tatum-et-les-celtics/",
-      "publishedAt": "2026-12-13T22:43:04+00:00"
+      "publishedAt": "2026-12-13T23:43:04+00:00"
     },
     {
       "source": "tda",
@@ -320,6 +344,12 @@
       "title": "Programme du soir | Le Thunder et les Raptors en « prime time » européen",
       "url": "https://www.basketusa.com/news/971707/programme-du-soir-le-thunder-et-les-raptors-en-prime-time-europeen/",
       "publishedAt": "2026-12-13T18:27:48+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pour Oscar Robertson, une statue comme revanche sur l’histoire",
+      "url": "https://www.basketusa.com/news/971690/pour-oscar-robertson-une-statue-en-guise-de-revanche-sur-lhistoire/",
+      "publishedAt": "2026-12-13T17:50:51+00:00"
     },
     {
       "source": "numerama",
@@ -374,12 +404,6 @@
       "title": "iPhone et iPad : les promos App Store apps et jeux à ne pas manquer ce week-end",
       "url": "https://www.iphon.fr/post/apps-gratuites-iphone-ipad-ios",
       "publishedAt": "2026-12-13T16:58:06+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Pour Oscar Robertson, une statue comme revanche sur l’histoire",
-      "url": "https://www.basketusa.com/news/971690/pour-oscar-robertson-une-statue-en-guise-de-revanche-sur-lhistoire/",
-      "publishedAt": "2026-12-13T16:50:51+00:00"
     },
     {
       "source": "gnt",
@@ -1694,30 +1718,6 @@
       "title": "Sous la barre des 300€ : le casque VR Meta Quest 3S à 282,41€ sur AliExpress, code promo et Scalapay compris",
       "url": "https://www.clubic.com/bons-plans-643978-sous-la-barre-des-300-le-casque-vr-meta-quest-3s-a-282-41-sur-aliexpress-code-promo-et-scalapay-compris.html",
       "publishedAt": "2026-12-12T07:18:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Les empreintes chimiques dévoilent l'histoire des Jupiters chauds",
-      "url": "https://www.generation-nt.com/actualites/jupiters-chauds-migration-exoplanetes-chimie-2085678",
-      "publishedAt": "2026-12-12T07:10:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Que signifie l’expression “lock in” qu’on voit partout sur les réseaux sociaux ?",
-      "url": "https://www.presse-citron.net/que-signifie-lexpression-lock-in-quon-voit-partout-sur-les-reseaux-sociaux/",
-      "publishedAt": "2026-12-12T07:03:08+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Mercedes veut ajouter des (fausses) flammes à l'échappement de ses voitures électriques",
-      "url": "https://www.clubic.com/actualite-643351-mercedes-veut-ajouter-des-fausses-flammes-a-l-echappement-de-ses-voitures-electriques.html",
-      "publishedAt": "2026-12-12T07:02:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple pourrait totalement arrêter cette gamme d’iPhone",
-      "url": "https://www.iphon.fr/post/iphone-air-rumeur-arret-gamme-apple-2028",
-      "publishedAt": "2026-12-12T07:01:51+00:00"
     },
     {
       "source": "boulet",
