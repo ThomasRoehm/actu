@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:20:46.777261+00:00",
+  "generatedAt": "2026-12-14T09:30:49.489092+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-14T09:10:33.163842+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,46 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T09:20:46.777261+00:00"
+      "lastSuccessAt": "2026-12-14T09:30:49.489092+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "MacBook Pro : Apple sauterait les puces M6 Pro et M6 Max pour passer directement au M7 l'an prochain",
+      "url": "https://www.clubic.com/actualite-644203-apple-prevoirait-de-passer-directement-du-m5-au-m7-sur-ses-macbook-pro-l-an-prochain.html",
+      "publishedAt": "2026-12-14T09:29:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Numerama lance Mode Expert : écoutez notre nouveau podcast, avec un premier épisode dans les coulisses d’Apple",
+      "url": "https://www.numerama.com/tech/2400809-numerama-lance-mode-expert-ecoutez-notre-nouveau-podcast-avec-un-premier-episode-dans-les-coulisses-dapple.html",
+      "publishedAt": "2026-12-14T09:25:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Microsoft a dû suspendre ses déploiements pour enrayer une panne mondiale d'Azure, la France touchée",
+      "url": "https://www.clubic.com/actualite-644224-microsoft-a-du-suspendre-ses-deploiements-pour-enrayer-une-panne-mondiale-d-azure-la-france-touchee.html",
+      "publishedAt": "2026-12-14T09:24:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Discord Phoenix arrive : la nouvelle appli promet 10 fois moins de ressources, voici comment l'essayer",
+      "url": "https://www.clubic.com/actualite-644212-discord-phoenix-arrive-la-nouvelle-appli-promet-10-fois-moins-de-ressources-voici-comment-l-essayer.html",
+      "publishedAt": "2026-12-14T09:21:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Après les puces IA, les États-Unis verrouillent l'exportation des technologies quantiques mondiales",
+      "url": "https://www.generation-nt.com/actualites/etats-unis-verrouillent-exportation-technologies-quantiques-mondiales-2086006",
+      "publishedAt": "2026-12-14T09:20:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "AI Hulud - Le ver qui attend votre prochain git pull",
+      "url": "https://korben.info/ai-hulud-ver-agents-ia-depots.html",
+      "publishedAt": "2026-12-14T09:19:44+00:00"
+    },
     {
       "source": "clubic",
       "title": "KDE et GNOME défient Ubuntu avec leurs 2 systèmes Linux maison, capables d'annuler une mise à jour ratée",
@@ -152,6 +188,12 @@
       "title": "Cette marque devait être un « Tesla killer », c’est surtout un fiasco avéré",
       "url": "https://www.numerama.com/vroom/2400813-cette-marque-devait-etre-un-tesla-killer-cest-surtout-un-fiasco-avere.html",
       "publishedAt": "2026-12-14T09:11:17+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Top 3 du jour : radar vélo Garmin 120€, système haut-parleurs Logitech 98€, robot aspirateur laveur Mova 279€",
+      "url": "https://www.generation-nt.com/actualites/radar-velo-garmin-varia-rtl515-haut-parleurs-pc-logitech-z623-robot-aspirateur-laveur-mova-p70-pro-ultra-promos-pas-cher-2086004",
+      "publishedAt": "2026-12-14T09:10:02+00:00"
     },
     {
       "source": "mac4ever",
@@ -1784,30 +1826,6 @@
       "title": "Waze tient compte de vos anciens trajets pour vous guider",
       "url": "https://www.clubic.com/actualite-644104-waze-navigation-personnalisee-anciens-trajets-desactiver.html",
       "publishedAt": "2026-12-12T09:34:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Neuromancer - Le roman culte des hackers enfin adapté en série",
-      "url": "https://korben.info/neuromancer-serie-apple-tv.html",
-      "publishedAt": "2026-12-12T09:30:24+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "NRJ Mobile 200 Go 5G à 13,99 €/mois : une enveloppe XXL en France et 35 Go dans plus de 160 destinations",
-      "url": "https://www.generation-nt.com/actualites/nrj-mobile-forfait-voyage-pas-cher-serie-speciale-200-go-5g-international-sans-engagement-bouygues-telecom-2085885",
-      "publishedAt": "2026-12-12T09:30:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "C’est historique : Netflix est sur le point de diffuser la Coupe du monde de football pour 3,8 milliards de dollars",
-      "url": "https://www.numerama.com/pop-culture/2399867-cest-historique-netflix-est-sur-le-point-de-diffuser-la-coupe-du-monde-de-football-pour-38-milliards-de-dollars.html",
-      "publishedAt": "2026-12-12T09:25:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Arrêt du permis rose : la fin de sa validité approche, voici la date limite pour le faire changer",
-      "url": "https://www.presse-citron.net/arret-du-permis-rose-la-fin-de-sa-validite-approche-voici-la-date-limite-pour-le-faire-changer/",
-      "publishedAt": "2026-12-12T09:24:49+00:00"
     },
     {
       "source": "boulet",
