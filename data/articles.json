@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:20:34.152096+00:00",
+  "generatedAt": "2026-12-14T08:30:56.795686+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T08:20:34.152096+00:00"
+      "lastSuccessAt": "2026-12-14T08:30:56.795686+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Home Assistant coupe l'accès à distance des versions 2026.12.1 et antérieures après la découverte de failles critiques",
+      "url": "https://www.clubic.com/actualite-644200-home-assistant-coupe-l-acces-a-distance-des-versions-2026-12-1-et-anterieures-apres-la-decouverte-de-failles-critiques.html",
+      "publishedAt": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Les apps des lecteurs : iKnowMyMac, Vostlinx, Slean et Niu War",
+      "url": "https://www.mac4ever.com/divers/199659-les-apps-des-lecteurs-iknowmymac-vostlinx-slean-et-niu-war",
+      "publishedAt": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Volkswagen prépare ses propres puces Lambda 51° à Dresde pour piloter ses futurs véhicules",
+      "url": "https://www.generation-nt.com/actualites/volkswagen-puce-ia-lambda-51-custom-conduite-autonome-2085972",
+      "publishedAt": "2026-12-14T08:20:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "« Nichons, cul et argent sale » : attention, ce Succès GTA 6 peut vous bannir sur Xbox",
@@ -316,6 +334,12 @@
       "publishedAt": "2026-12-14T06:28:48+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
+      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
+      "publishedAt": "2026-12-14T06:23:51+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "iOS 28 : l’iPhone pourrait enfin emprunter l’une des meilleures fonctions de l’iPad !",
       "url": "https://www.mac4ever.com/iphone/199653-ios-28-l-iphone-pourrait-enfin-emprunter-l-une-des-meilleures-fonctions-de-l-ipad",
@@ -380,12 +404,6 @@
       "title": "Windows 11 bloque les appels Bluetooth après une mise à jour",
       "url": "https://www.generation-nt.com/actualites/windows-11-bloque-appels-bluetooth-mise-jour-2086002",
       "publishedAt": "2026-12-14T05:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
-      "publishedAt": "2026-12-14T05:23:51+00:00"
     },
     {
       "source": "presse",
@@ -1736,18 +1754,6 @@
       "title": "Olo - Le bureau BeOS revient sous Linux, en Rust",
       "url": "https://korben.info/olo-bureau-linux-beos-rust.html",
       "publishedAt": "2026-12-12T08:31:50+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le nouveau PS Portal embarque 128 Go de stockage... mais personne ne sait vraiment à quoi ils vont servir",
-      "url": "https://www.clubic.com/actualite-643729-le-nouveau-ps-portal-embarque-128-go-de-stockage-mais-personne-ne-sait-vraiment-a-quoi-ils-vont-servir.html",
-      "publishedAt": "2026-12-12T08:29:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Avec LifeTime de pCloud, le stockage cloud à vie est vite rentabilisé à ce prix",
-      "url": "https://www.iphon.fr/post/offres-lifetime-pcloud-stockage-cloud-vie-vite-rentabilise",
-      "publishedAt": "2026-12-12T08:26:17+00:00"
     },
     {
       "source": "boulet",
