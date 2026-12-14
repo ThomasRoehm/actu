@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:30:48.283846+00:00",
+  "generatedAt": "2026-12-14T07:40:38.728282+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-14T07:30:48.283846+00:00"
+      "lastSuccessAt": "2026-12-14T07:40:38.728282+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "L’UE signe un accord historique pour la création de l’euro numérique",
+      "url": "https://www.journaldugeek.com/2026/12/14/lue-signe-un-accord-historique-pour-la-creation-de-leuro-numerique/",
+      "publishedAt": "2026-12-14T07:33:24+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Fusion nucléaire : la France vient de battre un record mondial en maintenant du plasma à 40 millions de degrés pendant près de 39 minutes",
+      "url": "https://www.presse-citron.net/fusion-nucleaire-france-battre-record-mondial-maintenant-plasma-40-millions-degres-pendant-39-minutes/",
+      "publishedAt": "2026-12-14T07:31:50+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Deux nouveaux Apple Pencil (et trois nouveaux iPad) en approche !",
@@ -146,6 +158,12 @@
       "title": "Geralt sera-t-il jouable dans the Witcher 4 ?",
       "url": "https://www.numerama.com/pop-culture/2400759-geralt-sera-t-il-jouable-dans-the-witcher-4.html",
       "publishedAt": "2026-12-14T07:28:05+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Ja’Kobi Gillespie, A Night in San Antonio",
+      "url": "https://www.basketusa.com/news/971776/jakobi-gillespie-a-night-in-san-antonio/",
+      "publishedAt": "2026-12-14T07:22:05+00:00"
     },
     {
       "source": "gnt",
@@ -200,6 +218,12 @@
       "title": "Instagram, WhatsApp, Facebook : Meta victime d’une importante panne mondiale !",
       "url": "https://www.mac4ever.com/divers/199655-instagram-whatsapp-facebook-meta-victime-d-une-importante-panne-mondiale-ce-lundi-matin",
       "publishedAt": "2026-12-14T06:43:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
+      "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
+      "publishedAt": "2026-12-14T06:36:38+00:00"
     },
     {
       "source": "gnt",
@@ -296,12 +320,6 @@
       "title": "Avec 46 points, 15 rebonds et 8 passes, Victor Wembanyama sort les Spurs de l’enfer !",
       "url": "https://www.basketusa.com/news/971754/avec-46-points-15-rebonds-et-8-passes-victor-wembanyama-sort-les-spurs-de-lenfer/",
       "publishedAt": "2026-12-14T05:37:45+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
-      "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
-      "publishedAt": "2026-12-14T05:36:38+00:00"
     },
     {
       "source": "gnt",
