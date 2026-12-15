@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:00:58.823996+00:00",
+  "generatedAt": "2026-12-15T06:10:35.283723+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T06:00:58.823996+00:00"
+      "lastSuccessAt": "2026-12-15T06:10:35.283723+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Harry Potter : la série va changer la perception qu’on a de ce personnage controversé",
+      "url": "https://www.journaldugeek.com/2026/12/15/harry-potter-la-serie-va-changer-la-perception-quon-a-de-ce-personnage-controverse/",
+      "publishedAt": "2026-12-15T06:01:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le chéquier va disparaitre : voici ce qui change vraiment pour vous en 2027",
+      "url": "https://www.journaldugeek.com/2026/12/15/le-chequier-va-disparaitre-voici-ce-qui-change-vraiment-pour-vous-en-2027/",
+      "publishedAt": "2026-12-15T06:00:45+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "La BCE va relever ses taux d’intérêt jeudi : quelles seront les conséquences sur votre quotidien ?",
+      "url": "https://www.presse-citron.net/la-bce-va-relever-ses-taux-dinteret-jeudi-quelles-seront-les-consequences-sur-votre-quotidien/",
+      "publishedAt": "2026-12-15T06:00:38+00:00"
+    },
     {
       "source": "clubic",
       "title": "Bruxelles laisse la France interdire les réseaux sociaux à risque aux moins de 15 ans",
       "url": "https://www.clubic.com/actualite-644407-bruxelles-france-interdiction-reseaux-sociaux-moins-15-ans-fonctionnalites.html",
       "publishedAt": "2026-12-15T06:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Austin Reaves et Jake LaRavia évitent le pire aux Lakers",
+      "url": "https://www.basketusa.com/news/972082/austin-reaves-et-jake-laravia-evitent-le-pire-aux-lakers/",
+      "publishedAt": "2026-12-15T05:59:04+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Chauffage : la règle des 19 °C est totalement dépassée, voici la recommandation des experts pour décembre 2026",
+      "url": "https://www.presse-citron.net/chauffage-la-regle-des-19-c-est-totalement-depassee-voici-la-recommandation-des-experts-pour-decembre-2026/",
+      "publishedAt": "2026-12-15T05:53:23+00:00"
     },
     {
       "source": "basketusa",
@@ -1090,6 +1120,12 @@
       "publishedAt": "2026-12-14T12:04:08+00:00"
     },
     {
+      "source": "macg",
+      "title": "NOVA, la chanteuse qui n’existe pas et qui affole les compteurs sur X",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/nova-la-chanteuse-qui-nexiste-pas-et-qui-affole-les-compteurs-sur-x-313083",
+      "publishedAt": "2026-12-14T12:02:00+00:00"
+    },
+    {
       "source": "tda",
       "title": "Les leçons de la semaine 14 : bye bye les Rams, comme un goût de playoffs…",
       "url": "https://touchdownactu.com/362567/les-lecons-de-la-semaine-14-bye-bye-les-rams-comme-un-gout-de-playoffs/",
@@ -1844,12 +1880,6 @@
       "title": "Google Antigravity : un bug de journaux génère jusqu'à 210 To d'écritures et menace l'endurance des SSD",
       "url": "https://www.generation-nt.com/actualites/google-antigravity-bug-journaux-210-to-ecritures-ssd-2086003",
       "publishedAt": "2026-12-14T06:05:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "NOVA, la chanteuse qui n’existe pas et qui affole les compteurs sur X",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/nova-la-chanteuse-qui-nexiste-pas-et-qui-affole-les-compteurs-sur-x-313083",
-      "publishedAt": "2026-12-14T06:02:00+00:00"
     },
     {
       "source": "jdg",
