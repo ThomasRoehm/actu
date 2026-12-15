@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:40:43.404185+00:00",
+  "generatedAt": "2026-12-15T15:50:42.018627+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T15:40:43.404185+00:00"
+      "lastSuccessAt": "2026-12-15T15:50:42.018627+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Les apps des lecteurs du jour : Listopia, EverThen et Dormer",
+      "url": "https://www.mac4ever.com/divers/199698-les-apps-des-lecteurs-du-jour-listopia-everthen-et-dormer",
+      "publishedAt": "2026-12-15T15:50:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Les TV Samsung de 2027 reconnaîtront le sport que vous regardez, et pas seulement le foot",
+      "url": "https://www.clubic.com/actualite-644626-les-tv-samsung-de-2027-reconnaitront-le-sport-que-vous-regardez-et-pas-seulement-le-foot.html",
+      "publishedAt": "2026-12-15T15:45:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 : ces 3 nouveautés passent inaperçues, mais elles changent tout",
+      "url": "https://www.iphon.fr/post/ios-27-3-3-nouveautes-inapercues-changes-tout",
+      "publishedAt": "2026-12-15T15:44:23+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Skydive : quand OpenAI prend Apple de vitesse grâce à ses anciens employés",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/skydive-quand-openai-prend-apple-de-vitesse-grace-ses-anciens-employes-313121",
+      "publishedAt": "2026-12-15T15:40:22+00:00"
+    },
     {
       "source": "clubic",
       "title": "BMW M3 électrique : après 40 ans de légende thermique, la sportive passe à quatre moteurs et 850 chevaux dès le 6 janvier 2027",
@@ -146,6 +170,12 @@
       "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
       "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
       "publishedAt": "2026-12-15T15:38:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "ChatGPT fait un jeu à la GTA 6 en 12 h et internet pète un câble",
+      "url": "https://www.journaldugeek.com/2026/12/15/chatgpt-fait-un-jeu-a-la-gta-6-en-12-h-et-internet-pete-un-cable/",
+      "publishedAt": "2026-12-15T15:36:30+00:00"
     },
     {
       "source": "mac4ever",
@@ -3314,18 +3344,6 @@
       "title": "Conduite autonome : Rivian veut faire de l’ombre à Tesla",
       "url": "https://www.journaldugeek.com/2026/12/13/conduite-autonome-rivian-veut-faire-de-lombre-a-tesla/",
       "publishedAt": "2026-12-13T16:00:16+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un cadeau à moins de 60€ pour les oreilles : les écouteurs Redmi Buds 8 Pro, 55,56 € avec code promo sur AliExpress",
-      "url": "https://www.clubic.com/bons-plans-644011-un-cadeau-a-moins-de-60-pour-les-oreilles-les-ecouteurs-redmi-buds-8-pro-55-56-avec-code-promo-sur-aliexpress.html",
-      "publishedAt": "2026-12-13T15:45:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Seagate a déjà vendu l’essentiel de sa production pour 2027 et ne cesse d’augmenter ses prix",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/seagate-deja-vendu-lessentiel-de-sa-production-pour-2027-et-ne-cesse-daugmenter-ses-prix-313079",
-      "publishedAt": "2026-12-13T15:41:00+00:00"
     }
   ]
 }
