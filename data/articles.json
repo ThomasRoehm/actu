@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:01:14.470508+00:00",
+  "generatedAt": "2026-12-15T17:10:43.785596+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
     },
     {
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:01:14.470508+00:00"
+      "lastSuccessAt": "2026-12-15T17:10:43.785596+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ce robot aspirateur laveur Roborock Saros 20 Set perd 500€ chez Amazon : un cadeau de Noël à 799€",
+      "url": "https://www.clubic.com/bons-plans-644470-ce-robot-aspirateur-laveur-roborock-saros-20-set-perd-500-chez-amazon-un-cadeau-de-noel-a-799.html",
+      "publishedAt": "2026-12-15T17:05:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Le Roborock Saros 10R bradé à 499€ : un cadeau vraiment utile, haut de gamme au meilleur prix !",
+      "url": "https://www.mac4ever.com/domotique/199701-le-roborock-saros-10r-brade-a-499-un-cadeau-vraiment-utile-haut-de-gamme-au-meilleur-prix",
+      "publishedAt": "2026-12-15T17:04:33+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Gemini lance un agent IA capable de faire des achats à votre place",
+      "url": "https://www.iphon.fr/post/gemini-agent-ia-achats",
+      "publishedAt": "2026-12-15T17:01:20+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "À l’heure de l’IA, ce YouTubeur a passé plus de 2 ans à réaliser un film d’animation en papier",
+      "url": "https://www.mac4ever.com/tv/199691-a-l-heure-de-l-ia-ce-youtubeur-a-passe-plus-de-2-ans-a-realiser-un-film-d-animation-en-papier",
+      "publishedAt": "2026-12-15T17:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Cybersécurité : ce responsable de l’OTAN vous recommande de « tout mettre hors ligne » face à la puissance de l’IA",
+      "url": "https://www.presse-citron.net/cybersecurite-ce-responsable-de-lotan-vous-recommande-de-tout-mettre-hors-ligne-face-a-la-puissance-de-lia/",
+      "publishedAt": "2026-12-15T17:00:36+00:00"
+    },
     {
       "source": "numerama",
       "title": "Le constructeur de la Microlino s’attaque au micro-SUV électrique : voici son nouveau modèle",
@@ -170,6 +200,12 @@
       "title": "Voitures électriques : avec Revolte, la Zoé et la Model S ont leur note de réparabilité",
       "url": "https://www.mac4ever.com/auto/199693-voitures-electriques-avec-revolte-la-zoe-et-la-model-s-ont-leur-note-de-reparabilite",
       "publishedAt": "2026-12-15T16:40:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "James Harden de plus en plus isolé à Cleveland ?",
+      "url": "https://www.basketusa.com/news/972060/james-harden-de-plus-en-plus-isole-a-cleveland/",
+      "publishedAt": "2026-12-15T16:35:17+00:00"
     },
     {
       "source": "gnt",
