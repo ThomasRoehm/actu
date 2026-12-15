@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:30:48.730443+00:00",
+  "generatedAt": "2026-12-15T08:40:48.170518+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
     },
     {
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Google veut que Gemini lise vos mails et vous rappelle de payer vos factures",
+      "url": "https://www.journaldugeek.com/2026/12/15/google-veut-que-gemini-lise-vos-mails-et-vous-rappelle-de-payer-vos-factures/",
+      "publishedAt": "2026-12-15T08:32:24+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "G20 : Donald Trump invite les grands patrons de la Tech au sommet, devinez qui était absent",
+      "url": "https://www.presse-citron.net/g20-donald-trump-invite-les-grands-patrons-de-la-tech-au-sommet-devinez-qui-etait-absent/",
+      "publishedAt": "2026-12-15T08:30:30+00:00"
+    },
     {
       "source": "clubic",
       "title": "Clubic Awards 2026 : Nothing fait mieux avec moins, Sony affine sa recette et JBL vient défier Sonos",
       "url": "https://www.clubic.com/actualite-644335-clubic-awards-2026-nothing-fait-mieux-avec-moins-sony-affine-sa-recette-et-jbl-vient-defier-sonos.html",
       "publishedAt": "2026-12-15T08:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La défaite à Boston n’entache pas le rêve d’AJ Dybantsa",
+      "url": "https://www.basketusa.com/news/972155/la-defaite-nentache-pas-le-reve-daj-dybantsa-a-boston/",
+      "publishedAt": "2026-12-15T08:28:25+00:00"
     },
     {
       "source": "clubic",
@@ -370,6 +388,12 @@
       "publishedAt": "2026-12-15T06:30:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Cooper Flagg a réveillé les Mavs",
+      "url": "https://www.basketusa.com/news/972134/stats-highlights-cooper-flagg-a-reveille-les-mavs/",
+      "publishedAt": "2026-12-15T06:26:16+00:00"
+    },
+    {
       "source": "clubic",
       "title": "La grève des techniciens d'OVHcloud gagne Roubaix et Strasbourg",
       "url": "https://www.clubic.com/actualite-644401-greve-ovhcloud-centres-donnees-roubaix-strasbourg-gravelines.html",
@@ -464,12 +488,6 @@
       "title": "Safari 27.3 accueille Global Privacy Control, le successeur de Do Not Track",
       "url": "https://www.macg.co/logiciels/2026/11/safari-273-accueille-global-privacy-control-le-successeur-de-do-not-track-312371",
       "publishedAt": "2026-12-15T05:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Cooper Flagg a réveillé les Mavs",
-      "url": "https://www.basketusa.com/news/972134/stats-highlights-cooper-flagg-a-reveille-les-mavs/",
-      "publishedAt": "2026-12-15T05:26:16+00:00"
     },
     {
       "source": "basketusa",
@@ -814,6 +832,12 @@
       "publishedAt": "2026-12-14T16:54:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Tobias Harris a enfin pu lancer sa saison",
+      "url": "https://www.basketusa.com/news/971834/tobias-harris-a-enfin-pu-lancer-sa-saison/",
+      "publishedAt": "2026-12-14T16:52:01+00:00"
+    },
+    {
       "source": "numerama",
       "title": "« Jusqu’où le Kremlin est prêt à aller » : qui sont les hackers du « 16e centre », cette branche du FSB que Londres accuse d’avoir attaqué son secteur énergétique ?",
       "url": "https://www.numerama.com/cyberguerre/2401289-jusquou-le-kremlin-est-pret-a-aller-qui-sont-les-hackers-du-16e-centre-cette-branche-du-fsb-que-londres-accuse-davoir-attaque-son-secteur-energetique.html",
@@ -926,12 +950,6 @@
       "title": "Telegram & Youtube : la Russie impose des amendes dès janvier 2026 pour les annonceurs",
       "url": "https://www.clubic.com/actualite-644332-russie-amendes-des-janvier-2026-pour-les-annonceurs-sur-telegram-et-youtube.html",
       "publishedAt": "2026-12-14T15:58:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Tobias Harris a enfin pu lancer sa saison",
-      "url": "https://www.basketusa.com/news/971834/tobias-harris-a-enfin-pu-lancer-sa-saison/",
-      "publishedAt": "2026-12-14T15:52:01+00:00"
     },
     {
       "source": "jdg",
@@ -2798,12 +2816,6 @@
       "title": "Les défaites s’enchaînent mais Mike Brown reste confiant…",
       "url": "https://www.basketusa.com/news/971579/les-defaites-senchainent-mais-mike-brown-reste-confiant/",
       "publishedAt": "2026-12-13T08:48:46+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Batterie centrale et passagers dos à la route, cette drôle d'idée qui veut changer l'avenir des petites voitures électriques",
-      "url": "https://www.clubic.com/actualite-643954-batterie-centrale-et-sieges-inverses-cette-drole-d-idee-pourrait-changer-l-avenir-des-petites-voitures-electriques.html",
-      "publishedAt": "2026-12-13T08:34:00+00:00"
     },
     {
       "source": "boulet",
