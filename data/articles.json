@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:50:33.006384+00:00",
+  "generatedAt": "2026-12-15T13:01:02.469940+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T12:50:33.006384+00:00"
+      "lastSuccessAt": "2026-12-15T13:01:02.469940+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "La psychologie est formelle : les personnes qui baissent les yeux lors d’une conversation ne sont pas timides, elles essaient plutôt de formuler une réponse adaptée",
+      "url": "https://www.presse-citron.net/la-psychologie-est-formelle-les-personnes-qui-baissent-les-yeux-lors-dune-conversation-ne-sont-pas-timides-elles-essaient-plutot-de-formuler-une-reponse-adaptee/",
+      "publishedAt": "2026-12-15T12:52:06+00:00"
+    },
     {
       "source": "iphon",
       "title": "Raccourcis iPhone : Apple va encore plus loin avec iOS 27.3 et ajoute 3 fonctionnalités",
@@ -148,10 +154,22 @@
       "publishedAt": "2026-12-15T12:45:00+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Radio russe UVB-76 : comment un manuel de 1986 et l'IA prédisent ses messages",
+      "url": "https://www.generation-nt.com/actualites/radio-russe-uvb-76-manuel-1986-ia-predit-messages-2086070",
+      "publishedAt": "2026-12-15T12:40:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Ce PC portable OLED Lenovo Yoga Slim 7 de 14\" passe à 899,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-644479-ce-pc-portable-oled-lenovo-yoga-slim-7-de-14-passe-a-899-99-chez-amazon.html",
       "publishedAt": "2026-12-15T12:35:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Perplexity atteint 35 milliards de dollars de valorisation grâce à Nvidia",
+      "url": "https://www.generation-nt.com/actualites/perplexity-valorisation-35-milliards-dollars-nvidia-2086115",
+      "publishedAt": "2026-12-15T12:30:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -3170,12 +3188,6 @@
       "title": "Lenova va faire tourner les têtes avec ce futur portable dont l’écran pivote à 90 degrés",
       "url": "https://www.journaldugeek.com/2026/12/13/lenova-va-faire-tourner-les-tetes-avec-ce-futur-portable-dont-lecran-pivote-a-90-degres/",
       "publishedAt": "2026-12-13T13:01:52+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Le jour où des employés de la Nasa ont dérobé pour 21 millions de dollars de roches lunaires",
-      "url": "https://www.numerama.com/sciences/2397841-le-jour-ou-des-employes-de-la-nasa-ont-derobe-pour-21-millions-de-dollars-de-roches-lunaires.html",
-      "publishedAt": "2026-12-13T13:01:00+00:00"
     },
     {
       "source": "boulet",
