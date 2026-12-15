@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:10:35.697623+00:00",
+  "generatedAt": "2026-12-15T09:20:33.649619+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "The read operation timed out",
       "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
+      "lastSuccessAt": "2026-12-15T09:20:33.649619+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Windows : Microsoft déploie deux correctifs hors cycle pour prévenir un nouveau bug du hotpatching",
+      "url": "https://www.clubic.com/actualite-644440-windows-microsoft-deploie-deux-correctifs-hors-cycle-pour-prevenir-un-nouveau-bug-du-hotpatching.html",
+      "publishedAt": "2026-12-15T09:18:00+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Abonnements Canal+ : la hausse de TVA fait son retour, les prix vont-ils augmenter ?",
       "url": "https://www.clubic.com/actualite-644437-abonnements-canal-la-hausse-de-tva-fait-son-retour-les-prix-vont-ils-augmenter.html",
       "publishedAt": "2026-12-15T09:10:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Chauffage : la règle des 19 °C est totalement dépassée, voici la recommandation des experts pour décembre",
+      "url": "https://www.presse-citron.net/chauffage-la-regle-des-19-c-est-totalement-depassee-voici-la-recommandation-des-experts-pour-decembre/",
+      "publishedAt": "2026-12-15T09:08:23+00:00"
     },
     {
       "source": "iphon",
@@ -158,6 +170,12 @@
       "title": "Comment Marvel nous prend en otage depuis Avengers Endgame",
       "url": "https://www.journaldugeek.com/dossier/comment-marvel-nous-prend-en-otage-depuis-avengers-endgame/",
       "publishedAt": "2026-12-15T09:00:12+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
+      "url": "https://korben.info/jellyboxplayer.html",
+      "publishedAt": "2026-12-15T08:56:51+00:00"
     },
     {
       "source": "gnt",
@@ -196,6 +214,12 @@
       "publishedAt": "2026-12-15T08:45:01+00:00"
     },
     {
+      "source": "korben",
+      "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
+      "url": "https://korben.info/openmrs-dossier-medical-open-source.html",
+      "publishedAt": "2026-12-15T08:43:05+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Project Vellum : Meta a acheté 2,39 millions de livres et en a déjà scanné 1,2 million pour son IA",
       "url": "https://www.clubic.com/actualite-644371-meta-voulait-acheter-et-detruire-au-moins-3-millions-de-livres-pour-entrainer-son-ia-selon-des-documents-de-justice.html",
@@ -206,6 +230,12 @@
       "title": "iPhone Duo : plus d'un demi million d'applications optimisées !",
       "url": "https://www.mac4ever.com/iphone/199677-iphone-duo-pres-d-un-demi-million-applications-optimisees",
       "publishedAt": "2026-12-15T08:41:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Claude peut maintenant fabriquer vos widgets sur iPhone et Android",
+      "url": "https://korben.info/claude-peut-maintenant-fabriquer-vos-widgets-sur-iphone-et-android.html",
+      "publishedAt": "2026-12-15T08:40:18+00:00"
     },
     {
       "source": "jdg",
@@ -2840,12 +2870,6 @@
       "title": "“On dirait des trips sous LSD” : c’est quoi le problème avec les nouveaux dessins animés pour enfants ?",
       "url": "https://www.journaldugeek.com/2026/12/13/on-dirait-des-trips-sous-lsd-cest-quoi-le-probleme-avec-les-nouveaux-dessins-animes-pour-enfants/",
       "publishedAt": "2026-12-13T09:27:03+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Alicia Tournebize s’offre son tout premier dunk en NCAA !",
-      "url": "https://www.basketusa.com/news/971478/alicia-tournebize-soffre-son-premier-dunk-en-ncaa/",
-      "publishedAt": "2026-12-13T09:12:20+00:00"
     },
     {
       "source": "boulet",
