@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:10:34.207202+00:00",
+  "generatedAt": "2026-12-15T11:20:44.463287+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T11:10:34.207202+00:00"
+      "lastSuccessAt": "2026-12-15T11:20:44.463287+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Google court après Muse et dots avec son nouvel agent Gemini",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/google-court-apres-muse-et-dots-avec-son-nouvel-agent-gemini-313113",
+      "publishedAt": "2026-12-15T11:14:11+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Vol de données en France : l’IA et la manipulation psychologique ont fait de gros dégâts en 2026",
+      "url": "https://www.iphon.fr/post/vol-donnees-france-ia-manipulation-psychologique-gros-degats-2026",
+      "publishedAt": "2026-12-15T11:11:49+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Zaccharie Risacher cherche sa vitesse de croisière à Dallas",
+      "url": "https://www.basketusa.com/news/972192/zaccharie-risacher-donne-des-ailes-aux-mavericks/",
+      "publishedAt": "2026-12-15T11:06:16+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Le pack Instantané Insta360 Ace Pro 2 à -21% : une bonne idée cadeau pour les fans de photos !",
@@ -3062,18 +3080,6 @@
       "title": "Guerre froide chez DC : James Gunn voulait absorber le Batman de Robert Pattinson, Matt Reeves a vu rouge",
       "url": "https://www.numerama.com/pop-culture/2399561-guerre-froide-chez-dc-james-gunn-voulait-absorber-le-batman-de-robert-pattinson-matt-reeves-a-vu-rouge.html",
       "publishedAt": "2026-12-13T11:31:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un hacker interpellé pour avoir piraté le RN et l'OM en se disant testeur de sécurité auprès d'une IA",
-      "url": "https://www.clubic.com/actualite-644146-hacker-84city-interpelle-piratage-rn-om-ia.html",
-      "publishedAt": "2026-12-13T11:20:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Commodore lance un téléphone à clapet qui bloque les réseaux sociaux",
-      "url": "https://www.generation-nt.com/actualites/commodore-lance-telephone-clapet-bloque-reseaux-sociaux-2085743",
-      "publishedAt": "2026-12-13T11:15:01+00:00"
     },
     {
       "source": "boulet",
