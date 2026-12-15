@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:10:33.823025+00:00",
+  "generatedAt": "2026-12-15T07:20:33.092763+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
+      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Erik Spoelstra sous le charme de « Magic Antetokounmpo »",
+      "url": "https://www.basketusa.com/news/972117/erik-spoelstra-sous-le-charme-de-magic-antetokounmpo/",
+      "publishedAt": "2026-12-15T07:15:13+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Windows 11 : le Patch Tuesday de décembre donne encore du fil à retordre à Microsoft",
+      "url": "https://www.clubic.com/actualite-644368-windows-11-le-patch-tuesday-de-decembre-donne-encore-du-fil-a-retordre-a-microsoft.html",
+      "publishedAt": "2026-12-15T07:12:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "OpenAI dévoile Skydive, un logiciel qui transforme votre Mac en ordinateur contrôlé à la voix",
+      "url": "https://www.numerama.com/tech/2401703-openai-devoile-skydive-un-logiciel-qui-transforme-votre-mac-en-ordinateur-controle-a-la-voix.html",
+      "publishedAt": "2026-12-15T07:11:45+00:00"
+    },
     {
       "source": "jdg",
       "title": "KOTOR Remake : le leak avait tout faux sur ce point mais l’espoir est encore permis",
@@ -358,6 +376,12 @@
       "publishedAt": "2026-12-14T19:50:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Programme du soir | Stephen Curry à Memphis, les Knicks à Houston",
+      "url": "https://www.basketusa.com/news/972042/programme-du-soir-stephen-curry-a-memphis-les-knicks-a-houston/",
+      "publishedAt": "2026-12-14T19:48:05+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Cerballiance victime d'une fuite de données de patients",
       "url": "https://www.clubic.com/actualite-644389-cerballiance-victimes-d-une-fuite-de-donnees-de-patients.html",
@@ -410,12 +434,6 @@
       "title": "L'Union européenne sanctionne l'Iran après le piratage massif de réfrigérateurs",
       "url": "https://www.generation-nt.com/actualites/cyberattaque-refrigerateurs-sanctions-ue-iran-2086053",
       "publishedAt": "2026-12-14T18:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Stephen Curry à Memphis, les Knicks à Houston",
-      "url": "https://www.basketusa.com/news/972042/programme-du-soir-stephen-curry-a-memphis-les-knicks-a-houston/",
-      "publishedAt": "2026-12-14T18:48:05+00:00"
     },
     {
       "source": "gnt",
