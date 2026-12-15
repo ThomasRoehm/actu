@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:01:03.727769+00:00",
+  "generatedAt": "2026-12-15T07:10:33.823025+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:01:03.727769+00:00"
+      "lastSuccessAt": "2026-12-15T07:10:33.823025+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "KOTOR Remake : le leak avait tout faux sur ce point mais l’espoir est encore permis",
+      "url": "https://www.journaldugeek.com/2026/12/15/kotor-remake-le-leak-avait-tout-faux-sur-ce-point-mais-lespoir-est-encore-permis/",
+      "publishedAt": "2026-12-15T07:02:19+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Apple Watch : ces deux fonctionnalités très polémiques de watchOS 27.3 sont finalement repoussées !",
+      "url": "https://www.mac4ever.com/watch/199675-apple-watch-ces-deux-fonctionnalites-tres-polemiques-de-watchos-27-3-sont-finalement-repoussees",
+      "publishedAt": "2026-12-15T07:02:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "341 entreprises françaises ont vu leurs noms de domaine détournés à cause d'un simple oubli dans le cloud",
+      "url": "https://www.clubic.com/actualite-644404-entreprises-francaises-ont-vu-leurs-noms-de-domaine-detournes-a-cause-d-un-simple-oubli-dans-le-cloud.html",
+      "publishedAt": "2026-12-15T07:01:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Avengers Doomsday : suivez le lancement en direct, des films Marvel à revoir aux premières critiques",
@@ -152,6 +170,12 @@
       "title": "Pourquoi WhatsApp limite cette nouveauté que tout le monde veut ?",
       "url": "https://www.iphon.fr/post/whatsapp-integre-envoi-partage-photos-sans-perte-qualite",
       "publishedAt": "2026-12-15T06:57:58+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Impôts sur les retraités : vous ne serez plus exonérés de CSG si vos revenus dépassent ce montant en 2027",
+      "url": "https://www.presse-citron.net/impots-sur-les-retraites-vous-ne-serez-plus-exoneres-de-csg-si-vos-revenus-depassent-ce-montant-en-2027/",
+      "publishedAt": "2026-12-15T06:53:57+00:00"
     },
     {
       "source": "basketusa",
@@ -334,12 +358,6 @@
       "publishedAt": "2026-12-14T19:50:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Programme du soir | Stephen Curry à Memphis, les Knicks à Houston",
-      "url": "https://www.basketusa.com/news/972042/programme-du-soir-stephen-curry-a-memphis-les-knicks-a-houston/",
-      "publishedAt": "2026-12-14T19:48:05+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Cerballiance victime d'une fuite de données de patients",
       "url": "https://www.clubic.com/actualite-644389-cerballiance-victimes-d-une-fuite-de-donnees-de-patients.html",
@@ -392,6 +410,12 @@
       "title": "L'Union européenne sanctionne l'Iran après le piratage massif de réfrigérateurs",
       "url": "https://www.generation-nt.com/actualites/cyberattaque-refrigerateurs-sanctions-ue-iran-2086053",
       "publishedAt": "2026-12-14T18:50:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Stephen Curry à Memphis, les Knicks à Houston",
+      "url": "https://www.basketusa.com/news/972042/programme-du-soir-stephen-curry-a-memphis-les-knicks-a-houston/",
+      "publishedAt": "2026-12-14T18:48:05+00:00"
     },
     {
       "source": "gnt",
@@ -2684,24 +2708,6 @@
       "title": "Voyager 1 envoie de nouveau des données à la Terre",
       "url": "https://www.generation-nt.com/actualites/voyager-1-envoie-donnees-terre-2085960",
       "publishedAt": "2026-12-13T07:30:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Mises à jour et téléchargements de la semaine",
-      "url": "https://www.generation-nt.com/actualites/logiciel-gratuit-software-free-telecharger-download-mise-jour-update-2085969",
-      "publishedAt": "2026-12-13T07:10:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les MVP de la nuit | Yaxel Lendeborg et Brandin Podziemski cultivent leur complicité",
-      "url": "https://www.basketusa.com/news/971521/les-mvp-de-la-nuit-yaxel-lendeborg-et-brandin-podziemski-cultivent-leur-complicite/",
-      "publishedAt": "2026-12-13T07:06:38+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Installer iOS 27 sur un Samsung ? C’est désormais possible !",
-      "url": "https://www.iphon.fr/post/installer-ios-27-android-samsung-idroid",
-      "publishedAt": "2026-12-13T07:03:32+00:00"
     },
     {
       "source": "boulet",
