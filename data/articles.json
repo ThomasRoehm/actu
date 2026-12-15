@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:10:33.671014+00:00",
+  "generatedAt": "2026-12-15T10:20:31.903353+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:10:33.671014+00:00"
+      "lastSuccessAt": "2026-12-15T10:20:31.903353+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Idée-cadeau : ce robot Ecovacs Deebot T50 Pro Omni Gen3 avec station Omni à 299€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-644458-idee-cadeau-ce-robot-ecovacs-deebot-t50-pro-omni-gen3-avec-station-omni-a-299-chez-amazon.html",
+      "publishedAt": "2026-12-15T10:17:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Avengers Doomsday : les premiers avis sont tombés et confirment ce que l’on craignait !",
+      "url": "https://www.journaldugeek.com/2026/12/15/avengers-doomsday-les-premiers-avis-sont-tombes-et-confirment-ce-que-lon-craignait/",
+      "publishedAt": "2026-12-15T10:15:36+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Home Assistant : l'intégration SmartThings s'arrête aujourd'hui sans abonnement à l'API de Samsung",
+      "url": "https://www.clubic.com/actualite-644452-home-assistant-l-integration-smartthings-s-arrete-aujourd-hui-sans-abonnement-a-l-api-de-samsung.html",
+      "publishedAt": "2026-12-15T10:11:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Vu 3 millions de fois, cet extrait montre un « épisode » de One Piece qui ne devrait pas sortir avant 2028",
@@ -2978,18 +2996,6 @@
       "title": "Un cadeau ambitieux pour la chambre : le réveil connecté Echo Time à 104,99€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-643993-un-cadeau-ambitieux-pour-la-chambre-le-reveil-connecte-echo-time-a-104-99-chez-amazon.html",
       "publishedAt": "2026-12-13T10:26:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'IA boit désormais autant que le marché mondial de l'eau en bouteille",
-      "url": "https://www.generation-nt.com/actualites/ia-boit-autant-marche-mondial-eau-bouteille-2085858",
-      "publishedAt": "2026-12-13T10:20:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Enfin l’heure de Tobias Harris chez les Spurs",
-      "url": "https://www.basketusa.com/news/971589/enfin-lheure-de-tobias-harris-chez-les-spurs/",
-      "publishedAt": "2026-12-13T10:17:55+00:00"
     },
     {
       "source": "boulet",
