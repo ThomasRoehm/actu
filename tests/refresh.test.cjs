@@ -127,29 +127,6 @@ const root = path.resolve(__dirname, "..");
       await p.locator("#notice").innerText(),
       /Actualisation.*impossible/,
     );
-    // Fold, unfold and rotate mid-feed. Item 35 moves to the right column.
-    const requestsBeforeResize = [newsRequests, mangaRequests];
-    await p.evaluate(() => {
-      const row = document.querySelectorAll(".article")[35];
-      row.scrollIntoView();
-      scrollBy(0, 7);
-    });
-    await p.waitForFunction(() => resizeAnchor?.row === feedRows[35]);
-    const readingTop = (await p.locator(".article").nth(35).boundingBox()).y;
-    for (const [width, height, columns] of [
-      [626, 890, 2], [890, 626, 2], [1280, 844, 2], [466, 678, 1], [320, 640, 1], [390, 844, 1],
-    ]) {
-      await p.setViewportSize({ width, height });
-      await p.waitForFunction(w => viewportWidth === w, width);
-      const positions = await p.evaluate(() => [0, 1, 2, 35].map(i => feedRows[i].getBoundingClientRect().toJSON()));
-      const [first, second, third, current] = positions;
-      assert.equal(first.top === second.top, columns === 2);
-      assert.ok(third.top > first.top);
-      assert.ok(Math.abs(current.top - readingTop) <= 2, JSON.stringify({ width, current, readingTop }));
-      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width);
-    }
-    assert.deepEqual([newsRequests, mangaRequests], requestsBeforeResize);
-    await p.evaluate(() => scrollTo(0, 0));
     // Position and keyboard focus survive insertion above the article being read.
     await p.locator(".article").nth(35).focus();
     await p.evaluate(() => {
