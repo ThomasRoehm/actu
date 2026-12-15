@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:50:44.094583+00:00",
+  "generatedAt": "2026-12-15T14:01:01.688993+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-15T13:40:44.591884+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T13:50:44.094583+00:00"
+      "lastSuccessAt": "2026-12-15T14:01:01.688993+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Solitaire sur Windows : Microsoft double le prix de la version sans pub",
+      "url": "https://www.generation-nt.com/actualites/solitaire-windows-microsoft-double-prix-version-sans-pub-2086067",
+      "publishedAt": "2026-12-15T13:55:01+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "L’Europe vote oui au FSD de Tesla, mais son lancement attendra janvier en France",
+      "url": "https://www.numerama.com/vroom/2402159-leurope-vote-oui-au-fsd-de-tesla-mais-son-lancement-attendra-janvier-en-france.html",
+      "publishedAt": "2026-12-15T13:51:15+00:00"
+    },
     {
       "source": "clubic",
       "title": "Ce logiciel gratuit permet à Claude Code de vous appeler au téléphone et traite la voix en local",
       "url": "https://www.clubic.com/actualite-644539-ce-logiciel-gratuit-permet-a-claude-code-de-vous-appeler-au-telephone-et-traite-la-voix-en-local.html",
       "publishedAt": "2026-12-15T13:50:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Avec la sortie d’Avengers Doomsday, le Lego Marvel et ses lieux emblématiques du MCU perd déjà 10 € en précommande",
+      "url": "https://www.numerama.com/pop-culture/2402013-avec-la-sortie-davengers-doomsday-le-lego-marvel-et-ses-lieux-emblematiques-du-mcu-perd-deja-10-e-en-precommande.html",
+      "publishedAt": "2026-12-15T13:50:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Mikal Bridges retrouve enfin des couleurs chez les Knicks",
+      "url": "https://www.basketusa.com/news/972108/mikal-bridges-retrouve-enfin-des-couleurs-chez-les-knicks/",
+      "publishedAt": "2026-12-15T13:41:22+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Disney+ intègre des vidéos TikTok dans son application",
+      "url": "https://www.generation-nt.com/actualites/disney-plus-tiktok-verts-avengers-doomsday-2086120",
+      "publishedAt": "2026-12-15T13:40:01+00:00"
     },
     {
       "source": "clubic",
@@ -3200,12 +3230,6 @@
       "title": "Tesla veut installer Starlink dans toutes ses voitures",
       "url": "https://www.journaldugeek.com/2026/12/13/tesla-veut-installer-starlink-dans-toutes-ses-voitures/",
       "publishedAt": "2026-12-13T14:01:58+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Arrêt de la carte d’invalidité : elle ne sera plus valable en 2027, voici la date limite officielle pour la remplacer",
-      "url": "https://www.presse-citron.net/arret-de-la-carte-dinvalidite-elle-ne-sera-plus-valable-en-2027-voici-la-date-limite-officielle-pour-la-remplacer/",
-      "publishedAt": "2026-12-13T13:53:19+00:00"
     }
   ]
 }
