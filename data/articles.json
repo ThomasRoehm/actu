@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:40:34.388189+00:00",
+  "generatedAt": "2026-12-15T17:50:32.092118+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T17:40:34.388189+00:00"
+      "lastSuccessAt": "2026-12-15T17:50:32.092118+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Voici un seul abonnement NordVPN à 3,99€ par mois pour regrouper VPN, mots de passe et cloud 1 To",
+      "url": "https://www.clubic.com/bons-plans-644593-voici-un-seul-abonnement-nordvpn-a-3-99-par-mois-pour-regrouper-vpn-mots-de-passe-et-cloud-1-to.html",
+      "publishedAt": "2026-12-15T17:45:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cricut : trois machines pour donner vie à toutes vos envies créatives, avec jusqu'à 28 % de réduction",
@@ -3482,12 +3488,6 @@
       "title": "Pour Oscar Robertson, une statue comme revanche sur l’histoire",
       "url": "https://www.basketusa.com/news/971690/pour-oscar-robertson-une-statue-en-guise-de-revanche-sur-lhistoire/",
       "publishedAt": "2026-12-13T17:50:51+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberguerre",
-      "url": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
-      "publishedAt": "2026-12-13T17:42:00+00:00"
     }
   ]
 }
