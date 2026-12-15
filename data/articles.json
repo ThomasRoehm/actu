@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:50:42.424389+00:00",
+  "generatedAt": "2026-12-15T11:01:12.430738+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     },
     {
       "id": "tda",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T10:50:42.424389+00:00"
+      "lastSuccessAt": "2026-12-15T11:01:12.430738+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Switch 2, Kindle, Dyson… Amazon casse les prix sur 30 cadeaux de Noël jusqu'à -67%",
+      "url": "https://www.clubic.com/bons-plans-644323-amazon-propose-30-idees-cadeaux-de-la-switch-2-au-kindle-colorsoft-jusqu-a--67-pour-noel.html",
+      "publishedAt": "2026-12-15T10:53:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Tesla annonce l’approbation de son FSD en Europe : reste à l’activer",
+      "url": "https://www.numerama.com/vroom/2402009-le-fsd-de-tesla-est-approuve-en-europe.html",
+      "publishedAt": "2026-12-15T10:51:13+00:00"
+    },
     {
       "source": "numerama",
       "title": "Boulanger fait tomber le Dyson V12 Detect Slim Absolute à 379 € pendant sa vente flash",
       "url": "https://www.numerama.com/tech/2401955-boulanger-fait-tomber-le-dyson-v12-detect-slim-absolute-a-379-e-pendant-sa-vente-flash.html",
       "publishedAt": "2026-12-15T10:50:18+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le réseau 2G s'éteint définitivement en France métropolitaine",
+      "url": "https://www.generation-nt.com/actualites/extinction-reseau-2g-france-operateurs-telecoms-2086105",
+      "publishedAt": "2026-12-15T10:45:02+00:00"
     },
     {
       "source": "clubic",
@@ -166,6 +184,12 @@
       "publishedAt": "2026-12-15T10:38:00+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Test du siège ergonomique Sihoo Doro C300 Pro v2 : confort et polyvalence",
+      "url": "https://www.generation-nt.com/tests/test-sihoo-c300-pro-v2-siege-2085965",
+      "publishedAt": "2026-12-15T10:35:01+00:00"
+    },
+    {
       "source": "presse",
       "title": "Votre argent n’est plus en sécurité dans une banque : face aux risques de piratage, le parrain de l’IA a déjà mis sa fortune à l’abri",
       "url": "https://www.presse-citron.net/votre-argent-plus-securite-banque-face-risques-piratage-parrain-ia-mis-fortune-abri/",
@@ -176,6 +200,12 @@
       "title": "Mailbird a distribué un malware via ses mises à jour officielles et recommande aux victimes de réinstaller Windows",
       "url": "https://www.clubic.com/actualite-644512-mailbird-a-distribue-un-malware-via-ses-mises-a-jour-officielles-et-recommande-aux-victimes-de-reinstaller-windows.html",
       "publishedAt": "2026-12-15T10:31:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "120 Go pour 12,99 € : la formule sans contrainte de RED by SFR pour surfer sans compter",
+      "url": "https://www.generation-nt.com/actualites/red-by-sfr-5g-120-go-forfait-mobile-pas-cher-sans-engagement-europe-dom-roaming-2086043",
+      "publishedAt": "2026-12-15T10:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -716,12 +746,6 @@
       "title": "Avengers Doomsday : suivez le lancement en direct, des films Marvel à revoir aux premières critiques",
       "url": "https://www.numerama.com/pop-culture/2400817-avengers-doomsday-suivez-le-lancement-en-direct-des-films-a-revoir-aux-premieres-critiques.html",
       "publishedAt": "2026-12-15T07:00:19+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon propose 30 idées cadeaux, de la Switch 2 au Kindle Colorsoft, jusqu'à -67% pour Noël",
-      "url": "https://www.clubic.com/bons-plans-644323-amazon-propose-30-idees-cadeaux-de-la-switch-2-au-kindle-colorsoft-jusqu-a--67-pour-noel.html",
-      "publishedAt": "2026-12-15T07:00:00+00:00"
     },
     {
       "source": "iphon",
@@ -3032,12 +3056,6 @@
       "title": "OpenAI franchit une étape majeure pour lancer ses appareils dédiés à ChatGPT",
       "url": "https://www.journaldugeek.com/2026/12/13/openai-franchit-une-etape-majeure-pour-lancer-ses-appareils-dedies-a-chatgpt/",
       "publishedAt": "2026-12-13T11:02:14+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Test de l’iPhone 18 Pro : un iPhone (presque) sans défauts",
-      "url": "https://www.iphon.fr/post/test-complet-iphone-18-pro",
-      "publishedAt": "2026-12-13T11:01:04+00:00"
     },
     {
       "source": "boulet",
