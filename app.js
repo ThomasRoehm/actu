@@ -217,19 +217,52 @@ async function loadMangas() {
   }
 }
 
+const feedRows = byId('feed').getElementsByClassName('article');
+
+// Les deux articles d’une même ligne ont le même bord inférieur.
+function firstVisibleIndex() {
+  let start = 0;
+  let end = feedRows.length;
+  while (start < end) {
+    const middle = Math.floor((start + end) / 2);
+    if (feedRows[middle].getBoundingClientRect().bottom <= 0) start = middle + 1;
+    else end = middle;
+  }
+  return start;
+}
+
+// Au moment du resize, Safari a déjà recalculé les colonnes.
+let viewportWidth = innerWidth;
+let resizeAnchor;
+function rememberArticle() {
+  if (innerWidth !== viewportWidth) return;
+  if (scrollY <= 0) {
+    resizeAnchor = null;
+    return;
+  }
+  // Conserver aussi l’article de droite lors d’un aller-retour.
+  if (resizeAnchor?.row.isConnected && Math.abs(resizeAnchor.row.getBoundingClientRect().top - resizeAnchor.top) <= 1) return;
+  const row = feedRows[firstVisibleIndex()];
+  resizeAnchor = row && { row, top: row.getBoundingClientRect().top };
+}
+
+window.addEventListener('scroll', rememberArticle, { passive: true });
+window.addEventListener('resize', () => {
+  if (innerWidth === viewportWidth) return;
+  viewportWidth = innerWidth;
+  if (resizeAnchor?.row.isConnected) {
+    const delta = resizeAnchor.row.getBoundingClientRect().top - resizeAnchor.top;
+    if (Math.abs(delta) > 1) scrollBy({ top: delta, behavior: 'instant' });
+  }
+  rememberArticle();
+});
+
 function readingPosition() {
   const focused = document.activeElement?.closest('#feed .article');
   const visible = [];
   if (scrollY > 0) {
-    const rows = byId('feed').querySelectorAll('.article');
-    // Les lignes se succèdent verticalement : chercher la première visible.
-    let start = 0;
-    let end = rows.length;
-    while (start < end) {
-      const middle = Math.floor((start + end) / 2);
-      if (rows[middle].getBoundingClientRect().bottom <= 0) start = middle + 1;
-      else end = middle;
-    }
+    const rows = feedRows;
+    const start = firstVisibleIndex();
     for (let index = start; index < rows.length; index++) {
       const row = rows[index];
       const box = row.getBoundingClientRect();
@@ -374,6 +407,7 @@ function render(preservePosition = true) {
     feed.replaceChildren(fragment);
   } finally {
     restorePosition(position);
+    rememberArticle();
   }
 }
 
