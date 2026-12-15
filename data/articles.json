@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:20:33.092763+00:00",
+  "generatedAt": "2026-12-15T07:30:59.273863+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -8,9 +8,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/gnt.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
-      "lastSuccessAt": "2026-12-15T05:20:42.982459+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:20:33.092763+00:00"
+      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Un premier smartphone à Noël ? Voici les réglages à faire avant de l'offrir à votre enfant",
+      "url": "https://www.clubic.com/actualite-643369-un-premier-smartphone-a-noel-voici-les-reglages-a-faire-avant-de-l-offrir-a-votre-enfant.html",
+      "publishedAt": "2026-12-15T07:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "OpenAI a déjà remplacé GPT‑6.2 Astra, et les chiffres aident à comprendre pourquoi",
+      "url": "https://www.journaldugeek.com/2026/12/15/openai-a-deja-remplace-gpt%e2%80%916-2-astra-et-les-chiffres-aident-a-comprendre-pourquoi/",
+      "publishedAt": "2026-12-15T07:28:06+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Moscou officialise l'entrée en service de son nouveau monstre balistique Satan II",
+      "url": "https://www.generation-nt.com/actualites/moscou-missile-nucleaire-icbm-satan-2-2086068",
+      "publishedAt": "2026-12-15T07:20:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Erik Spoelstra sous le charme de « Magic Antetokounmpo »",
@@ -190,6 +208,12 @@
       "publishedAt": "2026-12-15T06:57:58+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Fusion nucléaire : la France bat le record mondial avec 39 minutes de plasma continu",
+      "url": "https://www.generation-nt.com/actualites/fusion-nucleaire-france-bat-record-mondial-39-minutes-2086075",
+      "publishedAt": "2026-12-15T06:55:01+00:00"
+    },
+    {
       "source": "presse",
       "title": "Impôts sur les retraités : vous ne serez plus exonérés de CSG si vos revenus dépassent ce montant en 2027",
       "url": "https://www.presse-citron.net/impots-sur-les-retraites-vous-ne-serez-plus-exoneres-de-csg-si-vos-revenus-depassent-ce-montant-en-2027/",
@@ -212,6 +236,12 @@
       "title": "Elon Musk veut intégrer Starlink à tous les modèles Tesla, pour une très bonne raison",
       "url": "https://www.presse-citron.net/elon-musk-veut-integrer-starlink-a-tous-les-modeles-tesla-pour-une-tres-bonne-raison/",
       "publishedAt": "2026-12-15T06:30:05+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Insolite : un chat bloque un Cybercab en plein Miami et pousse Elon Musk à réagir",
+      "url": "https://www.generation-nt.com/actualites/cybercab-bloque-chat-miami-2086048",
+      "publishedAt": "2026-12-15T06:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -254,6 +284,12 @@
       "title": "Cedric Coward (44 points) plus fort que Steph Curry (40 points)",
       "url": "https://www.basketusa.com/news/972009/cedric-coward-44-points-plus-fort-que-stephen-curry-40-points/",
       "publishedAt": "2026-12-15T06:07:57+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Des joueurs finissent déjà GTA 6 sur PC avant la sortie officielle",
+      "url": "https://www.generation-nt.com/actualites/joueurs-finissent-gta-6-pc-avant-sortie-2085978",
+      "publishedAt": "2026-12-15T06:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -302,6 +338,12 @@
       "title": "Mikal Bridges et les Knicks assurent l’essentiel à Houston",
       "url": "https://www.basketusa.com/news/972081/mikal-bridges-et-les-knicks-assurent-lessentiel-a-houston/",
       "publishedAt": "2026-12-15T05:44:32+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Réseaux sociaux interdits avant 15 ans : Bruxelles valide la nouvelle loi française",
+      "url": "https://www.generation-nt.com/actualites/reseaux-sociaux-15-ans-bruxelles-valide-loi-francaise-2086078",
+      "publishedAt": "2026-12-15T05:30:01+00:00"
     },
     {
       "source": "macg",
@@ -2720,12 +2762,6 @@
       "title": "Insolite : 14 pads thermiques émpilés sur un SSD M.2 pour tester la chute de température",
       "url": "https://www.clubic.com/actualite-644137-insolite-14-pads-thermiques-empiles-sur-un-ssd-m-2-pour-tester-la-chute-de-temperature.html",
       "publishedAt": "2026-12-13T07:32:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Voyager 1 envoie de nouveau des données à la Terre",
-      "url": "https://www.generation-nt.com/actualites/voyager-1-envoie-donnees-terre-2085960",
-      "publishedAt": "2026-12-13T07:30:01+00:00"
     },
     {
       "source": "boulet",
