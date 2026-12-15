@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:40:48.170518+00:00",
+  "generatedAt": "2026-12-15T08:50:31.429832+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-15T08:30:48.730443+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T08:40:48.170518+00:00"
+      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 : votre iPhone est en danger si vous ne l’installez pas maintenant",
+      "url": "https://www.iphon.fr/post/ios-27-3-iphone-danger-installez-pas-maintenant",
+      "publishedAt": "2026-12-15T08:49:54+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Project Vellum : Meta a acheté 2,39 millions de livres et en a déjà scanné 1,2 million pour son IA",
+      "url": "https://www.clubic.com/actualite-644371-meta-voulait-acheter-et-detruire-au-moins-3-millions-de-livres-pour-entrainer-son-ia-selon-des-documents-de-justice.html",
+      "publishedAt": "2026-12-15T08:43:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "iPhone Duo : plus d'un demi million d'applications optimisées !",
+      "url": "https://www.mac4ever.com/iphone/199677-iphone-duo-pres-d-un-demi-million-applications-optimisees",
+      "publishedAt": "2026-12-15T08:41:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Google veut que Gemini lise vos mails et vous rappelle de payer vos factures",
@@ -664,12 +682,6 @@
       "publishedAt": "2026-12-14T18:15:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "L’étrange relation d’amour-haine de Kevin Durant avec le basket",
-      "url": "https://www.basketusa.com/news/971897/letrange-relation-damour-haine-de-kevin-durant-avec-le-basket/",
-      "publishedAt": "2026-12-14T18:13:10+00:00"
-    },
-    {
       "source": "presse",
       "title": "Une inscription cachée dans les pierres du Colisée révèle un secret vieux de 2 000 ans sur l’un des empereurs les plus controversés de Rome",
       "url": "https://www.presse-citron.net/inscription-cachee-pierres-colisee-revele-secret-vieux-2-000-ans-empereurs-plus-controverses-rome/",
@@ -770,6 +782,12 @@
       "title": "Le chargeur MagSafe d'Apple chute à -32% : un cadeau de Noël qui fera vraiment plaisir !",
       "url": "https://www.mac4ever.com/iphone/199671-le-chargeur-magsafe-d-apple-chute-a-32-un-cadeau-de-noel-qui-fera-vraiment-plaisir",
       "publishedAt": "2026-12-14T17:15:07+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "L’étrange relation d’amour-haine de Kevin Durant avec le basket",
+      "url": "https://www.basketusa.com/news/971897/letrange-relation-damour-haine-de-kevin-durant-avec-le-basket/",
+      "publishedAt": "2026-12-14T17:13:10+00:00"
     },
     {
       "source": "clubic",
@@ -2810,12 +2828,6 @@
       "title": "Pourquoi je vais recommencer GTA 6 depuis le début",
       "url": "https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html",
       "publishedAt": "2026-12-13T08:58:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les défaites s’enchaînent mais Mike Brown reste confiant…",
-      "url": "https://www.basketusa.com/news/971579/les-defaites-senchainent-mais-mike-brown-reste-confiant/",
-      "publishedAt": "2026-12-13T08:48:46+00:00"
     },
     {
       "source": "boulet",
