@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:10:33.427146+00:00",
+  "generatedAt": "2026-12-15T22:20:33.564705+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T22:10:33.427146+00:00"
+      "lastSuccessAt": "2026-12-15T22:20:33.564705+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "ChatGPT : OpenAI entame la fusion risquée de Chat et Work",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/chatgpt-openai-entame-la-fusion-risquee-de-chat-et-work-313125",
+      "publishedAt": "2026-12-15T22:15:57+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
+      "url": "https://korben.info/sbox-gratuit.html",
+      "publishedAt": "2026-12-15T22:09:41+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Avengers Doomsday : tous nos articles pour comprendre l’événement Marvel au cinéma",
+      "url": "https://www.journaldugeek.com/dossier/avengers-doomsday-tous-nos-articles-pour-comprendre-levenement-marvel-au-cinema/",
+      "publishedAt": "2026-12-15T22:06:27+00:00"
+    },
     {
       "source": "korben",
       "title": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
@@ -2366,12 +2384,6 @@
       "title": "James Cameron sort du licence après l’annonce de son arrivée chez Skydance",
       "url": "https://www.journaldugeek.com/2026/12/14/james-cameron-sort-du-licence-apres-lannonce-de-son-arrivee-chez-skydance/",
       "publishedAt": "2026-12-14T15:37:14+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avengers Doomsday : tous nos articles pour comprendre l’événement Marvel au cinéma",
-      "url": "https://www.journaldugeek.com/dossier/avengers-doomsday-tous-nos-articles-pour-comprendre-levenement-marvel-au-cinema/",
-      "publishedAt": "2026-12-14T15:34:27+00:00"
     },
     {
       "source": "jdg",
