@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:10:34.275156+00:00",
+  "generatedAt": "2026-12-15T18:20:32.269914+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T18:10:34.275156+00:00"
+      "lastSuccessAt": "2026-12-15T18:20:32.269914+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Un modèle d’IA vient de découvrir une planète naine cachée aux confins du Système solaire en cherchant la mythique planète Neuf",
+      "url": "https://www.journaldugeek.com/2026/12/15/modele-dia-decouvrir-planete-naine-cachee-confins-systeme-solaire-cherchant-mythique-planete-neuf/",
+      "publishedAt": "2026-12-15T18:02:58+00:00"
+    },
     {
       "source": "presse",
       "title": "Films, séries, YouTube : Android prépare une grande amélioration de vos vidéos en streaming",
@@ -632,6 +638,12 @@
       "title": "Narnia : Le Neveu du Magicien : une bande-annonce féérique qui éclate la rétine (et le budget)",
       "url": "https://www.journaldugeek.com/2026/12/15/narnia-le-neveu-du-magicien-une-bande-annonce-feerique-qui-eclate-la-retine-et-le-budget/",
       "publishedAt": "2026-12-15T14:00:52+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Podcast] Debrief S14 : Jaxon Smith-Njigba, super-héros",
+      "url": "https://touchdownactu.com/362618/podcast-debrief-s14-jaxon-smith-njigba-super-heros/",
+      "publishedAt": "2026-12-15T14:00:02+00:00"
     },
     {
       "source": "gnt",
