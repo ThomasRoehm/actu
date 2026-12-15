@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:30:59.273863+00:00",
+  "generatedAt": "2026-12-15T07:40:33.972635+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T07:30:59.273863+00:00"
+      "lastSuccessAt": "2026-12-15T07:40:33.972635+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Face à OpenAI et Anthropic, Apple rejoue le syndrome Microsoft des années 90",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/face-openai-et-anthropic-apple-rejoue-le-syndrome-microsoft-des-annees-90-313107",
+      "publishedAt": "2026-12-15T07:32:52+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "L’écran d’accueil sur iPhone et Android va changer : Claude vous permet désormais de créer vos propres widgets sur votre smartphone",
+      "url": "https://www.presse-citron.net/iphone-android-claude-widgets-smartphone/",
+      "publishedAt": "2026-12-15T07:30:51+00:00"
+    },
     {
       "source": "clubic",
       "title": "Un premier smartphone à Noël ? Voici les réglages à faire avant de l'offrir à votre enfant",
@@ -2744,24 +2756,6 @@
       "title": "Hué à Cleveland, Kenny Atkinson reçoit le soutien de Steve Kerr",
       "url": "https://www.basketusa.com/news/971573/hue-a-cleveland-kenny-atkinson-recoit-le-soutien-de-steve-kerr/",
       "publishedAt": "2026-12-13T07:57:08+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "La meilleure voiture électrique n’est pas toujours la dernière sortie",
-      "url": "https://www.numerama.com/vroom/2398253-la-meilleure-voiture-electrique-nest-pas-toujours-la-derniere-sortie.html",
-      "publishedAt": "2026-12-13T07:38:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joel Embiid, entre frustration et remise en question",
-      "url": "https://www.basketusa.com/news/971558/joel-embiid-entre-frustration-et-remise-en-question/",
-      "publishedAt": "2026-12-13T07:32:30+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Insolite : 14 pads thermiques émpilés sur un SSD M.2 pour tester la chute de température",
-      "url": "https://www.clubic.com/actualite-644137-insolite-14-pads-thermiques-empiles-sur-un-ssd-m-2-pour-tester-la-chute-de-temperature.html",
-      "publishedAt": "2026-12-13T07:32:00+00:00"
     },
     {
       "source": "boulet",
