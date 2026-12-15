@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:01:10.992333+00:00",
+  "generatedAt": "2026-12-15T09:10:35.697623+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-15T08:50:31.429832+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-15T09:01:10.992333+00:00"
+      "lastSuccessAt": "2026-12-15T09:10:35.697623+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Abonnements Canal+ : la hausse de TVA fait son retour, les prix vont-ils augmenter ?",
+      "url": "https://www.clubic.com/actualite-644437-abonnements-canal-la-hausse-de-tva-fait-son-retour-les-prix-vont-ils-augmenter.html",
+      "publishedAt": "2026-12-15T09:10:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "L’iPhone 16 Pro est près de 300 euros moins cher que l’iPhone 16 : c’est de la folie",
+      "url": "https://www.iphon.fr/post/iphone-16-pro-300-euros-moins-cher-iphone-16-folie",
+      "publishedAt": "2026-12-15T09:02:26+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "« Concevoir des fonctionnalités que les gens adorent » : John Ternus parle de la philosophie d’Apple sur l’IA",
+      "url": "https://www.presse-citron.net/concevoir-des-fonctionnalites-que-les-gens-adorent-john-ternus-parle-de-la-philosophie-dapple-sur-lia/",
+      "publishedAt": "2026-12-15T09:00:44+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Comment Marvel nous prend en otage depuis Avengers Endgame",
+      "url": "https://www.journaldugeek.com/dossier/comment-marvel-nous-prend-en-otage-depuis-avengers-endgame/",
+      "publishedAt": "2026-12-15T09:00:12+00:00"
+    },
     {
       "source": "gnt",
       "title": "Apple repousse les fonctions d'écoute passive de Siri sur Apple Watch",
@@ -496,6 +520,12 @@
       "publishedAt": "2026-12-15T06:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Austin Reaves et Jake LaRavia évitent le pire aux Lakers",
+      "url": "https://www.basketusa.com/news/972082/austin-reaves-et-jake-laravia-evitent-le-pire-aux-lakers/",
+      "publishedAt": "2026-12-15T05:58:04+00:00"
+    },
+    {
       "source": "presse",
       "title": "Chauffage : la règle des 19 °C est totalement dépassée, voici la recommandation des experts pour décembre 2026",
       "url": "https://www.presse-citron.net/chauffage-la-regle-des-19-c-est-totalement-depassee-voici-la-recommandation-des-experts-pour-decembre-2026/",
@@ -548,12 +578,6 @@
       "title": "Voici l’indispensable récap avant la sortie d’Avengers : Doomsday !",
       "url": "https://www.journaldugeek.com/2026/12/15/voici-lindispensable-recap-avant-la-sortie-davengers-doomsday/",
       "publishedAt": "2026-12-15T05:08:10+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Austin Reaves et Jake LaRavia évitent le pire aux Lakers",
-      "url": "https://www.basketusa.com/news/972082/austin-reaves-et-jake-laravia-evitent-le-pire-aux-lakers/",
-      "publishedAt": "2026-12-15T04:58:04+00:00"
     },
     {
       "source": "macg",
@@ -2822,30 +2846,6 @@
       "title": "Alicia Tournebize s’offre son tout premier dunk en NCAA !",
       "url": "https://www.basketusa.com/news/971478/alicia-tournebize-soffre-son-premier-dunk-en-ncaa/",
       "publishedAt": "2026-12-13T09:12:20+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le secret des plongées profondes des tortues marines enfin révélé",
-      "url": "https://www.generation-nt.com/actualites/tortue-marine-plongee-systeme-nerveux-2085849",
-      "publishedAt": "2026-12-13T09:10:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "500 000 voitures électriques produites : Renault célèbre un cap symbolique dans son usine de Douai",
-      "url": "https://www.clubic.com/actualite-643969-voitures-electriques-produites-renault-celebre-un-cap-symbolique-dans-son-usine-de-douai.html",
-      "publishedAt": "2026-12-13T09:06:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 27.3, AirTag, cybersécurité… voici les 6 articles les plus lus cette semaine sur iPhon.fr",
-      "url": "https://www.iphon.fr/post/recapitulatif-top-articles-semaine-50-2026",
-      "publishedAt": "2026-12-13T09:03:37+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Fan de mystères surnaturels, ce jeu m’a fait oublier de dormir pour moins de 11€",
-      "url": "https://www.journaldugeek.com/2026/12/13/fan-de-mysteres-surnaturels-ce-jeu-ma-fait-oublier-de-dormir-pour-moins-de-11e/",
-      "publishedAt": "2026-12-13T09:02:09+00:00"
     },
     {
       "source": "boulet",
