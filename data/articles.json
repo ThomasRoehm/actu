@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:40:34.442653+00:00",
+  "generatedAt": "2026-12-16T16:50:47.175669+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
+      "lastSuccessAt": "2026-12-16T16:50:47.175669+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "GeForce RTX 50 : avec près d’un PC sur cinq équipé sur Steam, NVIDIA signe son meilleur départ depuis les mythiques GTX 10 de 2016",
+      "url": "https://www.clubic.com/actualite-644782-geforce-rtx-50-avec-pres-d-un-pc-sur-cinq-equipe-sur-steam-nvidia-signe-son-meilleur-depart-depuis-les-mythiques-gtx-10-de-2016.html",
+      "publishedAt": "2026-12-16T16:46:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "RED by SFR : 1 € en plus par mois pour les abonnements RED Boxe Fibre et Très Haut Débit",
+      "url": "https://www.clubic.com/actualite-644788-red-by-sfr-1-en-plus-par-mois-pour-les-abonnements-red-boxe-fibre-et-tres-haut-debit.html",
+      "publishedAt": "2026-12-16T16:44:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Face à la pénurie de mémoire, Apple signe un accord de 8,5 milliards de dollars avec Micron",
       "url": "https://www.mac4ever.com/divers/199722-face-a-la-penurie-de-memoire-apple-signe-un-accord-de-8-5-milliards-de-dollars-avec-micron",
       "publishedAt": "2026-12-16T16:37:55+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Apple reporte les fonctions de sa Watch qui écoutent aussi les voisins",
+      "url": "https://korben.info/apple-reporte-les-fonctions-de-sa-watch-qui-ecoutent-aussi-les-voisins.html",
+      "publishedAt": "2026-12-16T16:36:56+00:00"
     },
     {
       "source": "macg",
@@ -152,6 +170,12 @@
       "title": "Usurpation d'identité : voici les 8 formes de fraude à connaître pour mieux se protéger",
       "url": "https://www.clubic.com/actualite-643012-usurpation-d-identite-voici-les-8-formes-de-fraude-a-connaitre-pour-mieux-se-proteger.html",
       "publishedAt": "2026-12-16T16:30:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
+      "url": "https://korben.info/llama-cpp-contexte-double-gpu.html",
+      "publishedAt": "2026-12-16T16:27:52+00:00"
     },
     {
       "source": "jdg",
@@ -3716,18 +3740,6 @@
       "title": "« Jusqu’où le Kremlin est prêt à aller » : qui sont les hackers du « 16e centre », cette branche du FSB que Londres accuse d’avoir attaqué son secteur énergétique ?",
       "url": "https://www.numerama.com/cyberguerre/2401289-jusquou-le-kremlin-est-pret-a-aller-qui-sont-les-hackers-du-16e-centre-cette-branche-du-fsb-que-londres-accuse-davoir-attaque-son-secteur-energetique.html",
       "publishedAt": "2026-12-14T16:51:28+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Idée cadeau : Amazon baisse la montre connectée Samsung Galaxy Watch9 4G 44 mm à 399€ au lieu de 489,99€",
-      "url": "https://www.clubic.com/bons-plans-644239-idee-cadeau-amazon-baisse-la-montre-connectee-samsung-galaxy-watch9-4g-44-mm-a-399-au-lieu-de-489-99.html",
-      "publishedAt": "2026-12-14T16:50:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "ChatGPT ouvre l'accès à 200 000 médecins et aux bilans sanguins en ligne",
-      "url": "https://www.generation-nt.com/actualites/chatgpt-acces-200000-medecins-bilans-sanguins-2086001",
-      "publishedAt": "2026-12-14T16:45:01+00:00"
     }
   ]
 }
