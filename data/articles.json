@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:01:09.941893+00:00",
+  "generatedAt": "2026-12-16T19:10:32.936798+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T19:01:09.941893+00:00"
+      "lastSuccessAt": "2026-12-16T19:10:32.936798+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Un satellite espion vient-il de rejoindre l’espace ? Cette entreprise américaine entretient le mystère autour de sa dernière mission",
+      "url": "https://www.presse-citron.net/satellite-espion-vient-rejoindre-lespace-entreprise-americaine-entretient-mystere-autour-derniere-mission/",
+      "publishedAt": "2026-12-16T19:02:13+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Deviner le mot de passe de votre smartphone serait un jeu d’enfant pour cette IA : voici sa technique",
+      "url": "https://www.journaldugeek.com/2026/12/16/deviner-le-mot-de-passe-de-votre-smartphone-serait-un-jeu-denfant-pour-cette-ia-voici-sa-technique/",
+      "publishedAt": "2026-12-16T19:01:45+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Test Apple Watch Ultra 4 : deux jours d’autonomie, et ça change tout",
+      "url": "https://www.journaldugeek.com/test/test-apple-watch-ultra-4-deux-jours-dautonomie-et-ca-change-tout/",
+      "publishedAt": "2026-12-16T19:01:15+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "NFL Game Pass : 5 matchs avec l’équipe TDActu en Semaine 15",
+      "url": "https://touchdownactu.com/362704/nfl-game-pass-5-matchs-avec-lequipe-tdactu-en-semaine-15/",
+      "publishedAt": "2026-12-16T19:00:38+00:00"
+    },
     {
       "source": "gnt",
       "title": "Epic Games affirme que l'IA créera un jeu comme GTA 6 en quelques mois",
@@ -224,6 +248,12 @@
       "title": "Votre abonnement Canal+ va augmenter, et vous n’y pouvez rien",
       "url": "https://www.journaldugeek.com/2026/12/16/votre-abonnement-canal-va-augmenter-et-vous-ny-pouvez-rien/",
       "publishedAt": "2026-12-16T17:33:50+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "Power ranking S14 : les 49ers premiers qualifiés",
+      "url": "https://touchdownactu.com/362643/power-ranking-s14-les-49ers-premiers-qualifies/",
+      "publishedAt": "2026-12-16T17:30:43+00:00"
     },
     {
       "source": "clubic",
@@ -566,6 +596,12 @@
       "title": "The G-Lab Keyz Elite - trois claviers mécaniques hot-swap de 80 à 110 euros",
       "url": "https://korben.info/the-g-lab-keyz-elite-trois-claviers-mecaniques-hot-swap-de-80-a-110-euros.html",
       "publishedAt": "2026-12-16T15:00:53+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[podcast] Preview S15 : Bills – Bears, le Super Bowl avant l’heure",
+      "url": "https://touchdownactu.com/362712/podcast-preview-s15-bills-bears-le-super-bowl-avant-lheure/",
+      "publishedAt": "2026-12-16T15:00:48+00:00"
     },
     {
       "source": "clubic",
@@ -3686,18 +3722,6 @@
       "title": "Voici à quoi ressembleront les nouveaux billets en euros",
       "url": "https://www.journaldugeek.com/2026/12/14/voici-a-quoi-ressembleront-les-nouveaux-billets-en-euros/",
       "publishedAt": "2026-12-14T19:23:27+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Pourquoi la Cour suprême refuse-t-elle de sauver l'oxymètre de l'Apple Watch ?",
-      "url": "https://www.generation-nt.com/actualites/apple-watch-masimo-cour-supreme-oxymetre-2086079",
-      "publishedAt": "2026-12-14T19:10:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Réchauffement climatique : plus de 4 000 espèces animales vont affronter des températures alarmantes à cause du super El Niño de cette année",
-      "url": "https://www.journaldugeek.com/2026/12/14/rechauffement-climatique-plus-4-000-especes-animales-affronter-temperatures-alarmantes-cause-super-el-nino-annee/",
-      "publishedAt": "2026-12-14T19:02:28+00:00"
     }
   ]
 }
