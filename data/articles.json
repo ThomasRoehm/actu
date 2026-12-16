@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:30:50.325799+00:00",
+  "generatedAt": "2026-12-16T06:40:46.966069+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
+      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Compte ouvert en 10 minutes, IA, crédit immo en 2 heures : BNP Paribas et Hello bank! musclent leurs applis pour vous faire oublier Revolut",
+      "url": "https://www.presse-citron.net/compte-ouvert-en-10-minutes-ia-credit-immo-en-2-heures-bnp-paribas-et-hello-bank-musclent-leurs-applis-pour-vous-faire-oublier-revolut/",
+      "publishedAt": "2026-12-16T06:31:39+00:00"
+    },
     {
       "source": "clubic",
       "title": "VPN gratuit limité en données : que peut-on vraiment faire avec 10 Go à disposition ?",
@@ -146,6 +152,18 @@
       "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
       "url": "https://www.clubic.com/actualite-644665-loi-nis-2-adoptee-incident-anssi-24-heures-amendes.html",
       "publishedAt": "2026-12-16T06:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Damian Lillard écarte l’hypothèse d’une nouvelle thrombose",
+      "url": "https://www.basketusa.com/news/972457/damian-lillard-ecarte-lhypothese-dune-nouvelle-thrombose/",
+      "publishedAt": "2026-12-16T06:28:10+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Meta choisissait qui pouvait contrôler ses pubs, la France lui inflige 275 millions d’euros d’amende",
+      "url": "https://www.journaldugeek.com/2026/12/16/meta-choisissait-qui-pouvait-controler-ses-pubs-la-france-lui-inflige-275-millions-deuros-damende/",
+      "publishedAt": "2026-12-16T06:28:00+00:00"
     },
     {
       "source": "presse",
@@ -176,6 +194,12 @@
       "title": "Et si Anthony Davis retrouvait… LeBron James aux Sixers ?!",
       "url": "https://www.basketusa.com/news/972395/et-si-anthony-davis-retrouvait-lebron-james-a-philadelphie/",
       "publishedAt": "2026-12-16T06:09:54+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "Bucky Irving à la retraite ? Les 10 infos NFL de mercredi",
+      "url": "https://touchdownactu.com/362646/bucky-irving-sur-le-point-de-prendre-sa-retraite-les-10-infos-nfl-de-mercredi/",
+      "publishedAt": "2026-12-16T06:09:29+00:00"
     },
     {
       "source": "gnt",
@@ -3590,12 +3614,6 @@
       "title": "Instagram, WhatsApp, Facebook : Meta victime d’une importante panne mondiale !",
       "url": "https://www.mac4ever.com/divers/199655-instagram-whatsapp-facebook-meta-victime-d-une-importante-panne-mondiale-ce-lundi-matin",
       "publishedAt": "2026-12-14T06:43:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
-      "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
-      "publishedAt": "2026-12-14T06:36:38+00:00"
     }
   ]
 }
