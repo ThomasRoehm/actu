@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:10:32.523651+00:00",
+  "generatedAt": "2026-12-16T10:20:32.018247+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:10:32.523651+00:00"
+      "lastSuccessAt": "2026-12-16T10:20:32.018247+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Pendlock, le malware Windows qui génère un exemplaire unique pour chaque machine ciblée",
+      "url": "https://www.clubic.com/actualite-644722-pendlock-le-malware-windows-qui-genere-un-exemplaire-unique-pour-chaque-machine-ciblee.html",
+      "publishedAt": "2026-12-16T10:19:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Face à la fronde dans les urnes, Trump veut ouvrir des habitats naturels aux data centers IA",
@@ -3686,36 +3692,6 @@
       "title": "Volkswagen conçoit ses propres puces à Dresde, mais ne pourra toujours pas se passer de Taïwan",
       "url": "https://www.numerama.com/vroom/2400803-volkswagen-concoit-ses-propres-puces-a-dresde-mais-ne-pourra-toujours-pas-se-passer-de-taiwan.html",
       "publishedAt": "2026-12-14T10:20:36+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Lucid promet des SUV électriques moins chers grâce à un nouveau moteur",
-      "url": "https://www.mac4ever.com/auto/199658-lucid-promet-des-suv-electriques-moins-chers-grace-a-un-nouveau-moteur",
-      "publishedAt": "2026-12-14T10:20:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Portable Markdown - Un remplaçant au format PDF qui auto-vérifie son contenu",
-      "url": "https://korben.info/portable-markdown-pmd.html",
-      "publishedAt": "2026-12-14T10:16:37+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "OpenAI repousse l'annonce de son premier appareil IA physique à 2027",
-      "url": "https://www.generation-nt.com/actualites/openai-repousse-appareil-2027-2086007",
-      "publishedAt": "2026-12-14T10:15:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le MacBook Pro en promo : -200€ sur le nouveau M6, -600€ sur le M5 Max !",
-      "url": "https://www.mac4ever.com/mac/199662-le-macbook-pro-en-promo-200-sur-le-nouveau-m6-600-sur-le-m5-max",
-      "publishedAt": "2026-12-14T10:14:21+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "SNCF : une panne bloque les réservations de TER, voici comment acheter votre billet",
-      "url": "https://www.presse-citron.net/sncf-une-panne-bloque-les-reservations-de-ter-voici-comment-acheter-votre-billet/",
-      "publishedAt": "2026-12-14T10:13:34+00:00"
     }
   ]
 }
