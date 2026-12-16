@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:40:39.307506+00:00",
+  "generatedAt": "2026-12-16T11:50:33.792450+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:40:39.307506+00:00"
+      "lastSuccessAt": "2026-12-16T11:50:33.792450+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Votre MacBook devine ce que vous tapez via ses capteurs",
+      "url": "https://www.mac4ever.com/mac/199712-votre-macbook-devine-ce-que-vous-tapez-via-ses-capteurs",
+      "publishedAt": "2026-12-16T11:49:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35 ans",
+      "url": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html",
+      "publishedAt": "2026-12-16T11:45:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Lassé d’attendre Apple, un chercheur publie une faille iOS qui permet à une app de lire les données des autres",
+      "url": "https://www.clubic.com/actualite-644725-lasse-d-attendre-apple-un-chercheur-publie-une-faille-qui-laisse-une-app-iphone-fouiller-dans-les-autres.html",
+      "publishedAt": "2026-12-16T11:41:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Il y a une nouvelle méthode pour voler le code de votre smartphone sans le pirater : la nouvelle IA de ChatGPT serait capable de deviner ce que vous saisissez sur l’écran en observant votre pouce",
+      "url": "https://www.presse-citron.net/voler-code-smartphone-nouvelle-ia-chatgpt/",
+      "publishedAt": "2026-12-16T11:40:11+00:00"
+    },
     {
       "source": "iphon",
       "title": "MacBook Pro M5 Pro : la version avec 24 Go de RAM et 1 To SSD perd 331 €",
@@ -3704,36 +3728,6 @@
       "title": "Discord Phoenix abandonne Electron pour Rust et consomme jusqu'à 10 fois moins de RAM",
       "url": "https://www.generation-nt.com/actualites/discord-phoenix-abandonne-electron-rust-10-fois-moins-ram-2085996",
       "publishedAt": "2026-12-14T12:00:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Carte grise : un énorme changement pour l’immatriculation de votre voiture dès aujourd’hui",
-      "url": "https://www.presse-citron.net/carte-grise-un-enorme-changement-pour-limmatriculation-de-votre-voiture-des-aujourdhui/",
-      "publishedAt": "2026-12-14T11:50:33+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Sega invite les joueurs à choisir les gloires rétro de son programme pour 2027",
-      "url": "https://www.generation-nt.com/actualites/sega-invite-joueurs-choisir-gloires-retro-son-programme-pour-2027-2086026",
-      "publishedAt": "2026-12-14T11:45:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Tyronn Lue : « On refait les mêmes erreurs, encore et encore »",
-      "url": "https://www.basketusa.com/news/971873/tyronn-lue-on-refait-les-memes-erreurs-encore-et-encore/",
-      "publishedAt": "2026-12-14T11:45:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Panneaux solaires : des chercheurs d'Oxford ont peut-être trouvé la clé pour améliorer leur rendement",
-      "url": "https://www.clubic.com/actualite-644260-panneaux-solaires-des-chercheurs-d-oxford-ont-peut-etre-trouve-la-cle-pour-ameliorer-leur-rendement.html",
-      "publishedAt": "2026-12-14T11:44:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Grosses promos sur les souris et claviers Logitech MX : une idée cadeau utile, livrée avant Noël !",
-      "url": "https://www.mac4ever.com/mac/199664-grosses-promos-sur-les-souris-et-claviers-logitech-mx-une-idee-cadeau-utile-livree-avant-noel",
-      "publishedAt": "2026-12-14T11:41:15+00:00"
     }
   ]
 }
