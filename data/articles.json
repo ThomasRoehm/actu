@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:20:44.150324+00:00",
+  "generatedAt": "2026-12-16T06:30:50.325799+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:20:44.150324+00:00"
+      "lastSuccessAt": "2026-12-16T06:30:50.325799+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "VPN gratuit limité en données : que peut-on vraiment faire avec 10 Go à disposition ?",
+      "url": "https://www.clubic.com/actualite-640963-vpn-gratuit-limite-en-donnees-que-peut-on-vraiment-faire-avec-10-go-a-disposition.html",
+      "publishedAt": "2026-12-16T06:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Les entreprises devront signaler leurs incidents de cybersécurité en 24 heures avec la loi NIS 2",
+      "url": "https://www.clubic.com/actualite-644665-loi-nis-2-adoptee-incident-anssi-24-heures-amendes.html",
+      "publishedAt": "2026-12-16T06:30:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Limiter la vitesse sur les autoroutes à 80 km/h : ça se précise pour contrer la hausse des prix du carburant",
+      "url": "https://www.presse-citron.net/limiter-la-vitesse-sur-les-autoroutes-a-80-km-h-ca-se-precise-pour-contrer-la-hausse-des-prix-du-carburant/",
+      "publishedAt": "2026-12-16T06:23:10+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Google réplique à ChatGPT : Gemini peut désormais contrôler gratuitement votre Mac !",
+      "url": "https://www.mac4ever.com/ia/199703-google-replique-a-chatgpt-gemini-peut-desormais-controler-gratuitement-votre-mac",
+      "publishedAt": "2026-12-16T06:21:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Fuite de données chez Floa avec des IBAN copiés par une personne en interne",
@@ -149,9 +173,15 @@
     },
     {
       "source": "basketusa",
-      "title": "Et si Anthony Davis retrouvait… LeBron James à Philadelphie ?!",
+      "title": "Et si Anthony Davis retrouvait… LeBron James aux Sixers ?!",
       "url": "https://www.basketusa.com/news/972395/et-si-anthony-davis-retrouvait-lebron-james-a-philadelphie/",
       "publishedAt": "2026-12-16T06:09:54+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Pénurie GPU : Nvidia relance la RTX 3070 Ti 8 Go avec des puces de 2022",
+      "url": "https://www.generation-nt.com/actualites/penurie-gpu-nvidia-relance-rtx-3070-ti-puces-2022-2086157",
+      "publishedAt": "2026-12-16T06:05:01+00:00"
     },
     {
       "source": "presse",
@@ -3566,48 +3596,6 @@
       "title": "Le MVP de la nuit | Wemby s’était rarement éclaté comme ça !",
       "url": "https://www.basketusa.com/news/971795/le-mvp-de-la-nuit-wemby-setait-rarement-eclate-comme-ca/",
       "publishedAt": "2026-12-14T06:36:38+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Tesla et TSMC pillent les ingénieurs de Samsung au Texas",
-      "url": "https://www.generation-nt.com/actualites/tesla-tsmc-pillent-ingenieurs-samsung-texas-2085958",
-      "publishedAt": "2026-12-14T06:30:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Pour Noël : Roborock mise sur la vapeur à 180 °C (et des réductions jusqu'à 300 €)",
-      "url": "https://www.clubic.com/actualite-642352-pour-noel-roborock-mise-sur-la-vapeur-a-180-c-et-des-reductions-jusqu-a-300.html",
-      "publishedAt": "2026-12-14T06:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Une association menace d'attaquer la FCC pour le million de satellites de SpaceX",
-      "url": "https://www.clubic.com/actualite-644179-association-peer-fcc-starmind-spacex-evaluation-environnementale.html",
-      "publishedAt": "2026-12-14T06:30:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Kodak ressort le bon vieux microfilm pour mettre les archives à l’abri des cyberattaques",
-      "url": "https://www.journaldugeek.com/2026/12/14/kodak-ressort-le-bon-vieux-microfilm-pour-mettre-les-archives-a-labri-des-cyberattaques/",
-      "publishedAt": "2026-12-14T06:28:53+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Française des Jeux : voici les 10 jeux où il y a le plus de gagnants",
-      "url": "https://www.presse-citron.net/francaise-des-jeux-voici-les-10-jeux-ou-il-y-a-le-plus-de-gagnants/",
-      "publishedAt": "2026-12-14T06:28:48+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Débuts gagnants pour Michael Porter Jr.",
-      "url": "https://www.basketusa.com/news/971781/stats-highlights-debuts-gagnants-pour-michael-porter-jr/",
-      "publishedAt": "2026-12-14T06:23:51+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iOS 28 : l’iPhone pourrait enfin emprunter l’une des meilleures fonctions de l’iPad !",
-      "url": "https://www.mac4ever.com/iphone/199653-ios-28-l-iphone-pourrait-enfin-emprunter-l-une-des-meilleures-fonctions-de-l-ipad",
-      "publishedAt": "2026-12-14T06:21:00+00:00"
     }
   ]
 }
