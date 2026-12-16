@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:01:02.801970+00:00",
+  "generatedAt": "2026-12-16T06:10:42.296133+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:01:02.801970+00:00"
+      "lastSuccessAt": "2026-12-16T06:10:42.296133+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Elle répondra à vos questions de santé : l’Assurance Maladie va lancer une IA publique médicale en 2027",
+      "url": "https://www.presse-citron.net/elle-repondra-a-vos-questions-de-sante-lassurance-maladie-va-lancer-une-ia-publique-medicale-en-2027/",
+      "publishedAt": "2026-12-16T06:00:37+00:00"
+    },
     {
       "source": "clubic",
       "title": "Noël approche : Amazon dévoile 30 idées-cadeaux tech à prix réduit, jusqu'à -67%",
@@ -145,6 +151,12 @@
       "source": "clubic",
       "title": "Des mots de passe saisis sur Cdiscount ont pu être captés lors d'une cyberattaque",
       "url": "https://www.clubic.com/actualite-644671-cdiscount-cyberattaque-mots-de-passe-captes-reinitialises.html",
+      "publishedAt": "2026-12-16T06:00:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Navigo sur smartphone : le guide complet pour dématérialiser votre abonnement en 2027",
+      "url": "https://www.journaldugeek.com/2026/12/16/navigo-sur-smartphone-le-guide-complet-pour-dematerialiser-votre-abonnement-en-2027/",
       "publishedAt": "2026-12-16T06:00:00+00:00"
     },
     {
@@ -3590,18 +3602,6 @@
       "title": "L'État promet de refuser les hausses de péages de 29,5 à 61,8 % envisagées par Vinci",
       "url": "https://www.clubic.com/actualite-644182-peages-2027-tabarot-refuse-hausses-vinci-61-8.html",
       "publishedAt": "2026-12-14T06:15:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Google Antigravity : un bug de journaux génère jusqu'à 210 To d'écritures et menace l'endurance des SSD",
-      "url": "https://www.generation-nt.com/actualites/google-antigravity-bug-journaux-210-to-ecritures-ssd-2086003",
-      "publishedAt": "2026-12-14T06:05:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le Japon fait tirer dix fois de suite son canon électromagnétique",
-      "url": "https://www.journaldugeek.com/2026/12/14/le-japon-fait-tirer-dix-fois-de-suite-son-canon-electromagnetique/",
-      "publishedAt": "2026-12-14T06:01:48+00:00"
     }
   ]
 }
