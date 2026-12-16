@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:40:46.966069+00:00",
+  "generatedAt": "2026-12-16T06:50:32.271663+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T06:40:46.966069+00:00"
+      "lastSuccessAt": "2026-12-16T06:50:32.271663+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le 4x4 100% électrique Jeep Recon va faire ses premiers tours de roues en Europe",
+      "url": "https://www.clubic.com/actualite-644599-le-4x4-100-electrique-jeep-recon-va-faire-ses-premiers-tours-de-roues-en-europe.html",
+      "publishedAt": "2026-12-16T06:47:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Amazon fait passer ce casque Shokz OpenSwim Pro à 194€, avec 9 heures d’autonomie en Bluetooth",
+      "url": "https://www.clubic.com/bons-plans-644476-amazon-fait-passer-ce-casque-shokz-openswim-pro-a-194-avec-9-heures-d-autonomie-en-bluetooth.html",
+      "publishedAt": "2026-12-16T06:46:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Moteur Puretech : cet outil à moins de 14 € va sauver votre voiture, voici comment",
+      "url": "https://www.presse-citron.net/moteur-puretech-cet-outil-moins-de-14-e-va-sauver-votre-voiture-voici-comment/",
+      "publishedAt": "2026-12-16T06:38:48+00:00"
+    },
     {
       "source": "presse",
       "title": "Compte ouvert en 10 minutes, IA, crédit immo en 2 heures : BNP Paribas et Hello bank! musclent leurs applis pour vous faire oublier Revolut",
@@ -3602,18 +3620,6 @@
       "title": "OpenAI lance GPT-6.3 Astra : une IA qui voit, écoute et travaille 24 heures d'affilée",
       "url": "https://www.generation-nt.com/actualites/openai-lance-gpt-6-3-astra-travaille-24h-quotas-2085992",
       "publishedAt": "2026-12-14T06:55:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Korben Remote Desktop - Mon bureau à distance passe sur iPhone",
-      "url": "https://korben.info/korben-remote-desktop-nouveautes.html",
-      "publishedAt": "2026-12-14T06:47:05+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Instagram, WhatsApp, Facebook : Meta victime d’une importante panne mondiale !",
-      "url": "https://www.mac4ever.com/divers/199655-instagram-whatsapp-facebook-meta-victime-d-une-importante-panne-mondiale-ce-lundi-matin",
-      "publishedAt": "2026-12-14T06:43:00+00:00"
     }
   ]
 }
