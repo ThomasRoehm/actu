@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:01:04.054312+00:00",
+  "generatedAt": "2026-12-16T11:10:32.619866+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,52 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T11:01:04.054312+00:00"
+      "lastSuccessAt": "2026-12-16T11:10:32.619866+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Sept semaines, 1 million d'études et Claude : un entrepreneur de 27 ans pousse un prix Nobel de chimie à présenter ses excuses",
+      "url": "https://www.clubic.com/actualite-644731-sept-semaines-1-million-d-etudes-et-claude-un-entrepreneur-de-27-ans-pousse-un-prix-nobel-de-chimie-a-presenter-ses-excuses.html",
+      "publishedAt": "2026-12-16T11:07:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Riemann, Beal, Poincaré : l'IA a bousculé les maths en 2026, et le plus dur commence en 2027",
+      "url": "https://www.clubic.com/actualite-644719-riemann-beal-poincare-l-ia-a-bouscule-les-maths-en-2026-et-le-plus-dur-commence-en-2027.html",
+      "publishedAt": "2026-12-16T11:05:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Ça y est, l’Europe se décide à investir dans le vol habité. Mais pour aller où ?",
+      "url": "https://www.numerama.com/sciences/2402681-ca-y-est-leurope-se-decide-a-investir-dans-le-vol-habite-mais-pour-aller-ou.html",
+      "publishedAt": "2026-12-16T11:05:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Clubic Awards 2026 : une caméra TP-Link qui filme 24 h sur 24, une tondeuse Segway qui passe sous la haie et un robot piscine Aiper qui tient une semaine",
+      "url": "https://www.clubic.com/actualite-644365-clubic-awards-2026-une-camera-tp-link-qui-filme-24-h-sur-24-une-tondeuse-segway-qui-passe-sous-la-haie-et-un-robot-piscine-aiper-qui-tient-une-semaine.html",
+      "publishedAt": "2026-12-16T11:02:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "TF1 et M6 veulent s’unir pour tenir tête à YouTube et Netflix : voici ce qui pourrait changer pour vous",
+      "url": "https://www.journaldugeek.com/2026/12/16/tf1-et-m6-veulent-sunir-pour-tenir-tete-a-youtube-et-netflix-voici-ce-qui-pourrait-changer-pour-vous/",
+      "publishedAt": "2026-12-16T11:01:23+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "macOS 27 Golden Gate fonctionne (presque) sur Raspberry Pi 5… mais c'est pour l'exploit (et c'est lent)",
+      "url": "https://www.macg.co/macos/2026/12/macos-27-golden-gate-fonctionne-presque-sur-raspberry-pi-5-mais-cest-pour-lexploit-312977",
+      "publishedAt": "2026-12-16T11:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Jensen Huang aurait multiplié les relations extraconjugales avec des étrangères, suscitant l’inquiétude des élus américains",
+      "url": "https://www.presse-citron.net/jensen-huang-aurait-multiplie-les-relations-extraconjugales-avec-des-etrangeres-suscitant-linquietude-des-elus-americains/",
+      "publishedAt": "2026-12-16T11:00:44+00:00"
+    },
     {
       "source": "gnt",
       "title": "L'Europe assouplit l'interdiction des moteurs thermiques en 2035",
@@ -392,6 +434,12 @@
       "title": "[Le Journal des Rookies] S14 : Jacob Rodriguez, le cauchemar des stars",
       "url": "https://touchdownactu.com/362631/le-journal-des-rookies-s14-jacob-rodriguez-le-cauchemar-des-stars/",
       "publishedAt": "2026-12-16T09:30:02+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Meilleurs jeux Switch et Switch 2 : 24 jeux à offrir ou à découvrir, de Zelda à Hades",
+      "url": "https://www.numerama.com/pop-culture/344888-nintendo-switch-jeux-accessoires-bien-demarrer.html",
+      "publishedAt": "2026-12-16T09:30:00+00:00"
     },
     {
       "source": "korben",
@@ -3698,30 +3746,6 @@
       "title": "iOS 27 : une faille de sécurité expose toutes les photos et vidéos de votre iPhone",
       "url": "https://www.iphon.fr/post/ios-27-faille-securite-expose-toutes-photos-videos-iphone",
       "publishedAt": "2026-12-14T11:13:11+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Sims, fossiles et casse-tête : ces jeux de société vont occuper toute la famille à Noël",
-      "url": "https://www.journaldugeek.com/dossier/sims-fossiles-et-casse-tete-6-jeux-de-societe-pour-occuper-toute-la-famille-a-noel/",
-      "publishedAt": "2026-12-14T11:07:03+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La sonde européenne Hera réussit sa première manœuvre autonome sans intervention humaine",
-      "url": "https://www.generation-nt.com/actualites/hera-manoeuvre-autonome-espace-2086008",
-      "publishedAt": "2026-12-14T11:05:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "GTA 6 : où trouver la grotte de Stranger Things ?",
-      "url": "https://www.journaldugeek.com/2026/12/14/gta-6-ou-trouver-la-grotte-de-stranger-things/",
-      "publishedAt": "2026-12-14T11:04:19+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Clubic Awards 2026 : pourquoi j'ai préféré un téléviseur LCD à l'OLED et donné 10/10 à un vidéoprojecteur DLP",
-      "url": "https://www.clubic.com/actualite-644218-clubic-awards-2026-pourquoi-j-ai-prefere-un-televiseur-lcd-a-l-oled-et-donne-10-10-a-un-videoprojecteur-dlp.html",
-      "publishedAt": "2026-12-14T11:02:00+00:00"
     }
   ]
 }
