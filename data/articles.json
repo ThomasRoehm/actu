@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:40:32.153620+00:00",
+  "generatedAt": "2026-12-16T08:50:33.860928+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Les firmwares modifiés à l’aide de l’IA inquiètent les fabricants d’appareils photo",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/les-firmwares-modifies-laide-de-lia-inquietent-les-fabricants-dappareils-photo-313135",
+      "publishedAt": "2026-12-16T08:44:37+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "X-VPN signale une attaque présumée et revoit la connexion à ses comptes",
+      "url": "https://www.clubic.com/actualite-644569-x-vpn-signale-une-attaque-presumee-par-bourrage-d-identifiants-et-revoit-la-connexion-a-ses-comptes.html",
+      "publishedAt": "2026-12-16T08:43:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iOS 27.4 : la bêta 1 est déjà là et voici ce qu’elle contient",
+      "url": "https://www.iphon.fr/post/ios-27-4-quelles-nouveautes",
+      "publishedAt": "2026-12-16T08:42:22+00:00"
+    },
     {
       "source": "clubic",
       "title": "Le Fire TV Stick 4K nouvelle génération perd 45€ chez Amazon et tombe à 29,99€",
@@ -3668,24 +3686,6 @@
       "title": "“L’IA peut soigner des maladies” : le patron d’Anthropic promet d’importantes découvertes à venir et révèle comment Claude est déjà utilisé par l’industrie pharmaceutique",
       "url": "https://www.presse-citron.net/ia-soigner-maladies-anthropic-claude-industrie-pharmaceutique/",
       "publishedAt": "2026-12-14T09:00:14+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apple Pay accueille le paiement en plusieurs fois de PayPal",
-      "url": "https://www.generation-nt.com/actualites/apple-pay-paiement-plusieurs-fois-paypal-2085975",
-      "publishedAt": "2026-12-14T08:45:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ordinateur quantique : les États-Unis restreignent l'export de technologies clés",
-      "url": "https://www.clubic.com/actualite-644164-pour-fabriquer-un-ordinateur-quantique-il-faudra-bientot-une-autorisation-americaine-a-l-export.html",
-      "publishedAt": "2026-12-14T08:44:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 28 va totalement transformer le multitâche sur iPhone en 2027",
-      "url": "https://www.iphon.fr/post/ios-28-totalement-transformer-multitache-iphone-2027",
-      "publishedAt": "2026-12-14T08:43:23+00:00"
     }
   ]
 }
