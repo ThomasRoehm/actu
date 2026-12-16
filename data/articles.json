@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:50:44.575102+00:00",
+  "generatedAt": "2026-12-16T14:01:08.455736+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
+      "lastSuccessAt": "2026-12-16T14:01:08.455736+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
+      "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
+      "publishedAt": "2026-12-16T13:59:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Rocket League : la bascule vers l'Unreal Engine 6 attendue dès mars 2027",
+      "url": "https://www.generation-nt.com/actualites/rocket-league-bascule-unreal-engine-6-attendue-mars-2027-2086159",
+      "publishedAt": "2026-12-16T13:55:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Egor Demin à l’épreuve des montagnes russes",
+      "url": "https://www.basketusa.com/news/972537/egor-demin-a-lepreuve-des-montagnes-russes/",
+      "publishedAt": "2026-12-16T13:49:52+00:00"
+    },
     {
       "source": "jdg",
       "title": "SpaceX veut construire en 18 mois autant de centres de données que Google en 27 ans",
@@ -3680,30 +3698,6 @@
       "title": "20 % de remise immédiate sur une sélection Logitech chez Cdiscount pour Noël !",
       "url": "https://www.generation-nt.com/actualites/cdiscount-promos-pas-cher-logitech-souris-sans-fil-mx-master-4-vertical-volant-g920-enceinte-pc-z623-clavier-g512-g915-x-2086022",
       "publishedAt": "2026-12-14T14:10:02+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Meilleur casque à réduction de bruit : lequel choisir en 2026 ?",
-      "url": "https://www.numerama.com/tech/315645-bose-qc-35-bw-px-les-meilleurs-casques-a-reduction-de-bruit-active.html",
-      "publishedAt": "2026-12-14T14:00:58+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Elon Musk va ériger un mur géant pour étouffer le vacarme de son data center, les riverains sont à bout",
-      "url": "https://www.presse-citron.net/elon-musk-va-eriger-un-mur-geant-pour-etouffer-le-vacarme-de-son-data-center-les-riverains-sont-a-bout/",
-      "publishedAt": "2026-12-14T14:00:13+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Podcast] Debrief S14 : des Bengals de caractère !",
-      "url": "https://touchdownactu.com/362582/podcast-debrief-s14-des-bengals-de-caractere/",
-      "publishedAt": "2026-12-14T14:00:02+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Une mise à jour défectueuse paralyse le stockage mondial d'Azure",
-      "url": "https://www.generation-nt.com/actualites/panne-stockage-azure-mondiale-2086033",
-      "publishedAt": "2026-12-14T13:55:01+00:00"
     }
   ]
 }
