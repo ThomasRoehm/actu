@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:30:49.817240+00:00",
+  "generatedAt": "2026-12-16T12:40:43.178054+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
+      "lastSuccessAt": "2026-12-16T12:40:43.178054+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "OpenAI retarde le lancement de son premier appareil IA",
+      "url": "https://www.clubic.com/actualite-644734-openai-retarde-le-lancement-de-son-premier-appareil-ia.html",
+      "publishedAt": "2026-12-16T12:37:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le prochain film Alien pourrait être réalisé par un Français (et c’est un excellent choix)",
+      "url": "https://www.journaldugeek.com/2026/12/16/le-prochain-film-alien-pourrait-etre-realise-par-un-francais-et-cest-un-excellent-choix/",
+      "publishedAt": "2026-12-16T12:32:47+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "« Une catastrophe liée à l’IA dans les six mois » : ce chef d’État annonce le pire et crée la stupeur en plein G20",
+      "url": "https://www.presse-citron.net/une-catastrophe-liee-a-lia-dans-les-six-mois-ce-chef-detat-annonce-le-pire-et-cree-la-stupeur-en-plein-g20/",
+      "publishedAt": "2026-12-16T12:30:24+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "GPT-6.3 Astra retrouve un code de téléphone 4 fois sur 5 sans voir l'écran",
@@ -158,6 +176,12 @@
       "title": "Disneyland Paris sort son court-métrage de Noël avec le robot Olaf en nous faisant le même coup que le loup d’Intermarché",
       "url": "https://www.journaldugeek.com/2026/12/16/disneyland-paris-sort-son-court-metrage-de-noel-avec-le-robot-olaf-en-nous-faisant-le-meme-coup-que-le-loup-dintermarche/",
       "publishedAt": "2026-12-16T12:09:53+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Votre TV est-elle réglée pour réussir ses tests ?",
+      "url": "https://korben.info/rtings-firmware-tv-triche.html",
+      "publishedAt": "2026-12-16T12:07:34+00:00"
     },
     {
       "source": "gnt",
@@ -3722,18 +3746,6 @@
       "title": "Xbox bannit des joueurs de GTA 6 à cause d'un succès que sa propre IA juge obscène",
       "url": "https://korben.info/xbox-bannit-des-joueurs-de-gta-6-a-cause-dun-succes-que-sa-propre-ia-juge-obscene.html",
       "publishedAt": "2026-12-14T12:44:16+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Fable : des images inédites du jeu viennent de tomber et c’est prometteur",
-      "url": "https://www.journaldugeek.com/2026/12/14/fable-des-images-inedites-du-jeu-viennent-de-tomber-et-cest-prometteur/",
-      "publishedAt": "2026-12-14T12:32:40+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Étude choc : la pollution du data centers Colossus 2 de SpaceX est telle qu'elle se voit depuis l'espace",
-      "url": "https://www.clubic.com/actualite-644272-etude-choc-la-pollution-du-data-centers-colossus-2-de-spacex-est-telle-qu-elle-se-voit-depuis-l-espace.html",
-      "publishedAt": "2026-12-14T12:31:00+00:00"
     }
   ]
 }
