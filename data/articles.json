@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:40:35.431687+00:00",
+  "generatedAt": "2026-12-16T13:50:44.575102+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:40:35.431687+00:00"
+      "lastSuccessAt": "2026-12-16T13:50:44.575102+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "SpaceX veut construire en 18 mois autant de centres de données que Google en 27 ans",
+      "url": "https://www.journaldugeek.com/2026/12/16/spacex-veut-construire-en-18-mois-autant-de-centres-de-donnees-que-google-en-27-ans/",
+      "publishedAt": "2026-12-16T13:43:24+00:00"
+    },
     {
       "source": "clubic",
       "title": "Noël approche : Amazon dévoile 30 idées-cadeaux tech à prix réduit, jusqu'à -67%",
@@ -3698,24 +3704,6 @@
       "title": "Une mise à jour défectueuse paralyse le stockage mondial d'Azure",
       "url": "https://www.generation-nt.com/actualites/panne-stockage-azure-mondiale-2086033",
       "publishedAt": "2026-12-14T13:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le hackintosh plus facile que jamais : macOS 27 fonctionne nativement sur un PC avec une puce Snapdragon",
-      "url": "https://www.clubic.com/actualite-644314-le-hackintosh-plus-facile-que-jamais-macos-27-fonctionne-nativement-sur-un-pc-avec-une-puce-snapdragon.html",
-      "publishedAt": "2026-12-14T13:50:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La Californie interdit à l'IA de licencier seule un salarié",
-      "url": "https://www.generation-nt.com/actualites/californie-interdit-ia-licencier-seule-2085980",
-      "publishedAt": "2026-12-14T13:45:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Voici la liste des 15 métiers les plus menacés d’ici 2032, selon le Forum économique mondial",
-      "url": "https://www.presse-citron.net/voici-la-liste-des-15-metiers-les-plus-menaces-dici-2032-selon-le-forum-economique-mondial/",
-      "publishedAt": "2026-12-14T13:42:35+00:00"
     }
   ]
 }
