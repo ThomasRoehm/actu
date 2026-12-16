@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:20:40.510879+00:00",
+  "generatedAt": "2026-12-16T12:30:49.817240+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
+      "lastSuccessAt": "2026-12-16T12:30:49.817240+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "GPT-6.3 Astra retrouve un code de téléphone 4 fois sur 5 sans voir l'écran",
+      "url": "https://www.mac4ever.com/ia/199713-gpt-6-3-astra-retrouve-un-code-de-telephone-4-fois-sur-5-sans-voir-l-ecran",
+      "publishedAt": "2026-12-16T12:28:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "IA : le chamboulement de l'emploi ne vient pas de licenciements massifs mais du gel des embauches",
+      "url": "https://www.clubic.com/actualite-644728-ia-le-chamboulement-de-l-emploi-ne-vient-pas-de-licenciements-massifs-mais-du-gel-des-embauches.html",
+      "publishedAt": "2026-12-16T12:21:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le Canada invite sa population à se préparer à des cyberattaques majeures",
+      "url": "https://www.generation-nt.com/actualites/canada-cyberattaque-securite-urgence-banques-2086207",
+      "publishedAt": "2026-12-16T12:20:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "Disneyland Paris sort son court-métrage de Noël avec le robot Olaf en nous faisant le même coup que le loup d’Intermarché",
       "url": "https://www.journaldugeek.com/2026/12/16/disneyland-paris-sort-son-court-metrage-de-noel-avec-le-robot-olaf-en-nous-faisant-le-meme-coup-que-le-loup-dintermarche/",
       "publishedAt": "2026-12-16T12:09:53+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Nvidia Shield TV 2 : des fichiers confirment un boîtier 4 Go sous Android 16",
+      "url": "https://www.generation-nt.com/actualites/nvidia-shield-tv-2-fichiers-boitier-4-go-android-16-2086136",
+      "publishedAt": "2026-12-16T12:05:01+00:00"
     },
     {
       "source": "macg",
@@ -911,7 +935,7 @@
     },
     {
       "source": "jdg",
-      "title": "Avengers Doomsday : pourquoi vous ne verrez pas toutes les scènes post-générique",
+      "title": "Avengers Doomsday : c’est officiel, vous ne verrez pas toutes les scènes post-générique",
       "url": "https://www.journaldugeek.com/2026/12/16/avengers-doomsday-vous-ne-verrez-peut-etre-pas-toutes-les-scenes-post-generique/",
       "publishedAt": "2026-12-16T07:12:57+00:00"
     },
@@ -3710,12 +3734,6 @@
       "title": "Étude choc : la pollution du data centers Colossus 2 de SpaceX est telle qu'elle se voit depuis l'espace",
       "url": "https://www.clubic.com/actualite-644272-etude-choc-la-pollution-du-data-centers-colossus-2-de-spacex-est-telle-qu-elle-se-voit-depuis-l-espace.html",
       "publishedAt": "2026-12-14T12:31:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Bon plan Fnac Noël : le pack Redmi Note 17 5G + écouteurs Buds 6 Play et coque tombe à 279 €",
-      "url": "https://www.generation-nt.com/actualites/xiaomi-redmi-note-17-smartphone-buds-6-play-ecouteurs-sans-fil-bluetooth-pas-cher-fnac-2086009",
-      "publishedAt": "2026-12-14T12:30:01+00:00"
     }
   ]
 }
