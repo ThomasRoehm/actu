@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:40:33.373768+00:00",
+  "generatedAt": "2026-12-16T15:50:36.513824+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
+      "lastSuccessAt": "2026-12-16T15:50:36.513824+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Faut-il acheter son iPhone maintenant ou attendre ? Le patron d’Apple donne un indice",
+      "url": "https://www.presse-citron.net/faut-il-acheter-son-iphone-maintenant-ou-attendre-le-patron-dapple-donne-un-indice/",
+      "publishedAt": "2026-12-16T15:45:50+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 est disponible : ces 3 changements valent vraiment le coup",
+      "url": "https://www.iphon.fr/post/ios-27-3-apple-mise-a-jour-urgence",
+      "publishedAt": "2026-12-16T15:45:41+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Noël approche et Amazon dévoile 30 idées-cadeaux tech à prix réduit, jusqu'à -67%",
+      "url": "https://www.clubic.com/bons-plans-644323-amazon-propose-30-idees-cadeaux-de-la-switch-2-au-kindle-colorsoft-jusqu-a--67-pour-noel.html",
+      "publishedAt": "2026-12-16T15:45:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Que sait-on du lien entre Dr Doom et Tony Stark après Avengers: Doomsday ?",
+      "url": "https://www.numerama.com/pop-culture/2402969-que-sait-on-du-lien-entre-dr-doom-et-tony-stark-apres-avengers-doomsday.html",
+      "publishedAt": "2026-12-16T15:44:38+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Secret Santa : une boule de Noël connectée à 20 euros !",
+      "url": "https://www.mac4ever.com/culture/199716-secret-santa-une-boule-de-noel-connectee-a-20-euros",
+      "publishedAt": "2026-12-16T15:44:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Après le Galaxy S27 Ultra, Samsung pourrait remplacer Qualcomm par ses propres puces sur toute la gamme",
@@ -145,6 +175,12 @@
       "source": "clubic",
       "title": "Ces infos cachées dans vos photos disent à n'importe qui où vous vivez : ce logiciel gratuit les efface",
       "url": "https://www.clubic.com/actualite-638812-attention-vos-photos-peuvent-reveler-ou-vous-habitez-ce-logiciel-gratuit-efface-leurs-donnees-cachees.html",
+      "publishedAt": "2026-12-16T15:40:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Apple passe un accord à 8,5 milliards de dollars avec Micron pour de la mémoire américaine",
+      "url": "https://www.macg.co/aapl/2026/12/apple-passe-un-accord-85-milliards-de-dollars-avec-micron-pour-de-la-memoire-americaine-313157",
       "publishedAt": "2026-12-16T15:40:00+00:00"
     },
     {
@@ -392,12 +428,6 @@
       "title": "SpaceX veut construire en 18 mois autant de centres de données que Google en 27 ans",
       "url": "https://www.journaldugeek.com/2026/12/16/spacex-veut-construire-en-18-mois-autant-de-centres-de-donnees-que-google-en-27-ans/",
       "publishedAt": "2026-12-16T13:43:24+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Noël approche : Amazon dévoile 30 idées-cadeaux tech à prix réduit, jusqu'à -67%",
-      "url": "https://www.clubic.com/bons-plans-644323-amazon-propose-30-idees-cadeaux-de-la-switch-2-au-kindle-colorsoft-jusqu-a--67-pour-noel.html",
-      "publishedAt": "2026-12-16T13:31:00+00:00"
     },
     {
       "source": "presse",
@@ -1511,7 +1541,7 @@
     },
     {
       "source": "jdg",
-      "title": "Critique Avengers Doomsday : la fin du monde pour Marvel ?",
+      "title": "Critique Avengers Doomsday : le pire de Marvel ?",
       "url": "https://www.journaldugeek.com/critique/critique-avengers-doomsday-il-fallait-un-miracle/",
       "publishedAt": "2026-12-15T23:01:55+00:00"
     },
@@ -3722,30 +3752,6 @@
       "title": "The Witcher 4 : pourquoi Lady Gaga est dans le jeu ?",
       "url": "https://www.journaldugeek.com/2026/12/14/the-witcher-4-pourquoi-lady-gaga-est-dans-le-jeu/",
       "publishedAt": "2026-12-14T15:51:58+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "MacBook Neo 2, MacBook Air M6 et MacBook Pro M7 : à quoi faut-il s’attendre en 2027 ?",
-      "url": "https://www.iphon.fr/post/macbook-neo-air-pro-rumeurs-apple-2027",
-      "publishedAt": "2026-12-14T15:45:26+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Caviar vend un Galaxy S26 Ultra en or massif 18 carats à 81 000 dollars",
-      "url": "https://www.generation-nt.com/actualites/caviar-galaxy-s26-ultra-or-massif-81000-dollars-2085989",
-      "publishedAt": "2026-12-14T15:45:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Croyez-le ou non, John Ternus utilise Siri AI à longueur de journée",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/croyez-le-ou-non-john-ternus-utilise-siri-ai-longueur-de-journee-313099",
-      "publishedAt": "2026-12-14T15:44:07+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "iPhone Air : Apple n'aurait pas prévu de 3e génération, faute de ventes à la hauteur",
-      "url": "https://www.clubic.com/actualite-644170-iphone-air-apple-n-aurait-pas-prevu-de-3e-generation-faute-de-ventes-a-la-hauteur.html",
-      "publishedAt": "2026-12-14T15:44:00+00:00"
     }
   ]
 }
