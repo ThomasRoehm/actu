@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:20:35.201328+00:00",
+  "generatedAt": "2026-12-16T15:30:52.831035+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:20:35.201328+00:00"
+      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "L'action Nvidia en PLS : nouvelles révélations explosives sur la vie privée du patron de Nvidia !",
+      "url": "https://www.generation-nt.com/actualites/nvidia-jensen-huang-liaison-ressortissantes-etrangeres-congres-2086218",
+      "publishedAt": "2026-12-16T15:25:01+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Dune 3 : mais au fait, il y a combien de planètes dans l’univers de Frank Herbert?",
+      "url": "https://www.journaldugeek.com/dossier/mais-au-fait-il-y-a-combien-de-planetes-dans-dune/",
+      "publishedAt": "2026-12-16T15:19:02+00:00"
+    },
     {
       "source": "clubic",
       "title": "Semi-conducteur : la Chine condamne pour espionnage un ingénieur sud-coréen à 8 ans de prison",
       "url": "https://www.clubic.com/actualite-644779-semi-conducteur-la-chine-condamne-pour-espionnage-un-ingenieur-sud-coreen-a-8-ans-de-prison.html",
       "publishedAt": "2026-12-16T15:19:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Samsung réduit sa production de Galaxy A de 26 millions d'unités en 2027",
+      "url": "https://www.generation-nt.com/actualites/samsung-reduit-production-galaxy-26-millions-unites-2027-2086141",
+      "publishedAt": "2026-12-16T15:15:02+00:00"
     },
     {
       "source": "basketusa",
@@ -158,6 +176,12 @@
       "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
       "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
       "publishedAt": "2026-12-16T15:07:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Apple Intelligence est disponible en Chine avec le renfort d'Alibaba",
+      "url": "https://www.generation-nt.com/actualites/apple-intelligence-chine-alibaba-qwen-2086222",
+      "publishedAt": "2026-12-16T15:05:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -659,7 +683,7 @@
     },
     {
       "source": "clubic",
-      "title": "Riemann, Beal, Poincaré : l'IA a bousculé les maths en 2026, et le plus dur commence en 2027",
+      "title": "L’hypothèse de Riemann, vieille de 167 ans, et d’autres énigmes : en 2026, OpenAI, Anthropic et Google se sont lancés dans une course aux maths",
       "url": "https://www.clubic.com/actualite-644719-riemann-beal-poincare-l-ia-a-bouscule-les-maths-en-2026-et-le-plus-dur-commence-en-2027.html",
       "publishedAt": "2026-12-16T11:05:00+00:00"
     },
@@ -3716,36 +3740,6 @@
       "title": "Des chercheurs fabriquent du ciment en 20 secondes au micro-ondes, au lieu d’une heure de four",
       "url": "https://www.journaldugeek.com/2026/12/14/des-chercheurs-fabriquent-du-ciment-en-20-secondes-au-micro-ondes-au-lieu-dune-heure-de-four/",
       "publishedAt": "2026-12-14T15:31:41+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jordan Poole et Trey Murphy III encore en rodage avec les Nets",
-      "url": "https://www.basketusa.com/news/971807/jordan-poole-et-trey-murphy-iii-encore-en-rodage-avec-les-nets/",
-      "publishedAt": "2026-12-14T15:30:02+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Comment le réseau électrique britannique a frôlé le black-out face aux hackers russes",
-      "url": "https://www.generation-nt.com/actualites/londres-accuse-moscou-cyberattaque-energie-2086034",
-      "publishedAt": "2026-12-14T15:25:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Journée mouvementée chez Microsoft : l’entreprise reconnaît un problème réseau sur Microsoft 365 après une journée de signalements",
-      "url": "https://www.numerama.com/cyberguerre/2401423-journee-mouvementee-chez-microsoft-lentreprise-reconnait-un-probleme-reseau-sur-microsoft-365-apres-une-journee-de-signalements.html",
-      "publishedAt": "2026-12-14T15:22:41+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "iLovePDF victime d’un piratage : voici les données concernées et ce qu’il faut surveiller",
-      "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html",
-      "publishedAt": "2026-12-14T15:22:19+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "John Ternus dévoile sa vision de l’IA pour Apple",
-      "url": "https://www.mac4ever.com/ia/199666-john-ternus-devoile-sa-vision-de-l-ia-pour-apple",
-      "publishedAt": "2026-12-14T15:21:00+00:00"
     }
   ]
 }
