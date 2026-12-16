@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:30:52.831035+00:00",
+  "generatedAt": "2026-12-16T15:40:33.373768+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:30:52.831035+00:00"
+      "lastSuccessAt": "2026-12-16T15:40:33.373768+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Après le Galaxy S27 Ultra, Samsung pourrait remplacer Qualcomm par ses propres puces sur toute la gamme",
+      "url": "https://www.clubic.com/actualite-644776-apres-le-galaxy-s27-ultra-samsung-pourrait-remplacer-qualcomm-par-ses-propres-puces-sur-toute-la-gamme.html",
+      "publishedAt": "2026-12-16T15:40:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ces infos cachées dans vos photos disent à n'importe qui où vous vivez : ce logiciel gratuit les efface",
+      "url": "https://www.clubic.com/actualite-638812-attention-vos-photos-peuvent-reveler-ou-vous-habitez-ce-logiciel-gratuit-efface-leurs-donnees-cachees.html",
+      "publishedAt": "2026-12-16T15:40:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le jeu Halo va arriver en film live mais ce n’est absolument pas ce que vous croyez !",
+      "url": "https://www.journaldugeek.com/2026/12/16/le-jeu-halo-va-arriver-en-film-live-mais-ce-nest-absolument-pas-ce-que-vous-croyez/",
+      "publishedAt": "2026-12-16T15:30:50+00:00"
+    },
     {
       "source": "gnt",
       "title": "L'action Nvidia en PLS : nouvelles révélations explosives sur la vie privée du patron de Nvidia !",
@@ -1270,12 +1288,6 @@
       "publishedAt": "2026-12-16T07:30:53+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les expulsions de Nikola Jokic et Ja Morant animent un triste Blazers – Nuggets",
-      "url": "https://www.basketusa.com/news/972417/les-expulsions-de-nikola-jokic-et-ja-morant-animent-un-triste-blazers-nuggets/",
-      "publishedAt": "2026-12-16T07:30:28+00:00"
-    },
-    {
       "source": "clubic",
       "title": "Vous partez en Thaïlande ? L’eSIM Ubigi vous offre 500 Mo pour voyager connecté",
       "url": "https://www.clubic.com/actualite-642364-vous-partez-en-thailande-l-esim-ubigi-vous-offre-500-mo-pour-voyager-connecte.html",
@@ -1376,6 +1388,12 @@
       "title": "Compte ouvert en 10 minutes, IA, crédit immo en 2 heures : BNP Paribas et Hello bank! musclent leurs applis pour vous faire oublier Revolut",
       "url": "https://www.presse-citron.net/compte-ouvert-en-10-minutes-ia-credit-immo-en-2-heures-bnp-paribas-et-hello-bank-musclent-leurs-applis-pour-vous-faire-oublier-revolut/",
       "publishedAt": "2026-12-16T06:31:39+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les expulsions de Nikola Jokic et Ja Morant animent un triste Blazers – Nuggets",
+      "url": "https://www.basketusa.com/news/972417/les-expulsions-de-nikola-jokic-et-ja-morant-animent-un-triste-blazers-nuggets/",
+      "publishedAt": "2026-12-16T06:30:28+00:00"
     },
     {
       "source": "gnt",
@@ -3728,18 +3746,6 @@
       "title": "iPhone Air : Apple n'aurait pas prévu de 3e génération, faute de ventes à la hauteur",
       "url": "https://www.clubic.com/actualite-644170-iphone-air-apple-n-aurait-pas-prevu-de-3e-generation-faute-de-ventes-a-la-hauteur.html",
       "publishedAt": "2026-12-14T15:44:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "James Cameron sort du licence après l’annonce de son arrivée chez Skydance",
-      "url": "https://www.journaldugeek.com/2026/12/14/james-cameron-sort-du-licence-apres-lannonce-de-son-arrivee-chez-skydance/",
-      "publishedAt": "2026-12-14T15:37:14+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Des chercheurs fabriquent du ciment en 20 secondes au micro-ondes, au lieu d’une heure de four",
-      "url": "https://www.journaldugeek.com/2026/12/14/des-chercheurs-fabriquent-du-ciment-en-20-secondes-au-micro-ondes-au-lieu-dune-heure-de-four/",
-      "publishedAt": "2026-12-14T15:31:41+00:00"
     }
   ]
 }
