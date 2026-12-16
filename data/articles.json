@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:01:03.186519+00:00",
+  "generatedAt": "2026-12-16T12:10:32.903620+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:01:03.186519+00:00"
+      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Une nouvelle version pour PureDarwin, le système open source qui reprend le noyau d'Apple",
+      "url": "https://www.macg.co/macos/2026/12/une-nouvelle-version-pour-puredarwin-le-systeme-open-source-qui-reprend-le-noyau-dapple-313149",
+      "publishedAt": "2026-12-16T12:05:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "iOS 27.3 : Apple déploie une mise à jour de plus de 20 Go, mais l’Europe reste sur sa faim",
+      "url": "https://www.journaldugeek.com/2026/12/16/ios-27-3-apple-deploie-une-mise-a-jour-de-plus-de-20-go-mais-leurope-reste-sur-sa-faim/",
+      "publishedAt": "2026-12-16T12:03:06+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ces écouteurs Samsung Galaxy Buds 3 Pro passent à 103,28€ chez AliExpress",
+      "url": "https://www.clubic.com/bons-plans-644554-ces-ecouteurs-samsung-galaxy-buds-3-pro-passent-a-103-28-chez-aliexpress.html",
+      "publishedAt": "2026-12-16T12:03:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "IA : les Etats-Unis et la Chine nouent un accord historique sur les puces, la France et l’UE grands perdants",
+      "url": "https://www.presse-citron.net/ia-les-etats-unis-et-la-chine-nouent-un-accord-historique-sur-les-puces-la-france-et-lue-grands-perdants/",
+      "publishedAt": "2026-12-16T12:00:15+00:00"
+    },
     {
       "source": "clubic",
       "title": "Surfshark ouvre le code de Dausos, son protocole VPN post-quantique",
@@ -158,6 +182,12 @@
       "title": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35 ans",
       "url": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html",
       "publishedAt": "2026-12-16T11:45:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Grâce à son père, Jabari Smith Jr. a accepté son rôle à Houston",
+      "url": "https://www.basketusa.com/news/972476/grace-a-son-pere-jabari-smith-jr-a-accepte-son-role-a-houston/",
+      "publishedAt": "2026-12-16T11:43:38+00:00"
     },
     {
       "source": "clubic",
@@ -3686,42 +3716,6 @@
       "title": "Apple Plans active discrètement le survol Flyover 3D de Calais",
       "url": "https://www.mac4ever.com/web/199663-apple-plans-active-discretement-le-survol-flyover-3d-de-calais",
       "publishedAt": "2026-12-14T12:20:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le porte-avions chinois Fujian active sa troisième catapulte électromagnétique",
-      "url": "https://www.generation-nt.com/actualites/fujian-troisieme-catapulte-electromagnetique-2086029",
-      "publishedAt": "2026-12-14T12:10:02+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Maxime Raynaud et Darius Acuff Jr, les prémices d’un beau duo",
-      "url": "https://www.basketusa.com/news/971823/maxime-raynaud-peaufine-ses-automatismes-avec-darius-acuff-jr/",
-      "publishedAt": "2026-12-14T12:06:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cette montre de running Garmin Forerunner 165 coûte 137,89€ à moins de deux semaines de Noël",
-      "url": "https://www.clubic.com/bons-plans-644236-cette-montre-de-running-garmin-forerunner-165-coute-137-89-chez-aliexpress-a-moins-de-deux-semaines-de-noel.html",
-      "publishedAt": "2026-12-14T12:06:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Les clés sous le paillasson : il lâche son IA sur des centaines de firmwares d’écrans (Samsung, LG, ASUS…) et trouve de quoi intercepter Netflix via son câble HDMI",
-      "url": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html",
-      "publishedAt": "2026-12-14T12:05:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avant Avengers Doomsday, ces scènes post-crédits annoncent déjà les enjeux du film",
-      "url": "https://www.journaldugeek.com/dossier/voici-les-scenes-post-credits-a-voir-ou-revoir-absolument-avant-avengers-doomsday/",
-      "publishedAt": "2026-12-14T12:04:08+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "NOVA, la chanteuse qui n’existe pas et qui affole les compteurs sur X",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/nova-la-chanteuse-qui-nexiste-pas-et-qui-affole-les-compteurs-sur-x-313083",
-      "publishedAt": "2026-12-14T12:02:00+00:00"
     }
   ]
 }
