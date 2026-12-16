@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:30:54.379819+00:00",
+  "generatedAt": "2026-12-16T16:40:34.442653+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T16:30:54.379819+00:00"
+      "lastSuccessAt": "2026-12-16T16:40:34.442653+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Face à la pénurie de mémoire, Apple signe un accord de 8,5 milliards de dollars avec Micron",
+      "url": "https://www.mac4ever.com/divers/199722-face-a-la-penurie-de-memoire-apple-signe-un-accord-de-8-5-milliards-de-dollars-avec-micron",
+      "publishedAt": "2026-12-16T16:37:55+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Après la RAM, les SSD, les disques durs et d'autres, la crise touche aussi les circuits imprimés",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/apres-la-ram-les-ssd-les-disques-durs-et-dautres-la-crise-touche-aussi-les-circuits-imprimes-313159",
+      "publishedAt": "2026-12-16T16:33:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Usurpation d'identité : voici les 8 formes de fraude à connaître pour mieux se protéger",
       "url": "https://www.clubic.com/actualite-643012-usurpation-d-identite-voici-les-8-formes-de-fraude-a-connaitre-pour-mieux-se-proteger.html",
       "publishedAt": "2026-12-16T16:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le Seigneur des Anneaux Legolas, et si le trailer avait déjà spoilé l’histoire du jeu ?",
+      "url": "https://www.journaldugeek.com/2026/12/16/le-seigneur-des-anneaux-legolas-et-si-le-trailer-avait-deja-spoile-lhistoire-du-jeu/",
+      "publishedAt": "2026-12-16T16:26:29+00:00"
     },
     {
       "source": "clubic",
@@ -3710,24 +3728,6 @@
       "title": "ChatGPT ouvre l'accès à 200 000 médecins et aux bilans sanguins en ligne",
       "url": "https://www.generation-nt.com/actualites/chatgpt-acces-200000-medecins-bilans-sanguins-2086001",
       "publishedAt": "2026-12-14T16:45:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "SpaceX érige un mur géant pour réduire les nuisances de son data center",
-      "url": "https://www.generation-nt.com/actualites/spacex-data-center-mur-colossus-nuisance-sonore-elon-musk-2086046",
-      "publishedAt": "2026-12-14T16:35:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "LOA et LLD voiture électrique : les meilleures offres de leasing auto du moment",
-      "url": "https://www.numerama.com/vroom/1048900-quelles-sont-les-meilleures-voitures-electriques-a-louer-a-partir-de-100-e-par-mois.html",
-      "publishedAt": "2026-12-14T16:33:13+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "La NASA vient de révéler de nouveaux détails surprenants sur l’immense « bouclier » qui protège notre Système solaire",
-      "url": "https://www.journaldugeek.com/2026/12/14/nasa-reveler-nouveaux-details-surprenants-limmense-bouclier-protege-systeme-solaire/",
-      "publishedAt": "2026-12-14T16:32:38+00:00"
     }
   ]
 }
