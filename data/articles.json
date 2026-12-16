@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:10:32.903620+00:00",
+  "generatedAt": "2026-12-16T12:20:40.510879+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T12:10:32.903620+00:00"
+      "lastSuccessAt": "2026-12-16T12:20:40.510879+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Disneyland Paris sort son court-métrage de Noël avec le robot Olaf en nous faisant le même coup que le loup d’Intermarché",
+      "url": "https://www.journaldugeek.com/2026/12/16/disneyland-paris-sort-son-court-metrage-de-noel-avec-le-robot-olaf-en-nous-faisant-le-meme-coup-que-le-loup-dintermarche/",
+      "publishedAt": "2026-12-16T12:09:53+00:00"
+    },
     {
       "source": "macg",
       "title": "Une nouvelle version pour PureDarwin, le système open source qui reprend le noyau d'Apple",
       "url": "https://www.macg.co/macos/2026/12/une-nouvelle-version-pour-puredarwin-le-systeme-open-source-qui-reprend-le-noyau-dapple-313149",
       "publishedAt": "2026-12-16T12:05:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Écarté du cinq des Cavs, Peyton Watson met son ego de côté",
+      "url": "https://www.basketusa.com/news/972510/ecarte-du-cinq-des-cavs-peyton-watson-met-son-ego-de-cote/",
+      "publishedAt": "2026-12-16T12:04:16+00:00"
     },
     {
       "source": "jdg",
@@ -689,7 +701,7 @@
     },
     {
       "source": "numerama",
-      "title": "Usine de Melfi à l’arrêt pour 2 mois : le pire timing pour DS et Lancia",
+      "title": "Le pire timing pour DS et Lancia : l’usine de Melfi à l’arrêt pour 2 mois",
       "url": "https://www.numerama.com/vroom/2402591-usine-de-melfi-a-larret-pour-2-mois-le-pire-timing-pour-ds-et-lancia.html",
       "publishedAt": "2026-12-16T08:32:46+00:00"
     },
@@ -3704,18 +3716,6 @@
       "title": "Bon plan Fnac Noël : le pack Redmi Note 17 5G + écouteurs Buds 6 Play et coque tombe à 279 €",
       "url": "https://www.generation-nt.com/actualites/xiaomi-redmi-note-17-smartphone-buds-6-play-ecouteurs-sans-fil-bluetooth-pas-cher-fnac-2086009",
       "publishedAt": "2026-12-14T12:30:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "OpenAI fait face à un net ralentissement de sa croissance",
-      "url": "https://www.generation-nt.com/actualites/openai-resultats-financiers-ralentissement-croissance-revenus-2086027",
-      "publishedAt": "2026-12-14T12:20:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple Plans active discrètement le survol Flyover 3D de Calais",
-      "url": "https://www.mac4ever.com/web/199663-apple-plans-active-discretement-le-survol-flyover-3d-de-calais",
-      "publishedAt": "2026-12-14T12:20:00+00:00"
     }
   ]
 }
