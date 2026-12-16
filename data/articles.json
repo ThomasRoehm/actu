@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:50:33.860928+00:00",
+  "generatedAt": "2026-12-16T09:01:08.612383+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-16T08:40:32.153620+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,57 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T08:50:33.860928+00:00"
+      "lastSuccessAt": "2026-12-16T09:01:08.612383+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Dans la bêta 1 d'iOS 27.4, Apple fait discuter la recherche d'Apple Music et de l'App Store, calquée sur Siri AI",
+      "url": "https://www.clubic.com/actualite-644680-dans-la-beta-1-d-ios-27-4-apple-fait-discuter-la-recherche-d-apple-music-et-de-l-app-store-calquee-sur-siri-ai.html",
+      "publishedAt": "2026-12-16T09:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Windows 11 va définitivement tirer un trait sur le BIOS hérité",
+      "url": "https://www.clubic.com/actualite-644707-windows-11-va-definitivement-tirer-un-trait-sur-le-bios-herite.html",
+      "publishedAt": "2026-12-16T08:56:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Après Hisense, LG ajoute une quatrième couleur au rétroéclairage de ses téléviseurs RGB",
+      "url": "https://www.clubic.com/actualite-644704-apres-hisense-lg-ajoute-une-quatrieme-couleur-au-retroeclairage-de-ses-televiseurs-rgb.html",
+      "publishedAt": "2026-12-16T08:55:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Économisez sur Microsoft 365 : Office 365 Famille à seulement 16,50 € par personne chez Godeal24",
+      "url": "https://www.mac4ever.com/mac/199670-economisez-sur-microsoft-365-office-365-famille-a-seulement-16-50-par-personne-chez-godeal24",
+      "publishedAt": "2026-12-16T08:53:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
+      "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
+      "publishedAt": "2026-12-16T08:51:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Antigravity : Google corrige le bug qui sature les SSD en écriture",
+      "url": "https://www.generation-nt.com/actualites/antigravity-google-corrige-bug-ssd-2086139",
+      "publishedAt": "2026-12-16T08:45:01+00:00"
+    },
     {
       "source": "macg",
       "title": "Les firmwares modifiés à l’aide de l’IA inquiètent les fabricants d’appareils photo",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/les-firmwares-modifies-laide-de-lia-inquietent-les-fabricants-dappareils-photo-313135",
       "publishedAt": "2026-12-16T08:44:37+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Entre Nikola Jokic et Ja Morant, une ruade met le feu aux poudres",
+      "url": "https://www.basketusa.com/news/972519/entre-nikola-jokic-et-ja-morant-une-ruade-met-le-feu-aux-poudres/",
+      "publishedAt": "2026-12-16T08:43:25+00:00"
     },
     {
       "source": "clubic",
@@ -3680,12 +3722,6 @@
       "title": "Aday Mara a déjà la confiance de Shai Gilgeous-Alexander",
       "url": "https://www.basketusa.com/news/971831/aday-mara-a-deja-gagne-la-confiance-de-shai-gilgeous-alexander/",
       "publishedAt": "2026-12-14T09:03:03+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "“L’IA peut soigner des maladies” : le patron d’Anthropic promet d’importantes découvertes à venir et révèle comment Claude est déjà utilisé par l’industrie pharmaceutique",
-      "url": "https://www.presse-citron.net/ia-soigner-maladies-anthropic-claude-industrie-pharmaceutique/",
-      "publishedAt": "2026-12-14T09:00:14+00:00"
     }
   ]
 }
