@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:01:06.963967+00:00",
+  "generatedAt": "2026-12-16T15:10:33.614709+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "numerama",
@@ -30,9 +30,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/numerama.png",
-      "ok": false,
-      "error": "The read operation timed out",
-      "lastSuccessAt": "2026-12-16T14:50:33.251275+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T15:01:06.963967+00:00"
+      "lastSuccessAt": "2026-12-16T15:10:33.614709+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
+      "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
+      "publishedAt": "2026-12-16T15:07:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Les apps des lecteurs du jour : Blockworth, Zampa, Arti et Screen Translate",
+      "url": "https://www.mac4ever.com/divers/199721-les-apps-des-lecteurs-du-jour-blockworth-zampa-arti-et-screen-translate",
+      "publishedAt": "2026-12-16T15:05:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cette tablette Xiaomi Pad 7 256 Go était à 202,35€ en novembre : elle est à 295,07€ chez AliExpress",
+      "url": "https://www.clubic.com/bons-plans-644548-cette-tablette-xiaomi-pad-7-256-go-etait-a-202-35-en-novembre-elle-est-a-295-07-chez-aliexpress.html",
+      "publishedAt": "2026-12-16T15:01:00+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Cacher l'écran de votre iPhone suffit-il encore ? GPT-6.3 Astra a deviné des codes juste en observant le pouce",
       "url": "https://www.clubic.com/actualite-644758-cacher-l-ecran-de-votre-iphone-suffit-il-encore-gpt-6-3-astra-a-devine-des-codes-juste-en-observant-le-pouce.html",
       "publishedAt": "2026-12-16T14:58:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Les Hackintosh ARM s'améliorent et s'approchent d'une puce M2 Pro",
+      "url": "https://www.macg.co/materiel/2026/12/les-hackintosh-arm-sameliorent-et-sapprochent-dune-puce-m2-pro-313155",
+      "publishedAt": "2026-12-16T14:56:00+00:00"
     },
     {
       "source": "gnt",
@@ -1354,6 +1378,12 @@
       "publishedAt": "2026-12-16T06:11:38+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Et si Anthony Davis retrouvait… LeBron James aux Sixers ?!",
+      "url": "https://www.basketusa.com/news/972395/et-si-anthony-davis-retrouvait-lebron-james-a-philadelphie/",
+      "publishedAt": "2026-12-16T06:09:54+00:00"
+    },
+    {
       "source": "tda",
       "title": "Bucky Irving à la retraite ? Les 10 infos NFL de mercredi",
       "url": "https://touchdownactu.com/362646/bucky-irving-sur-le-point-de-prendre-sa-retraite-les-10-infos-nfl-de-mercredi/",
@@ -1406,12 +1436,6 @@
       "title": "Victor Wembanyama plante 15 points de suite pour sauver les Spurs !",
       "url": "https://www.basketusa.com/news/972412/victor-wembanyama-plante-15-points-de-suite-pour-repousser-les-cavaliers/",
       "publishedAt": "2026-12-16T05:10:28+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Et si Anthony Davis retrouvait… LeBron James aux Sixers ?!",
-      "url": "https://www.basketusa.com/news/972395/et-si-anthony-davis-retrouvait-lebron-james-a-philadelphie/",
-      "publishedAt": "2026-12-16T05:09:54+00:00"
     },
     {
       "source": "jdg",
@@ -1862,12 +1886,6 @@
       "title": "BMW M3 électrique : après 40 ans de légende thermique, la sportive passe à quatre moteurs et 850 chevaux dès le 6 janvier 2027",
       "url": "https://www.clubic.com/actualite-644536-bmw-m3-electrique-apres-40-ans-de-legende-thermique-la-sportive-passe-a-quatre-moteurs-et-850-chevaux-des-le-6-janvier-2027.html",
       "publishedAt": "2026-12-15T15:39:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
-      "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
-      "publishedAt": "2026-12-15T15:38:00+00:00"
     },
     {
       "source": "jdg",
@@ -3716,12 +3734,6 @@
       "title": "Fini Uber Eats ? Ce robot livre vos repas sans frais en roulant à 40 km/h",
       "url": "https://www.generation-nt.com/actualites/fin-uber-eats-robot-livre-repas-sans-frais-40-kmh-2085993",
       "publishedAt": "2026-12-14T15:15:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Noël 2026 : voici les dernières dates pour commander sur Amazon, Cdiscount, ou envoyer un colis",
-      "url": "https://www.journaldugeek.com/2026/12/14/noel-2026-voici-les-dernieres-dates-pour-commander-sur-amazon-cdiscount-ou-envoyer-un-colis/",
-      "publishedAt": "2026-12-14T15:03:24+00:00"
     }
   ]
 }
