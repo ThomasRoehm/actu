@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:30:51.610711+00:00",
+  "generatedAt": "2026-12-16T07:40:33.376225+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
+      "lastSuccessAt": "2026-12-16T07:40:33.376225+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Google lance sa nouvelle IA musicale : Lyria 4 peut traduire les paroles, changer le genre ou créer un morceau complet à partir d’une mélodie",
+      "url": "https://www.presse-citron.net/google-ia-musicale-lyria-4-creer-morceau-complet/",
+      "publishedAt": "2026-12-16T07:30:53+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les expulsions de Nikola Jokic et Ja Morant animent un triste Blazers – Nuggets",
+      "url": "https://www.basketusa.com/news/972417/les-expulsions-de-nikola-jokic-et-ja-morant-animent-un-triste-blazers-nuggets/",
+      "publishedAt": "2026-12-16T07:30:28+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vous partez en Thaïlande ? L’eSIM Ubigi vous offre 500 Mo pour voyager connecté",
@@ -3632,18 +3644,6 @@
       "title": "Alerte sur Model 7 : Anthropic tire la sonnette d'alarme",
       "url": "https://www.generation-nt.com/actualites/anthropic-model-7-ia-seuil-alerte-2086021",
       "publishedAt": "2026-12-14T07:43:25+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’UE signe un accord historique pour la création de l’euro numérique",
-      "url": "https://www.journaldugeek.com/2026/12/14/lue-signe-un-accord-historique-pour-la-creation-de-leuro-numerique/",
-      "publishedAt": "2026-12-14T07:33:24+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Fusion nucléaire : la France vient de battre un record mondial en maintenant du plasma à 40 millions de degrés pendant près de 39 minutes",
-      "url": "https://www.presse-citron.net/fusion-nucleaire-france-battre-record-mondial-maintenant-plasma-40-millions-degres-pendant-39-minutes/",
-      "publishedAt": "2026-12-14T07:31:50+00:00"
     }
   ]
 }
