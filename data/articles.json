@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T13:20:35.949090+00:00",
+  "generatedAt": "2026-12-16T13:30:51.124939+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T13:20:35.949090+00:00"
+      "lastSuccessAt": "2026-12-16T13:30:51.124939+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Excédé par le silence d’Apple, un chercheur lâche « hotd0g » dans la nature, une faille d’iOS que personne n’a encore corrigée",
+      "url": "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
+      "publishedAt": "2026-12-16T13:26:42+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Avec le PSR, les banques devront indemniser les victimes de faux conseillers d'ici 2028",
+      "url": "https://www.generation-nt.com/actualites/banques-indemnisation-arnaques-conseillers-europe-2086217",
+      "publishedAt": "2026-12-16T13:25:01+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Bug SSD Micron : des disques professionnels tombent à 1 Mo/s après 7 ans",
+      "url": "https://www.generation-nt.com/actualites/bug-ssd-micron-disques-professionnels-1-mo-7-ans-2086147",
+      "publishedAt": "2026-12-16T13:15:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Geardox - L'émulateur DOS qui reconnaît les jeux pour utiliser la bonne config",
+      "url": "https://korben.info/geardox-emulateur-dos.html",
+      "publishedAt": "2026-12-16T13:14:59+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Pour Noël, Apple veut vous apprendre (gratuitement) à utiliser Final Cut Pro et Logic Pro",
@@ -158,6 +182,12 @@
       "title": "Cyberattaque chez Cdiscount : des mots de passe de clients ont pu être volés",
       "url": "https://www.journaldugeek.com/2026/12/16/cyberattaque-chez-cdiscount-des-mots-de-passe-de-clients-ont-pu-etre-voles/",
       "publishedAt": "2026-12-16T13:02:02+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Une faille zero-day d'évasion de sandbox secoue iOS après des mois d'attente",
+      "url": "https://www.generation-nt.com/actualites/apple-faille-zero-day-ios-hotd0g-securite-2086216",
+      "publishedAt": "2026-12-16T13:00:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3686,24 +3716,6 @@
       "title": "Norton VPN réinvente le split tunneling avec une fonction qui change de pays toute seule",
       "url": "https://www.iphon.fr/post/norton-vpn-reinvente-le-split-tunneling-avec-une-fonction-qui-change-de-pays-toute-seule",
       "publishedAt": "2026-12-14T13:31:05+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Wall Street prépare sa bascule vers les actifs tokenisés pour fin 2027",
-      "url": "https://www.generation-nt.com/actualites/bitwise-hunter-horsley-wall-street-tokenisation-2027-blockchain-2086030",
-      "publishedAt": "2026-12-14T13:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Scottie Barnes découvre la vie de Shai Gilgeous-Alexander",
-      "url": "https://www.basketusa.com/news/971878/scottie-barnes-decouvre-la-vie-de-shai-gilgeous-alexander/",
-      "publishedAt": "2026-12-14T13:27:22+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Mac, iPhone, iPad : un calendrier de sorties bien chargé pour Apple en 2027 !",
-      "url": "https://www.mac4ever.com/mac/199661-mac-iphone-ipad-un-calendrier-de-sorties-bien-charge-pour-apple-en-2027",
-      "publishedAt": "2026-12-14T13:26:55+00:00"
     }
   ]
 }
