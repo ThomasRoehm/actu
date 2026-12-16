@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:40:43.314573+00:00",
+  "generatedAt": "2026-12-16T10:50:34.256962+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-16T10:30:49.468723+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-16T10:30:49.468723+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T10:40:43.314573+00:00"
+      "lastSuccessAt": "2026-12-16T10:50:34.256962+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Google a analysé 60 millions d'échanges avec l'IA : les jeunes adultes l'adoptent deux fois plus que les 45-64 ans",
+      "url": "https://www.clubic.com/actualite-644623-google-a-analyse-60-millions-d-echanges-avec-l-ia-les-jeunes-adultes-l-adoptent-deux-fois-plus-que-les-45-64-ans.html",
+      "publishedAt": "2026-12-16T10:43:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "En promo, ce mini chargeur USB-C de 65 W charge 2 appareils en même temps",
+      "url": "https://www.iphon.fr/post/en-promo-mini-chargeur-usb-c-65-w-charge-2-appareils-meme-temps",
+      "publishedAt": "2026-12-16T10:41:56+00:00"
+    },
     {
       "source": "presse",
       "title": "Autos : la vignette devient obligatoire pour toutes les voitures en 2027",
       "url": "https://www.presse-citron.net/autos-la-vignette-devient-obligatoire-pour-toutes-les-voitures-en-2027/",
       "publishedAt": "2026-12-16T10:38:30+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "IA : quand la pollution des centres de données devient visible depuis l’espace",
+      "url": "https://www.mac4ever.com/ia/199708-ia-quand-la-pollution-des-centres-de-donnees-devient-visible-depuis-l-espace",
+      "publishedAt": "2026-12-16T10:37:00+00:00"
     },
     {
       "source": "gnt",
@@ -355,6 +373,12 @@
       "source": "basketusa",
       "title": "Kenny Atkinson : « Victor Wembanyama est un cauchemar à défendre »",
       "url": "https://www.basketusa.com/news/972462/kenny-atkinson-victor-wembanyama-est-un-cauchemar-a-defendre/",
+      "publishedAt": "2026-12-16T09:30:02+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Le Journal des Rookies] S14 : Jacob Rodriguez, le cauchemar des stars",
+      "url": "https://touchdownactu.com/362631/le-journal-des-rookies-s14-jacob-rodriguez-le-cauchemar-des-stars/",
       "publishedAt": "2026-12-16T09:30:02+00:00"
     },
     {
@@ -676,6 +700,12 @@
       "publishedAt": "2026-12-16T07:20:01+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Victor Wembanyama, le plaisir de trouver des solutions",
+      "url": "https://www.basketusa.com/news/972428/le-mvp-de-la-nuit-victor-wembanyama-le-plaisir-de-trouver-des-solutions/",
+      "publishedAt": "2026-12-16T07:19:18+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Le AirFryer Ninja Dual Zone MAX passe de 229,99 € à 149,99 € chez Amazon, soit -35%",
       "url": "https://www.clubic.com/bons-plans-644482-le-airfryer-ninja-dual-zone-max-passe-de-229-99-a-149-99-chez-amazon-soit--35.html",
@@ -788,12 +818,6 @@
       "title": "Google réplique à ChatGPT : Gemini peut désormais contrôler gratuitement votre Mac !",
       "url": "https://www.mac4ever.com/ia/199703-google-replique-a-chatgpt-gemini-peut-desormais-controler-gratuitement-votre-mac",
       "publishedAt": "2026-12-16T06:21:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Victor Wembanyama, le plaisir de trouver des solutions",
-      "url": "https://www.basketusa.com/news/972428/le-mvp-de-la-nuit-victor-wembanyama-le-plaisir-de-trouver-des-solutions/",
-      "publishedAt": "2026-12-16T06:19:18+00:00"
     },
     {
       "source": "clubic",
@@ -3710,12 +3734,6 @@
       "title": "ChatGPT devient soudainement très intéressant après cette mise à jour : GPT-6.3 Astra est là et propose un énorme avantage",
       "url": "https://www.presse-citron.net/chatgpt-mise-a-jour-gpt-6-3-astra-avantage/",
       "publishedAt": "2026-12-14T10:54:37+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon affiche la caméra Blink Mini 2K+ à 19,99€ au lieu de 44,99€, soit 56% de remise",
-      "url": "https://www.clubic.com/bons-plans-644230-amazon-affiche-la-camera-blink-mini-2k-a-19-99-au-lieu-de-44-99-soit-56-de-remise.html",
-      "publishedAt": "2026-12-14T10:45:00+00:00"
     }
   ]
 }
