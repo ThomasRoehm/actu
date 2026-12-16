@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:20:40.325976+00:00",
+  "generatedAt": "2026-12-16T07:30:51.610711+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T07:20:40.325976+00:00"
+      "lastSuccessAt": "2026-12-16T07:30:51.610711+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Vous partez en Thaïlande ? L’eSIM Ubigi vous offre 500 Mo pour voyager connecté",
+      "url": "https://www.clubic.com/actualite-642364-vous-partez-en-thailande-l-esim-ubigi-vous-offre-500-mo-pour-voyager-connecte.html",
+      "publishedAt": "2026-12-16T07:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Si vous n’allez pas voir Avengers: Doomsday en Infinity Vision, alors vous ne verrez pas tout",
+      "url": "https://www.numerama.com/pop-culture/2402571-si-vous-nallez-pas-voir-avengers-doomsday-en-infinity-vision-alors-vous-ne-verrez-pas-tout.html",
+      "publishedAt": "2026-12-16T07:21:14+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Renault promet des véhicules avec une conduite hautement assistée avant 2030",
+      "url": "https://www.generation-nt.com/actualites/renault-conduite-assistee-strategie-francois-provost-2086165",
+      "publishedAt": "2026-12-16T07:20:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Victor Wembanyama, le plaisir de trouver des solutions",
+      "url": "https://www.basketusa.com/news/972428/le-mvp-de-la-nuit-victor-wembanyama-le-plaisir-de-trouver-des-solutions/",
+      "publishedAt": "2026-12-16T07:19:18+00:00"
+    },
     {
       "source": "clubic",
       "title": "Le AirFryer Ninja Dual Zone MAX passe de 229,99 € à 149,99 € chez Amazon, soit -35%",
@@ -3620,24 +3644,6 @@
       "title": "Fusion nucléaire : la France vient de battre un record mondial en maintenant du plasma à 40 millions de degrés pendant près de 39 minutes",
       "url": "https://www.presse-citron.net/fusion-nucleaire-france-battre-record-mondial-maintenant-plasma-40-millions-degres-pendant-39-minutes/",
       "publishedAt": "2026-12-14T07:31:50+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Deux nouveaux Apple Pencil (et trois nouveaux iPad) en approche !",
-      "url": "https://www.mac4ever.com/ipad/199652-deux-nouveaux-apple-pencil-et-trois-nouveaux-ipad-en-approche",
-      "publishedAt": "2026-12-14T07:29:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Geralt sera-t-il jouable dans the Witcher 4 ?",
-      "url": "https://www.numerama.com/pop-culture/2400759-geralt-sera-t-il-jouable-dans-the-witcher-4.html",
-      "publishedAt": "2026-12-14T07:28:05+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Ja’Kobi Gillespie, A Night in San Antonio",
-      "url": "https://www.basketusa.com/news/971776/jakobi-gillespie-a-night-in-san-antonio/",
-      "publishedAt": "2026-12-14T07:22:05+00:00"
     }
   ]
 }
