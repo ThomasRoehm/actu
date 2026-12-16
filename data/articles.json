@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:10:34.693738+00:00",
+  "generatedAt": "2026-12-16T17:20:43.650659+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-16T17:10:34.693738+00:00"
+      "lastSuccessAt": "2026-12-16T17:20:43.650659+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Pour un logement plein de meubles bas, ce robot Mova V70 Ultra Complete passe à 699€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-644491-pour-un-logement-plein-de-meubles-bas-ce-robot-mova-v70-ultra-complete-passe-a-699-chez-amazon.html",
+      "publishedAt": "2026-12-16T17:19:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Apple corrige plus de 200 failles de sécurité sur les anciens Mac !",
+      "url": "https://www.mac4ever.com/mac/199724-apple-corrige-plus-de-200-failles-de-securite-sur-les-anciens-mac",
+      "publishedAt": "2026-12-16T17:18:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Volkswagen va adapter son électronique chinoise à ses voitures européennes, mais garde quand même Rivian",
@@ -3704,36 +3716,6 @@
       "title": "La nouvelle batterie solaire Fox Avocado S28 arrive en France !",
       "url": "https://www.mac4ever.com/ecotech/199633-la-nouvelle-batterie-solaire-fox-avocado-s28-arrive-en-france",
       "publishedAt": "2026-12-14T17:22:15+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le réacteur chinois HH70 bat le record du monde avec 5 heures et demie de plasma continu",
-      "url": "https://www.generation-nt.com/actualites/chine-hh70-record-plasma-fusion-2086039",
-      "publishedAt": "2026-12-14T17:20:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Je vais offrir un Kodak SlideTag à Korben pour Noël, mais ne lui dites surtout pas !",
-      "url": "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html",
-      "publishedAt": "2026-12-14T17:18:54+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Avec 420€ de remise chez Amazon, le robot aspirateur laveur MOVA P70 Pro Ultra tombe à 279€",
-      "url": "https://www.clubic.com/bons-plans-644251-avec-420-de-remise-chez-amazon-le-robot-aspirateur-laveur-mova-p70-pro-ultra-tombe-a-279.html",
-      "publishedAt": "2026-12-14T17:17:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le chargeur MagSafe d'Apple chute à -32% : un cadeau de Noël qui fera vraiment plaisir !",
-      "url": "https://www.mac4ever.com/iphone/199671-le-chargeur-magsafe-d-apple-chute-a-32-un-cadeau-de-noel-qui-fera-vraiment-plaisir",
-      "publishedAt": "2026-12-14T17:15:07+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "PodTunes fait revivre l'iPod de 2001 à 2007 sur iPhone, avec la molette qui clique et quatre générations de baladeurs à retrouver",
-      "url": "https://www.clubic.com/actualite-644362-podtunes-ressuscite-l-ipod-sur-iphone-avec-quatre-generations-de-la-molette-cliquable.html",
-      "publishedAt": "2026-12-14T17:12:00+00:00"
     }
   ]
 }
