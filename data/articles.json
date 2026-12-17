@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:20:44.367239+00:00",
+  "generatedAt": "2026-12-17T15:30:50.816120+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:20:44.367239+00:00"
+      "lastSuccessAt": "2026-12-17T15:30:50.816120+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Une TV QLED 4K 55\" à 399€ : Amazon brade la Xiaomi Pro, plus que 15 exemplaires pour Noël",
+      "url": "https://www.clubic.com/bons-plans-644941-une-tv-qled-4k-55-a-399-amazon-brade-la-xiaomi-pro-plus-que-15-exemplaires-pour-noel.html",
+      "publishedAt": "2026-12-17T15:30:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "SMR : Newcleo démarre son prototype au plomb et choisit Nogent pour son réacteur nucléaire",
+      "url": "https://www.generation-nt.com/actualites/newcleo-smr-precursor-reacteur-nucleaire-prototype-plomb-nogent-2086312",
+      "publishedAt": "2026-12-17T15:25:01+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Gemini pilote les apps de votre Mac gratuitement, sauf en France",
@@ -148,6 +160,12 @@
       "publishedAt": "2026-12-17T15:15:41+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Détruits par les radiations, douze reflex Nikon de la NASA vont brûler dans l'atmosphère",
+      "url": "https://www.generation-nt.com/actualites/detruits-radiations-douze-reflex-nikon-nasa-bruler-atmosphere-2086258",
+      "publishedAt": "2026-12-17T15:15:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "À quelques jours de Noël, ce PC portable Dell 15 perd 380€ chez Amazon, à 469€",
       "url": "https://www.clubic.com/bons-plans-644920-a-quelques-jours-de-noel-ce-pc-portable-dell-15-perd-380-chez-amazon-a-469.html",
@@ -158,6 +176,12 @@
       "title": "Vente de GPU NVIDIA à la Chine : la limite appliquée aux H200 pourrait changer à l'avenir",
       "url": "https://www.clubic.com/actualite-644902-vente-de-gpu-nvidia-a-la-chine-la-limite-appliquee-aux-h200-pourrait-changer-a-l-avenir.html",
       "publishedAt": "2026-12-17T15:08:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic négocie 17 milliards de dollars pour acheter des puces Nvidia",
+      "url": "https://www.generation-nt.com/actualites/anthropic-nvidia-financement-puces-ia-2086317",
+      "publishedAt": "2026-12-17T15:05:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3734,24 +3758,6 @@
       "title": "ChatGPT fait un jeu à la GTA 6 en 12 h et internet pète un câble",
       "url": "https://www.journaldugeek.com/2026/12/15/chatgpt-fait-un-jeu-a-la-gta-6-en-12-h-et-internet-pete-un-cable/",
       "publishedAt": "2026-12-15T15:36:30+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Prise en main du NO.11 Fold Cube, le chargeur 3-en-1 qui se plie pour le voyage",
-      "url": "https://www.mac4ever.com/iphone/199697-prise-en-main-du-no-11-fold-cube-le-chargeur-3-en-1-qui-se-plie-pour-le-voyage",
-      "publishedAt": "2026-12-15T15:30:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Nvidia efface la totalité de ses gains boursiers depuis le retour de Jensen Huang",
-      "url": "https://www.generation-nt.com/actualites/nvidia-action-efface-hausse-retour-huang-2086116",
-      "publishedAt": "2026-12-15T15:25:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Quelque chose a sérieusement dérapé » : à 27 ans, il passe au crible un million d’études scientifiques avec l’aide de l’IA et pousse un prix Nobel à s’excuser",
-      "url": "https://www.numerama.com/tech/2402217-quelque-chose-a-serieusement-derape-a-27-ans-il-passe-au-crible-un-million-detudes-scientifiques-avec-laide-de-lia-et-pousse-un-prix-nobel-a-sexcus.html",
-      "publishedAt": "2026-12-15T15:22:37+00:00"
     },
     {
       "source": "boulet",
