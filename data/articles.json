@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:50:44.963391+00:00",
+  "generatedAt": "2026-12-17T13:01:00.329347+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
+      "lastSuccessAt": "2026-12-17T13:01:00.329347+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Risques catastrophiques liés à l’IA : OpenAI, Google, Meta et Anthropic en justice !",
+      "url": "https://www.mac4ever.com/ia/199731-risques-catastrophiques-lies-a-l-ia-openai-google-meta-et-anthropic-en-justice",
+      "publishedAt": "2026-12-17T13:01:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "ChatGPT peut connaître votre mot de passe simplement grâce aux mouvements de vos doigts sur l’écran",
       "url": "https://www.iphon.fr/post/chatgpt-peut-connaitre-votre-mot-de-passe-simplement-grace-aux-mouvements-de-vos-doigts-sur-lecran",
       "publishedAt": "2026-12-17T12:47:33+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Adtech : le géant américain AppLovin propose 1,5 milliard de dollars pour s'offrir le français Criteo",
+      "url": "https://www.generation-nt.com/actualites/criteo-applovin-rachat-adtech-publicite-ia-2086300",
+      "publishedAt": "2026-12-17T12:45:01+00:00"
     },
     {
       "source": "presse",
@@ -170,6 +182,12 @@
       "title": "TikTok est jugé trop addictif : l’UE inflige une lourde amende de 1,91 milliard d’euros au réseau social",
       "url": "https://www.presse-citron.net/tiktok-addictif-ue-amende-reseau-social/",
       "publishedAt": "2026-12-17T12:35:03+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Steam Replay 2026 : seulement 10 % du temps de jeu va aux nouveautés",
+      "url": "https://www.generation-nt.com/actualites/steam-replay-2026-10-pourcent-nouveautes-jeux-2086240",
+      "publishedAt": "2026-12-17T12:35:01+00:00"
     },
     {
       "source": "jdg",
@@ -3686,12 +3704,6 @@
       "title": "OpenAI, Anthropic, Google DeepMind... Les entreprises d’IA concentrent un pouvoir autrefois réservé aux États",
       "url": "https://www.clubic.com/actualite-644518-openai-anthropic-google-deepmind-les-entreprises-d-ia-concentrent-un-pouvoir-autrefois-reserve-aux-etats.html",
       "publishedAt": "2026-12-15T13:04:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La psychologie est formelle : les personnes qui baissent les yeux lors d’une conversation ne sont pas timides, elles essaient plutôt de formuler une réponse adaptée",
-      "url": "https://www.presse-citron.net/la-psychologie-est-formelle-les-personnes-qui-baissent-les-yeux-lors-dune-conversation-ne-sont-pas-timides-elles-essaient-plutot-de-formuler-une-reponse-adaptee/",
-      "publishedAt": "2026-12-15T12:52:06+00:00"
     },
     {
       "source": "boulet",
