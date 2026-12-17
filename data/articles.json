@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:50:32.167487+00:00",
+  "generatedAt": "2026-12-17T10:01:04.295142+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "lastSuccessAt": "2026-12-17T10:01:04.295142+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Découvrez en exclusivité 2 cartes Pokémon de la prochaine extension Méga-Évolution Poings Fluides (ME07)",
+      "url": "https://www.numerama.com/pop-culture/2402669-decouvrez-en-exclusivite-2-cartes-pokemon-de-la-prochaine-extension-poings-fluides-me07.html",
+      "publishedAt": "2026-12-17T10:00:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Qui meurt VRAIMENT dans Avengers : Doomsday ?",
+      "url": "https://www.journaldugeek.com/2026/12/17/qui-meurt-vraiment-dans-avengers-doomsday/",
+      "publishedAt": "2026-12-17T09:55:52+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Choisir une serrure à empreinte digitale en 2026 : ce qu'il faut vérifier avant d'acheter",
+      "url": "https://www.generation-nt.com/actualites/serrure-connectee-empreinte-digitale-welock-2086272",
+      "publishedAt": "2026-12-17T09:55:01+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le Vision Pro est-il en train d'être enterré par Apple ?",
+      "url": "https://www.generation-nt.com/actualites/apple-vision-pro-avenir-stocks-2086296",
+      "publishedAt": "2026-12-17T09:50:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Vol d’IBAN en France : 400 000 personnes « potentiellement concernées » par le piratage de Linxo, une application du Crédit Agricole",
@@ -158,6 +182,12 @@
       "title": "Les scientifiques sont choqués : l’Espagne et le Portugal sont en train de tourner sur eux-mêmes",
       "url": "https://www.presse-citron.net/les-scientifiques-sont-choques-lespagne-et-le-portugal-sont-en-train-de-tourner-sur-eux-memes/",
       "publishedAt": "2026-12-17T09:41:33+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Des téléviseurs LG modifient leur image pendant les tests",
+      "url": "https://www.generation-nt.com/actualites/televiseurs-lg-modifient-image-tests-2086247",
+      "publishedAt": "2026-12-17T09:40:01+00:00"
     },
     {
       "source": "clubic",
@@ -3620,42 +3650,6 @@
       "title": "Apple met en pause les fonctions IA qui écoutent vos conversations sur l’Apple Watch",
       "url": "https://www.clubic.com/actualite-644446-apple-met-en-pause-les-fonctions-ia-qui-ecoutent-vos-conversations-sur-l-apple-watch.html",
       "publishedAt": "2026-12-15T10:04:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "The Walking Dead : bonne ou mauvaise nouvelle, vous allez en bouffer pendant encore un paquet d’années !",
-      "url": "https://www.journaldugeek.com/2026/12/15/the-walking-dead-bonne-ou-mauvaise-nouvelle-vous-allez-en-bouffer-pendant-encore-un-paquet-dannees/",
-      "publishedAt": "2026-12-15T10:00:43+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Grosses promos sur l'iPhone 17 Pro Max : économisez jusqu'à 996€ par rapport à l'iPhone 18 Pro Max !",
-      "url": "https://www.mac4ever.com/iphone/199682-grosses-promos-sur-l-iphone-17-pro-max-economisez-jusqu-a-996-par-rapport-a-l-iphone-18-pro-max",
-      "publishedAt": "2026-12-15T09:57:56+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Vol 16 du Starship : SpaceX va tenter pour la première fois de récupérer les deux étages",
-      "url": "https://www.numerama.com/sciences/2401807-vol-16-du-starship-spacex-va-tenter-pour-la-premiere-fois-de-recuperer-les-deux-etages.html",
-      "publishedAt": "2026-12-15T09:56:55+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Apple recyclait des batteries d'iBook dans le Xserve RAID",
-      "url": "https://www.macg.co/materiel/2026/12/apple-recyclait-des-batteries-dibook-dans-le-xserve-raid-313111",
-      "publishedAt": "2026-12-15T09:55:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Dyson enlève 280 € à son V15s Detect Submarine qui aspire et lave les sols",
-      "url": "https://www.iphon.fr/post/dyson-enleve-280-euros-v15s-detect-submarine-aspire-lave-sols",
-      "publishedAt": "2026-12-15T09:53:27+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La Poste : les boîtes aux lettres c’est bientôt fini, voici ce qui les remplace dès aujourd’hui en France",
-      "url": "https://www.presse-citron.net/la-poste-les-boites-aux-lettres-cest-bientot-fini-voici-ce-qui-les-remplace-des-aujourdhui-en-france/",
-      "publishedAt": "2026-12-15T09:52:39+00:00"
     },
     {
       "source": "boulet",
