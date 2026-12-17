@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:01:01.885078+00:00",
+  "generatedAt": "2026-12-17T15:10:34.258898+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T15:01:01.885078+00:00"
+      "lastSuccessAt": "2026-12-17T15:10:34.258898+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Vente de GPU NVIDIA à la Chine : la limite appliquée aux H200 pourrait changer à l'avenir",
+      "url": "https://www.clubic.com/actualite-644902-vente-de-gpu-nvidia-a-la-chine-la-limite-appliquee-aux-h200-pourrait-changer-a-l-avenir.html",
+      "publishedAt": "2026-12-17T15:08:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "64% des Français refusent de confier leur carte bancaire à une IA, et ils ont bien raison de se méfier",
+      "url": "https://www.clubic.com/actualite-644935-des-francais-refusent-de-confier-leur-carte-bancaire-a-une-ia-et-ils-ont-bien-raison-de-se-mefier.html",
+      "publishedAt": "2026-12-17T15:03:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Appel de phares pour signaler un contrôle de police : est-ce vraiment interdit ?",
+      "url": "https://www.journaldugeek.com/2026/12/17/appel-de-phares-pour-signaler-un-controle-de-police-est-ce-vraiment-interdit/",
+      "publishedAt": "2026-12-17T15:02:57+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Podcast] Les sophomores de l’année : ils confirment en saison 2",
+      "url": "https://touchdownactu.com/362628/podcast-les-sophomores-de-lannee-ils-confirment-en-saison-2/",
+      "publishedAt": "2026-12-17T15:00:30+00:00"
+    },
     {
       "source": "clubic",
       "title": "Un cofondateur de Neuralink veut traiter Parkinson avec un implant qui embarque des neurones vivants",
@@ -310,16 +334,16 @@
       "publishedAt": "2026-12-17T13:44:18+00:00"
     },
     {
-      "source": "macg",
-      "title": "Apple aurait-elle mis la main sur Raycast ?",
-      "url": "https://www.macg.co/aapl/2026/12/apple-aurait-elle-mis-la-main-sur-raycast-313181",
-      "publishedAt": "2026-12-17T13:40:32+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Bruxelles valide le plan d'AliExpress contre les articles illégaux",
       "url": "https://www.generation-nt.com/actualites/aliexpress-commission-europeenne-dsa-conformite-produits-illegaux-2086303",
       "publishedAt": "2026-12-17T13:40:01+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Apple aurait-elle mis la main sur Raycast ?",
+      "url": "https://www.macg.co/aapl/2026/12/apple-aurait-elle-mis-la-main-sur-raycast-313181",
+      "publishedAt": "2026-12-17T13:40:00+00:00"
     },
     {
       "source": "jdg",
@@ -3734,24 +3758,6 @@
       "title": "Nvidia suspend des livraisons de puces IA vers la Chine, malgré leur conformité aux règles américaines",
       "url": "https://www.clubic.com/actualite-644611-nvidia-suspend-des-livraisons-de-puces-ia-vers-la-chine-malgre-leur-conformite-aux-regles-americaines.html",
       "publishedAt": "2026-12-15T15:13:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le prochain Nintendo Direct de 2027 vient d’être annoncé avec du lourd au programme",
-      "url": "https://www.journaldugeek.com/2026/12/15/le-prochain-nintendo-direct-de-2027-vient-detre-annonce-avec-du-lourd-au-programme/",
-      "publishedAt": "2026-12-15T15:07:38+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon retire 220€ à cet aspirateur laveur Rowenta X-Clean 7 Lite, à 229,99€ pour Noël",
-      "url": "https://www.clubic.com/bons-plans-644467-amazon-retire-220-a-cet-aspirateur-laveur-rowenta-x-clean-7-lite-a-229-99-pour-noel.html",
-      "publishedAt": "2026-12-15T15:04:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple détaille comment remplacer une app sans perdre ses données. Bon plan pour Firefox ?",
-      "url": "https://www.mac4ever.com/divers/199690-apple-detaille-comment-remplacer-une-app-sans-perdre-ses-donnees-bon-plan-pour-firefox",
-      "publishedAt": "2026-12-15T15:03:00+00:00"
     },
     {
       "source": "boulet",
