@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:31:10.955788+00:00",
+  "generatedAt": "2026-12-17T11:40:33.050412+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:31:10.955788+00:00"
+      "lastSuccessAt": "2026-12-17T11:40:33.050412+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Moins de partenaires, moins de stock : le retour de la GeForce RTX 3070 Ti plus limité que prévu",
+      "url": "https://www.clubic.com/actualite-644866-moins-de-partenaires-moins-de-stock-le-retour-de-la-geforce-rtx-3070-ti-plus-limite-que-prevu.html",
+      "publishedAt": "2026-12-17T11:36:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Failles PHP : après PHP2Shell, une troisième salve de correctifs critiques arrive cet après-midi",
+      "url": "https://www.clubic.com/actualite-644881-failles-php-apres-php2shell-une-troisieme-salve-de-correctifs-critiques-arrive-cet-apres-midi.html",
+      "publishedAt": "2026-12-17T11:35:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Ce casque Sony avec ANC est à seulement 159 € pendant une durée limitée",
+      "url": "https://www.iphon.fr/post/casque-sony-anc-seulement-159-euros-duree-limitee",
+      "publishedAt": "2026-12-17T11:33:53+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Pourquoi Apple reporte deux nouveautés majeures de sa montre liées à l’IA",
+      "url": "https://www.journaldugeek.com/2026/12/17/pourquoi-apple-reporte-deux-nouveautes-majeures-de-sa-montre-liees-a-lia/",
+      "publishedAt": "2026-12-17T11:33:12+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "L’Europe ne peut plus dépendre d’Elon Musk : voici sa constellation militaire qui va concurrencer Starshield",
+      "url": "https://www.presse-citron.net/leurope-ne-peut-plus-dependre-delon-musk-voici-sa-constellation-militaire-qui-va-concurrencer-starshield/",
+      "publishedAt": "2026-12-17T11:30:29+00:00"
+    },
     {
       "source": "numerama",
       "title": "Oubliez la Porsche Taycan, la Denza Z Racing de BYD pulvérise le record au Nürburgring",
@@ -176,6 +206,12 @@
       "title": "Meta Muse arrive sur les lunettes Ray-Ban, mais pas partout",
       "url": "https://www.mac4ever.com/ia/199734-meta-muse-arrive-sur-les-lunettes-ray-ban-mais-pas-partout",
       "publishedAt": "2026-12-17T11:09:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Sans Stephen Curry, les Warriors en oublient de défendre",
+      "url": "https://www.basketusa.com/news/974124/sans-stephen-curry-les-warriors-en-oublient-aussi-de-defendre/",
+      "publishedAt": "2026-12-17T11:06:58+00:00"
     },
     {
       "source": "gnt",
@@ -332,12 +368,6 @@
       "title": "Galaxy S27 Ultra : son Snapdragon grimperait à 5,1 GHz, au-dessus des autres smartphones Android",
       "url": "https://www.clubic.com/actualite-644821-galaxy-s27-ultra-son-snapdragon-grimperait-a-5-1-ghz-au-dessus-des-autres-smartphones-android.html",
       "publishedAt": "2026-12-17T10:09:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Sans Stephen Curry, les Warriors en oublient de défendre",
-      "url": "https://www.basketusa.com/news/974124/sans-stephen-curry-les-warriors-en-oublient-aussi-de-defendre/",
-      "publishedAt": "2026-12-17T10:06:58+00:00"
     },
     {
       "source": "gnt",
@@ -1072,6 +1102,12 @@
       "publishedAt": "2026-12-16T18:10:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les insultes d’Ime Udoka lui coûtent 50 000 dollars",
+      "url": "https://www.basketusa.com/news/974005/les-insultes-dime-udoka-lui-coutent-50-000-dollars/",
+      "publishedAt": "2026-12-16T18:04:57+00:00"
+    },
+    {
       "source": "mac4ever",
       "title": "Apple Watch : et si le véritable défi de 2027 était de rajeunir ?",
       "url": "https://www.mac4ever.com/watch/199717-apple-watch-et-si-le-veritable-defi-de-2027-etait-de-rajeunir",
@@ -1178,12 +1214,6 @@
       "title": "Microsoft prolonge le support d'Outlook classique jusqu'en 2035",
       "url": "https://www.generation-nt.com/actualites/outlook-classique-microsoft-support-2035-2086250",
       "publishedAt": "2026-12-16T17:05:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les insultes d’Ime Udoka lui coûtent 50 000 dollars",
-      "url": "https://www.basketusa.com/news/974005/les-insultes-dime-udoka-lui-coutent-50-000-dollars/",
-      "publishedAt": "2026-12-16T17:04:57+00:00"
     },
     {
       "source": "numerama",
@@ -3638,12 +3668,6 @@
       "title": "En quête d’un « avenir compréhensible », OpenAI prend ses distances avec l’« auto-amélioration récursive » de l’IA et s’interroge sur l’avenir des chercheurs",
       "url": "https://www.numerama.com/tech/2401927-en-quete-dun-avenir-comprehensible-openai-prend-ses-distances-avec-l-auto-amelioration-recursive-de-lia-et-sinterroge-sur-lavenir-des-chercheurs.html",
       "publishedAt": "2026-12-15T11:45:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Z Flex, c'est le nom du futur smartphone enroulable de Samsung",
-      "url": "https://www.clubic.com/actualite-644506-z-flex-le-nom-du-futur-smartphone-enroulable-de-samsung.html",
-      "publishedAt": "2026-12-15T11:32:00+00:00"
     },
     {
       "source": "boulet",
