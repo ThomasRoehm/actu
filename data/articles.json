@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:10:39.728073+00:00",
+  "generatedAt": "2026-12-17T10:20:34.746132+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-17T09:50:32.167487+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T10:10:39.728073+00:00"
+      "lastSuccessAt": "2026-12-17T10:20:34.746132+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Joybuy brade la nouvelle Switch 2 à batterie remplaçable et ajoute une caméra HORI, à une semaine de Noël",
+      "url": "https://www.numerama.com/tech/2351269-joybuy-brade-la-nouvelle-switch-2-a-batterie-remplacable-et-ajoute-une-camera-hori-a-une-semaine-de-noel.html",
+      "publishedAt": "2026-12-17T10:16:18+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Près d'un Français sur deux utilise l'IA, mais l'âge et le diplôme creusent l'écart",
+      "url": "https://www.clubic.com/actualite-644836-ia-pres-d-un-francais-sur-deux-s-en-sert-mais-l-age-et-le-diplome-creusent-l-ecart.html",
+      "publishedAt": "2026-12-17T10:15:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Photoshop et Lightroom : Adobe permet enfin de désactiver l’IA générative !",
+      "url": "https://www.mac4ever.com/ia/199729-photoshop-et-lightroom-adobe-permet-enfin-de-desactiver-l-ia-generative",
+      "publishedAt": "2026-12-17T10:11:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Galaxy S27 Ultra : son Snapdragon grimperait à 5,1 GHz, au-dessus des autres smartphones Android",
@@ -3632,30 +3650,6 @@
       "title": "Fujifilm peut refuser la garantie de votre appareil photo si vous bidouillez son firmware",
       "url": "https://www.mac4ever.com/divers/199681-fujifilm-peut-refuser-la-garantie-de-votre-appareil-photo-si-vous-bidouillez-son-firmware",
       "publishedAt": "2026-12-15T10:22:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Idée-cadeau : ce robot Ecovacs Deebot T50 Pro Omni Gen3 avec station Omni à 299€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-644458-idee-cadeau-ce-robot-ecovacs-deebot-t50-pro-omni-gen3-avec-station-omni-a-299-chez-amazon.html",
-      "publishedAt": "2026-12-15T10:17:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avengers Doomsday : les premiers avis sont tombés et confirment ce que l’on craignait !",
-      "url": "https://www.journaldugeek.com/2026/12/15/avengers-doomsday-les-premiers-avis-sont-tombes-et-confirment-ce-que-lon-craignait/",
-      "publishedAt": "2026-12-15T10:15:36+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "GrapheneOS débarque enfin sur toute la gamme Pixel 11 !",
-      "url": "https://www.generation-nt.com/actualites/pixel-11-version-experimentale-grapheneos-2086081",
-      "publishedAt": "2026-12-15T10:15:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Home Assistant : l'intégration SmartThings s'arrête aujourd'hui sans abonnement à l'API de Samsung",
-      "url": "https://www.clubic.com/actualite-644452-home-assistant-l-integration-smartthings-s-arrete-aujourd-hui-sans-abonnement-a-l-api-de-samsung.html",
-      "publishedAt": "2026-12-15T10:11:00+00:00"
     },
     {
       "source": "boulet",
