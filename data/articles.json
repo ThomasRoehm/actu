@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:30:46.657672+00:00",
+  "generatedAt": "2026-12-17T17:40:31.844403+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
+      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Entre poussière, cigarette et décharges électriques : Sony dévoile les tortures qu’il inflige à la PS5 en laboratoire",
+      "url": "https://www.numerama.com/tech/2403651-entre-poussiere-cigarette-et-decharges-electriques-sony-devoile-les-tortures-quil-inflige-a-la-ps5-en-laboratoire.html",
+      "publishedAt": "2026-12-17T17:35:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le mode Extrême de WoW Forever a une date, et il va être particulièrement tordu",
+      "url": "https://www.journaldugeek.com/2026/12/17/le-mode-extreme-de-wow-forever-a-une-date-et-il-va-etre-particulierement-tordu/",
+      "publishedAt": "2026-12-17T17:33:26+00:00"
+    },
     {
       "source": "gnt",
       "title": "Le Royaume-Uni prépare l'interdiction des smartphones pour les moins de 11 ans",
@@ -347,7 +359,7 @@
     },
     {
       "source": "numerama",
-      "title": "Mistral publie deux nouveaux modèles d'IA en torrent : 258 Go et 63 Go à télécharger",
+      "title": "Mistral 5 : deux nouveaux modèles de 422 milliards et 95 milliards de paramètres sont disponibles",
       "url": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html",
       "publishedAt": "2026-12-17T15:43:12+00:00"
     },
