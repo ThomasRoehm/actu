@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:40:32.636441+00:00",
+  "generatedAt": "2026-12-17T12:50:44.963391+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T12:40:32.636441+00:00"
+      "lastSuccessAt": "2026-12-17T12:50:44.963391+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "ChatGPT peut connaître votre mot de passe simplement grâce aux mouvements de vos doigts sur l’écran",
+      "url": "https://www.iphon.fr/post/chatgpt-peut-connaitre-votre-mot-de-passe-simplement-grace-aux-mouvements-de-vos-doigts-sur-lecran",
+      "publishedAt": "2026-12-17T12:47:33+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "C’est historique : Lyon n’est plus la troisième ville de France, cette ville en pleine croissance la remplace",
+      "url": "https://www.presse-citron.net/cest-historique-lyon-nest-plus-la-troisieme-ville-de-france-cette-ville-en-pleine-croissance-la-remplace/",
+      "publishedAt": "2026-12-17T12:41:07+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "TikTok : une amende de 1,9 milliard infligée par Bruxelles pour l'application trop addictive",
+      "url": "https://www.clubic.com/actualite-644887-tiktok-une-amende-de-1-9-milliard-infligee-par-bruxelles-pour-l-application-trop-addictive.html",
+      "publishedAt": "2026-12-17T12:41:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "Devenir « root en moins d’une seconde » : un chercheur déniche Dirty Wrap, une faille tapie dans Linux depuis 2018",
       "url": "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html",
       "publishedAt": "2026-12-17T12:40:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Nürburgring : en 6 min 50 s, la furieuse Denza Z de BYD et ses 1 604 chevaux volent la couronne des électriques à Porsche dans son propre jardin",
+      "url": "https://www.clubic.com/actualite-644890-nurburgring-en-6-min-50-s-la-furieuse-denza-z-de-byd-et-ses-1-604-chevaux-volent-la-couronne-a-porsche-dans-son-propre-jardin.html",
+      "publishedAt": "2026-12-17T12:39:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "TikTok est jugé trop addictif : l’UE inflige une lourde amende de 1,91 milliard d’euros au réseau social",
+      "url": "https://www.presse-citron.net/tiktok-addictif-ue-amende-reseau-social/",
+      "publishedAt": "2026-12-17T12:35:03+00:00"
     },
     {
       "source": "jdg",
@@ -3662,18 +3692,6 @@
       "title": "La psychologie est formelle : les personnes qui baissent les yeux lors d’une conversation ne sont pas timides, elles essaient plutôt de formuler une réponse adaptée",
       "url": "https://www.presse-citron.net/la-psychologie-est-formelle-les-personnes-qui-baissent-les-yeux-lors-dune-conversation-ne-sont-pas-timides-elles-essaient-plutot-de-formuler-une-reponse-adaptee/",
       "publishedAt": "2026-12-15T12:52:06+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Raccourcis iPhone : Apple va encore plus loin avec iOS 27.3 et ajoute 3 fonctionnalités",
-      "url": "https://www.iphon.fr/post/raccourcis-iphone-apple-ios-27-3",
-      "publishedAt": "2026-12-15T12:46:24+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Elon Musk va construire un mur de 20 mètres contre le bruit de son data center",
-      "url": "https://www.mac4ever.com/ia/199685-elon-musk-va-construire-un-mur-de-20-metres-contre-le-bruit-de-son-data-center",
-      "publishedAt": "2026-12-15T12:45:00+00:00"
     },
     {
       "source": "boulet",
