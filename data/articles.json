@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:50:34.243134+00:00",
+  "generatedAt": "2026-12-17T12:01:08.186589+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
     },
     {
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T11:50:34.243134+00:00"
+      "lastSuccessAt": "2026-12-17T12:01:08.186589+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Harry Potter : « La série a surpassé le film », les premières critiques sont excellentes",
+      "url": "https://www.numerama.com/pop-culture/2403469-harry-potter-la-serie-a-surpasse-le-film-les-premieres-critiques-sont-excellentes.html",
+      "publishedAt": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ce laptop HP OmniBook 3 à dalle OLED 16\" et Snapdragon X est affiché à 529,99 € chez Boulanger",
+      "url": "https://www.clubic.com/bons-plans-644584-ce-laptop-hp-omnibook-3-a-dalle-oled-16-et-snapdragon-x-est-affiche-a-529-99-chez-boulanger.html",
+      "publishedAt": "2026-12-17T11:58:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Vous vous souvenez des 12 jours d'iTunes ?",
+      "url": "https://www.macg.co/galerie/2026/12/vous-vous-souvenez-des-12-jours-ditunes-313177",
+      "publishedAt": "2026-12-17T11:48:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Finalement, Gmail permettra toujours d’envoyer des mails depuis une adresse hébergée ailleurs",
+      "url": "https://www.macg.co/services/2026/12/gmail-finalement-google-ne-supprimera-pas-les-adresses-dexpedition-externes-313179",
+      "publishedAt": "2026-12-17T11:47:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Bourde chez Amazon : trois mini PC ASUS ROG NUC livrés pour 155 dollars l'unité",
+      "url": "https://www.generation-nt.com/actualites/amazon-trois-mini-pc-asus-rog-nuc-155-dollars-2086256",
+      "publishedAt": "2026-12-17T11:40:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Moins de partenaires, moins de stock : le retour de la GeForce RTX 3070 Ti plus limité que prévu",
@@ -164,6 +194,12 @@
       "title": "L’Europe ne peut plus dépendre d’Elon Musk : voici sa constellation militaire qui va concurrencer Starshield",
       "url": "https://www.presse-citron.net/leurope-ne-peut-plus-dependre-delon-musk-voici-sa-constellation-militaire-qui-va-concurrencer-starshield/",
       "publishedAt": "2026-12-17T11:30:29+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Adobe cède aux réfractaires à l'IA générative avec Photoshop et Lightroom",
+      "url": "https://www.generation-nt.com/actualites/adobe-photoshop-lightroom-ia-generative-desactiver-2086301",
+      "publishedAt": "2026-12-17T11:30:01+00:00"
     },
     {
       "source": "numerama",
@@ -773,7 +809,7 @@
     },
     {
       "source": "gnt",
-      "title": "Quatre États américains attaquent en justice les géants de la tech pour bloquer leurs modèles avancés",
+      "title": "Quatre États américains attaquent en justice les géants de l'IA pour bloquer leurs modèles avancés",
       "url": "https://www.generation-nt.com/actualites/etats-bloquent-developpement-ia-2086264",
       "publishedAt": "2026-12-17T07:20:01+00:00"
     },
@@ -3614,36 +3650,6 @@
       "title": "Tesla : après des mois de freinage, l’Europe donne son feu vert à la conduite assistée",
       "url": "https://www.macg.co/mobilites/2026/12/tesla-apres-des-mois-de-freinage-leurope-donne-son-feu-vert-la-conduite-assistee-313115",
       "publishedAt": "2026-12-15T12:03:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le numéro 1 de l’App Store en France a un nouveau concurrent : Google lance un équivalent de Meta Muse sur Gemini",
-      "url": "https://www.presse-citron.net/google-lance-un-equivalent-de-meta-muse-sur-gemini/",
-      "publishedAt": "2026-12-15T12:00:39+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Un milliardaire texan a promis un million de dollars à qui résoudrait son problème de maths : devinez qui y est parvenu",
-      "url": "https://www.numerama.com/tech/2401977-un-milliardaire-texan-a-promis-un-million-de-dollars-a-qui-resoudrait-son-probleme-de-maths-devinez-qui-y-est-parvenu.html",
-      "publishedAt": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Billets en euros : fini les ponts, place aux oiseaux",
-      "url": "https://www.mac4ever.com/divers/199683-billets-en-euros-fini-les-ponts-place-aux-oiseaux",
-      "publishedAt": "2026-12-15T11:58:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le diffuseur régional des Lakers menace de débrancher la prise",
-      "url": "https://www.basketusa.com/news/972220/le-diffuseur-regional-des-lakers-menace-de-debrancher-la-prise/",
-      "publishedAt": "2026-12-15T11:57:32+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "À 42,99€, ce casque ZOVIMAX permet de nager avec sa musique, sans smartphone, chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-644464-a-42-99-ce-casque-zovimax-permet-de-nager-avec-sa-musique-sans-smartphone-chez-amazon.html",
-      "publishedAt": "2026-12-15T11:55:00+00:00"
     },
     {
       "source": "boulet",
