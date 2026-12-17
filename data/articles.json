@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:40:31.844403+00:00",
+  "generatedAt": "2026-12-17T17:50:33.506232+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:40:31.844403+00:00"
+      "lastSuccessAt": "2026-12-17T17:50:33.506232+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le n°1 des antivirus pour Mac perd 45 % : Intego ONE Complete passe à 71,49€ pour 2 ans",
+      "url": "https://www.clubic.com/bons-plans-644986-le-n-1-des-antivirus-pour-mac-perd-45-intego-one-complete-passe-a-71-49-pour-2-ans.html",
+      "publishedAt": "2026-12-17T17:45:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Électricité : voici à quelle heure il faut lancer sa machine à laver pour faire de grosses économies ce mois-ci",
+      "url": "https://www.presse-citron.net/electricite-voici-a-quelle-heure-il-faut-lancer-sa-machine-a-laver-pour-faire-de-grosses-economies-ce-mois-ci/",
+      "publishedAt": "2026-12-17T17:39:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Entre poussière, cigarette et décharges électriques : Sony dévoile les tortures qu’il inflige à la PS5 en laboratoire",
@@ -1037,7 +1049,7 @@
     },
     {
       "source": "clubic",
-      "title": "L'État peut-il lire vos messages WhatsApp et Signal ? Ce que change (ou pas) la nouvelle loi sur la cybersécurité",
+      "title": "Non, l'État ne peut pas lire vos messages WhatsApp et Signal, mais la nouvelle loi laisse la porte ouverte",
       "url": "https://www.clubic.com/actualite-644860-l-etat-peut-il-lire-vos-messages-whatsapp-et-signal-ce-que-change-ou-pas-la-nouvelle-loi-sur-la-cybersecurite.html",
       "publishedAt": "2026-12-17T10:55:00+00:00"
     },
@@ -3740,18 +3752,6 @@
       "title": "Garmin veut plus de réglages pour les notifications de l'iPhone au poignet",
       "url": "https://www.mac4ever.com/watch/199700-garmin-veut-plus-de-reglages-pour-les-notifications-de-l-iphone-au-poignet",
       "publishedAt": "2026-12-15T17:55:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Bad Boys 5 : un scénario écrit en trois semaines grâce à l'IA",
-      "url": "https://www.generation-nt.com/actualites/bad-boys-5-scenario-ecrit-ia-2086062",
-      "publishedAt": "2026-12-15T17:45:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Voici un seul abonnement NordVPN à 3,99€ par mois pour regrouper VPN, mots de passe et cloud 1 To",
-      "url": "https://www.clubic.com/bons-plans-644593-voici-un-seul-abonnement-nordvpn-a-3-99-par-mois-pour-regrouper-vpn-mots-de-passe-et-cloud-1-to.html",
-      "publishedAt": "2026-12-15T17:45:00+00:00"
     },
     {
       "source": "boulet",
