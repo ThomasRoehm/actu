@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:20:31.872521+00:00",
+  "generatedAt": "2026-12-17T16:30:51.028663+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
+      "lastSuccessAt": "2026-12-17T16:30:51.028663+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Pour Noël, Acer propose son ordinateur convertible Googlebook 14 avec jusqu'à 250 € de réduction",
+      "url": "https://www.clubic.com/actualite-644206-pour-noel-acer-propose-son-ordinateur-convertible-googlebook-14-avec-jusqu-a-250-de-reduction.html",
+      "publishedAt": "2026-12-17T16:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Deuxième jour de distribution pour l’Epic Games Store : quel est le jeu gratuit du jour, à récupérer avant vendredi 17h ?",
+      "url": "https://www.journaldugeek.com/2026/12/17/deuxieme-jour-de-distribution-pour-lepic-games-store-quel-est-le-jeu-gratuit-du-jour-a-recuperer-avant-vendredi-17h/",
+      "publishedAt": "2026-12-17T16:28:48+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Il faut que ça cesse » : après l’hypothèse de Riemann, plus de 300 signataires appellent à boycotter le mathématicien d’Anthropic",
+      "url": "https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html",
+      "publishedAt": "2026-12-17T16:24:57+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Mistral lâche deux modèles d'IA en torrent : 63 et 258 Go, et il vous faudra une sacrée machine",
+      "url": "https://www.clubic.com/actualite-644998-mistral-lache-deux-modeles-d-ia-en-torrent-63-et-258-go-et-il-vous-faudra-une-sacree-machine.html",
+      "publishedAt": "2026-12-17T16:22:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Ariane 6 s'apprête à lancer le satellite météo européen Metop-SGB1 depuis Kourou",
+      "url": "https://www.generation-nt.com/actualites/ariane-6-metop-sgb1-satellite-meteo-espace-2086304",
+      "publishedAt": "2026-12-17T16:20:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
@@ -146,6 +176,12 @@
       "title": "Gratuit, open source et sans pub : ce service de streaming musical s'héberge chez vous",
       "url": "https://www.clubic.com/actualite-630757-gratuit-open-source-et-sans-pub-ce-service-de-streaming-musical-s-heberge-chez-vous.html",
       "publishedAt": "2026-12-17T16:15:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Metroid Ravenous : Nintendo annonce un Direct de 15 minutes le 7 janvier 2027",
+      "url": "https://www.generation-nt.com/actualites/metroid-ravenous-nintendo-direct-15-minutes-7-janvier-2027-2086245",
+      "publishedAt": "2026-12-17T16:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -3746,18 +3782,6 @@
       "title": "Client SFR ou RED ? Voici chez quel opérateur vous allez atterrir après le rachat",
       "url": "https://www.journaldugeek.com/2026/12/15/client-sfr-ou-red-voici-chez-quel-operateur-vous-allez-atterrir-apres-le-rachat/",
       "publishedAt": "2026-12-15T16:32:34+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le Seigneur des Anneaux, La Traque de Gollum : trois choses à savoir sur le nouveau film de la saga",
-      "url": "https://www.presse-citron.net/le-seigneur-des-anneaux-la-traque-de-gollum-trois-choses-a-savoir-sur-le-nouveau-film-de-la-saga/",
-      "publishedAt": "2026-12-15T16:30:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "RTX Spark : la puce NVIDIA qui transforme les ProArt d’ASUS en studio de création et d’IA locale",
-      "url": "https://www.clubic.com/actualite-643159-rtx-spark-la-puce-nvidia-qui-transforme-les-proart-d-asus-en-studio-de-creation-et-d-ia-locale.html",
-      "publishedAt": "2026-12-15T16:30:00+00:00"
     },
     {
       "source": "boulet",
