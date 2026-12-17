@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:40:32.609068+00:00",
+  "generatedAt": "2026-12-17T16:50:51.526641+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:40:32.609068+00:00"
+      "lastSuccessAt": "2026-12-17T16:50:51.526641+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Cryptomonnaies : la valeur des vols à explosé en 2026, à déjà près de 10 milliards de dollars",
+      "url": "https://www.clubic.com/actualite-644989-cryptomonnaies-la-valeur-des-vols-a-explose-en-2026-a-deja-pres-de-10-milliards-de-dollars.html",
+      "publishedAt": "2026-12-17T16:44:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Vous utilisez Linxo ? Les IBAN et soldes de 400 000 utilisateurs de l’appli du Crédit Agricole piratés",
@@ -3758,18 +3764,6 @@
       "title": "Grève chez OVHcloud : les techniciens des centres de données durcissent leur mouvement",
       "url": "https://www.generation-nt.com/actualites/greve-ovhcloud-techniciens-data-center-2086128",
       "publishedAt": "2026-12-15T16:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ce logiciel français gratuit fait passer un contrôle technique à votre PC",
-      "url": "https://www.clubic.com/actualite-630601-votre-pc-semble-avoir-un-probleme-cet-outil-peut-enfin-vous-dire-lequel.html",
-      "publishedAt": "2026-12-15T16:50:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "EDF Tempo : ce site gratuit tente d’anticiper les jours rouges jusqu’à 2 semaines à l’avance",
-      "url": "https://www.numerama.com/sciences/2402227-edf-tempo-ce-site-gratuit-tente-danticiper-les-jours-rouges-jusqua-2-semaines-a-lavance.html",
-      "publishedAt": "2026-12-15T16:45:00+00:00"
     },
     {
       "source": "boulet",
