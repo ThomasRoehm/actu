@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:10:41.699891+00:00",
+  "generatedAt": "2026-12-17T16:20:31.872521+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T16:10:41.699891+00:00"
+      "lastSuccessAt": "2026-12-17T16:20:31.872521+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
+      "url": "https://www.clubic.com/actualite-644983-feuilleton-nvidia-des-enqueteurs-americains-a-bout-face-a-1-2-milliard-de-dollars-de-puces-ia-envolees-via-taiwan.html",
+      "publishedAt": "2026-12-17T16:17:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Gratuit, open source et sans pub : ce service de streaming musical s'héberge chez vous",
+      "url": "https://www.clubic.com/actualite-630757-gratuit-open-source-et-sans-pub-ce-service-de-streaming-musical-s-heberge-chez-vous.html",
+      "publishedAt": "2026-12-17T16:15:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Trump Media veut se lancer dans la fusion nucléaire : un mariage industriel complètement lunaire",
@@ -224,6 +236,12 @@
       "title": "SMR : Newcleo démarre son prototype au plomb et choisit Nogent pour son réacteur nucléaire",
       "url": "https://www.generation-nt.com/actualites/newcleo-smr-precursor-reacteur-nucleaire-prototype-plomb-nogent-2086312",
       "publishedAt": "2026-12-17T15:25:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "D'anciens salariés d'OpenAI et d'Anthropic accusent sous serment leurs ex-employeurs d'avoir rogné sur la sécurité",
+      "url": "https://korben.info/danciens-salaries-dopenai-et-danthropic-accusent-sous-serment-leurs-ex-employeurs-davoir-rogne-sur-la-securite.html",
+      "publishedAt": "2026-12-17T15:23:02+00:00"
     },
     {
       "source": "mac4ever",
@@ -3740,18 +3758,6 @@
       "title": "RTX Spark : la puce NVIDIA qui transforme les ProArt d’ASUS en studio de création et d’IA locale",
       "url": "https://www.clubic.com/actualite-643159-rtx-spark-la-puce-nvidia-qui-transforme-les-proart-d-asus-en-studio-de-creation-et-d-ia-locale.html",
       "publishedAt": "2026-12-15T16:30:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La justice ordonne la fermeture des serveurs du site pirate BrixHub",
-      "url": "https://www.generation-nt.com/actualites/fermeture-serveurs-brixhub-fuites-donnees-2086121",
-      "publishedAt": "2026-12-15T16:15:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Puce mémoire : les prix vont (enfin) chuter à partir de 2028",
-      "url": "https://www.clubic.com/actualite-644614-puce-memoire-les-prix-vont-enfin-chuter-a-partir-de-2028.html",
-      "publishedAt": "2026-12-15T16:12:00+00:00"
     },
     {
       "source": "boulet",
