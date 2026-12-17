@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:40:33.037907+00:00",
+  "generatedAt": "2026-12-17T14:50:37.668905+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T14:40:33.037907+00:00"
+      "lastSuccessAt": "2026-12-17T14:50:37.668905+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Arrêtez tout : Squadron 42, le mode solo de Star Citizen, tient enfin sa date de sortie 14 ans après son annonce",
+      "url": "https://www.numerama.com/pop-culture/2403583-arretez-tout-squadron-42-le-mode-solo-de-star-citizen-tient-enfin-sa-date-de-sortie-14-ans-apres-son-annonce.html",
+      "publishedAt": "2026-12-17T14:48:52+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Gemini Titanium : cette IA peut débusquer 100 failles de sécurité en 48 heures !",
+      "url": "https://www.mac4ever.com/ia/199737-gemini-titanium-cette-ia-peut-debusquer-100-failles-de-securite-en-48-heures",
+      "publishedAt": "2026-12-17T14:43:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "tado° X, le thermostat connecté abandonne les piles et adopte un anneau tactile",
+      "url": "https://korben.info/tado-x-le-thermostat-connecte-abandonne-les-piles-et-adopte-un-anneau-tactile.html",
+      "publishedAt": "2026-12-17T14:34:48+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cisco dévoile une faille notée 10 sur 10 dans le VPN de ses pare-feu, activement exploitée par des pirates",
       "url": "https://www.clubic.com/actualite-644938-cisco-devoile-une-faille-notee-10-sur-10-dans-le-vpn-de-ses-pare-feu-activement-exploitee-par-des-pirates.html",
       "publishedAt": "2026-12-17T14:32:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "À Chicago, le Jazz a joué son « pire match de la saison »",
+      "url": "https://www.basketusa.com/news/974133/a-chicago-le-jazz-a-joue-son-pire-match-de-la-saison/",
+      "publishedAt": "2026-12-17T14:31:06+00:00"
     },
     {
       "source": "macg",
@@ -3704,24 +3728,6 @@
       "title": "La gamme Kindle en promo : jusqu'à -45%, une bonne idée cadeau pour Noël !",
       "url": "https://www.mac4ever.com/ipad/199696-la-gamme-kindle-en-promo-jusqu-a-45-une-bonne-idee-cadeau-pour-noel",
       "publishedAt": "2026-12-15T14:55:06+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'Assurance maladie va lancer sa propre intelligence artificielle dès 2027",
-      "url": "https://www.generation-nt.com/actualites/assurance-maladie-intelligence-artificielle-sante-2027-2086119",
-      "publishedAt": "2026-12-15T14:50:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Auto : à quoi correspond la plaque d’immatriculation noire « DF » que l’on voit sur des voitures ?",
-      "url": "https://www.presse-citron.net/auto-a-quoi-correspond-la-plaque-dimmatriculation-noire-df-que-lon-voit-sur-des-voitures/",
-      "publishedAt": "2026-12-15T14:46:53+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Avant Noël, Boulanger casse le pack Google Pixel 11 Pro XL, au même prix qu'au Black Friday",
-      "url": "https://www.clubic.com/bons-plans-644605-avant-noel-ce-pack-google-pixel-11-pro-xl-avec-enceinte-b-o-perd-650-chez-boulanger.html",
-      "publishedAt": "2026-12-15T14:45:00+00:00"
     },
     {
       "source": "boulet",
