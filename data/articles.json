@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:40:35.941453+00:00",
+  "generatedAt": "2026-12-17T08:50:32.483587+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "iPhone Duo ou 18 Pro et iPad mini : quel est le meilleur combo au quotidien ?",
+      "url": "https://www.iphon.fr/post/iphone-duo-ou-18-pro-et-ipad-mini-quel-est-le-meilleur-combo-au-quotidien",
+      "publishedAt": "2026-12-17T08:45:42+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ce processeur AMD Ryzen 7 9700X à 8 cœurs pour socket AM5 passe à 195,68€ sur AliExpress",
+      "url": "https://www.clubic.com/bons-plans-644560-ce-processeur-amd-ryzen-7-9700x-a-8-c-urs-pour-socket-am5-passe-a-195-68-sur-aliexpress.html",
+      "publishedAt": "2026-12-17T08:45:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Sous-marins nucléaires : pourquoi Londres mise gros sur Rolls-Royce",
+      "url": "https://www.clubic.com/actualite-644752-sous-marins-aukus-rolls-royce-va-concevoir-quatre-usines-de-reacteurs-nucleaires.html",
+      "publishedAt": "2026-12-17T08:43:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Cyberattaque chez une filiale du Crédit Agricole : quelles données ont été compromises ?",
@@ -146,6 +164,12 @@
       "title": "Ces métiers que l’intelligence artificielle pourrait faire disparaître d’ici 2030",
       "url": "https://www.journaldugeek.com/2026/12/17/ces-metiers-que-lintelligence-artificielle-pourrait-faire-disparaitre-dici-2030/",
       "publishedAt": "2026-12-17T08:33:55+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "La NASA a photographié un trou béant à la surface de Mars : que se cache-t-il au fond ?",
+      "url": "https://www.presse-citron.net/nasa-photographie-trou-beant-surface-mars-que-cache-au-fond/",
+      "publishedAt": "2026-12-17T08:32:07+00:00"
     },
     {
       "source": "tda",
@@ -3656,42 +3680,6 @@
       "title": "Stephen Curry, la longévité en héritage",
       "url": "https://www.basketusa.com/news/972162/stephen-curry-la-longevite-en-heritage/",
       "publishedAt": "2026-12-15T08:51:18+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Moitié moins de Fiat 500 produites en 2026 : comment Stellantis s’est trompé de coupable",
-      "url": "https://www.numerama.com/vroom/2401765-moitie-moins-de-fiat-500-produites-en-2026-comment-stellantis-sest-trompe-de-coupable.html",
-      "publishedAt": "2026-12-15T08:50:05+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 27.3 : votre iPhone est en danger si vous ne l’installez pas maintenant",
-      "url": "https://www.iphon.fr/post/ios-27-3-iphone-danger-installez-pas-maintenant",
-      "publishedAt": "2026-12-15T08:49:54+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "CES 2027 : LG crée un écran 3D qui donne un regard vivant aux humanoïdes",
-      "url": "https://www.generation-nt.com/actualites/ces-2027-lg-ecran-3d-regard-vivant-humanoides-2086071",
-      "publishedAt": "2026-12-15T08:45:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
-      "url": "https://korben.info/openmrs-dossier-medical-open-source.html",
-      "publishedAt": "2026-12-15T08:43:05+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Project Vellum : Meta a acheté 2,39 millions de livres et en a déjà scanné 1,2 million pour son IA",
-      "url": "https://www.clubic.com/actualite-644371-meta-voulait-acheter-et-detruire-au-moins-3-millions-de-livres-pour-entrainer-son-ia-selon-des-documents-de-justice.html",
-      "publishedAt": "2026-12-15T08:43:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iPhone Duo : plus d'un demi million d'applications optimisées !",
-      "url": "https://www.mac4ever.com/iphone/199677-iphone-duo-pres-d-un-demi-million-applications-optimisees",
-      "publishedAt": "2026-12-15T08:41:00+00:00"
     },
     {
       "source": "boulet",
