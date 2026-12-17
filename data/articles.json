@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:20:35.654082+00:00",
+  "generatedAt": "2026-12-17T17:30:46.657672+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T17:20:35.654082+00:00"
+      "lastSuccessAt": "2026-12-17T17:30:46.657672+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Le Royaume-Uni prépare l'interdiction des smartphones pour les moins de 11 ans",
+      "url": "https://www.generation-nt.com/actualites/royaume-uni-interdiction-smartphones-enfants-2086345",
+      "publishedAt": "2026-12-17T17:25:02+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Réseaux sociaux interdits aux - de 15 ans : la France revoit sa copie pour avril 2027 !",
@@ -160,6 +166,12 @@
       "publishedAt": "2026-12-17T17:15:38+00:00"
     },
     {
+      "source": "gnt",
+      "title": "LG dévoile un téléviseur LCD de 116 pouces qui ajoute du cyan pour rivaliser avec l'OLED",
+      "url": "https://www.generation-nt.com/actualites/lg-televiseur-lcd-116-pouces-cyan-rivaliser-oled-2086233",
+      "publishedAt": "2026-12-17T17:15:01+00:00"
+    },
+    {
       "source": "numerama",
       "title": "Bridgerton saison 5 : qui est le mystérieux inconnu qui accompagnera Lady Danbury ?",
       "url": "https://www.numerama.com/pop-culture/2403803-bridgerton-saison-5-qui-est-le-mysterieux-inconnu-qui-accompagnera-lady-danbury.html",
@@ -182,6 +194,12 @@
       "title": "Test Professeur Layton et le Nouveau Monde à vapeur : retour sous haute tension pour le gentleman détective",
       "url": "https://www.journaldugeek.com/test/test-professeur-layton-et-le-nouveau-monde-a-vapeur-le-gentleman-est-de-retour/",
       "publishedAt": "2026-12-17T17:00:10+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Meilleures promos du jour : manette Xbox Nano 45€, Pixel Watch 5 à 381€, MicroSD 256Go pour Switch 2 à 47€...",
+      "url": "https://www.generation-nt.com/actualites/volant-logitech-g920-google-pixel-watch-5-ecran-gaming-aoc-aspirateur-laveur-tineco-liseuse-kobo-manette-xbox-promos-pas-cher-2086333",
+      "publishedAt": "2026-12-17T17:00:01+00:00"
     },
     {
       "source": "clubic",
@@ -3722,30 +3740,6 @@
       "title": "Voici un seul abonnement NordVPN à 3,99€ par mois pour regrouper VPN, mots de passe et cloud 1 To",
       "url": "https://www.clubic.com/bons-plans-644593-voici-un-seul-abonnement-nordvpn-a-3-99-par-mois-pour-regrouper-vpn-mots-de-passe-et-cloud-1-to.html",
       "publishedAt": "2026-12-15T17:45:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cricut : trois machines pour donner vie à toutes vos envies créatives, avec jusqu'à 28 % de réduction",
-      "url": "https://www.clubic.com/actualite-643396-cricut-trois-machines-pour-donner-vie-a-toutes-vos-envies-creatives-avec-jusqu-a-28-de-reduction.html",
-      "publishedAt": "2026-12-15T17:30:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Renault veut diviser par deux le prix de la recharge dans les parkings d'immeuble",
-      "url": "https://www.mac4ever.com/auto/199694-renault-veut-diviser-par-deux-le-prix-de-la-recharge-dans-les-parkings-d-immeuble",
-      "publishedAt": "2026-12-15T17:30:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’Epic Games Store distribue ces jeux gratuits de Noël en commençant par le AAAA d’Ubisoft",
-      "url": "https://www.journaldugeek.com/2026/12/15/lepic-games-store-distribue-ces-jeux-gratuits-de-noel-en-commencant-par-le-aaaa-dubisoft/",
-      "publishedAt": "2026-12-15T17:29:15+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La Chine dévoile l'accélérateur IA Hygon DCU-4G pour défier les puces américaines",
-      "url": "https://www.generation-nt.com/actualites/chine-hygon-dcu-4g-accelerateur-intelligence-artificielle-2086117",
-      "publishedAt": "2026-12-15T17:25:01+00:00"
     },
     {
       "source": "boulet",
