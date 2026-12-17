@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:50:42.137332+00:00",
+  "generatedAt": "2026-12-17T07:01:01.784277+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T06:50:42.137332+00:00"
+      "lastSuccessAt": "2026-12-17T07:01:01.784277+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "iOS 27.3 : Apple réintroduit par erreur une faille",
+      "url": "https://www.iphon.fr/post/ios-27-3-expose-adresse-ip-iphone-icloud-safari",
+      "publishedAt": "2026-12-17T06:56:36+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Photoshop, Lightroom, Google Search : l'option « sans IA générative » commence à faire son chemin",
+      "url": "https://www.macg.co/logiciels/2026/12/photoshop-lightroom-google-search-loption-sans-ia-generative-commence-faire-son-chemin-313169",
+      "publishedAt": "2026-12-17T06:55:36+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Espagne : le piratage de Redsys expose 500 000 cartes bancaires en ligne",
+      "url": "https://www.generation-nt.com/actualites/espagne-piratage-redsys-expose-500000-cartes-bancaires-2086257",
+      "publishedAt": "2026-12-17T06:55:02+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Cedric Coward fait voler en éclats la zone du Heat",
@@ -148,6 +166,12 @@
       "publishedAt": "2026-12-17T06:30:11+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Donald Trump annonce vouloir vendre davantage de puces à la Chine, mais ce n'est pas si simple",
+      "url": "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227",
+      "publishedAt": "2026-12-17T06:30:01+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Google paiera 1 milliard de dollars et laissera les écoles utiliser sa recherche sans IA",
       "url": "https://www.clubic.com/actualite-644812-google-1-milliard-dollars-ftc-recherche-sans-ia-ecoles.html",
@@ -157,6 +181,12 @@
       "source": "clubic",
       "title": "Windows 11 Pro à 13,01 € : la licence à vie est en promo chez VIPKeysFan",
       "url": "https://www.clubic.com/actualite-643543-windows-11-pro-a-13-01-la-licence-a-vie-est-en-promo-chez-vipkeysfan.html",
+      "publishedAt": "2026-12-17T06:30:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
+      "url": "https://korben.info/apple-com-bill-cork-prelevement-inconnu-iphone.html",
       "publishedAt": "2026-12-17T06:30:00+00:00"
     },
     {
@@ -3632,36 +3662,6 @@
       "title": "Apple Watch : ces deux fonctionnalités très polémiques de watchOS 27.3 sont finalement repoussées !",
       "url": "https://www.mac4ever.com/watch/199675-apple-watch-ces-deux-fonctionnalites-tres-polemiques-de-watchos-27-3-sont-finalement-repoussees",
       "publishedAt": "2026-12-15T07:02:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "341 entreprises françaises ont vu leurs noms de domaine détournés à cause d'un simple oubli dans le cloud",
-      "url": "https://www.clubic.com/actualite-644404-entreprises-francaises-ont-vu-leurs-noms-de-domaine-detournes-a-cause-d-un-simple-oubli-dans-le-cloud.html",
-      "publishedAt": "2026-12-15T07:01:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Avengers Doomsday : suivez le lancement en direct, des films Marvel à revoir aux premières critiques",
-      "url": "https://www.numerama.com/pop-culture/2400817-avengers-doomsday-suivez-le-lancement-en-direct-des-films-a-revoir-aux-premieres-critiques.html",
-      "publishedAt": "2026-12-15T07:00:19+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Pourquoi WhatsApp limite cette nouveauté que tout le monde veut ?",
-      "url": "https://www.iphon.fr/post/whatsapp-integre-envoi-partage-photos-sans-perte-qualite",
-      "publishedAt": "2026-12-15T06:57:58+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Fusion nucléaire : la France bat le record mondial avec 39 minutes de plasma continu",
-      "url": "https://www.generation-nt.com/actualites/fusion-nucleaire-france-bat-record-mondial-39-minutes-2086075",
-      "publishedAt": "2026-12-15T06:55:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Impôts sur les retraités : vous ne serez plus exonérés de CSG si vos revenus dépassent ce montant en 2027",
-      "url": "https://www.presse-citron.net/impots-sur-les-retraites-vous-ne-serez-plus-exoneres-de-csg-si-vos-revenus-depassent-ce-montant-en-2027/",
-      "publishedAt": "2026-12-15T06:53:57+00:00"
     },
     {
       "source": "boulet",
