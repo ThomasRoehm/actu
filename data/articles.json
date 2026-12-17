@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:50:32.483587+00:00",
+  "generatedAt": "2026-12-17T09:01:01.388429+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-17T08:40:35.941453+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T08:50:32.483587+00:00"
+      "lastSuccessAt": "2026-12-17T09:01:01.388429+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Revolut Pro : comment se lancer à son compte sans alourdir ses charges ?",
+      "url": "https://www.journaldugeek.com/2026/12/17/revolut-pro-comment-se-lancer-a-son-compte-sans-alourdir-ses-charges/",
+      "publishedAt": "2026-12-17T08:53:43+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "AI Hulud : un ver cible les agents IA de codage pour se propager",
+      "url": "https://www.generation-nt.com/actualites/ai-hulud-wer-worm-agents-ia-github-2086294",
+      "publishedAt": "2026-12-17T08:52:38+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Microsoft a trouvé comment débloquer les PC Windows 11 réfractaires aux mises à jour de décembre",
+      "url": "https://www.clubic.com/actualite-644830-microsoft-a-trouve-comment-debloquer-les-pc-windows-11-refractaires-aux-mises-a-jour-de-decembre.html",
+      "publishedAt": "2026-12-17T08:52:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "En 2026, l’éclipse solaire totale du 12 août a mis Internet sur pause : 24,3 % de trafic en moins en France",
+      "url": "https://www.numerama.com/sciences/2402971-en-2026-leclipse-solaire-totale-du-12-aout-a-mis-internet-sur-pause-243-de-trafic-en-moins-en-france.html",
+      "publishedAt": "2026-12-17T08:50:36+00:00"
+    },
     {
       "source": "iphon",
       "title": "iPhone Duo ou 18 Pro et iPad mini : quel est le meilleur combo au quotidien ?",
       "url": "https://www.iphon.fr/post/iphone-duo-ou-18-pro-et-ipad-mini-quel-est-le-meilleur-combo-au-quotidien",
       "publishedAt": "2026-12-17T08:45:42+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "PPSSPP 2.0 lance enfin le menu d'origine et la PlayStation 1",
+      "url": "https://www.generation-nt.com/actualites/ppsspp-2-0-menu-playstation-1-2086253",
+      "publishedAt": "2026-12-17T08:45:01+00:00"
     },
     {
       "source": "clubic",
@@ -3644,42 +3674,6 @@
       "title": "L’iPhone 16 Pro est près de 300 euros moins cher que l’iPhone 16 : c’est de la folie",
       "url": "https://www.iphon.fr/post/iphone-16-pro-300-euros-moins-cher-iphone-16-folie",
       "publishedAt": "2026-12-15T09:02:26+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "« Concevoir des fonctionnalités que les gens adorent » : John Ternus parle de la philosophie d’Apple sur l’IA",
-      "url": "https://www.presse-citron.net/concevoir-des-fonctionnalites-que-les-gens-adorent-john-ternus-parle-de-la-philosophie-dapple-sur-lia/",
-      "publishedAt": "2026-12-15T09:00:44+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Comment Marvel nous prend en otage depuis Avengers Endgame",
-      "url": "https://www.journaldugeek.com/dossier/comment-marvel-nous-prend-en-otage-depuis-avengers-endgame/",
-      "publishedAt": "2026-12-15T09:00:12+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
-      "url": "https://korben.info/jellyboxplayer.html",
-      "publishedAt": "2026-12-15T08:56:51+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apple repousse les fonctions d'écoute passive de Siri sur Apple Watch",
-      "url": "https://www.generation-nt.com/actualites/apple-watch-siri-recap-live-rewind-confidentialite-retard-2086106",
-      "publishedAt": "2026-12-15T08:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Une faille dans PureVPN offre aux logiciels malveillants les pleins pouvoirs sur macOS",
-      "url": "https://www.clubic.com/actualite-644428-une-faille-dans-purevpn-offre-aux-logiciels-malveillants-les-pleins-pouvoirs-sur-macos.html",
-      "publishedAt": "2026-12-15T08:52:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stephen Curry, la longévité en héritage",
-      "url": "https://www.basketusa.com/news/972162/stephen-curry-la-longevite-en-heritage/",
-      "publishedAt": "2026-12-15T08:51:18+00:00"
     },
     {
       "source": "boulet",
