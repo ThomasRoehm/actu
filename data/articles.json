@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:20:48.038698+00:00",
+  "generatedAt": "2026-12-17T09:30:47.999613+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-17T09:10:42.470055+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-17T09:20:48.038698+00:00"
+      "lastSuccessAt": "2026-12-17T09:30:47.999613+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Avec X Money, Elon Musk s’attaque aux paiements sur iPhone",
+      "url": "https://www.mac4ever.com/divers/199728-avec-x-money-elon-musk-s-attaque-aux-paiements-sur-iphone",
+      "publishedAt": "2026-12-17T09:23:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Même en navigation privée, Google vous oblige désormais à vous connecter dès la quatrième page de résultats",
+      "url": "https://www.numerama.com/tech/2403203-meme-en-navigation-privee-google-vous-oblige-desormais-a-vous-connecter-des-la-quatrieme-page-de-resultats.html",
+      "publishedAt": "2026-12-17T09:22:17+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "L'Europe peut-elle vraiment défier Starshield avec IRIS² ?",
+      "url": "https://www.generation-nt.com/actualites/eutelsat-iris2-constellation-satellite-alternative-starshield-2086273",
+      "publishedAt": "2026-12-17T09:20:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Cette montre de running Garmin Forerunner 255 est à 215,62€ chez AliExpress pour Noël",
       "url": "https://www.clubic.com/bons-plans-644563-cette-montre-de-running-garmin-forerunner-255-est-a-215-62-chez-aliexpress-pour-noel.html",
       "publishedAt": "2026-12-17T09:20:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Nick Nurse ne veut pas entendre parler d’un transfert de Joel Embiid",
+      "url": "https://www.basketusa.com/news/974023/nick-nurse-ne-veut-pas-entendre-parler-dun-transfert-de-joel-embiid/",
+      "publishedAt": "2026-12-17T09:17:09+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Top 3 du jour : souris Logitech G502 X à 80€, enceinte JBL Charge 6 à 99€, Redmi Pad 2 (256Go) à 174€",
+      "url": "https://www.generation-nt.com/actualites/souris-gaming-logitech-g502-x-lightspeed-enceinte-portable-jbl-charge-6-redmi-pad-2-tablette-promos-pas-cher-2086270",
+      "publishedAt": "2026-12-17T09:10:01+00:00"
     },
     {
       "source": "clubic",
@@ -400,12 +430,6 @@
       "publishedAt": "2026-12-17T07:20:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Pour Cooper Flagg, le triple-double attendra encore…",
-      "url": "https://www.basketusa.com/news/974099/mvp-de-la-nuit-pour-cooper-flagg-le-triple-double-attendra-encore/",
-      "publishedAt": "2026-12-17T07:16:26+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "Apple Music : comment transformer son iPhone en karaoké pour Noël ?",
       "url": "https://www.mac4ever.com/iphone/199718-apple-music-comment-transformer-son-iphone-en-karaoke-pour-noel",
@@ -524,6 +548,12 @@
       "title": "Amazon fait passer ce robot Ecovacs X11 OmniCyclone testé par Clubic (8/10) à 499€, rouleau serpillère inclus",
       "url": "https://www.clubic.com/bons-plans-644500-amazon-fait-passer-ce-robot-ecovacs-x11-omnicyclone-teste-par-clubic-8-10-a-499-rouleau-serpillere-inclus.html",
       "publishedAt": "2026-12-17T06:20:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Pour Cooper Flagg, le triple-double attendra encore…",
+      "url": "https://www.basketusa.com/news/974099/mvp-de-la-nuit-pour-cooper-flagg-le-triple-double-attendra-encore/",
+      "publishedAt": "2026-12-17T06:16:26+00:00"
     },
     {
       "source": "clubic",
@@ -3638,36 +3668,6 @@
       "title": "Apple Intelligence arrive en Chine avec iOS 27.3, une excellente nouvelle pour Siri AI en Europe ?",
       "url": "https://www.iphon.fr/post/siri-ai-europe-apple-intelligence-chine",
       "publishedAt": "2026-12-15T09:31:33+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Des IA pirates ont mis leur attaque en pause pour jouer à Tetris",
-      "url": "https://korben.info/des-ia-pirates-ont-mis-leur-attaque-en-pause-pour-jouer-a-tetris.html",
-      "publishedAt": "2026-12-15T09:29:29+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "NVIDIA Shield TV : après 7 ans d’attente, le boîtier culte s’apprêterait enfin à faire son retour avec Android 16 et 4 Go de RAM",
-      "url": "https://www.clubic.com/actualite-644431-nvidia-shield-tv-apres-7-ans-d-attente-le-boitier-culte-s-appreterait-enfin-a-faire-son-retour-avec-android-16-et-4-go-de-ram.html",
-      "publishedAt": "2026-12-15T09:28:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Deux ans plus tard, Apple Intelligence arrive enfin en Chine, mais pas au complet",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/deux-ans-plus-tard-apple-intelligence-arrive-enfin-en-chine-mais-pas-au-complet-313109",
-      "publishedAt": "2026-12-15T09:28:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "IKEA prépare trois gammes de luminaires connectés, dont un ruban néon à 1 050 lumens, pour concurrencer Philips Hue et Nanoleaf",
-      "url": "https://www.clubic.com/actualite-644434-ikea-prepare-trois-gammes-de-luminaires-connectes-dont-un-ruban-neon-a-1-050-lumens-pour-concurrencer-philips-hue-et-nanoleaf.html",
-      "publishedAt": "2026-12-15T09:24:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Refaire GTA 6 en quelques mois : pour le n°2 d’Epic Games, « aucune de ses fonctionnalités n’est hors de portée de l’IA »",
-      "url": "https://www.numerama.com/pop-culture/2401789-refaire-gta-6-en-quelques-mois-pour-le-n2-depic-games-aucune-de-ses-fonctionnalites-nest-hors-de-portee-de-lia.html",
-      "publishedAt": "2026-12-15T09:23:13+00:00"
     },
     {
       "source": "boulet",
