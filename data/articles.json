@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:40:38.317958+00:00",
+  "generatedAt": "2026-12-18T08:50:33.931826+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:40:38.317958+00:00"
+      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Samu : la hausse des appels au 15 serait liée à l'arrivée de l'IA dans Google, selon des urgentistes",
+      "url": "https://www.clubic.com/actualite-644911-samu-la-hausse-des-appels-au-15-serait-liee-a-l-arrivee-de-l-ia-dans-google-selon-des-urgentistes.html",
+      "publishedAt": "2026-12-18T08:44:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "L’Attaque des Titans : l’adaptation hollywoodienne du manga a trouvé son nouveau réalisateur, et il vous dit sûrement quelque chose",
       "url": "https://www.numerama.com/pop-culture/2403961-lattaque-des-titans-ladaptation-hollywoodienne-du-manga-a-trouve-son-nouveau-realisateur-et-il-vous-dit-surement-quelque-chose.html",
       "publishedAt": "2026-12-18T08:39:42+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "UnhobbleX - Le PhysX CPU passe au multicœur",
+      "url": "https://korben.info/physx-cpu-multicoeur.html",
+      "publishedAt": "2026-12-18T08:34:23+00:00"
     },
     {
       "source": "jdg",
@@ -182,6 +194,12 @@
       "title": "Fuite de données pour l'application Linxo de Crédit Agricole",
       "url": "https://www.generation-nt.com/actualites/linxo-fuite-donnees-credit-agricole-iban-2086380",
       "publishedAt": "2026-12-18T08:14:55+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "macOS : une faille laissait une app lire vos mots de passe Wi-Fi et VPN",
+      "url": "https://www.mac4ever.com/mac/199754-macos-une-faille-laissait-une-app-lire-vos-mots-de-passe-wi-fi-et-vpn",
+      "publishedAt": "2026-12-18T08:14:00+00:00"
     },
     {
       "source": "numerama",
@@ -3626,36 +3644,6 @@
       "title": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
       "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
       "publishedAt": "2026-12-16T08:51:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Antigravity : Google corrige le bug qui sature les SSD en écriture",
-      "url": "https://www.generation-nt.com/actualites/antigravity-google-corrige-bug-ssd-2086139",
-      "publishedAt": "2026-12-16T08:45:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Les firmwares modifiés à l’aide de l’IA inquiètent les fabricants d’appareils photo",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/les-firmwares-modifies-laide-de-lia-inquietent-les-fabricants-dappareils-photo-313135",
-      "publishedAt": "2026-12-16T08:44:37+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Entre Nikola Jokic et Ja Morant, une ruade allume la mèche",
-      "url": "https://www.basketusa.com/news/972519/entre-nikola-jokic-et-ja-morant-une-ruade-met-le-feu-aux-poudres/",
-      "publishedAt": "2026-12-16T08:43:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "X-VPN signale une attaque présumée et revoit la connexion à ses comptes",
-      "url": "https://www.clubic.com/actualite-644569-x-vpn-signale-une-attaque-presumee-par-bourrage-d-identifiants-et-revoit-la-connexion-a-ses-comptes.html",
-      "publishedAt": "2026-12-16T08:43:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 27.4 : la bêta 1 est déjà là et voici ce qu’elle contient",
-      "url": "https://www.iphon.fr/post/ios-27-4-quelles-nouveautes",
-      "publishedAt": "2026-12-16T08:42:22+00:00"
     },
     {
       "source": "boulet",
