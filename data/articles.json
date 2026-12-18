@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:11:00.279972+00:00",
+  "generatedAt": "2026-12-18T14:20:38.190370+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
+      "lastSuccessAt": "2026-12-18T14:20:38.190370+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Grok aurait poussé un jeune père au suicide : sa famille poursuit SpaceX et Elon Musk",
+      "url": "https://www.clubic.com/actualite-645088-grok-aurait-pousse-un-jeune-pere-au-suicide-sa-famille-poursuit-spacex-et-elon-musk.html",
+      "publishedAt": "2026-12-18T14:19:00+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "Idées cadeaux Noël : 9 casques et écouteurs à offrir à un proche mélomane",
+      "url": "https://www.iphon.fr/post/meilleurs-casques-audio-ecouteurs-iphone",
+      "publishedAt": "2026-12-18T14:13:02+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "La Nintendo Switch 2 au meilleur prix, avec ou sans Zelda : livrée à temps pour Noël !",
       "url": "https://www.mac4ever.com/gaming/199760-la-nintendo-switch-2-au-meilleur-prix-avec-ou-sans-zelda-livree-a-temps-pour-noel",
       "publishedAt": "2026-12-18T14:08:49+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Quand Kawhi Leonard a sauvé son contrat en lâchant les Clippers",
+      "url": "https://www.basketusa.com/news/974553/quand-kawhi-leonard-a-sauve-son-contrat-en-lachant-les-clippers/",
+      "publishedAt": "2026-12-18T14:03:39+00:00"
     },
     {
       "source": "jdg",
@@ -3578,36 +3596,6 @@
       "title": "Le jeu à mi-distance, nouveau jardin de Victor Wembanyama ?",
       "url": "https://www.basketusa.com/news/973899/le-jeu-a-mi-distance-nouveau-jardin-de-victor-wembanyama/",
       "publishedAt": "2026-12-16T14:30:44+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "App Xbox PC réécrite en Rust avec -2 sec de démarrage et +70 % de mémoire en moins",
-      "url": "https://korben.info/xbox-pc-rust.html",
-      "publishedAt": "2026-12-16T14:17:27+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après Samsung, Apple et Xiaomi, Motorola dévoile son premier smartphone pliable au format large",
-      "url": "https://www.clubic.com/actualite-644761-apres-samsung-apple-et-xiaomi-motorola-devoile-son-premier-smartphone-pliable-au-format-large.html",
-      "publishedAt": "2026-12-16T14:16:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "NVIDIA : Jensen Huang avoue de nouvelles maîtresses étrangères. Sa position fragilisée ?",
-      "url": "https://www.clubic.com/actualite-644743-nvidia-jensen-huang-avoue-de-nouvelles-maitresses-etrangeres-sa-position-fragilisee.html",
-      "publishedAt": "2026-12-16T14:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Photo 8K, zoom x120 et son 360° : le pack Google Pixel 11 Pro XL et B&O Explore en promotion chez Boulanger",
-      "url": "https://www.generation-nt.com/actualites/boulanger-enceinte-portable-bang-olufsen-beosound-explore-google-pixel-11-pro-xl-smartphone-2086194",
-      "publishedAt": "2026-12-16T14:15:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iOS 27.3 : de belles nouveautés pour ces 3 services Apple",
-      "url": "https://www.iphon.fr/post/ios-27-3-nouveautes-services-apple",
-      "publishedAt": "2026-12-16T14:13:13+00:00"
     },
     {
       "source": "boulet",
