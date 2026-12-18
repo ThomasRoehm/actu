@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:50:37.974483+00:00",
+  "generatedAt": "2026-12-18T08:01:16.144022+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Cet iPhone, sorti en 2013, fait un surprenant come-back : on sait pourquoi la Gen Z en raffole",
+      "url": "https://www.presse-citron.net/cet-iphone-sorti-en-2013-fait-un-surprenant-come-back-on-sait-pourquoi-la-gen-z-en-raffole/",
+      "publishedAt": "2026-12-18T07:51:20+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Garantie RAM : un fabricant conseille à son client d'arnaquer Amazon en faisant un retour",
+      "url": "https://www.generation-nt.com/actualites/garantie-ram-fabricant-conseille-client-arnaquer-retour-amazon-2086347",
+      "publishedAt": "2026-12-18T07:50:01+00:00"
+    },
     {
       "source": "iphon",
       "title": "Vision Pro : révélations d’employés Apple Store (c’est la catastrophe)",
@@ -1270,6 +1282,12 @@
       "publishedAt": "2026-12-17T11:58:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Les Pistons retrouvent enfin Jalen Duren… à petites doses",
+      "url": "https://www.basketusa.com/news/974119/les-pistons-retrouvent-enfin-jalen-duren-a-petites-doses/",
+      "publishedAt": "2026-12-17T11:54:03+00:00"
+    },
+    {
       "source": "macg",
       "title": "Vous vous souvenez des 12 jours d'iTunes ?",
       "url": "https://www.macg.co/galerie/2026/12/vous-vous-souvenez-des-12-jours-ditunes-313177",
@@ -1420,12 +1438,6 @@
       "publishedAt": "2026-12-17T10:55:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les Pistons retrouvent enfin Jalen Duren… à petites doses",
-      "url": "https://www.basketusa.com/news/974119/les-pistons-retrouvent-enfin-jalen-duren-a-petites-doses/",
-      "publishedAt": "2026-12-17T10:54:03+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Nintendo durcit les règles de l'eShop pour chasser les jeux de mauvaise qualité",
       "url": "https://www.generation-nt.com/actualites/nintendo-eshop-nouvelles-regles-clones-2027-2086293",
@@ -1466,12 +1478,6 @@
       "title": "Web skimming : cette technique permet de voler vos données bancaires pendant vos achats en ligne",
       "url": "https://www.journaldugeek.com/2026/12/17/web-skimming-cette-technique-permet-de-voler-vos-donnees-bancaires-pendant-vos-achats-en-ligne/",
       "publishedAt": "2026-12-17T10:30:58+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Après Abu Dhabi, la NBA va s’installer au Qatar",
-      "url": "https://www.basketusa.com/news/974193/apres-abu-dhabi-la-nba-va-sinstaller-au-qatar/",
-      "publishedAt": "2026-12-17T10:30:17+00:00"
     },
     {
       "source": "gnt",
@@ -1634,6 +1640,12 @@
       "title": "Avengers : Doomsday se fait démolir par la critique, mais les frères Russo refusent de changer Secret Wars",
       "url": "https://www.numerama.com/pop-culture/2403253-avengers-doomsday-se-fait-demolir-par-la-critique-mais-les-freres-russo-refusent-de-changer-secret-wars.html",
       "publishedAt": "2026-12-17T09:30:23+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Après Abu Dhabi, la NBA va s’installer au Qatar",
+      "url": "https://www.basketusa.com/news/974193/apres-abu-dhabi-la-nba-va-sinstaller-au-qatar/",
+      "publishedAt": "2026-12-17T09:30:17+00:00"
     },
     {
       "source": "mac4ever",
@@ -3650,18 +3662,6 @@
       "title": "iOS 27.4 : voici toutes les nouveautés de la première bêta !",
       "url": "https://www.mac4ever.com/iphone/199705-ios-27-4-voici-toutes-les-nouveautes-de-la-premiere-beta",
       "publishedAt": "2026-12-16T08:04:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Des IBAN ont bien été volés chez ce service financier français, mais ce n’est pas une cyberattaque",
-      "url": "https://www.presse-citron.net/des-iban-ont-bien-ete-voles-chez-ce-service-financier-francais-mais-ce-nest-pas-une-cyberattaque/",
-      "publishedAt": "2026-12-16T08:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Nuggets prêts à transférer tout le monde, sauf Nikola Jokic",
-      "url": "https://www.basketusa.com/news/972396/les-nuggets-prets-a-transferer-tout-le-monde-sauf-nikola-jokic/",
-      "publishedAt": "2026-12-16T07:54:49+00:00"
     },
     {
       "source": "boulet",
