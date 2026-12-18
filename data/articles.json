@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:30:52.356160+00:00",
+  "generatedAt": "2026-12-18T14:40:56.362965+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:30:52.356160+00:00"
+      "lastSuccessAt": "2026-12-18T14:40:56.362965+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "40 ans après sa sortie, la NES fait tourner un jeu en 3D avec l’aide de GPT-6.3 Astra",
+      "url": "https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html",
+      "publishedAt": "2026-12-18T14:40:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ce TV OLED Sony 65\" régale cinéphiles et joueurs, avec 150€ de remise chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-645061-ce-tv-oled-sony-65-regale-cinephiles-et-joueurs-avec-150-de-remise-chez-amazon.html",
+      "publishedAt": "2026-12-18T14:37:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Passeports, cartes d’identité et selfies, ce nouveau piratage chez Booking.com va vous donner des sueurs froides",
+      "url": "https://www.journaldugeek.com/2026/12/18/passeports-cartes-didentite-et-selfies-ce-nouveau-piratage-chez-booking-com-va-vous-donner-des-sueurs-froides/",
+      "publishedAt": "2026-12-18T14:31:32+00:00"
+    },
     {
       "source": "macg",
       "title": "Apple et Google main dans la main pour accélérer l’IA en local sur Mac",
@@ -347,7 +365,7 @@
     },
     {
       "source": "jdg",
-      "title": "Avengers Doomsday : comprendre sur le retour de *spoilers*",
+      "title": "Avengers Doomsday : tout comprendre sur le retour de *spoilers*",
       "url": "https://www.journaldugeek.com/2026/12/18/attention-ce-personnage-dans-avengers-doomsday-nest-pas-celui-que-vous-pensez/",
       "publishedAt": "2026-12-18T12:34:35+00:00"
     },
@@ -3602,30 +3620,6 @@
       "title": "Le photophone Google Pixel 11 Pro noté 8/10 par Clubic passe à 924,07€ chez Amazon",
       "url": "https://www.clubic.com/bons-plans-644608-le-photophone-google-pixel-11-pro-note-8-10-par-clubic-passe-a-924-07-chez-amazon.html",
       "publishedAt": "2026-12-16T14:44:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Samsung doit s’inquiéter : Xiaomi met une énorme batterie de 7 250 mAh dans un smartphone compact",
-      "url": "https://www.clubic.com/actualite-644770-samsung-doit-s-inquieter-xiaomi-met-une-enorme-batterie-de-7-250-mah-dans-un-smartphone-compact.html",
-      "publishedAt": "2026-12-16T14:38:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Application Xbox sur PC : réécrite en Rust, elle démarre en 1,7 seconde",
-      "url": "https://www.generation-nt.com/actualites/application-xbox-pc-reecrite-rust-demarre-1-7-seconde-2086133",
-      "publishedAt": "2026-12-16T14:35:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Virements, retraits, paiements à l’étranger… Que peut-on faire sans frais avec Revolut Standard ?",
-      "url": "https://www.presse-citron.net/virements-retraits-paiements-a-letranger-que-peut-on-faire-sans-frais-avec-revolut-standard/",
-      "publishedAt": "2026-12-16T14:31:43+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "326 chevaux, deux roues motrices, 0 à 100 en moins de 3 s : cette moto française va rendre fous les motards !",
-      "url": "https://www.journaldugeek.com/2026/12/16/326-chevaux-deux-roues-motrices-0-a-100-en-moins-de-3-s-cette-moto-francaise-va-rendre-fous-les-motards/",
-      "publishedAt": "2026-12-16T14:31:21+00:00"
     },
     {
       "source": "boulet",
