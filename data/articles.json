@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:50:31.625500+00:00",
+  "generatedAt": "2026-12-18T14:01:34.775268+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-18T13:30:50.912298+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T13:50:31.625500+00:00"
+      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Vous utilisez Google ? La connexion va bientôt devenir obligatoire pour certains utilisateurs",
+      "url": "https://www.clubic.com/actualite-645103-vous-utilisez-google-la-connexion-va-bientot-devenir-obligatoire-pour-certains-utilisateurs.html",
+      "publishedAt": "2026-12-18T13:57:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Enfin arrivée autour de Mercure, la mission BepiColombo accumule les couacs : elle traîne maintenant un bouclier dont elle ne peut pas se débarrasser",
+      "url": "https://www.numerama.com/sciences/2404071-enfin-arrivee-autour-de-mercure-la-mission-bepicolombo-accumule-les-couacs-elle-traine-maintenant-un-bouclier-dont-elle-ne-peut-pas-se-debarrasser.html",
+      "publishedAt": "2026-12-18T13:55:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "La psychologie est formelle : les personnes qui marchent avec les mains derrière leur dos ne le font pas par réflexe, mais pour favoriser le calme et la réflexion",
+      "url": "https://www.presse-citron.net/la-psychologie-est-formelle-les-personnes-qui-marchent-avec-les-mains-derriere-leur-dos-ne-le-font-pas-par-reflexe-mais-pour-favoriser-le-calme-et-la-reflexion/",
+      "publishedAt": "2026-12-18T13:53:03+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Netflix s'offre bien les Coupes du monde 2030 et 2034 de foot",
+      "url": "https://www.generation-nt.com/actualites/netflix-droits-coupe-monde-2030-2034-usa-2086396",
+      "publishedAt": "2026-12-18T13:50:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Un AMD Ryzen 9 à 22 cœurs Zen 6 fuite sur Geekbench : Les Nvidia N1X et Ryzen AI MAX+ 395 battus",
@@ -142,10 +166,22 @@
       "publishedAt": "2026-12-18T13:49:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Rudy Gobert : « Je me dois d’être beaucoup plus efficace »",
+      "url": "https://www.basketusa.com/news/974594/rudy-gobert-je-me-dois-detre-beaucoup-plus-efficace/",
+      "publishedAt": "2026-12-18T13:46:35+00:00"
+    },
+    {
       "source": "numerama",
       "title": "Pas de GTA 6 sur PC ? Amazon retire 60 % au prix du meilleur GTA Like",
       "url": "https://www.numerama.com/pop-culture/2404053-pas-de-gta-6-sur-pc-amazon-retire-60-au-prix-du-meilleur-gta-like.html",
       "publishedAt": "2026-12-18T13:45:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Cryptos : la Corée du Nord a volé un record de 7,4 milliards en 2026",
+      "url": "https://www.generation-nt.com/actualites/cryptos-coree-nord-record-74-milliards-2026-2086367",
+      "publishedAt": "2026-12-18T13:35:01+00:00"
     },
     {
       "source": "clubic",
@@ -344,6 +380,12 @@
       "title": "SpaceX joue gros ce week-end : 5 choses à savoir sur le vol 16 de Starship, le plus ambitieux à ce jour",
       "url": "https://www.presse-citron.net/spacex-joue-gros-ce-week-end-5-choses-a-savoir-sur-le-vol-16-de-starship-le-plus-ambitieux-a-ce-jour/",
       "publishedAt": "2026-12-18T11:30:39+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Preview] Semaine 15 : le sprint vers les playoffs s’emballe",
+      "url": "https://touchdownactu.com/362743/preview-semaine-15-le-sprint-vers-les-playoffs-semballe/",
+      "publishedAt": "2026-12-18T11:30:03+00:00"
     },
     {
       "source": "clubic",
@@ -977,7 +1019,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Un premier triple-double de Cooper Flagg face à LeBron James",
+      "title": "Cooper Flagg signe son premier triple-double face à LeBron James",
       "url": "https://www.basketusa.com/news/974400/cooper-flagg-signe-son-premier-triple-double-face-a-lebron-james/",
       "publishedAt": "2026-12-18T07:04:25+00:00"
     },
@@ -3572,24 +3614,6 @@
       "title": "La légendaire Skyline revient : avec son V6 biturbo et sa boîte manuelle, Nissan prend le contrepied des tendances de l’industrie automobile",
       "url": "https://www.presse-citron.net/legendaire-skyline-revient-v6-biturbo-boite-manuelle-nissan-prend-contrepied-tendances-lindustrie-automobile/",
       "publishedAt": "2026-12-16T14:02:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "NVIDIA gagne son bras de fer sur le rachat de Run:ai à 700 millions de dollars, Bruxelles piégée par le calendrier",
-      "url": "https://www.clubic.com/actualite-644740-nvidia-gagne-son-bras-de-fer-sur-le-rachat-de-run-ai-a-700-millions-de-dollars-bruxelles-piegee-par-le-calendrier.html",
-      "publishedAt": "2026-12-16T13:59:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Rocket League : la bascule vers l'Unreal Engine 6 attendue dès mars 2027",
-      "url": "https://www.generation-nt.com/actualites/rocket-league-bascule-unreal-engine-6-attendue-mars-2027-2086159",
-      "publishedAt": "2026-12-16T13:55:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Safari 27.3 : le tour des nouveautés du navigateur d’Apple",
-      "url": "https://www.macg.co/logiciels/2026/12/safari-273-le-tour-des-nouveautes-du-navigateur-dapple-313153",
-      "publishedAt": "2026-12-16T13:52:45+00:00"
     },
     {
       "source": "boulet",
