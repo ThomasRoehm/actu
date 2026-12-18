@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:01:16.144022+00:00",
+  "generatedAt": "2026-12-18T08:10:32.566417+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-18T07:50:37.974483+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:01:16.144022+00:00"
+      "lastSuccessAt": "2026-12-18T08:10:32.566417+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Critique Ray Gunn : le film qui met une pile à Dune 3 et Avengers Doomsday (et on assume)",
+      "url": "https://www.journaldugeek.com/critique/critique-ray-gunn-le-film-qui-met-une-pile-a-dune-3-et-avengers-doomsday-et-on-assume/",
+      "publishedAt": "2026-12-18T08:00:12+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "LeBron James : « Je suis golfeur pour le reste de ma vie »",
+      "url": "https://www.basketusa.com/news/974434/lebron-james-je-suis-golfeur-pour-le-reste-de-ma-vie/",
+      "publishedAt": "2026-12-18T07:57:16+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Magnolia - Bientôt des certificats post-quantiques gratuits",
+      "url": "https://korben.info/magnolia-ca-post-quantique.html",
+      "publishedAt": "2026-12-18T07:55:10+00:00"
+    },
     {
       "source": "presse",
       "title": "Cet iPhone, sorti en 2013, fait un surprenant come-back : on sait pourquoi la Gen Z en raffole",
@@ -3638,30 +3656,6 @@
       "title": "L'heure est à l'action : l’Europe se prépare officiellement à envoyer elle-même ses astronautes dans l'espace",
       "url": "https://www.clubic.com/actualite-644686-l-heure-est-a-l-action-l-europe-se-prepare-officiellement-a-envoyer-elle-meme-ses-astronautes-dans-l-espace.html",
       "publishedAt": "2026-12-16T08:16:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cdiscount réinitialise des mots de passe après un incident malveillant",
-      "url": "https://www.generation-nt.com/actualites/cdiscount-reinitialisation-mot-passe-acte-malveillance-2086191",
-      "publishedAt": "2026-12-16T08:09:37+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "CD Projekt Red ne sait pas s’il pourra sortir The Witcher 4 sur Switch 2",
-      "url": "https://www.numerama.com/pop-culture/2402585-cd-projekt-red-ne-sait-pas-sil-pourra-sortir-the-witcher-4-sur-switch-2.html",
-      "publishedAt": "2026-12-16T08:08:55+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Rogue Trooper : c’est Avatar mais en plus drôle",
-      "url": "https://www.journaldugeek.com/2026/12/16/rogue-trooper-cest-avatar-mais-en-plus-drole/",
-      "publishedAt": "2026-12-16T08:08:09+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iOS 27.4 : voici toutes les nouveautés de la première bêta !",
-      "url": "https://www.mac4ever.com/iphone/199705-ios-27-4-voici-toutes-les-nouveautes-de-la-premiere-beta",
-      "publishedAt": "2026-12-16T08:04:00+00:00"
     },
     {
       "source": "boulet",
