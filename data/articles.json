@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:01:03.749155+00:00",
+  "generatedAt": "2026-12-18T15:10:36.901774+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:01:03.749155+00:00"
+      "lastSuccessAt": "2026-12-18T15:10:36.901774+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Cette liseuse Kindle Paperwhite 2024 étanche et sans pub perd 70€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-645064-cette-liseuse-kindle-paperwhite-2024-etanche-et-sans-pub-perd-70-chez-amazon.html",
+      "publishedAt": "2026-12-18T15:10:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Bientôt, des usines pilotées par Claude : Anthropic développe un protocole pour connecter son IA aux robots et aux équipements",
+      "url": "https://www.journaldugeek.com/2026/12/18/bientot-des-usines-pilotees-par-claude-anthropic-developpe-un-protocole-pour-connecter-son-ia-aux-robots-et-aux-equipements/",
+      "publishedAt": "2026-12-18T15:00:22+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Hornets font monter les enchères pour Naz Reid",
+      "url": "https://www.basketusa.com/news/974582/les-hornets-font-monter-les-encheres-pour-naz-reid/",
+      "publishedAt": "2026-12-18T14:57:39+00:00"
+    },
     {
       "source": "clubic",
       "title": "Idée cadeau : ce casque Bose QuietComfort 2 passe à 229,99€ chez Amazon (-34 %)",
@@ -3590,30 +3608,6 @@
       "title": "Tout ce qui cloche dans Avengers: Doomsday",
       "url": "https://www.numerama.com/pop-culture/2402771-tout-ce-qui-cloche-dans-avengers-doomsday.html",
       "publishedAt": "2026-12-16T15:11:04+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
-      "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
-      "publishedAt": "2026-12-16T15:07:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apple Intelligence est disponible en Chine avec le renfort d'Alibaba",
-      "url": "https://www.generation-nt.com/actualites/apple-intelligence-chine-alibaba-qwen-2086222",
-      "publishedAt": "2026-12-16T15:05:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Les apps des lecteurs du jour : Blockworth, Zampa, Arti et Screen Translate",
-      "url": "https://www.mac4ever.com/divers/199721-les-apps-des-lecteurs-du-jour-blockworth-zampa-arti-et-screen-translate",
-      "publishedAt": "2026-12-16T15:05:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Dune 3 : explications de la fin, que devient Paul Atréides ? (Spoilers)",
-      "url": "https://www.journaldugeek.com/dossier/dune-3-explications-de-la-fin-que-devient-paul-atreides-spoilers/",
-      "publishedAt": "2026-12-16T15:04:53+00:00"
     },
     {
       "source": "boulet",
