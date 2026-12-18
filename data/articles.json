@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:50:33.931826+00:00",
+  "generatedAt": "2026-12-18T09:01:22.354915+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T08:50:33.931826+00:00"
+      "lastSuccessAt": "2026-12-18T09:01:22.354915+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "iOS 27.4 : la bêta 1 publique est là, voici les nouveautés",
+      "url": "https://www.iphon.fr/post/ios-27-4-quelles-nouveautes",
+      "publishedAt": "2026-12-18T08:59:22+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Fraudes : votre banque surveille les clients qui paient par chèque dès aujourd’hui en France",
+      "url": "https://www.presse-citron.net/fraudes-votre-banque-surveille-les-clients-qui-paient-par-cheque-des-aujourdhui-en-france/",
+      "publishedAt": "2026-12-18T08:52:03+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Blazers de Yang Hansen et les Pacers joueront en Chine en 2027",
+      "url": "https://www.basketusa.com/news/974456/les-blazers-de-yang-hansen-et-les-pacers-joueront-en-chine-en-2027/",
+      "publishedAt": "2026-12-18T08:46:41+00:00"
+    },
     {
       "source": "clubic",
       "title": "Samu : la hausse des appels au 15 serait liée à l'arrivée de l'IA dans Google, selon des urgentistes",
       "url": "https://www.clubic.com/actualite-644911-samu-la-hausse-des-appels-au-15-serait-liee-a-l-arrivee-de-l-ia-dans-google-selon-des-urgentistes.html",
       "publishedAt": "2026-12-18T08:44:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Dites « 112 » à Siri sur iPhone : le piège viral qui appelle les secours en 3 secondes",
+      "url": "https://www.generation-nt.com/actualites/dites-112-siri-iphone-piege-viral-secours-3-secondes-2086339",
+      "publishedAt": "2026-12-18T08:40:02+00:00"
     },
     {
       "source": "numerama",
@@ -3608,42 +3632,6 @@
       "title": "Jenny Boucek ne quittera pas les Pacers pour entraîner le Fever",
       "url": "https://www.basketusa.com/news/972405/jenny-boucek-ne-quittera-pas-les-pacers-pour-entrainer-le-fever/",
       "publishedAt": "2026-12-16T09:06:04+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Dune 3 : faut-il rester pour une scène post-générique ? (Sans spoiler)",
-      "url": "https://www.journaldugeek.com/2026/12/16/dune-3-faut-il-rester-pour-une-scene-post-generique/",
-      "publishedAt": "2026-12-16T09:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Dans la bêta 1 d'iOS 27.4, Apple fait discuter la recherche d'Apple Music et de l'App Store, calquée sur Siri AI",
-      "url": "https://www.clubic.com/actualite-644680-dans-la-beta-1-d-ios-27-4-apple-fait-discuter-la-recherche-d-apple-music-et-de-l-app-store-calquee-sur-siri-ai.html",
-      "publishedAt": "2026-12-16T09:00:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Windows 11 va définitivement tirer un trait sur le BIOS hérité",
-      "url": "https://www.clubic.com/actualite-644707-windows-11-va-definitivement-tirer-un-trait-sur-le-bios-herite.html",
-      "publishedAt": "2026-12-16T08:56:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après Hisense, LG ajoute une quatrième couleur au rétroéclairage de ses téléviseurs RGB",
-      "url": "https://www.clubic.com/actualite-644704-apres-hisense-lg-ajoute-une-quatrieme-couleur-au-retroeclairage-de-ses-televiseurs-rgb.html",
-      "publishedAt": "2026-12-16T08:55:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Économisez sur Microsoft 365 : Office 365 Famille à seulement 16,50 € par personne chez Godeal24",
-      "url": "https://www.mac4ever.com/mac/199670-economisez-sur-microsoft-365-office-365-famille-a-seulement-16-50-par-personne-chez-godeal24",
-      "publishedAt": "2026-12-16T08:53:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un « job de chauffeur » à 15 000 $ en Russie… qui menait au front ukrainien : l'IA au cœur du piège",
-      "url": "https://www.clubic.com/actualite-644695-un-job-de-chauffeur-a-15-000-en-russie-qui-menait-au-front-ukrainien-l-ia-au-c-ur-du-piege.html",
-      "publishedAt": "2026-12-16T08:51:00+00:00"
     },
     {
       "source": "boulet",
