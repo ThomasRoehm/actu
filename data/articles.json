@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:30:53.466387+00:00",
+  "generatedAt": "2026-12-18T12:40:38.152238+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T12:30:53.466387+00:00"
+      "lastSuccessAt": "2026-12-18T12:40:38.152238+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Du jour au lendemain, l’Apple Watch devient plus intéressante grâce à ChatGPT, Muse et Claude",
+      "url": "https://www.presse-citron.net/du-jour-au-lendemain-lapple-watch-devient-plus-interessante-grace-a-chatgpt-muse-et-claude/",
+      "publishedAt": "2026-12-18T12:30:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Test ASUS ProArt GR1X : 128 Go de mémoire dans un boîtier de 15 cm, le vrai terrain de jeu de l'IA locale",
@@ -149,7 +155,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Le 18 décembre 2017, les Lakers retiraient les numéros de Kobe Bryant",
+      "title": "Il y a neuf ans, les Lakers retiraient les numéros de Kobe Bryant",
       "url": "https://www.basketusa.com/news/464676/18-decembre-2017-entre-larmes-et-sourires-kobe-bryant-devient-immortel/",
       "publishedAt": "2026-12-18T12:12:21+00:00"
     },
@@ -863,7 +869,7 @@
     },
     {
       "source": "basketusa",
-      "title": "Cooper Flagg signe son premier triple-double face à LeBron James",
+      "title": "Un premier triple-double de Cooper Flagg face à LeBron James",
       "url": "https://www.basketusa.com/news/974400/cooper-flagg-signe-son-premier-triple-double-face-a-lebron-james/",
       "publishedAt": "2026-12-18T07:04:25+00:00"
     },
@@ -3578,24 +3584,6 @@
       "title": "iOS 27.4 : cette nouvelle fonctionnalité n’arrivera pas en Europe",
       "url": "https://www.iphon.fr/post/ios-27-4-cette-nouvelle-fonctionnalite-narrivera-pas-en-europe",
       "publishedAt": "2026-12-16T12:46:27+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "AI Act : l'Europe repousse l'échéance sur l'IA à haut risque à fin 2027",
-      "url": "https://www.generation-nt.com/actualites/ai-act-europe-repousse-echeance-ia-haut-risque-fin-2027-2086151",
-      "publishedAt": "2026-12-16T12:40:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "OpenAI retarde le lancement de son premier appareil IA",
-      "url": "https://www.clubic.com/actualite-644734-openai-retarde-le-lancement-de-son-premier-appareil-ia.html",
-      "publishedAt": "2026-12-16T12:37:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le prochain film Alien pourrait être réalisé par un Français (et c’est un excellent choix)",
-      "url": "https://www.journaldugeek.com/2026/12/16/le-prochain-film-alien-pourrait-etre-realise-par-un-francais-et-cest-un-excellent-choix/",
-      "publishedAt": "2026-12-16T12:32:47+00:00"
     },
     {
       "source": "boulet",
