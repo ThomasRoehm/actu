@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:20:38.255500+00:00",
+  "generatedAt": "2026-12-18T16:30:48.443894+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T16:20:38.255500+00:00"
+      "lastSuccessAt": "2026-12-18T16:30:48.443894+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "On connaît tous cette frustration avec le copier-coller, et ce logiciel gratuit pourrait vous en débarrasser",
+      "url": "https://www.clubic.com/actualite-642118-on-connait-tous-cette-frustration-avec-le-copier-coller-et-ce-logiciel-gratuit-pourrait-vous-en-debarrasser.html",
+      "publishedAt": "2026-12-18T16:20:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Pour les Rockets, le bonheur est dans la contre-attaque",
       "url": "https://www.basketusa.com/news/974168/pour-les-rockets-le-bonheur-est-dans-la-contre-attaque/",
       "publishedAt": "2026-12-18T16:15:07+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Chipotle confie ses 4 200 cuisines à l'IA pour éviter le gâchis et les pénuries",
+      "url": "https://www.generation-nt.com/actualites/chipotle-4200-cuisines-ia-gachis-penuries-2086331",
+      "publishedAt": "2026-12-18T16:15:01+00:00"
     },
     {
       "source": "clubic",
@@ -164,6 +176,12 @@
       "title": "Vous avez du mal à vous arrêter de boire de l’alcool en soirée ? Cette plante utilisée en Asie depuis des siècles pourrait vous aider",
       "url": "https://www.presse-citron.net/vous-avez-mal-vous-arreter-boire-lalcool-soiree-plante-utilisee-asie-depuis-siecles-vous-aider/",
       "publishedAt": "2026-12-18T16:02:21+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Codes promo Cdiscount de Noël : 10 € ou 50 € de remise immédiate sur des centaines de produits",
+      "url": "https://www.generation-nt.com/actualites/cdiscount-promos-noel-ipad-redmi-pad-2-enceinte-jbl-moulinex-cookeo-airfryer-ninja-airpods-5-samsung-galaxy-a16-pas-cher-2086224",
+      "publishedAt": "2026-12-18T16:00:01+00:00"
     },
     {
       "source": "iphon",
@@ -3536,24 +3554,6 @@
       "title": "Après la RAM, les SSD, les disques durs et d'autres, la crise touche aussi les circuits imprimés",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/apres-la-ram-les-ssd-les-disques-durs-et-dautres-la-crise-touche-aussi-les-circuits-imprimes-313159",
       "publishedAt": "2026-12-16T16:33:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Usurpation d'identité : voici les 8 formes de fraude à connaître pour mieux se protéger",
-      "url": "https://www.clubic.com/actualite-643012-usurpation-d-identite-voici-les-8-formes-de-fraude-a-connaitre-pour-mieux-se-proteger.html",
-      "publishedAt": "2026-12-16T16:30:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
-      "url": "https://korben.info/llama-cpp-contexte-double-gpu.html",
-      "publishedAt": "2026-12-16T16:27:52+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Le Seigneur des Anneaux Legolas, et si le trailer avait déjà spoilé l’histoire du jeu ?",
-      "url": "https://www.journaldugeek.com/2026/12/16/le-seigneur-des-anneaux-legolas-et-si-le-trailer-avait-deja-spoile-lhistoire-du-jeu/",
-      "publishedAt": "2026-12-16T16:26:29+00:00"
     },
     {
       "source": "boulet",
