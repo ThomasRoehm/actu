@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:01:34.775268+00:00",
+  "generatedAt": "2026-12-18T14:11:00.279972+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
     },
     {
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T14:01:34.775268+00:00"
+      "lastSuccessAt": "2026-12-18T14:11:00.279972+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "La Nintendo Switch 2 au meilleur prix, avec ou sans Zelda : livrée à temps pour Noël !",
+      "url": "https://www.mac4ever.com/gaming/199760-la-nintendo-switch-2-au-meilleur-prix-avec-ou-sans-zelda-livree-a-temps-pour-noel",
+      "publishedAt": "2026-12-18T14:08:49+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Harry Potter : les premiers avis sur la série HBO sont tombés et ils sont très encourageants !",
+      "url": "https://www.journaldugeek.com/2026/12/18/harry-potter-les-premiers-avis-sur-la-serie-hbo-sont-tombes-et-ils-sont-tres-encourageants/",
+      "publishedAt": "2026-12-18T14:01:55+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Viandes, poissons, pain, il est désormais possible de faire ses courses sur Amazon et d’être livré le jour même",
+      "url": "https://www.presse-citron.net/viandes-poissons-pain-il-est-desormais-possible-de-faire-ses-courses-sur-amazon-et-detre-livre-le-jour-meme/",
+      "publishedAt": "2026-12-18T14:00:16+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Test du SanDisk Extreme PRO V3, 2 To en USB4 pour les gros transferts",
+      "url": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html",
+      "publishedAt": "2026-12-18T13:58:06+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vous utilisez Google ? La connexion va bientôt devenir obligatoire pour certains utilisateurs",
@@ -3584,36 +3608,6 @@
       "title": "iOS 27.3 : de belles nouveautés pour ces 3 services Apple",
       "url": "https://www.iphon.fr/post/ios-27-3-nouveautes-services-apple",
       "publishedAt": "2026-12-16T14:13:13+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Siri passe en IA agentique, Apple le confirme dans une offre d'emploi",
-      "url": "https://www.mac4ever.com/ia/199715-siri-passe-en-ia-agentique-apple-le-confirme-dans-une-offre-d-emploi",
-      "publishedAt": "2026-12-16T14:10:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avengers Doomsday : explication de la fin et ses conséquences pour Secret Wars",
-      "url": "https://www.journaldugeek.com/dossier/avengers-doomsday-explication-de-la-fin-et-ses-consequences-pour-secret-wars/",
-      "publishedAt": "2026-12-16T14:09:06+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "La souris ultra légère Logitech G Pro X Superlight 2 bradée à -47% : une bonne idée cadeau !",
-      "url": "https://www.mac4ever.com/mac/199719-la-souris-ultra-legere-logitech-g-pro-x-superlight-2-bradee-a-47-une-bonne-idee-cadeau",
-      "publishedAt": "2026-12-16T14:08:13+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Bluesky déploie enfin un bouton pour modifier les publications",
-      "url": "https://www.generation-nt.com/actualites/bluesky-bouton-modifier-edition-reseau-social-2086219",
-      "publishedAt": "2026-12-16T14:05:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La légendaire Skyline revient : avec son V6 biturbo et sa boîte manuelle, Nissan prend le contrepied des tendances de l’industrie automobile",
-      "url": "https://www.presse-citron.net/legendaire-skyline-revient-v6-biturbo-boite-manuelle-nissan-prend-contrepied-tendances-lindustrie-automobile/",
-      "publishedAt": "2026-12-16T14:02:00+00:00"
     },
     {
       "source": "boulet",
