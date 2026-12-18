@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:50:39.050777+00:00",
+  "generatedAt": "2026-12-18T11:01:00.228208+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T10:50:39.050777+00:00"
+      "lastSuccessAt": "2026-12-18T11:01:00.228208+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Piratage chez Omega : les données clients de 2017 à 2021 exposées au phishing",
+      "url": "https://www.generation-nt.com/actualites/piratage-omega-donnees-clients-2017-2021-phishing-2086342",
+      "publishedAt": "2026-12-18T10:55:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "App Apple Watch, accès à Rappels, Maison et Alarmes… ChatGPT déclare la guerre à Siri",
@@ -164,6 +170,12 @@
       "title": "Avengers Doomsday est officiellement le pire film Marvel, les fans à la rescousse ?",
       "url": "https://www.journaldugeek.com/2026/12/18/avengers-doomsday-est-officiellement-le-pire-film-marvel-les-fans-a-la-rescousse/",
       "publishedAt": "2026-12-18T10:30:57+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Orange casse les prix pour les jeunes : zoom sur la Série Spéciale Cheat_Code_18_26 5G (200 Go à 15,99 €/mois)",
+      "url": "https://www.generation-nt.com/actualites/forfait-mobile-ado-jeune-adulte-orange-cheat-code-18-26-5g-200-go-roaming-international-voyage-2086290",
+      "publishedAt": "2026-12-18T10:30:01+00:00"
     },
     {
       "source": "basketusa",
@@ -353,7 +365,7 @@
     },
     {
       "source": "clubic",
-      "title": "Claude fait aussi le secrétaire : Quick Write dicte en 60 langues même sans abonnement, mais les tâches vocales se paient",
+      "title": "Claude écrit à la voix dans presque toutes les applications, corrige les répétitions et n'envoie rien automatiquement",
       "url": "https://www.clubic.com/actualite-645043-claude-fait-aussi-le-secretaire-quick-write-dicte-en-60-langues-meme-sans-abonnement-mais-les-taches-vocales-se-paient.html",
       "publishedAt": "2026-12-18T09:24:00+00:00"
     },
@@ -1180,12 +1192,6 @@
       "publishedAt": "2026-12-17T15:53:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Jalen Brunson, le retour de capitaine « clutch »",
-      "url": "https://www.basketusa.com/news/974236/jalen-brunson-le-retour-de-capitaine-clutch/",
-      "publishedAt": "2026-12-17T15:50:10+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Anna's Archive annonce sa fin probable après la perte de serveurs",
       "url": "https://www.generation-nt.com/actualites/annas-archive-fermeture-bibliotheque-pirate-2086334",
@@ -1322,6 +1328,12 @@
       "title": "Idée cadeau : ces AirPods Pro 3 sont à 199€ chez Amazon, juste avant Noël",
       "url": "https://www.clubic.com/bons-plans-644917-idee-cadeau-ces-airpods-pro-3-sont-a-199-chez-amazon-juste-avant-noel.html",
       "publishedAt": "2026-12-17T14:51:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Jalen Brunson, le retour de capitaine « clutch »",
+      "url": "https://www.basketusa.com/news/974236/jalen-brunson-le-retour-de-capitaine-clutch/",
+      "publishedAt": "2026-12-17T14:50:10+00:00"
     },
     {
       "source": "presse",
@@ -3614,30 +3626,6 @@
       "title": "TF1 et M6 veulent s’unir pour tenir tête à YouTube et Netflix : voici ce qui pourrait changer pour vous",
       "url": "https://www.journaldugeek.com/2026/12/16/tf1-et-m6-veulent-sunir-pour-tenir-tete-a-youtube-et-netflix-voici-ce-qui-pourrait-changer-pour-vous/",
       "publishedAt": "2026-12-16T11:01:23+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "macOS 27 Golden Gate fonctionne (presque) sur Raspberry Pi 5… mais c'est pour l'exploit (et c'est lent)",
-      "url": "https://www.macg.co/macos/2026/12/macos-27-golden-gate-fonctionne-presque-sur-raspberry-pi-5-mais-cest-pour-lexploit-312977",
-      "publishedAt": "2026-12-16T11:01:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Jensen Huang aurait multiplié les relations extraconjugales avec des étrangères, suscitant l’inquiétude des élus américains",
-      "url": "https://www.presse-citron.net/jensen-huang-aurait-multiplie-les-relations-extraconjugales-avec-des-etrangeres-suscitant-linquietude-des-elus-americains/",
-      "publishedAt": "2026-12-16T11:00:44+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "L'Europe assouplit l'interdiction des moteurs thermiques en 2035",
-      "url": "https://www.generation-nt.com/actualites/europe-assouplit-interdiction-moteurs-thermiques-2035-2086137",
-      "publishedAt": "2026-12-16T10:55:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Dune 3 : on a vu l’ultime adieu de Denis Villeneuve à l’univers de Herbert (avis sans spoiler)",
-      "url": "https://www.numerama.com/pop-culture/2396817-dune-3-on-a-vu-lultime-adieu-de-denis-villeneuve-a-lunivers-de-herbert-avis-sans-spoiler.html",
-      "publishedAt": "2026-12-16T10:55:00+00:00"
     },
     {
       "source": "boulet",
