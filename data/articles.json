@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:40:39.380718+00:00",
+  "generatedAt": "2026-12-18T17:50:44.016908+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "En double-double de moyenne, Moussa Diabaté impressionne son coach",
+      "url": "https://www.basketusa.com/news/974617/en-double-double-de-moyenne-moussa-diabate-impressionne-son-coach/",
+      "publishedAt": "2026-12-18T17:41:34+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Test LG UltraGear evo 45GX : bureau le jour, arène la nuit",
+      "url": "https://www.journaldugeek.com/test/test-lg-ultragear-evo-45gx-bureau-le-jour-arene-la-nuit/",
+      "publishedAt": "2026-12-18T17:33:53+00:00"
+    },
     {
       "source": "clubic",
       "title": "En panne d’idées pour Noël ? Voici 4 cadeaux Tech qui ne finiront pas au fond d’un tiroir",
@@ -3488,18 +3500,6 @@
       "title": "Cette appli gratuite fait de Windows 11 un vrai Mac (ou presque)",
       "url": "https://www.clubic.com/actualite-642775-cette-appli-installe-le-dock-de-macos-sur-windows-animations-et-effet-de-verre-compris.html",
       "publishedAt": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Démontage des lunettes Snap Specs : iFixit juge la réparation quasi impossible",
-      "url": "https://www.generation-nt.com/actualites/demontage-lunettes-snap-specs-ifixit-reparation-impossible-2086134",
-      "publishedAt": "2026-12-16T17:50:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Pour surveiller l'entrée de la maison, cette caméra Ring 2K à installer soi-même passe à 49,99€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-644494-pour-surveiller-l-entree-de-la-maison-cette-camera-ring-2k-a-installer-soi-meme-passe-a-49-99-chez-amazon.html",
-      "publishedAt": "2026-12-16T17:45:00+00:00"
     },
     {
       "source": "boulet",
