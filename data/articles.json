@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:50:44.016908+00:00",
+  "generatedAt": "2026-12-18T18:01:03.013104+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-18T17:40:39.380718+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,45 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:50:44.016908+00:00"
+      "lastSuccessAt": "2026-12-18T18:01:03.013104+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Une startup franco-américaine vise Mars dès 2028 avec 10 M$",
+      "url": "https://www.generation-nt.com/actualites/startup-franco-americaine-mars-2028-10-millions-2086340",
+      "publishedAt": "2026-12-18T18:00:01+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ne jetez surtout pas votre vieux smartphone Android : cette application gratuite lui donne une seconde vie",
+      "url": "https://www.clubic.com/actualite-643141-ne-jetez-surtout-pas-votre-vieux-smartphone-android-cette-application-gratuite-lui-donne-une-seconde-vie.html",
+      "publishedAt": "2026-12-18T18:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Ce Dreame L50 Ultra CE vide son bac et sèche ses serpillières : 200€ de moins chez Amazon avant Noël",
+      "url": "https://www.clubic.com/bons-plans-645067-ce-dreame-l50-ultra-ce-vide-son-bac-et-seche-ses-serpillieres-200-de-moins-chez-amazon-avant-noel.html",
+      "publishedAt": "2026-12-18T17:53:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Muse s'installe sur les lunettes connectées de Meta",
+      "url": "https://www.generation-nt.com/actualites/muse-agent-ia-lunettes-meta-2086412",
+      "publishedAt": "2026-12-18T17:50:01+00:00"
+    },
     {
       "source": "basketusa",
       "title": "En double-double de moyenne, Moussa Diabaté impressionne son coach",
       "url": "https://www.basketusa.com/news/974617/en-double-double-de-moyenne-moussa-diabate-impressionne-son-coach/",
       "publishedAt": "2026-12-18T17:41:34+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "ChatGPT débarque sur Apple Watch pour les agents dots",
+      "url": "https://www.generation-nt.com/actualites/chatgpt-apple-watch-agents-dots-2086408",
+      "publishedAt": "2026-12-18T17:40:01+00:00"
     },
     {
       "source": "jdg",
@@ -3482,24 +3512,6 @@
       "title": "La NASA confirme l’existence de deux trous noirs supermassifs séparés par une distance dérisoire à l’échelle cosmique : du jamais vu dans l’Univers primitif",
       "url": "https://www.journaldugeek.com/2026/12/16/nasa-confirme-existence-deux-trous-noirs-supermassifs-separes-distance-derisoire-lechelle-cosmique-jamais-vu-univers-primitif/",
       "publishedAt": "2026-12-16T18:03:59+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Spasfon, Tiorfan, Vogalen : ces médicaments très populaires ne seront plus remboursés dès le 1er janvier 2027",
-      "url": "https://www.presse-citron.net/spasfon-tiorfan-vogalen-ces-medicaments-tres-populaires-ne-seront-plus-rembourses-des-le-1er-janvier-2027/",
-      "publishedAt": "2026-12-16T18:00:37+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le New York Times signe un accord avec Google sur l'IA",
-      "url": "https://www.generation-nt.com/actualites/new-york-times-google-ia-accord-licence-2086260",
-      "publishedAt": "2026-12-16T18:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cette appli gratuite fait de Windows 11 un vrai Mac (ou presque)",
-      "url": "https://www.clubic.com/actualite-642775-cette-appli-installe-le-dock-de-macos-sur-windows-animations-et-effet-de-verre-compris.html",
-      "publishedAt": "2026-12-16T18:00:00+00:00"
     },
     {
       "source": "boulet",
