@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:10:59.667979+00:00",
+  "generatedAt": "2026-12-18T17:20:38.477961+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-18T17:01:07.895951+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T17:10:59.667979+00:00"
+      "lastSuccessAt": "2026-12-18T17:20:38.477961+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "GTA 6 – C’est quoi le mystère de l’homme qui plane ? (Gliding Man)",
+      "url": "https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-de-lhomme-qui-plane-gliding-man/",
+      "publishedAt": "2026-12-18T17:07:13+00:00"
+    },
     {
       "source": "presse",
       "title": "Chauffage : oubliez la règle des 19 °C, voici la recommandation des experts pour décembre 2026",
@@ -3512,24 +3518,6 @@
       "title": "Exynos First : Samsung prépare l'abandon total des puces Snapdragon de Qualcomm dès 2028",
       "url": "https://www.generation-nt.com/actualites/galaxy-s28-abandon-qualcomm-exynos-2086223",
       "publishedAt": "2026-12-16T17:25:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Pour un logement plein de meubles bas, ce robot Mova V70 Ultra Complete passe à 699€ chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-644491-pour-un-logement-plein-de-meubles-bas-ce-robot-mova-v70-ultra-complete-passe-a-699-chez-amazon.html",
-      "publishedAt": "2026-12-16T17:19:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Apple corrige plus de 200 failles de sécurité sur les anciens Mac !",
-      "url": "https://www.mac4ever.com/mac/199724-apple-corrige-plus-de-200-failles-de-securite-sur-les-anciens-mac",
-      "publishedAt": "2026-12-16T17:18:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Smartphones neufs : plus de 50 millions auront de la mémoire recyclée en 2027",
-      "url": "https://www.generation-nt.com/actualites/smartphones-neufs-50-millions-memoire-recyclee-2027-2086146",
-      "publishedAt": "2026-12-16T17:15:01+00:00"
     },
     {
       "source": "boulet",
