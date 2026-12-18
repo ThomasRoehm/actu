@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:50:40.404304+00:00",
+  "generatedAt": "2026-12-18T16:01:15.494803+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T15:50:40.404304+00:00"
+      "lastSuccessAt": "2026-12-18T16:01:15.494803+00:00"
     }
   ],
   "articles": [
@@ -148,10 +148,22 @@
       "publishedAt": "2026-12-18T15:41:00+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Galaxy S27 : un Snapdragon exclusif poussé à 5,1 GHz selon une fuite",
+      "url": "https://www.generation-nt.com/actualites/galaxy-s27-snapdragon-exclusif-5-1-ghz-fuite-2086324",
+      "publishedAt": "2026-12-18T15:40:01+00:00"
+    },
+    {
       "source": "korben",
       "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
       "url": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html",
       "publishedAt": "2026-12-18T15:31:27+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Spotify facilite le streaming de vos propres fichiers audio",
+      "url": "https://www.generation-nt.com/actualites/spotify-streaming-propres-fichiers-audio-2086403",
+      "publishedAt": "2026-12-18T15:30:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3536,36 +3548,6 @@
       "title": "Dunesday : déjà un record pour le jour le plus important de l’année au cinéma",
       "url": "https://www.journaldugeek.com/2026/12/16/dunesday-deja-un-record-pour-le-jour-le-plus-important-de-lannee-cinema/",
       "publishedAt": "2026-12-16T16:03:50+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Apple suggère dix manières d’utiliser Siri AI, y compris sur les Mac en Union européenne",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/apple-suggere-dix-manieres-dutiliser-siri-ai-y-compris-sur-les-mac-en-union-europeenne-313103",
-      "publishedAt": "2026-12-16T16:00:33+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Confirmé : ce Mac abordable est bien l’arme secrète d’Apple pour résister à la crise des PC",
-      "url": "https://www.presse-citron.net/mac-abordable-apple-resister-crise-pc/",
-      "publishedAt": "2026-12-16T16:00:20+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "CES 2027 : Asus promet des cartes graphiques inédites dès le 5 janvier",
-      "url": "https://www.generation-nt.com/actualites/ces-2027-asus-promet-cartes-graphiques-inedites-5-janvier-2086156",
-      "publishedAt": "2026-12-16T15:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "ChatGPT et Claude à vie à 37,99 € : le Black Friday est fini, mais 1min.AI Pro reste sous les 40 € chez StackSocial",
-      "url": "https://www.clubic.com/bons-plans-644062-chatgpt-et-claude-a-vie-a-23-06-le-black-friday-est-fini-mais-1min-ai-pro-reste-sous-les-24-chez-stacksocial.html",
-      "publishedAt": "2026-12-16T15:52:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon lance enfin un mode sombre sur iPhone, mais il faut aller l'activer soi-même : voici comment",
-      "url": "https://www.clubic.com/actualite-644785-amazon-lance-enfin-un-mode-sombre-sur-iphone-mais-il-faut-aller-l-activer-soi-meme-voici-comment.html",
-      "publishedAt": "2026-12-16T15:52:00+00:00"
     },
     {
       "source": "boulet",
