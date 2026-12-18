@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:40:37.427493+00:00",
+  "generatedAt": "2026-12-18T19:50:38.969340+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T19:40:37.427493+00:00"
+      "lastSuccessAt": "2026-12-18T19:50:38.969340+00:00"
     }
   ],
   "articles": [
@@ -3470,30 +3470,6 @@
       "title": "50 ans de souvenirs : les colis arrivent !",
       "url": "https://www.macg.co/macgeneration/2026/12/50-ans-de-souvenirs-les-colis-arrivent-313151",
       "publishedAt": "2026-12-16T20:12:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Sony déploie la mise à jour 14.05 pour la PS4",
-      "url": "https://www.generation-nt.com/actualites/sony-mise-jour-ps4-console-2086268",
-      "publishedAt": "2026-12-16T19:50:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le ver AI Hulud glisse un malware dans des dépôts GitHub approuvés dans Claude Code",
-      "url": "https://www.clubic.com/actualite-644803-ai-hulud-ver-depots-github-approuves-claude-code.html",
-      "publishedAt": "2026-12-16T19:50:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Manipulation des tests : quand LG applique les recettes du Dieselgate à ses téléviseurs",
-      "url": "https://www.macg.co/ailleurs/2026/12/manipulation-des-tests-quand-lg-applique-les-recettes-du-dieselgate-ses-televiseurs-313163",
-      "publishedAt": "2026-12-16T19:50:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Les Lakers défient les Wolves",
-      "url": "https://www.basketusa.com/news/974009/programme-du-soir-les-lakers-defient-les-wolves/",
-      "publishedAt": "2026-12-16T19:46:24+00:00"
     },
     {
       "source": "boulet",
