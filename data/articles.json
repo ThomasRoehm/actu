@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:50:38.082635+00:00",
+  "generatedAt": "2026-12-18T06:00:58.682726+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-18T05:50:38.082635+00:00"
+      "lastSuccessAt": "2026-12-18T06:00:58.682726+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "L'influenceur TikTok de la Team du château condamné à un an de prison ferme et privé de ses comptes en ligne pendant six mois",
+      "url": "https://www.clubic.com/actualite-645028-influenceur-team-du-chateau-condamne-prison-ferme-bannissement-numerique-six-mois.html",
+      "publishedAt": "2026-12-18T06:00:00+00:00"
+    },
     {
       "source": "macg",
       "title": "GPT-6.3 Astra, un James Bond encore en apprentissage",
@@ -146,6 +152,12 @@
       "title": "Mistral vient de lancer Mistral 5 Flash : numéro 1 mondial en cybersécurité parmi les modèles ouverts",
       "url": "https://www.journaldugeek.com/2026/12/18/mistral-vient-de-lancer-mistral-5-flash-numero-1-mondial-en-cybersecurite-parmi-les-modeles-ouverts/",
       "publishedAt": "2026-12-18T05:30:52+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Windows 11 : la mise à jour KB5135566 de décembre 2026 bloque à 99 %, comment la réparer",
+      "url": "https://www.generation-nt.com/actualites/windows-11-mise-jour-kb5135566-decembre-2026-bloque-99-reparer-2086323",
+      "publishedAt": "2026-12-18T05:30:01+00:00"
     },
     {
       "source": "basketusa",
@@ -3680,24 +3692,6 @@
       "title": "Pénurie GPU : Nvidia relance la RTX 3070 Ti 8 Go avec des puces de 2022",
       "url": "https://www.generation-nt.com/actualites/penurie-gpu-nvidia-relance-rtx-3070-ti-puces-2022-2086157",
       "publishedAt": "2026-12-16T06:05:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Elle répondra à vos questions de santé : l’Assurance Maladie va lancer une IA publique médicale en 2027",
-      "url": "https://www.presse-citron.net/elle-repondra-a-vos-questions-de-sante-lassurance-maladie-va-lancer-une-ia-publique-medicale-en-2027/",
-      "publishedAt": "2026-12-16T06:00:37+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Des mots de passe saisis sur Cdiscount ont pu être captés lors d'une cyberattaque",
-      "url": "https://www.clubic.com/actualite-644671-cdiscount-cyberattaque-mots-de-passe-captes-reinitialises.html",
-      "publishedAt": "2026-12-16T06:00:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Navigo sur smartphone : le guide complet pour dématérialiser votre abonnement en 2027",
-      "url": "https://www.journaldugeek.com/2026/12/16/navigo-sur-smartphone-le-guide-complet-pour-dematerialiser-votre-abonnement-en-2027/",
-      "publishedAt": "2026-12-16T06:00:00+00:00"
     },
     {
       "source": "boulet",
