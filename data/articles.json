@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:40:40.686179+00:00",
+  "generatedAt": "2026-12-19T10:50:34.265593+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T10:40:40.686179+00:00"
+      "lastSuccessAt": "2026-12-19T10:50:34.265593+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Les 3 bonnes nouvelles de la semaine",
+      "url": "https://www.presse-citron.net/les-3-bonnes-nouvelles-de-la-semaine-141/",
+      "publishedAt": "2026-12-19T10:45:25+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pourquoi les Clippers ont laissé Aaron Gordon récupérer le numéro de Blake Griffin",
+      "url": "https://www.basketusa.com/news/974655/pourquoi-les-clippers-ont-laisse-aaron-gordon-recuperer-le-numero-de-blake-griffin/",
+      "publishedAt": "2026-12-19T10:43:13+00:00"
+    },
     {
       "source": "clubic",
       "title": "J’ai testé le Logitech G Pro X3 Lightspeed : un casque gamer aussi bluffant sur un album qu’en pleine partie (sauf quand le téléphone sonne)",
@@ -484,6 +496,12 @@
       "publishedAt": "2026-12-19T04:49:32+00:00"
     },
     {
+      "source": "macg",
+      "title": "Portes ouvertes du Club iGen : nos séries à dévorer ce week-end",
+      "url": "https://www.macg.co/macgeneration/2026/12/portes-ouvertes-du-club-igen-nos-series-devorer-ce-week-end-313215",
+      "publishedAt": "2026-12-18T23:00:00+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Amazon lance la livraison de produits frais en Île-de-France",
       "url": "https://www.generation-nt.com/actualites/amazon-livraison-produits-frais-ile-france-2086415",
@@ -524,12 +542,6 @@
       "title": "Programme du soir | Les Wolves veulent leur revanche sur les Lakers",
       "url": "https://www.basketusa.com/news/974641/programme-du-soir-les-wolves-veulent-leur-revanche-sur-les-lakers/",
       "publishedAt": "2026-12-18T19:05:08+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Portes ouvertes du Club iGen : nos séries à dévorer ce week-end",
-      "url": "https://www.macg.co/macgeneration/2026/12/portes-ouvertes-du-club-igen-nos-series-devorer-ce-week-end-313215",
-      "publishedAt": "2026-12-18T19:00:39+00:00"
     },
     {
       "source": "mac4ever",
@@ -718,6 +730,12 @@
       "publishedAt": "2026-12-18T16:20:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Pour les Rockets, le bonheur est dans la contre-attaque",
+      "url": "https://www.basketusa.com/news/974168/pour-les-rockets-le-bonheur-est-dans-la-contre-attaque/",
+      "publishedAt": "2026-12-18T16:15:07+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Chipotle confie ses 4 200 cuisines à l'IA pour éviter le gâchis et les pénuries",
       "url": "https://www.generation-nt.com/actualites/chipotle-4200-cuisines-ia-gachis-penuries-2086331",
@@ -812,12 +830,6 @@
       "title": "L'Apple Vision Pro déjà mort. Apple l'enlève de 99% de ses boutiques américaines",
       "url": "https://www.clubic.com/actualite-645112-l-apple-vision-pro-deja-mort-apple-l-enleve-de-99-de-ses-boutiques-americaines.html",
       "publishedAt": "2026-12-18T15:21:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Pour les Rockets, le bonheur est dans la contre-attaque",
-      "url": "https://www.basketusa.com/news/974168/pour-les-rockets-le-bonheur-est-dans-la-contre-attaque/",
-      "publishedAt": "2026-12-18T15:15:07+00:00"
     },
     {
       "source": "gnt",
@@ -3098,18 +3110,6 @@
       "title": "Non, l'État ne peut pas lire vos messages WhatsApp et Signal, mais la nouvelle loi laisse la porte ouverte",
       "url": "https://www.clubic.com/actualite-644860-l-etat-peut-il-lire-vos-messages-whatsapp-et-signal-ce-que-change-ou-pas-la-nouvelle-loi-sur-la-cybersecurite.html",
       "publishedAt": "2026-12-17T10:55:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Nintendo durcit les règles de l'eShop pour chasser les jeux de mauvaise qualité",
-      "url": "https://www.generation-nt.com/actualites/nintendo-eshop-nouvelles-regles-clones-2027-2086293",
-      "publishedAt": "2026-12-17T10:45:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "macOS Tahoe et Sequoia : Apple corrige plus de 200 failles de sécurité",
-      "url": "https://www.clubic.com/actualite-644764-macos-tahoe-et-sequoia-apple-corrige-plus-de-200-failles-de-securite.html",
-      "publishedAt": "2026-12-17T10:42:00+00:00"
     },
     {
       "source": "boulet",
