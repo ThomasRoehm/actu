@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:50:55.900180+00:00",
+  "generatedAt": "2026-12-19T06:01:06.011316+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-19T05:40:38.174270+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T05:50:55.900180+00:00"
+      "lastSuccessAt": "2026-12-19T06:01:06.011316+00:00"
     }
   ],
   "articles": [
@@ -3446,30 +3446,6 @@
       "title": "Kelly Oubre Jr. écœure les Warriors, Tyrese Haliburton se blesse",
       "url": "https://www.basketusa.com/news/974034/kelly-oubre-jr-ecoeure-les-warriors-tyrese-haliburton-se-blesse/",
       "publishedAt": "2026-12-17T06:02:04+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Tickets restaurant 2027 : supermarché, plafond, dimanche, fin du papier… voici ce qui change vraiment",
-      "url": "https://www.journaldugeek.com/2026/12/17/tickets-restaurant-2027-supermarche-plafond-dimanche-fin-du-papier-voici-ce-qui-change-vraiment/",
-      "publishedAt": "2026-12-17T06:00:29+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le préfet de l'Oise autorise le data center de 300 MW de Rantigny",
-      "url": "https://www.clubic.com/actualite-644818-prefet-oise-autorise-data-center-rantigny-300-mw.html",
-      "publishedAt": "2026-12-17T06:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Luka Doncic efface Kobe Bryant des tablettes et les Lakers résistent aux Wolves !",
-      "url": "https://www.basketusa.com/news/974054/luka-doncic-efface-kobe-bryant-des-tablettes-et-les-lakers-resistent-aux-wolves/",
-      "publishedAt": "2026-12-17T05:58:51+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "De la soupe et des haricots : le Premier ministre britannique se prépare un kit de survie face aux risques de catastrophe",
-      "url": "https://www.presse-citron.net/de-la-soupe-et-des-haricots-le-premier-ministre-britannique-se-prepare-un-kit-de-survie-face-aux-risques-de-catastrophe/",
-      "publishedAt": "2026-12-17T05:52:35+00:00"
     },
     {
       "source": "boulet",
