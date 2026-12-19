@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:01:27.166060+00:00",
+  "generatedAt": "2026-12-19T15:10:37.181949+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
+      "lastSuccessAt": "2026-12-19T15:10:37.181949+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Apple TV+ : voilà les 5 meilleures nouvelles séries Apple de 2026",
+      "url": "https://www.iphon.fr/post/apple-tv-voila-les-5-meilleures-nouvelles-series-apple-de-2026",
+      "publishedAt": "2026-12-19T15:03:28+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone Duo, smartphone de l’année ? Le plus grand youtubeur tech a tranché",
+      "url": "https://www.iphon.fr/post/iphone-duo-smartphone-annee-mkbhd",
+      "publishedAt": "2026-12-19T15:03:19+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Fujifilm préfère que Claude laisse ses appareils photo tranquilles",
+      "url": "https://www.journaldugeek.com/2026/12/19/fujifilm-prefere-que-claude-laisse-ses-appareils-photo-tranquilles/",
+      "publishedAt": "2026-12-19T15:02:28+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Stephen Curry ne ferme finalement pas la porte aux JO 2028",
@@ -214,12 +232,6 @@
       "publishedAt": "2026-12-19T13:10:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les Bulls offrent un joli cadeau à Tiago Splitter pour son retour à San Antonio",
-      "url": "https://www.basketusa.com/news/974794/les-bulls-offrent-un-joli-cadeau-a-tiago-splitter-pour-son-retour-a-san-antonio/",
-      "publishedAt": "2026-12-19T13:08:49+00:00"
-    },
-    {
       "source": "mac4ever",
       "title": "L’app Mac du jour : Upscayl améliore la résolution de vos photos",
       "url": "https://www.mac4ever.com/mac/199466-l-app-mac-du-jour-upscayl-ameliore-la-resolution-de-vos-photos",
@@ -278,6 +290,12 @@
       "title": "On a demandé à Gemini si le Père Noël existe, l'application vend la mèche en français sur smartphone",
       "url": "https://www.clubic.com/actualite-645178-gemini-pere-noel-n-existe-pas-test-francais-smartphone.html",
       "publishedAt": "2026-12-19T12:15:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Bulls offrent un joli cadeau à Tiago Splitter pour son retour à San Antonio",
+      "url": "https://www.basketusa.com/news/974794/les-bulls-offrent-un-joli-cadeau-a-tiago-splitter-pour-son-retour-a-san-antonio/",
+      "publishedAt": "2026-12-19T12:08:49+00:00"
     },
     {
       "source": "jdg",
@@ -350,12 +368,6 @@
       "title": "Les 3 bonnes nouvelles de la semaine",
       "url": "https://www.presse-citron.net/les-3-bonnes-nouvelles-de-la-semaine-141/",
       "publishedAt": "2026-12-19T10:45:25+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Pourquoi les Clippers ont laissé Aaron Gordon récupérer le numéro de Blake Griffin",
-      "url": "https://www.basketusa.com/news/974655/pourquoi-les-clippers-ont-laisse-aaron-gordon-recuperer-le-numero-de-blake-griffin/",
-      "publishedAt": "2026-12-19T10:33:13+00:00"
     },
     {
       "source": "clubic",
@@ -440,6 +452,12 @@
       "title": "Forfaits B&YOU Prime / Deezer / beIN SPORTS : le point sur les 3 packs divertissement sans engagement",
       "url": "https://www.generation-nt.com/actualites/forfait-mobile-bouygues-telecom-betyou-170-go-5g-packs-divertissement-amazon-prime-deezer-premium-bein-sports-2086302",
       "publishedAt": "2026-12-19T09:40:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pourquoi les Clippers ont laissé Aaron Gordon récupérer le numéro de Blake Griffin",
+      "url": "https://www.basketusa.com/news/974655/pourquoi-les-clippers-ont-laisse-aaron-gordon-recuperer-le-numero-de-blake-griffin/",
+      "publishedAt": "2026-12-19T09:33:13+00:00"
     },
     {
       "source": "clubic",
@@ -2714,36 +2732,6 @@
       "title": "À quelques jours de Noël, ce PC portable Dell 15 perd 380€ chez Amazon, à 469€",
       "url": "https://www.clubic.com/bons-plans-644920-a-quelques-jours-de-noel-ce-pc-portable-dell-15-perd-380-chez-amazon-a-469.html",
       "publishedAt": "2026-12-17T15:12:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Vente de GPU NVIDIA à la Chine : la limite appliquée aux H200 pourrait changer à l'avenir",
-      "url": "https://www.clubic.com/actualite-644902-vente-de-gpu-nvidia-a-la-chine-la-limite-appliquee-aux-h200-pourrait-changer-a-l-avenir.html",
-      "publishedAt": "2026-12-17T15:08:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Anthropic négocie 17 milliards de dollars pour acheter des puces Nvidia",
-      "url": "https://www.generation-nt.com/actualites/anthropic-nvidia-financement-puces-ia-2086317",
-      "publishedAt": "2026-12-17T15:05:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Les Celtics prolongent Brad Stevens pour viser un 19e titre",
-      "url": "https://www.basketusa.com/news/974317/les-celtics-prolongent-brad-stevens-pour-viser-un-19e-titre/",
-      "publishedAt": "2026-12-17T15:03:54+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "64% des Français refusent de confier leur carte bancaire à une IA, et ils ont bien raison de se méfier",
-      "url": "https://www.clubic.com/actualite-644935-des-francais-refusent-de-confier-leur-carte-bancaire-a-une-ia-et-ils-ont-bien-raison-de-se-mefier.html",
-      "publishedAt": "2026-12-17T15:03:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Appel de phares pour signaler un contrôle de police : est-ce vraiment interdit ?",
-      "url": "https://www.journaldugeek.com/2026/12/17/appel-de-phares-pour-signaler-un-controle-de-police-est-ce-vraiment-interdit/",
-      "publishedAt": "2026-12-17T15:02:57+00:00"
     },
     {
       "source": "boulet",
