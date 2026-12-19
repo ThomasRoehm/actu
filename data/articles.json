@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:30:51.935476+00:00",
+  "generatedAt": "2026-12-19T19:40:34.976494+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T19:30:51.935476+00:00"
+      "lastSuccessAt": "2026-12-19T19:40:34.976494+00:00"
     }
   ],
   "articles": [
@@ -146,6 +146,12 @@
       "title": "Après sa descente aux enfers, Marathon est devenu ce qu’il aurait dû être",
       "url": "https://www.numerama.com/pop-culture/2403559-marathon-est-devenu-ce-quil-aurait-du-etre.html",
       "publishedAt": "2026-12-19T19:10:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Double rupture ligamentaire et fin de saison pour Ajay Mitchell",
+      "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
+      "publishedAt": "2026-12-19T19:09:35+00:00"
     },
     {
       "source": "presse",
@@ -818,12 +824,6 @@
       "title": "Chauffage : régler la température à 20 °C, c’est terminé, voici la recommandation des experts en décembre 2026",
       "url": "https://www.presse-citron.net/chauffage-regler-la-temperature-a-20-c-cest-termine-voici-la-recommandation-des-experts-en-decembre-2026/",
       "publishedAt": "2026-12-19T07:46:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Et maintenant, le Thunder perd Ajay Mitchell…",
-      "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
-      "publishedAt": "2026-12-19T07:37:35+00:00"
     },
     {
       "source": "korben",
@@ -2552,18 +2552,6 @@
       "title": "Oubliez DeepSeek et GLM : Mistral relance la France dans la course à l’intelligence artificielle avec Mistral 5 Flash et Mistral 5 Nano",
       "url": "https://www.presse-citron.net/france-intelligence-artificielle-mistral-5-flash-et-mistral-5-nano/",
       "publishedAt": "2026-12-17T19:56:41+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Nouvelle opération et nouveau coup dur pour Kawhi Leonard",
-      "url": "https://www.basketusa.com/news/974359/nouvelle-operation-et-nouveau-coup-dur-pour-kawhi-leonard/",
-      "publishedAt": "2026-12-17T19:37:49+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Programme du soir | Les Sixers à l’épreuve de Cooper Flagg",
-      "url": "https://www.basketusa.com/news/974356/programme-du-soir-les-sixers-a-lepreuve-de-cooper-flagg/",
-      "publishedAt": "2026-12-17T19:32:15+00:00"
     },
     {
       "source": "boulet",
