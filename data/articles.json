@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:10:35.936465+00:00",
+  "generatedAt": "2026-12-19T17:20:36.954959+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T17:10:35.936465+00:00"
+      "lastSuccessAt": "2026-12-19T17:20:36.954959+00:00"
     }
   ],
   "articles": [
@@ -140,6 +140,12 @@
       "title": "L’IA coûte décidément très cher à Wikipédia",
       "url": "https://www.journaldugeek.com/2026/12/19/lia-coute-decidement-tres-cher-a-wikipedia/",
       "publishedAt": "2026-12-19T17:02:26+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Une nouvelle pilule anti-obésité arrive en France lundi 21 décembre : le rival de Wegovy va-t-il le détrôner ?",
+      "url": "https://www.presse-citron.net/nouvelle-pilule-anti-obesite-arrive-france-lundi-21-decembre-rival-wegovy-va-il-detroner/",
+      "publishedAt": "2026-12-19T17:00:45+00:00"
     },
     {
       "source": "numerama",
@@ -796,6 +802,12 @@
       "publishedAt": "2026-12-19T07:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Stats & Highlights | Les Celtics frôlent le record NBA à 3-points",
+      "url": "https://www.basketusa.com/news/974717/stats-highlights-les-celtics-frolent-le-record-nba-a-3-points/",
+      "publishedAt": "2026-12-19T06:51:54+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Gaming, ray tracing, IA : comment exploiter au mieux une RTX 5060 Ti 8 Go ?",
       "url": "https://www.clubic.com/actualite-644047-gaming-ray-tracing-ia-comment-exploiter-au-mieux-une-rtx-5060-ti-8-go.html",
@@ -806,12 +818,6 @@
       "title": "À Memphis, les Rockets plient l’affaire en huit minutes",
       "url": "https://www.basketusa.com/news/974704/a-memphis-les-rockets-plient-laffaire-en-huit-minutes/",
       "publishedAt": "2026-12-19T06:03:38+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Les Celtics frôlent le record NBA à 3-points",
-      "url": "https://www.basketusa.com/news/974717/stats-highlights-les-celtics-frolent-le-record-nba-a-3-points/",
-      "publishedAt": "2026-12-19T05:51:54+00:00"
     },
     {
       "source": "basketusa",
@@ -2576,36 +2582,6 @@
       "title": "Faut-il interdire le smartphone aux enfants de moins de 11 ans ? Le Royaume-Uni y réfléchit",
       "url": "https://www.generation-nt.com/actualites/royaume-uni-interdiction-smartphones-enfants-2086345",
       "publishedAt": "2026-12-17T17:25:02+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Réseaux sociaux interdits aux - de 15 ans : la France revoit sa copie pour avril 2027 !",
-      "url": "https://www.mac4ever.com/divers/199746-reseaux-sociaux-interdits-aux-de-15-ans-la-france-revoit-sa-copie-pour-avril-2027",
-      "publishedAt": "2026-12-17T17:18:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ce Dyson V8 Origin perd 150€ chez Amazon : un aspirateur balai à offrir pour Noël",
-      "url": "https://www.clubic.com/bons-plans-644926-ce-dyson-v8-origin-perd-150-chez-amazon-un-aspirateur-balai-a-offrir-pour-noel.html",
-      "publishedAt": "2026-12-17T17:16:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Evan Mobley peut-il enfin s’affirmer offensivement à Cleveland ?",
-      "url": "https://www.basketusa.com/news/974292/evan-mobley-peut-il-enfin-saffirmer-offensivement-a-cleveland/",
-      "publishedAt": "2026-12-17T17:15:54+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Ce soir à 20 h, le lot de 4 AirTag d’Apple tombe à un prix jamais vu : 69 € (il n’y en aura probablement pas pour tout le monde)",
-      "url": "https://www.numerama.com/tech/2403893-ce-soir-a-20-h-le-lot-de-4-airtag-dapple-tombe-a-un-prix-jamais-vu-69-e-il-ny-en-aura-probablement-pas-pour-tout-le-monde.html",
-      "publishedAt": "2026-12-17T17:15:38+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "LG dévoile un téléviseur LCD de 116 pouces qui ajoute du cyan pour rivaliser avec l'OLED",
-      "url": "https://www.generation-nt.com/actualites/lg-televiseur-lcd-116-pouces-cyan-rivaliser-oled-2086233",
-      "publishedAt": "2026-12-17T17:15:01+00:00"
     },
     {
       "source": "boulet",
