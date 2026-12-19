@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:40:37.612050+00:00",
+  "generatedAt": "2026-12-19T07:50:58.184412+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
     },
     {
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T07:40:37.612050+00:00"
+      "lastSuccessAt": "2026-12-19T07:50:58.184412+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Chauffage : régler la température à 20 °C, c’est terminé, voici la recommandation des experts en décembre 2026",
+      "url": "https://www.presse-citron.net/chauffage-regler-la-temperature-a-20-c-cest-termine-voici-la-recommandation-des-experts-en-decembre-2026/",
+      "publishedAt": "2026-12-19T07:46:38+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Et maintenant, le Thunder perd Ajay Mitchell…",
+      "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
+      "publishedAt": "2026-12-19T07:37:35+00:00"
+    },
     {
       "source": "korben",
       "title": "Origami Studio est libre, mais pas encore dispo ailleurs que sous Mac",
@@ -209,12 +221,6 @@
     },
     {
       "source": "basketusa",
-      "title": "Luka Doncic (42 pts) et Austin Reaves (35 pts) remettent ça face aux Wolves !",
-      "url": "https://www.basketusa.com/news/974693/luka-doncic-42-pts-et-austin-reaves-35-pts-remettent-ca-face-aux-wolves/",
-      "publishedAt": "2026-12-19T05:46:30+00:00"
-    },
-    {
-      "source": "basketusa",
       "title": "Au forceps, les Wizards s’offrent encore les Knicks",
       "url": "https://www.basketusa.com/news/974646/au-forceps-les-wizards-font-encore-chuter-les-knicks/",
       "publishedAt": "2026-12-19T05:29:55+00:00"
@@ -242,6 +248,12 @@
       "title": "Même sans leurs All-Stars, les Raptors enfoncent les Warriors",
       "url": "https://www.basketusa.com/news/974678/meme-sans-leurs-all-stars-les-raptors-enfoncent-les-warriors/",
       "publishedAt": "2026-12-19T04:49:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Luka Doncic (42 pts) et Austin Reaves (35 pts) remettent ça face aux Wolves !",
+      "url": "https://www.basketusa.com/news/974693/luka-doncic-42-pts-et-austin-reaves-35-pts-remettent-ca-face-aux-wolves/",
+      "publishedAt": "2026-12-19T04:46:30+00:00"
     },
     {
       "source": "gnt",
@@ -3284,24 +3296,6 @@
       "title": "Ce billet de 5 € vaut en réalité 5000 € : vous l’avez peut-être avec vous sans le savoir",
       "url": "https://www.presse-citron.net/ce-billet-de-5-e-vaut-en-realite-5000-e-vous-lavez-peut-etre-avec-vous-sans-le-savoir/",
       "publishedAt": "2026-12-17T07:54:05+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "La nouvelle batterie de BMW promet plus de 900 km d'autonomie et une charge complète en 21 min",
-      "url": "https://www.generation-nt.com/actualites/nouvelle-batterie-bmw-900-km-autonomie-2086252",
-      "publishedAt": "2026-12-17T07:50:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Apple : voici les 4 meilleures nouveautés logicielles de 2026",
-      "url": "https://www.iphon.fr/post/4-meilleures-fonctionnalites-apple-2026-ios-rcs-siriai-watchos-sante",
-      "publishedAt": "2026-12-17T07:49:06+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Son avocat est ChatGPT : quand peut-il lui présenter des preuves confidentielles ?",
-      "url": "https://www.clubic.com/actualite-644746-son-avocat-est-chatgpt-quand-peut-il-lui-presenter-des-preuves-confidentielles.html",
-      "publishedAt": "2026-12-17T07:43:00+00:00"
     },
     {
       "source": "boulet",
