@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:11:00.400275+00:00",
+  "generatedAt": "2026-12-19T16:20:40.167731+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-19T16:01:09.968240+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T16:11:00.400275+00:00"
+      "lastSuccessAt": "2026-12-19T16:20:40.167731+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Konami, l'éditeur de Metal Gear Solid, a pu perdre 23 ans de données clients de sa boutique japonaise",
+      "url": "https://www.clubic.com/actualite-645196-konami-piratage-konami-style-2-24-millions-comptes-2003.html",
+      "publishedAt": "2026-12-19T16:15:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Crise pour la Fiat 500, faillite d’une marque fumeuse et et la production du Tesla Model Y atteint son maximum : le récap Vroom de la semaine",
+      "url": "https://www.numerama.com/vroom/2404817-crise-pour-la-fiat-500-faillite-dune-marque-fumeuse-et-et-la-production-du-tesla-model-y-atteint-son-maximum-le-recap-vroom-de-la-semaine.html",
+      "publishedAt": "2026-12-19T16:14:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Bercy piraté grâce à une faille dans un logiciel Microsoft",
@@ -2636,24 +2648,6 @@
       "title": "Mistral lâche deux modèles d'IA en torrent : 63 et 258 Go, et il vous faudra une sacrée machine",
       "url": "https://www.clubic.com/actualite-644998-mistral-lache-deux-modeles-d-ia-en-torrent-63-et-258-go-et-il-vous-faudra-une-sacree-machine.html",
       "publishedAt": "2026-12-17T16:22:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Ariane 6 s'apprête à lancer le satellite météo européen Metop-SGB1 depuis Kourou",
-      "url": "https://www.generation-nt.com/actualites/ariane-6-metop-sgb1-satellite-meteo-espace-2086304",
-      "publishedAt": "2026-12-17T16:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Feuilleton NVIDIA : des enquêteurs américains à bout face à 1,2 milliard de dollars de puces IA envolées via Taïwan",
-      "url": "https://www.clubic.com/actualite-644983-feuilleton-nvidia-des-enqueteurs-americains-a-bout-face-a-1-2-milliard-de-dollars-de-puces-ia-envolees-via-taiwan.html",
-      "publishedAt": "2026-12-17T16:17:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Gratuit, open source et sans pub : ce service de streaming musical s'héberge chez vous",
-      "url": "https://www.clubic.com/actualite-630757-gratuit-open-source-et-sans-pub-ce-service-de-streaming-musical-s-heberge-chez-vous.html",
-      "publishedAt": "2026-12-17T16:15:00+00:00"
     },
     {
       "source": "boulet",
