@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:40:59.163850+00:00",
+  "generatedAt": "2026-12-19T06:50:38.579779+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-19T06:31:08.929687+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T06:40:59.163850+00:00"
+      "lastSuccessAt": "2026-12-19T06:50:38.579779+00:00"
     }
   ],
   "articles": [
@@ -140,12 +140,6 @@
       "title": "Gaming, ray tracing, IA : comment exploiter au mieux une RTX 5060 Ti 8 Go ?",
       "url": "https://www.clubic.com/actualite-644047-gaming-ray-tracing-ia-comment-exploiter-au-mieux-une-rtx-5060-ti-8-go.html",
       "publishedAt": "2026-12-19T06:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "À Memphis, les Rockets plient l’affaire en huit minutes",
-      "url": "https://www.basketusa.com/news/974704/a-memphis-les-rockets-plient-laffaire-en-huit-minutes/",
-      "publishedAt": "2026-12-19T06:03:38+00:00"
     },
     {
       "source": "basketusa",
@@ -167,15 +161,21 @@
     },
     {
       "source": "basketusa",
-      "title": "Les Spurs surpris à domicile par les Bulls !",
-      "url": "https://www.basketusa.com/news/974680/les-spurs-surpris-a-domicile-par-les-bulls/",
-      "publishedAt": "2026-12-19T05:07:51+00:00"
+      "title": "À Memphis, les Rockets plient l’affaire en huit minutes",
+      "url": "https://www.basketusa.com/news/974704/a-memphis-les-rockets-plient-laffaire-en-huit-minutes/",
+      "publishedAt": "2026-12-19T05:03:38+00:00"
     },
     {
       "source": "basketusa",
       "title": "Même sans leurs All-Stars, les Raptors enfoncent les Warriors",
       "url": "https://www.basketusa.com/news/974678/meme-sans-leurs-all-stars-les-raptors-enfoncent-les-warriors/",
       "publishedAt": "2026-12-19T04:49:32+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Spurs surpris à domicile par les Bulls !",
+      "url": "https://www.basketusa.com/news/974680/les-spurs-surpris-a-domicile-par-les-bulls/",
+      "publishedAt": "2026-12-19T04:07:51+00:00"
     },
     {
       "source": "gnt",
