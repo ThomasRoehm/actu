@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:50:53.039965+00:00",
+  "generatedAt": "2026-12-19T15:01:27.166060+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
     },
     {
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T14:50:53.039965+00:00"
+      "lastSuccessAt": "2026-12-19T15:01:27.166060+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Stephen Curry ne ferme finalement pas la porte aux JO 2028",
+      "url": "https://www.basketusa.com/news/974650/stephen-curry-nexclut-pas-de-revenir-avec-team-usa-pour-les-jo-2028/",
+      "publishedAt": "2026-12-19T14:50:44+00:00"
+    },
     {
       "source": "presse",
       "title": "Les femmes n’ont jamais autant investi en Bourse en France, mais de grosses différences subsistent",
       "url": "https://www.presse-citron.net/les-femmes-nont-jamais-autant-investi-en-bourse-en-france-mais-de-grosses-differences-subsistent/",
       "publishedAt": "2026-12-19T14:45:03+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Un Cybercab de Tesla heurte un rail de sécurité au Texas après deux semaines de service",
+      "url": "https://www.generation-nt.com/actualites/cybercab-tesla-accident-texas-service-2086411",
+      "publishedAt": "2026-12-19T14:45:01+00:00"
     },
     {
       "source": "jdg",
@@ -2732,30 +2744,6 @@
       "title": "Appel de phares pour signaler un contrôle de police : est-ce vraiment interdit ?",
       "url": "https://www.journaldugeek.com/2026/12/17/appel-de-phares-pour-signaler-un-controle-de-police-est-ce-vraiment-interdit/",
       "publishedAt": "2026-12-17T15:02:57+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[Podcast] Les sophomores de l’année : ils confirment en saison 2",
-      "url": "https://touchdownactu.com/362628/podcast-les-sophomores-de-lannee-ils-confirment-en-saison-2/",
-      "publishedAt": "2026-12-17T15:00:30+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Un cofondateur de Neuralink veut traiter Parkinson avec un implant qui embarque des neurones vivants",
-      "url": "https://www.clubic.com/actualite-644929-un-cofondateur-de-neuralink-veut-traiter-parkinson-avec-un-implant-qui-embarque-des-neurones-vivants.html",
-      "publishedAt": "2026-12-17T14:59:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Depuis Barcelone, un chercheur pouvait piloter 37 millions d'objets connectés Govee et situer des foyers au mètre près",
-      "url": "https://www.clubic.com/actualite-644968-depuis-barcelone-un-chercheur-pouvait-piloter-37-millions-d-objets-govee-et-situer-des-foyers-au-metre-pres.html",
-      "publishedAt": "2026-12-17T14:53:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Idée cadeau : ces AirPods Pro 3 sont à 199€ chez Amazon, juste avant Noël",
-      "url": "https://www.clubic.com/bons-plans-644917-idee-cadeau-ces-airpods-pro-3-sont-a-199-chez-amazon-juste-avant-noel.html",
-      "publishedAt": "2026-12-17T14:51:00+00:00"
     },
     {
       "source": "boulet",
