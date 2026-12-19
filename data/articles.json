@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:40:37.794903+00:00",
+  "generatedAt": "2026-12-19T15:50:49.040329+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-19T15:40:37.794903+00:00"
+      "lastSuccessAt": "2026-12-19T15:50:49.040329+00:00"
     }
   ],
   "articles": [
@@ -2666,30 +2666,6 @@
       "title": "Une app peut détecter la couleur d'un objet placé devant un Mac sans la webcam",
       "url": "https://www.macg.co/logiciels/2026/12/une-app-peut-detecter-la-couleur-dun-objet-place-devant-un-mac-sans-la-webcam-313185",
       "publishedAt": "2026-12-17T15:53:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Jalen Brunson, le retour de capitaine « clutch »",
-      "url": "https://www.basketusa.com/news/974236/jalen-brunson-le-retour-de-capitaine-clutch/",
-      "publishedAt": "2026-12-17T15:50:10+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Anna's Archive annonce sa fin probable après la perte de serveurs",
-      "url": "https://www.generation-nt.com/actualites/annas-archive-fermeture-bibliotheque-pirate-2086334",
-      "publishedAt": "2026-12-17T15:50:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Comment réaliser le challenge du nouvel an sur votre Apple Watch ?",
-      "url": "https://www.iphon.fr/post/challenge-nouvel-an-apple-watch",
-      "publishedAt": "2026-12-17T15:45:13+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Mistral 5 : deux nouveaux modèles de 422 milliards et 95 milliards de paramètres sont disponibles",
-      "url": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html",
-      "publishedAt": "2026-12-17T15:43:12+00:00"
     },
     {
       "source": "boulet",
