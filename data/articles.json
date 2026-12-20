@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:10:37.017944+00:00",
+  "generatedAt": "2026-12-20T13:20:37.365186+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T13:10:37.017944+00:00"
+      "lastSuccessAt": "2026-12-20T13:20:37.365186+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Malgré la poisse qui s’acharne, les Raptors restent positifs",
+      "url": "https://www.basketusa.com/news/975028/malgre-la-poisse-qui-sacharne-les-raptors-restent-positifs/",
+      "publishedAt": "2026-12-20T13:11:42+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Et si la voix devenait la meilleure façon de piloter nos appareils ?",
@@ -146,6 +152,12 @@
       "title": "Retrouvez toutes nos sélections de jeux de l’année 2026",
       "url": "https://www.iphon.fr/post/selections-meilleurs-jeux-annee-2026",
       "publishedAt": "2026-12-20T13:03:08+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Après douze ans de HomeKit, Apple change enfin de stratégie",
+      "url": "https://www.journaldugeek.com/2026/12/20/apres-douze-ans-de-homekit-apple-change-enfin-de-strategie/",
+      "publishedAt": "2026-12-20T13:01:30+00:00"
     },
     {
       "source": "macg",
@@ -208,12 +220,6 @@
       "publishedAt": "2026-12-20T12:01:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Une fin de match électrique entre les Hawks et le Magic",
-      "url": "https://www.basketusa.com/news/975000/une-fin-de-match-electrique-entre-les-hawks-et-le-magic/",
-      "publishedAt": "2026-12-20T11:45:38+00:00"
-    },
-    {
       "source": "korben",
       "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
       "url": "https://korben.info/mortal-kombat-platinum-remaster-fan.html",
@@ -254,6 +260,12 @@
       "title": "AirTag : fini la pile à changer tous les ans, cet accessoire lui donne 5 ans d’autonomie",
       "url": "https://www.iphon.fr/post/airtag-batterie-autonomie-batterie-5-ans",
       "publishedAt": "2026-12-20T11:03:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Une fin de match électrique entre les Hawks et le Magic",
+      "url": "https://www.basketusa.com/news/975000/une-fin-de-match-electrique-entre-les-hawks-et-le-magic/",
+      "publishedAt": "2026-12-20T10:45:38+00:00"
     },
     {
       "source": "jdg",
@@ -334,12 +346,6 @@
       "publishedAt": "2026-12-20T10:01:37+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le Français Roman Domon intègre le Top 5 des meilleurs marqueurs NCAA",
-      "url": "https://www.basketusa.com/news/974889/le-francais-roman-domon-integre-le-top-5-des-meilleurs-marqueurs-ncaa/",
-      "publishedAt": "2026-12-20T09:56:41+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Forfait Free Max : l’illimité sans compromis en France comme à l’étranger, avec tarif spécial Freebox",
       "url": "https://www.generation-nt.com/actualites/forfait-free-max-mobile-illimite-voyage-international-5g-plus-box-fibre-freebox-2086381",
@@ -392,6 +398,18 @@
       "title": "Un drone contrôle le débroussaillement des maisons à Figanières, dans le Var, et le maire prévoit 100 euros par jour de retard",
       "url": "https://www.clubic.com/actualite-645217-figanieres-var-drone-controle-debroussaillement-100-euros-par-jour.html",
       "publishedAt": "2026-12-20T09:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Français Roman Domon intègre le Top 5 des meilleurs marqueurs NCAA",
+      "url": "https://www.basketusa.com/news/974889/le-francais-roman-domon-integre-le-top-5-des-meilleurs-marqueurs-ncaa/",
+      "publishedAt": "2026-12-20T08:56:41+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "De Luka Doncic à Nikola Jokic, Rui Hachimura en terrain connu",
+      "url": "https://www.basketusa.com/news/974994/de-luka-doncic-a-nikola-jokic-rui-hachimura-en-terrain-connu/",
+      "publishedAt": "2026-12-20T08:54:19+00:00"
     },
     {
       "source": "gnt",
@@ -452,12 +470,6 @@
       "title": "Mercotte a choisi dix recettes de fêtes à réaliser gratuitement avec le mode vocal de ChatGPT",
       "url": "https://www.clubic.com/actualite-645208-mercotte-chatgpt-dix-recettes-noel-mode-vocal-gratuit.html",
       "publishedAt": "2026-12-20T08:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "De Luka Doncic à Nikola Jokic, Rui Hachimura en terrain connu",
-      "url": "https://www.basketusa.com/news/974994/de-luka-doncic-a-nikola-jokic-rui-hachimura-en-terrain-connu/",
-      "publishedAt": "2026-12-20T07:54:19+00:00"
     },
     {
       "source": "mac4ever",
@@ -622,12 +634,6 @@
       "publishedAt": "2026-12-19T19:10:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Double rupture ligamentaire et fin de saison pour Ajay Mitchell",
-      "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
-      "publishedAt": "2026-12-19T19:09:35+00:00"
-    },
-    {
       "source": "presse",
       "title": "Toyota n’est plus un modèle, le géant japonais s’inspire de la Chine pour produire ses voitures plus vite et moins cher",
       "url": "https://www.presse-citron.net/toyota-nest-plus-un-modele-le-geant-japonais-sinspire-de-la-chine-pour-produire-ses-voitures-plus-vite-et-moins-cher/",
@@ -656,6 +662,12 @@
       "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
       "url": "https://korben.info/meta-seeder-annas-archive.html",
       "publishedAt": "2026-12-19T18:13:40+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Double rupture ligamentaire et fin de saison pour Ajay Mitchell",
+      "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
+      "publishedAt": "2026-12-19T18:09:35+00:00"
     },
     {
       "source": "jdg",
@@ -1982,24 +1994,6 @@
       "title": "Bouygues Telecom : vers un retour des fameux forfaits Neo chez l'opérateur ?",
       "url": "https://www.clubic.com/actualite-645091-bouygues-telecom-vers-un-retour-des-fameux-forfaits-neo-chez-l-operateur.html",
       "publishedAt": "2026-12-18T13:28:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Amazon lâche Monoprix et lance son propre service de livraison de produits frais",
-      "url": "https://www.macg.co/ailleurs/2026/12/amazon-lache-monoprix-et-lance-son-propre-service-de-livraison-de-produits-frais-313203",
-      "publishedAt": "2026-12-18T13:20:18+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "iPad mini 8 : Apple a (enfin) fait quelques efforts en matière de réparabilité !",
-      "url": "https://www.mac4ever.com/ipad/199751-ipad-mini-8-apple-a-enfin-fait-quelques-efforts-en-matiere-de-reparabilite",
-      "publishedAt": "2026-12-18T13:20:17+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "BYD contre-attaque en justice pour imposer son tout-terrain Ti7 face au Land Rover Defender !",
-      "url": "https://www.generation-nt.com/actualites/byd-ti7-plainte-plagiat-jaguar-land-rover-defender-2086393",
-      "publishedAt": "2026-12-18T13:15:01+00:00"
     },
     {
       "source": "boulet",
