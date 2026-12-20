@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:50:35.835349+00:00",
+  "generatedAt": "2026-12-20T13:01:05.285878+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:50:35.835349+00:00"
+      "lastSuccessAt": "2026-12-20T13:01:05.285878+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "[NCAA] Playoffs (1er tour) : Le champion tombe, Miami et Iowa miraculés !",
+      "url": "https://touchdownactu.com/362895/ncaa-playoffs-1er-tour-le-champion-tombe-miami-et-iowa-miracules/",
+      "publishedAt": "2026-12-20T12:55:40+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Lakers face à l’épreuve du calendrier",
@@ -364,12 +370,6 @@
       "publishedAt": "2026-12-20T09:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "De Luka Doncic à Nikola Jokic, Rui Hachimura en terrain connu",
-      "url": "https://www.basketusa.com/news/974994/de-luka-doncic-a-nikola-jokic-rui-hachimura-en-terrain-connu/",
-      "publishedAt": "2026-12-20T08:54:19+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Pacifique : des billes métalliques viendraient d'un autre système solaire",
       "url": "https://www.generation-nt.com/actualites/pacifique-billes-metalliques-autre-systeme-solaire-2086201",
@@ -428,6 +428,12 @@
       "title": "Mercotte a choisi dix recettes de fêtes à réaliser gratuitement avec le mode vocal de ChatGPT",
       "url": "https://www.clubic.com/actualite-645208-mercotte-chatgpt-dix-recettes-noel-mode-vocal-gratuit.html",
       "publishedAt": "2026-12-20T08:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "De Luka Doncic à Nikola Jokic, Rui Hachimura en terrain connu",
+      "url": "https://www.basketusa.com/news/974994/de-luka-doncic-a-nikola-jokic-rui-hachimura-en-terrain-connu/",
+      "publishedAt": "2026-12-20T07:54:19+00:00"
     },
     {
       "source": "mac4ever",
@@ -1982,12 +1988,6 @@
       "title": "Les Game Awards 2026 sont-ils devenus le nouvel E3 ?",
       "url": "https://www.journaldugeek.com/2026/12/18/les-game-awards-2026-sont-ils-devenus-le-nouvel-e3/",
       "publishedAt": "2026-12-18T13:02:31+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Huawei se fixe l'objectif ambitieux de 2 millions de puces IA en 2027",
-      "url": "https://www.clubic.com/actualite-645085-huawei-se-fixe-l-objectif-ambitieux-de-2-millions-de-puces-ia-en-2027.html",
-      "publishedAt": "2026-12-18T12:53:00+00:00"
     },
     {
       "source": "boulet",
