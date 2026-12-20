@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:50:39.067888+00:00",
+  "generatedAt": "2026-12-20T08:01:04.293250+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T07:50:39.067888+00:00"
+      "lastSuccessAt": "2026-12-20T08:01:04.293250+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Mercotte a choisi dix recettes de fêtes à réaliser gratuitement avec le mode vocal de ChatGPT",
+      "url": "https://www.clubic.com/actualite-645208-mercotte-chatgpt-dix-recettes-noel-mode-vocal-gratuit.html",
+      "publishedAt": "2026-12-20T08:00:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Essai Zeekr 7GT : 650 ch, charge en 16mn, 45 à 60 000€ toutes options, qui dit mieux ?",
@@ -158,6 +164,12 @@
       "title": "Voiture autonome : « ça ne marchera jamais », le même refrain que pour l’électrique (et le même déni)",
       "url": "https://www.numerama.com/vroom/2403443-voiture-autonome-ca-ne-marchera-jamais-le-meme-refrain-que-pour-lelectrique-et-le-meme-deni.html",
       "publishedAt": "2026-12-20T07:35:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "SpaceX et l'armée américaine accélèrent leur réseau spatial militaire Starshield",
+      "url": "https://www.generation-nt.com/actualites/spacex-armee-americaine-reseau-spatial-starshield-2086387",
+      "publishedAt": "2026-12-20T07:30:01+00:00"
     },
     {
       "source": "clubic",
@@ -2366,36 +2378,6 @@
       "title": "UniFi Remote prend le contrôle des ordinateurs à travers les réseaux UniFi",
       "url": "https://www.macg.co/ailleurs/2026/12/unifi-remote-prend-le-controle-des-ordinateurs-travers-les-reseaux-unifi-313195",
       "publishedAt": "2026-12-18T08:08:07+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Halide 3.5 : des photos six fois plus rapides et moins volumineuses sur iPhone",
-      "url": "https://www.mac4ever.com/iphone/199753-halide-3-5-des-photos-six-fois-plus-rapides-et-moins-volumineuses-sur-iphone",
-      "publishedAt": "2026-12-18T08:01:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Critique Ray Gunn : le film qui met une pile à Dune 3 et Avengers Doomsday (et on assume)",
-      "url": "https://www.journaldugeek.com/critique/critique-ray-gunn-le-film-qui-met-une-pile-a-dune-3-et-avengers-doomsday-et-on-assume/",
-      "publishedAt": "2026-12-18T08:00:12+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "LeBron James : « Je suis golfeur pour le reste de ma vie »",
-      "url": "https://www.basketusa.com/news/974434/lebron-james-je-suis-golfeur-pour-le-reste-de-ma-vie/",
-      "publishedAt": "2026-12-18T07:57:16+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Magnolia - Bientôt des certificats post-quantiques gratuits",
-      "url": "https://korben.info/magnolia-ca-post-quantique.html",
-      "publishedAt": "2026-12-18T07:55:10+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Cet iPhone, sorti en 2013, fait un surprenant come-back : on sait pourquoi la Gen Z en raffole",
-      "url": "https://www.presse-citron.net/cet-iphone-sorti-en-2013-fait-un-surprenant-come-back-on-sait-pourquoi-la-gen-z-en-raffole/",
-      "publishedAt": "2026-12-18T07:51:20+00:00"
     },
     {
       "source": "boulet",
