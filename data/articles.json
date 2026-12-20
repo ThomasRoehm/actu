@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:10:55.829575+00:00",
+  "generatedAt": "2026-12-20T15:20:35.858385+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-20T15:01:02.359070+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:10:55.829575+00:00"
+      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Et si l'intelligence artificielle venait à bout de notre cryptographie avant les ordinateurs quantiques ?",
+      "url": "https://www.clubic.com/dossier-645166-et-si-l-intelligence-artificielle-venait-a-bout-de-notre-cryptographie-avant-les-ordinateurs-quantiques.html",
+      "publishedAt": "2026-12-20T15:12:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Limiter la vitesse sur les autoroutes à 80 km/h : ça se précise contre la hausse des prix du carburant",
+      "url": "https://www.presse-citron.net/limiter-la-vitesse-sur-les-autoroutes-a-80-km-h-ca-se-precise-contre-la-hausse-des-prix-du-carburant/",
+      "publishedAt": "2026-12-20T15:09:10+00:00"
+    },
     {
       "source": "iphon",
       "title": "Voici les 7 applications les plus utilisées par Pierre (+ une bonus)",
@@ -1856,12 +1868,6 @@
       "title": "L'Apple Vision Pro déjà mort. Apple l'enlève de 99% de ses boutiques américaines",
       "url": "https://www.clubic.com/actualite-645112-l-apple-vision-pro-deja-mort-apple-l-enleve-de-99-de-ses-boutiques-americaines.html",
       "publishedAt": "2026-12-18T15:21:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Surface Laptop Ultra : Microsoft corrige enfin les redémarrages et écrans bleus",
-      "url": "https://www.generation-nt.com/actualites/surface-laptop-ultra-microsoft-corrige-redemarrages-ecrans-bleus-2086344",
-      "publishedAt": "2026-12-18T15:15:01+00:00"
     },
     {
       "source": "boulet",
