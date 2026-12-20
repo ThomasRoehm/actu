@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:10:54.936056+00:00",
+  "generatedAt": "2026-12-20T08:20:48.058101+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
     },
     {
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
     }
   ],
   "articles": [
@@ -2354,36 +2354,6 @@
       "title": "Joel Embiid : « Je ne vais pas être transféré »",
       "url": "https://www.basketusa.com/news/974421/joel-embiid-je-ne-vais-pas-me-faire-transferer/",
       "publishedAt": "2026-12-18T08:22:28+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le robot Atlas trie des pièces automobiles chez Hyundai mais demande de l'aide toutes les 20 minutes",
-      "url": "https://www.generation-nt.com/actualites/atlas-trie-pieces-auto-hyundai-2086314",
-      "publishedAt": "2026-12-18T08:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "TeamViewer corrige deux autres failles sur Windows et macOS, passez à la version 15.85",
-      "url": "https://www.clubic.com/actualite-644908-teamviewer-corrige-deux-autres-failles-sur-windows-et-macos-passez-a-la-version-15-85.html",
-      "publishedAt": "2026-12-18T08:15:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Fuite de données pour l'application Linxo de Crédit Agricole",
-      "url": "https://www.generation-nt.com/actualites/linxo-fuite-donnees-credit-agricole-iban-2086380",
-      "publishedAt": "2026-12-18T08:14:55+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "macOS : une faille laissait une app lire vos mots de passe Wi-Fi et VPN",
-      "url": "https://www.mac4ever.com/mac/199754-macos-une-faille-laissait-une-app-lire-vos-mots-de-passe-wi-fi-et-vpn",
-      "publishedAt": "2026-12-18T08:14:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "L’un des plus grands scénarios de Final Fantasy est à moitié prix sur PS5",
-      "url": "https://www.numerama.com/pop-culture/2403683-lun-des-plus-grands-scenarios-de-final-fantasy-a-moitie-prix-sur-ps5.html",
-      "publishedAt": "2026-12-18T08:12:58+00:00"
     },
     {
       "source": "boulet",
