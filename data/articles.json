@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:10:37.993375+00:00",
+  "generatedAt": "2026-12-20T14:20:37.920119+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T14:10:37.993375+00:00"
+      "lastSuccessAt": "2026-12-20T14:20:37.920119+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "GPT-6.3 Astra aurait lu sur les lèvres de Materazzi ce qu'il a dit à Zidane en 2006, mais rien ne permet de le vérifier",
+      "url": "https://www.clubic.com/actualite-645235-gpt-6-3-astra-levres-materazzi-zidane-2006-phrase-connue-depuis-2007.html",
+      "publishedAt": "2026-12-20T14:11:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "LG ajoute une quatrième couleur à ses téléviseurs, et ça pourrait bien se voir",
+      "url": "https://www.journaldugeek.com/2026/12/20/lg-ajoute-une-quatrieme-couleur-a-ses-televiseurs-et-ca-pourrait-bien-se-voir/",
+      "publishedAt": "2026-12-20T14:02:40+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Pourtant maladroit, Morez Johnson Jr. pèse dans la raquette des Mavs",
@@ -1916,24 +1928,6 @@
       "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
       "url": "https://korben.info/eff-just-the-links-resumes-ia.html",
       "publishedAt": "2026-12-18T14:24:19+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Grok aurait poussé un jeune père au suicide : sa famille poursuit SpaceX et Elon Musk",
-      "url": "https://www.clubic.com/actualite-645088-grok-aurait-pousse-un-jeune-pere-au-suicide-sa-famille-poursuit-spacex-et-elon-musk.html",
-      "publishedAt": "2026-12-18T14:19:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Apex Legends bannit plus de 50 000 tricheurs PC en un mois",
-      "url": "https://www.generation-nt.com/actualites/apex-legends-bannit-50000-tricheurs-pc-2086346",
-      "publishedAt": "2026-12-18T14:15:01+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Idées cadeaux Noël : 9 casques et écouteurs à offrir à un proche mélomane",
-      "url": "https://www.iphon.fr/post/meilleurs-casques-audio-ecouteurs-iphone",
-      "publishedAt": "2026-12-18T14:13:02+00:00"
     },
     {
       "source": "boulet",
