@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:30:54.276138+00:00",
+  "generatedAt": "2026-12-20T12:40:37.040463+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T12:30:54.276138+00:00"
+      "lastSuccessAt": "2026-12-20T12:40:37.040463+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Les Lakers face à l’épreuve du calendrier",
+      "url": "https://www.basketusa.com/news/975017/les-lakers-face-a-lepreuve-du-calendrier/",
+      "publishedAt": "2026-12-20T12:30:33+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Adieu Netflix : ce site propose 652 films gratuits disponibles dès aujourd’hui",
+      "url": "https://www.presse-citron.net/adieu-netflix-ce-site-propose-652-films-gratuits-disponibles-des-aujourdhui/",
+      "publishedAt": "2026-12-20T12:30:12+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "AMD Zen 6 : Geekom prépare un mini PC Ryzen Medusa Point avec mémoire LPCAMM2",
+      "url": "https://www.clubic.com/actualite-645229-amd-zen-6-geekom-prepare-un-mini-pc-ryzen-medusa-point-avec-memoire-lpcamm2.html",
+      "publishedAt": "2026-12-20T12:30:00+00:00"
+    },
     {
       "source": "macg",
       "title": "Dans une offre d’emploi, Apple affirme travailler sur la « prochaine génération d’agents » IA pour Siri",
@@ -2000,12 +2018,6 @@
       "title": "Quatre États américains veulent mettre les prochaines IA sous contrôle judiciaire",
       "url": "https://korben.info/quatre-etats-americains-veulent-mettre-les-prochaines-ia-sous-controle-judiciaire.html",
       "publishedAt": "2026-12-18T12:42:30+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Avengers Doomsday : tout comprendre sur le retour de *spoilers*",
-      "url": "https://www.journaldugeek.com/2026/12/18/attention-ce-personnage-dans-avengers-doomsday-nest-pas-celui-que-vous-pensez/",
-      "publishedAt": "2026-12-18T12:34:35+00:00"
     },
     {
       "source": "boulet",
