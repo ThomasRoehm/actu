@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:20:48.058101+00:00",
+  "generatedAt": "2026-12-20T08:30:53.310215+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-20T08:10:54.936056+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T08:20:48.058101+00:00"
+      "lastSuccessAt": "2026-12-20T08:30:53.310215+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "L'Occitanie veut une IA souveraine pour son administration et noter chaque projet de data center avant de l'aider",
+      "url": "https://www.clubic.com/actualite-645214-ia-l-occitanie-investit-62-millions-d-euros-pour-sa-souverainete-numerique.html",
+      "publishedAt": "2026-12-20T08:30:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "La pépite d’exploration Hell is Us passe à prix mini sur PS5",
+      "url": "https://www.numerama.com/pop-culture/2404657-la-pepite-dexploration-hell-is-us-passe-a-prix-mini-sur-ps5.html",
+      "publishedAt": "2026-12-20T08:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Dyson Cyclone V10 à 329€ chez Amazon : l'aspirateur balai perd 150€ avant Noël",
+      "url": "https://www.clubic.com/bons-plans-645130-dyson-cyclone-v10-a-329-chez-amazon-l-aspirateur-balai-perd-150-avant-noel.html",
+      "publishedAt": "2026-12-20T08:29:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Walker Kessler, l’arme anti-Jokic des Lakers",
@@ -152,6 +170,12 @@
       "title": "Des cellules de cerveau humain vont être envoyées dans l’espace pour aider les scientifiques à combattre Alzheimer",
       "url": "https://www.journaldugeek.com/2026/12/20/cellules-cerveau-humain-envoyees-lespace-aider-scientifiques-combattre-alzheimer/",
       "publishedAt": "2026-12-20T08:02:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "GNT : le top des actualités de la semaine qu'il ne fallait pas manquer",
+      "url": "https://www.generation-nt.com/actualites/gnt-top-2086424",
+      "publishedAt": "2026-12-20T08:00:01+00:00"
     },
     {
       "source": "clubic",
@@ -2324,36 +2348,6 @@
       "title": "UnhobbleX - Le PhysX CPU passe au multicœur",
       "url": "https://korben.info/physx-cpu-multicoeur.html",
       "publishedAt": "2026-12-18T08:34:23+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’Attaque des Titans va avoir droit à son adaptation en film live, mais avec un excellent réalisateur !",
-      "url": "https://www.journaldugeek.com/2026/12/18/lattaque-des-titans-va-avoir-droit-a-son-adaptation-en-film-live-mais-avec-un-excellent-realisateur/",
-      "publishedAt": "2026-12-18T08:30:52+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La tension monte à Cuba : et si les Etats-Unis intervenaient militairement d’ici la fin d’année ?",
-      "url": "https://www.presse-citron.net/la-tension-monte-a-cuba-et-si-les-etats-unis-intervenaient-militairement-dici-la-fin-dannee/",
-      "publishedAt": "2026-12-18T08:30:33+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "5 smartphones à moins de 300 € à acheter les yeux fermés",
-      "url": "https://www.numerama.com/tech/1209008-un-bon-smartphone-pas-cher-cest-possible-notre-selection-a-moins-de-300-euros.html",
-      "publishedAt": "2026-12-18T08:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "300€ de moins sur le LG Gram 17, le 17 pouces de 1 389 g, chez Amazon avant Noël",
-      "url": "https://www.clubic.com/bons-plans-644947-de-moins-sur-le-lg-gram-17-le-17-pouces-de-1-389-g-chez-amazon-avant-noel.html",
-      "publishedAt": "2026-12-18T08:29:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Joel Embiid : « Je ne vais pas être transféré »",
-      "url": "https://www.basketusa.com/news/974421/joel-embiid-je-ne-vais-pas-me-faire-transferer/",
-      "publishedAt": "2026-12-18T08:22:28+00:00"
     },
     {
       "source": "boulet",
