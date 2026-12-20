@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:40:54.051655+00:00",
+  "generatedAt": "2026-12-20T10:50:38.429932+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T10:40:54.051655+00:00"
+      "lastSuccessAt": "2026-12-20T10:50:38.429932+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Harry Potter : quand sont diffusés les épisodes de la série évènement ?",
+      "url": "https://www.journaldugeek.com/2026/12/20/la-serie-harry-potter-fait-une-jolie-surprise-pour-noel/",
+      "publishedAt": "2026-12-20T10:45:03+00:00"
+    },
     {
       "source": "numerama",
       "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
@@ -406,6 +412,12 @@
       "publishedAt": "2026-12-20T07:00:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Cooper Flagg ne courait pas après les 50 points",
+      "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
+      "publishedAt": "2026-12-20T06:47:33+00:00"
+    },
+    {
       "source": "presse",
       "title": "À la TV ce soir : 3 films à regarder ce dimanche",
       "url": "https://www.presse-citron.net/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-150/",
@@ -428,12 +440,6 @@
       "title": "Les Lakers gâchent la première des Nuggets « new look »",
       "url": "https://www.basketusa.com/news/974931/les-lakers-gachent-la-premiere-des-nuggets-new-look/",
       "publishedAt": "2026-12-20T05:55:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Cooper Flagg ne courait pas après les 50 points",
-      "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
-      "publishedAt": "2026-12-20T05:47:33+00:00"
     },
     {
       "source": "basketusa",
@@ -2126,36 +2132,6 @@
       "title": "Piratage chez Omega : les données clients de 2017 à 2021 exposées au phishing",
       "url": "https://www.generation-nt.com/actualites/piratage-omega-donnees-clients-2017-2021-phishing-2086342",
       "publishedAt": "2026-12-18T10:55:01+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Mes pages vues explosaient. Mais qui lisait vraiment le site ?",
-      "url": "https://korben.info/meta-webindexer-stats-gonflees.html",
-      "publishedAt": "2026-12-18T10:47:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "App Apple Watch, accès à Rappels, Maison et Alarmes… ChatGPT déclare la guerre à Siri",
-      "url": "https://www.numerama.com/tech/2404095-app-apple-watch-acces-a-rappels-maison-et-alarmes-chatgpt-declare-la-guerre-a-siri.html",
-      "publishedAt": "2026-12-18T10:46:39+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Linux plus rapide que macOS sur le Mac mini M4 ? Gravity Linux prend les devants",
-      "url": "https://www.macg.co/macos/2026/12/linux-plus-rapide-que-macos-sur-le-mac-mini-m4-gravity-linux-prend-les-devants-313199",
-      "publishedAt": "2026-12-18T10:43:32+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Licenciée par OpenAI, Jasmine Wang plaide sous serment pour suspendre l'entraînement des IA les plus risquées",
-      "url": "https://www.clubic.com/actualite-644971-licenciee-par-openai-jasmine-wang-plaide-sous-serment-pour-suspendre-l-entrainement-des-ia-les-plus-risquees.html",
-      "publishedAt": "2026-12-18T10:42:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "200 € en moins sur le MacBook Air M5 13″ : c’est à saisir dès maintenant",
-      "url": "https://www.iphon.fr/post/200-euros-moins-macbook-air-m5-13-a-saisir-maintenant",
-      "publishedAt": "2026-12-18T10:41:31+00:00"
     },
     {
       "source": "boulet",
