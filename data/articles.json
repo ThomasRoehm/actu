@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:20:35.858385+00:00",
+  "generatedAt": "2026-12-20T15:30:50.580196+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-20T15:20:35.858385+00:00"
+      "lastSuccessAt": "2026-12-20T15:30:50.580196+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Voitures connectées chinoises : le Sénat américain vote un blocage jusqu'en 2042",
+      "url": "https://www.generation-nt.com/actualites/voitures-connectees-chinoises-senat-americain-blocage-2042-2086313",
+      "publishedAt": "2026-12-20T15:25:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Et si l'intelligence artificielle venait à bout de notre cryptographie avant les ordinateurs quantiques ?",
@@ -142,10 +148,22 @@
       "publishedAt": "2026-12-20T15:12:00+00:00"
     },
     {
+      "source": "korben",
+      "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques",
+      "url": "https://korben.info/openbattlenet-linux.html",
+      "publishedAt": "2026-12-20T15:11:22+00:00"
+    },
+    {
       "source": "presse",
       "title": "Limiter la vitesse sur les autoroutes à 80 km/h : ça se précise contre la hausse des prix du carburant",
       "url": "https://www.presse-citron.net/limiter-la-vitesse-sur-les-autoroutes-a-80-km-h-ca-se-precise-contre-la-hausse-des-prix-du-carburant/",
       "publishedAt": "2026-12-20T15:09:10+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Les Vikings utilisaient-ils des épées contrefaites ?",
+      "url": "https://www.generation-nt.com/actualites/vikings-epees-contrefaites-ulfberht-2086360",
+      "publishedAt": "2026-12-20T15:05:01+00:00"
     },
     {
       "source": "iphon",
@@ -1838,36 +1856,6 @@
       "title": "hotd0g - Une faille iPhone ouvre vos photos aux apps piégées",
       "url": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html",
       "publishedAt": "2026-12-18T15:31:27+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Spotify facilite le streaming de vos propres fichiers audio",
-      "url": "https://www.generation-nt.com/actualites/spotify-streaming-propres-fichiers-audio-2086403",
-      "publishedAt": "2026-12-18T15:30:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le « check » dans le vide de Nikola Jokic pour Aaron Gordon",
-      "url": "https://www.basketusa.com/news/974603/le-check-dans-le-vide-de-nikola-jokic-pour-aaron-gordon/",
-      "publishedAt": "2026-12-18T15:29:20+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "1,7 million d’appareils sont devenus inutilisables cette semaine, ce réseau qui les faisait marcher vient de s’éteindre en France",
-      "url": "https://www.journaldugeek.com/2026/12/18/17-million-dappareils-sont-devenus-inutilisables-cette-semaine-ce-reseau-qui-les-faisait-marcher-vient-de-seteindre-en-france/",
-      "publishedAt": "2026-12-18T15:27:35+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Galaxy S27 Ultra : Samsung ferait l'impasse sur deux technologies dernier-cri, faute de puces",
-      "url": "https://www.clubic.com/actualite-645109-galaxy-s27-ultra-samsung-ferait-l-impasse-sur-deux-technologies-dernier-cri-faute-de-puces.html",
-      "publishedAt": "2026-12-18T15:25:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "L'Apple Vision Pro déjà mort. Apple l'enlève de 99% de ses boutiques américaines",
-      "url": "https://www.clubic.com/actualite-645112-l-apple-vision-pro-deja-mort-apple-l-enleve-de-99-de-ses-boutiques-americaines.html",
-      "publishedAt": "2026-12-18T15:21:00+00:00"
     },
     {
       "source": "boulet",
