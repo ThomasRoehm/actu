@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:20:37.430469+00:00",
+  "generatedAt": "2026-12-21T12:31:20.212357+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T12:20:37.430469+00:00"
+      "lastSuccessAt": "2026-12-21T12:31:20.212357+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Ivica Zubac : « Sans les Clippers, je ne sais pas si je serais encore en NBA »",
+      "url": "https://www.basketusa.com/news/975208/ivica-zubac-sans-les-clippers-je-ne-sais-pas-si-je-serais-encore-en-nba/",
+      "publishedAt": "2026-12-21T12:25:07+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic veut brider Claude : sécurité existentielle ou réflexe de monopole pour écraser la concurrence ?",
+      "url": "https://www.generation-nt.com/actualites/anthropic-claude-bridage-securite-monopole-concurrence-2086451",
+      "publishedAt": "2026-12-21T12:15:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
       "url": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
       "publishedAt": "2026-12-21T12:15:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "SCALP Mk II : la France commande seule son nouveau missile de croisière sans Londres",
+      "url": "https://www.generation-nt.com/actualites/scalp-mk2-france-missile-croisiere-londres-2086449",
+      "publishedAt": "2026-12-21T12:05:01+00:00"
     },
     {
       "source": "presse",
