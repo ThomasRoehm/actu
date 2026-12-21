@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:50:55.679142+00:00",
+  "generatedAt": "2026-12-21T10:01:05.560392+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:50:55.679142+00:00"
+      "lastSuccessAt": "2026-12-21T10:01:05.560392+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Impôt : après les piscines, le Fisc a décidé de viser ces 2 constructions très répandues chez les Français",
+      "url": "https://www.presse-citron.net/impot-apres-les-piscines-le-fisc-a-decide-de-viser-ces-2-constructions-tres-repandues-chez-les-francais/",
+      "publishedAt": "2026-12-21T09:54:18+00:00"
+    },
     {
       "source": "clubic",
       "title": "Échec pour Tesla, le Cybertruck pourrait finalement devenir très populaire en tant qu'objet de collection",
@@ -152,6 +158,12 @@
       "title": "Gary Trent Jr. reçoit le soutien du syndicat des joueurs",
       "url": "https://www.basketusa.com/news/975134/gary-trent-jr-recoit-le-soutien-du-syndicat-des-joueurs/",
       "publishedAt": "2026-12-21T09:42:43+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Android 18 a déjà droit à une deuxième version bêta",
+      "url": "https://www.generation-nt.com/actualites/android-18-beta-2-nouveautes-2086467",
+      "publishedAt": "2026-12-21T09:40:01+00:00"
     },
     {
       "source": "clubic",
@@ -179,7 +191,7 @@
     },
     {
       "source": "gnt",
-      "title": "PlayStation annule des précommandes avant sa boutique 2027",
+      "title": "PlayStation annule des précommandes avant son changement de boutique en 2027",
       "url": "https://www.generation-nt.com/actualites/playstation-annule-precommandes-boutique-2027-2086430",
       "publishedAt": "2026-12-21T09:30:01+00:00"
     },
@@ -1952,12 +1964,6 @@
       "title": "GTA 6 – comment affronter Satan en enfer et obtenir un boost permanent de santé ?",
       "url": "https://www.journaldugeek.com/2026/12/19/gta-6-comment-affronter-satan-en-enfer-et-obtenir-un-boost-permanent-de-sante/",
       "publishedAt": "2026-12-19T10:02:33+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Orange, Free et Bouygues Telecom signent enfin pour racheter SFR, et promettent un emploi à 8 000 salariés",
-      "url": "https://www.clubic.com/actualite-645181-orange-free-et-bouygues-telecom-signent-enfin-pour-racheter-sfr-et-promettent-un-emploi-a-8-000-salaries.html",
-      "publishedAt": "2026-12-19T09:54:00+00:00"
     },
     {
       "source": "boulet",
