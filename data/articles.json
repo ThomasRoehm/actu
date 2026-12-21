@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:10:38.842523+00:00",
+  "generatedAt": "2026-12-21T14:20:40.552582+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:10:38.842523+00:00"
+      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Apple donnera 200 000 € par an à la personne qui transformera Siri en agent IA",
+      "url": "https://www.iphon.fr/post/apple-donnera-200-000-euros-par-an-personne-transformera-siri-agent-ia",
+      "publishedAt": "2026-12-21T14:17:19+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Motorola Razr Flex : un iPhone Duo qui aurait rétréci au lavage !",
@@ -154,6 +160,12 @@
       "publishedAt": "2026-12-21T14:00:51+00:00"
     },
     {
+      "source": "tda",
+      "title": "[Podcast] Debrief S15 : Detroit, une victoire en Nord !",
+      "url": "https://touchdownactu.com/362954/podcast-debrief-s15-detroit-une-victoire-en-nord/",
+      "publishedAt": "2026-12-21T14:00:17+00:00"
+    },
+    {
       "source": "gnt",
       "title": "le minuscule réacteur nucléaire MARVEL vient de démarrer",
       "url": "https://www.generation-nt.com/actualites/etats-unis-reacteur-nucleaire-marvel-demarre-2086439",
@@ -170,6 +182,12 @@
       "title": "NVIDIA : un inspecteur spécial nommé à Singapour pour enquêter sur Megaspeed",
       "url": "https://www.clubic.com/actualite-645367-nvidia-un-inspecteur-special-nomme-a-singapour-pour-enqueter-sur-megaspeed.html",
       "publishedAt": "2026-12-21T13:53:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Tony Parker et Manu Ginobili vont entrer ensemble au Hall of Fame de la FIBA !",
+      "url": "https://www.basketusa.com/news/975293/tony-parker-et-manu-ginobili-vont-entrer-ensemble-au-hall-of-fame-de-la-fiba/",
+      "publishedAt": "2026-12-21T13:48:46+00:00"
     },
     {
       "source": "presse",
@@ -2162,12 +2180,6 @@
       "title": "Panne Logitech Harmony : des télécommandes bloquées 48 heures",
       "url": "https://www.generation-nt.com/actualites/panne-logitech-harmony-telecommandes-bloquees-2086205",
       "publishedAt": "2026-12-19T14:25:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Steam et l’App Store à l’épreuve du vibe coding, ou les limites de l’abondance",
-      "url": "https://www.macg.co/logiciels/2026/12/steam-et-lapp-store-lepreuve-du-vibe-coding-ou-les-limites-de-labondance-313211",
-      "publishedAt": "2026-12-19T14:15:00+00:00"
     },
     {
       "source": "boulet",
