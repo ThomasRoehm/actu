@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:51:00.314221+00:00",
+  "generatedAt": "2026-12-21T19:01:22.605170+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
     },
     {
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:51:00.314221+00:00"
+      "lastSuccessAt": "2026-12-21T19:01:22.605170+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Un pirate diffuse l'adresse, la photo et le pseudonyme de dizaines de milliers de journalistes dérobés sur le site de la Commission de la carte de presse",
+      "url": "https://www.clubic.com/actualite-645451-pirate-adresse-photo-pseudonyme-journalistes-commission-carte-de-presse-ccijp.html",
+      "publishedAt": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Noël approche : voici l’application gratuite que toute la famille devrait installer !",
+      "url": "https://www.clubic.com/actualite-645445-noel-approche-voici-l-application-gratuite-que-toute-la-famille-devrait-installer.html",
+      "publishedAt": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "BioShock Remake : déjà un million de souhaits en 7 jours avant sa sortie en 2028",
+      "url": "https://www.generation-nt.com/actualites/bioshock-remake-million-souhaits-2028-2086433",
+      "publishedAt": "2026-12-21T18:55:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Idée cadeau à 4 jours de Noël : ces écouteurs Huawei FreeBuds SE 2 passent à 19,99€ chez Amazon",
@@ -142,10 +160,22 @@
       "publishedAt": "2026-12-21T18:45:00+00:00"
     },
     {
+      "source": "basketusa",
+      "title": "Premier entraînement complet pour Donte DiVincenzo",
+      "url": "https://www.basketusa.com/news/975330/premier-entrainement-complet-pour-donte-divincenzo/",
+      "publishedAt": "2026-12-21T18:43:37+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Critique Les Nouvelles Mésaventures de Cliff Booth : Netflix dégaine son Avengers à la croisée du cool et de la flemme",
       "url": "https://www.journaldugeek.com/critique/critique-les-nouvelles-mesaventures-de-cliff-booth-netflix-degaine-son-avengers-a-la-croisee-du-cool-et-de-la-flemme/",
       "publishedAt": "2026-12-21T18:32:08+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic assure que l'IA dépasse déjà l'humain, les experts doutent",
+      "url": "https://www.generation-nt.com/actualites/anthropic-ia-depasse-humain-experts-doutent-2086428",
+      "publishedAt": "2026-12-21T18:30:01+00:00"
     },
     {
       "source": "gnt",
@@ -2330,18 +2360,6 @@
       "title": "Double rupture ligamentaire et fin de saison pour Ajay Mitchell",
       "url": "https://www.basketusa.com/news/974668/et-maintenant-le-thunder-perd-ajay-mitchell/",
       "publishedAt": "2026-12-19T19:09:35+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Toyota n’est plus un modèle, le géant japonais s’inspire de la Chine pour produire ses voitures plus vite et moins cher",
-      "url": "https://www.presse-citron.net/toyota-nest-plus-un-modele-le-geant-japonais-sinspire-de-la-chine-pour-produire-ses-voitures-plus-vite-et-moins-cher/",
-      "publishedAt": "2026-12-19T19:00:16+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le rachat de SFR vient d’être signé : voici ce qui change pour les clients de l’opérateur",
-      "url": "https://www.presse-citron.net/le-rachat-de-sfr-vient-detre-signe-voici-ce-qui-change-pour-les-clients-de-loperateur/",
-      "publishedAt": "2026-12-19T18:55:18+00:00"
     },
     {
       "source": "boulet",
