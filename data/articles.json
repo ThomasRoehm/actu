@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:01:18.629350+00:00",
+  "generatedAt": "2026-12-21T09:10:39.600918+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:01:18.629350+00:00"
+      "lastSuccessAt": "2026-12-21T09:10:39.600918+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour perpétuer leur identité",
+      "url": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
+      "publishedAt": "2026-12-21T09:06:17+00:00"
+    },
+    {
+      "source": "iphon",
+      "title": "iPhone Air 2 : cette innovation photo va créer un problème inattendu",
+      "url": "https://www.iphon.fr/post/iphone-air-2-innovation-photo-va-creer-probleme-inattendu",
+      "publishedAt": "2026-12-21T09:01:10+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Silo touche à sa fin, mais Apple TV aurait déjà prévu la suite",
@@ -143,9 +155,33 @@
     },
     {
       "source": "clubic",
+      "title": "Test Honor Pad 20 Pro : une tablette Android puissante et endurante, qui en fait parfois trop",
+      "url": "https://www.clubic.com/test-produit-645007-test-honor-pad-20-pro.html",
+      "publishedAt": "2026-12-21T09:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Quand un robot chinois tient tête au champion du monde de badminton",
+      "url": "https://www.presse-citron.net/quand-un-robot-chinois-tient-tete-au-champion-du-monde-de-badminton/",
+      "publishedAt": "2026-12-21T09:00:48+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Avengers Doomsday récolte déjà près d’un milliard de dollars, mais Marvel serre encore les fesses !",
+      "url": "https://www.journaldugeek.com/2026/12/21/avengers-doomsday-recolte-deja-pres-dun-milliard-de-dollars-mais-marvel-serre-encore-les-fesses/",
+      "publishedAt": "2026-12-21T09:00:26+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Les 10 meilleures offres du moment chez Boulanger pour vos cadeaux de Noël",
       "url": "https://www.clubic.com/bons-plans-644566-les-10-meilleures-offres-du-moment-chez-boulanger-pour-vos-cadeaux-de-noel.html",
       "publishedAt": "2026-12-21T09:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "NBA Europe : Pour Kevin Durant, le PSG pourrait avoir « un énorme impact »",
+      "url": "https://www.basketusa.com/news/975189/nba-europe-pour-kevin-durant-le-psg-pourrait-avoir-un-enorme-impact/",
+      "publishedAt": "2026-12-21T08:53:17+00:00"
     },
     {
       "source": "numerama",
@@ -472,12 +508,6 @@
       "publishedAt": "2026-12-21T05:49:24+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Victor Wembanyama et les Spurs en balade face aux Pelicans",
-      "url": "https://www.basketusa.com/news/975084/les-spurs-en-balade-face-aux-pelicans/",
-      "publishedAt": "2026-12-21T05:44:25+00:00"
-    },
-    {
       "source": "clubic",
       "title": "IA : Microsoft accélère sa révolution du chiffrement post-quantique après l’alerte de la NSA",
       "url": "https://www.clubic.com/actualite-645247-ia-microsoft-accelere-sa-revolution-du-chiffrement-post-quantique-apres-l-alerte-de-la-nsa.html",
@@ -500,6 +530,12 @@
       "title": "Windows : une IA aurait contourné un blocage BitLocker sans clé de secours",
       "url": "https://www.generation-nt.com/actualites/windows-ia-contourne-blocage-bitlocker-sans-cle-2086442",
       "publishedAt": "2026-12-21T05:30:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Victor Wembanyama et les Spurs en balade face aux Pelicans",
+      "url": "https://www.basketusa.com/news/975084/les-spurs-en-balade-face-aux-pelicans/",
+      "publishedAt": "2026-12-21T04:44:25+00:00"
     },
     {
       "source": "tda",
@@ -1868,24 +1904,6 @@
       "title": "Mike Brown ne reconnaît plus le cinq majeur des Knicks",
       "url": "https://www.basketusa.com/news/974747/mike-brown-ne-reconnait-plus-le-cinq-majeur-des-knicks/",
       "publishedAt": "2026-12-19T09:19:56+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Dunesday : Dune 3 contre Avengers Doomsday, les chiffres ne mentent pas",
-      "url": "https://www.journaldugeek.com/2026/12/19/dunesday-dune-3-contre-avengers-doomsday-le-vrai-match-des-chiffres-en-dit-long/",
-      "publishedAt": "2026-12-19T09:03:09+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Pour arrêter de jouer à GTA VI certains dépensent des milliers de dollars (et c’est grave)",
-      "url": "https://www.journaldugeek.com/2026/12/19/jusqua-165-000-dollars-pour-arreter-de-jouer-a-gta-vi-la-folie-des-cures-anti-jeux-video/",
-      "publishedAt": "2026-12-19T09:03:04+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Récap 2026 : voici tous les nouveaux produits Apple sortis cette année",
-      "url": "https://www.iphon.fr/post/recap-2026-produits-apple-iphone",
-      "publishedAt": "2026-12-19T09:01:43+00:00"
     },
     {
       "source": "boulet",
