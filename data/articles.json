@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:20:38.704680+00:00",
+  "generatedAt": "2026-12-21T10:31:06.606725+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T10:20:38.704680+00:00"
+      "lastSuccessAt": "2026-12-21T10:31:06.606725+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Google : près de 100 milliards de dollars de ventes en Europe, mais seulement 362 millions d'impôts versés dans l'UE hors d'Irlande",
+      "url": "https://www.clubic.com/actualite-645322-google-pres-de-100-milliards-de-dollars-de-ventes-en-europe-mais-seulement-362-millions-d-impots-verses-dans-l-ue-hors-d-irlande.html",
+      "publishedAt": "2026-12-21T10:29:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Les apps des lecteurs : BodyRush, GearDex, Rebound Mixtape et Phosphene",
+      "url": "https://www.mac4ever.com/divers/199776-les-apps-des-lecteurs-bodyrush-geardex-rebound-mixtape-et-phosphene",
+      "publishedAt": "2026-12-21T10:25:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Microsoft avance sa transition post-quantique à 2027 face aux risques liés à l'intelligence artificielle",
+      "url": "https://www.generation-nt.com/actualites/microsoft-chiffrement-post-quantique-securite-intelligence-artificielle-2086437",
+      "publishedAt": "2026-12-21T10:20:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Si c’est vous qui gérez la musique le 31 décembre, ce bon plan est pour vous",
@@ -152,6 +170,12 @@
       "title": "« Trois problèmes du millénaire en trois mois » : après l’hypothèse de Riemann, une autre énigme mathématique à un million de dollars vacille face à l’IA d’OpenAI",
       "url": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html",
       "publishedAt": "2026-12-21T10:14:49+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Trains de nuit : l'État mise sur 27 locomotives hybrides dès 2030",
+      "url": "https://www.generation-nt.com/actualites/trains-nuit-etat-27-locomotives-hybrides-2030-2086446",
+      "publishedAt": "2026-12-21T10:10:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -1982,18 +2006,6 @@
       "title": "Pourquoi les Clippers ont laissé Aaron Gordon récupérer le numéro de Blake Griffin ?",
       "url": "https://www.basketusa.com/news/974655/pourquoi-les-clippers-ont-laisse-aaron-gordon-recuperer-le-numero-de-blake-griffin/",
       "publishedAt": "2026-12-19T10:33:13+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "J’ai testé le Logitech G Pro X3 Lightspeed : un casque gamer aussi bluffant sur un album qu’en pleine partie (sauf quand le téléphone sonne)",
-      "url": "https://www.clubic.com/test-produit-644644-j-ai-teste-le-logitech-g-pro-x3-lightspeed-un-casque-gamer-aussi-bluffant-sur-un-album-qu-en-pleine-partie-sauf-quand-le-telephone-sonne.html",
-      "publishedAt": "2026-12-19T10:31:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Dispatch sortira finalement en version non censurée sur Nintendo Switch",
-      "url": "https://www.generation-nt.com/actualites/dispatch-nintendo-switch-version-non-censuree-adhoc-2086418",
-      "publishedAt": "2026-12-19T10:30:01+00:00"
     },
     {
       "source": "boulet",
