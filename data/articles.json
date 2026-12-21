@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:20:49.164025+00:00",
+  "generatedAt": "2026-12-21T00:30:58.499332+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-21T00:10:35.522322+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     },
     {
       "id": "boulet",
@@ -131,13 +131,13 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T00:20:49.164025+00:00"
+      "lastSuccessAt": "2026-12-21T00:30:58.499332+00:00"
     }
   ],
   "articles": [
     {
       "source": "tda",
-      "title": "Panthers – Bengals (45-20) : Tetairoa McMillan et Carolina atomisent Cincinnati pour fêter le titre en NFC sud",
+      "title": "Panthers – Bengals (45-20) : Tetairoa McMillan et Carolina atomisent Cincinnati",
       "url": "https://touchdownactu.com/362918/panthers-bengals-45-20-tetairoa-mcmillan-et-carolina-atomisent-cincinnati-et-fetent-le-titre-en-nfc-sud/",
       "publishedAt": "2026-12-20T21:21:03+00:00"
     },
@@ -880,12 +880,6 @@
       "publishedAt": "2026-12-20T07:00:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Cooper Flagg ne courait pas après les 50 points",
-      "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
-      "publishedAt": "2026-12-20T06:47:33+00:00"
-    },
-    {
       "source": "presse",
       "title": "À la TV ce soir : 3 films à regarder ce dimanche",
       "url": "https://www.presse-citron.net/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-150/",
@@ -908,6 +902,12 @@
       "title": "Les Lakers gâchent la première des Nuggets « new look »",
       "url": "https://www.basketusa.com/news/974931/les-lakers-gachent-la-premiere-des-nuggets-new-look/",
       "publishedAt": "2026-12-20T05:55:01+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Cooper Flagg ne courait pas après les 50 points",
+      "url": "https://www.basketusa.com/news/974939/le-mvp-de-la-nuit-cooper-flagg-ne-courait-pas-apres-les-50-points/",
+      "publishedAt": "2026-12-20T05:47:33+00:00"
     },
     {
       "source": "basketusa",
