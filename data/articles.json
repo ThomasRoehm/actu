@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:50:38.251870+00:00",
+  "generatedAt": "2026-12-21T12:01:05.622474+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T11:50:38.251870+00:00"
+      "lastSuccessAt": "2026-12-21T12:01:05.622474+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Voitures autonomes : pourquoi certains conducteurs les collent de trop près et leur coupent la route",
+      "url": "https://www.clubic.com/actualite-645340-voitures-autonomes-pourquoi-certains-conducteurs-les-collent-de-trop-pres-et-leur-coupent-la-route.html",
+      "publishedAt": "2026-12-21T11:54:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "À 4 jours de Noël, cette Kindle Scribe 11 pouces descend à 364,99€ chez Amazon",
+      "url": "https://www.clubic.com/bons-plans-645328-a-quatre-jours-de-noel-cette-kindle-scribe-11-pouces-descend-a-364-99-chez-amazon.html",
+      "publishedAt": "2026-12-21T11:50:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Qu'arrive-t-il à un Macintosh Classic placé sur un toit canadien pendant deux ans ?",
+      "url": "https://www.macg.co/video/2026/12/quarrive-t-il-un-macintosh-classic-place-sur-un-toit-canadien-pendant-deux-ans-313239",
+      "publishedAt": "2026-12-21T11:50:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Eurostar victime d’une cyberattaque : attention aux arnaques à quelques jours de Noël !",
@@ -145,7 +163,13 @@
       "source": "jdg",
       "title": "GTA 6 : guide de toutes les missions pour augmenter vos aptitudes à fond (santé, endurance, focus)",
       "url": "https://www.journaldugeek.com/2026/12/21/gta-6-guide-de-toutes-les-missions-pour-augmenter-vos-aptitudes-a-fond-sante-endurance-focus/",
-      "publishedAt": "2026-12-21T11:41:03+00:00"
+      "publishedAt": "2026-12-21T11:41:49+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le secteur énergétique polonais frappé par des cyberattaques",
+      "url": "https://www.generation-nt.com/actualites/secteur-energie-pologne-cyberattaques-ransomware-2086469",
+      "publishedAt": "2026-12-21T11:40:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -2054,12 +2078,6 @@
       "title": "On a demandé à Gemini si le Père Noël existe, l'application vend la mèche en français sur smartphone",
       "url": "https://www.clubic.com/actualite-645178-gemini-pere-noel-n-existe-pas-test-francais-smartphone.html",
       "publishedAt": "2026-12-19T12:15:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Legami a raté Noël avec sa collection Harry Potter, et c’est fait exprès",
-      "url": "https://www.journaldugeek.com/2026/12/19/legami-a-rate-noel-avec-sa-collection-harry-potter-et-cest-fait-expres/",
-      "publishedAt": "2026-12-19T12:00:40+00:00"
     },
     {
       "source": "boulet",
