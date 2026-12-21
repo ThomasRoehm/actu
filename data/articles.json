@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:01:04.807854+00:00",
+  "generatedAt": "2026-12-21T18:10:38.483216+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T18:01:04.807854+00:00"
+      "lastSuccessAt": "2026-12-21T18:10:38.483216+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Nous avons testé Siri AI de fond en comble, voici notre avis",
+      "url": "https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/",
+      "publishedAt": "2026-12-21T18:03:47+00:00"
+    },
     {
       "source": "tda",
       "title": "[shopping] Jusqu’à 60% de remise sur le NFL Shop !",
       "url": "https://touchdownactu.com/362881/shopping-jusqua-60-de-remise-sur-le-nfl-shop/",
       "publishedAt": "2026-12-21T18:00:33+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Ça y est, Carrefour officialise son premier transfert international en stablecoin : pourquoi ça compte",
+      "url": "https://www.presse-citron.net/ca-y-est-carrefour-officialise-son-premier-transfert-international-en-stablecoin-pourquoi-ca-compte/",
+      "publishedAt": "2026-12-21T18:00:29+00:00"
     },
     {
       "source": "clubic",
@@ -2330,12 +2342,6 @@
       "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
       "url": "https://korben.info/meta-seeder-annas-archive.html",
       "publishedAt": "2026-12-19T18:13:40+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Guide GTA 6 : 3 véhicules blindés qui seront parfaits pour les braquages ou les missions intenses",
-      "url": "https://www.journaldugeek.com/2026/12/19/guide-gta-6-3-vehicules-blindes-qui-seront-parfaits-pour-les-braquages-ou-les-missions-intenses/",
-      "publishedAt": "2026-12-19T18:02:53+00:00"
     },
     {
       "source": "boulet",
