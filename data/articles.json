@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:20:37.999834+00:00",
+  "generatedAt": "2026-12-21T06:31:12.767242+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T06:20:37.999834+00:00"
+      "lastSuccessAt": "2026-12-21T06:31:12.767242+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ce que votre opérateur Internet voit de votre navigation, et comment le limiter",
+      "url": "https://www.clubic.com/actualite-643645-ce-que-votre-operateur-internet-voit-de-votre-navigation-et-comment-le-limiter.html",
+      "publishedAt": "2026-12-21T06:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "OpenAI affirme que son IA a démontré la conjecture de Birch et Swinnerton-Dyer, un problème mathématique à un million de dollars",
+      "url": "https://www.clubic.com/actualite-645253-openai-affirme-que-son-ia-a-demontre-la-conjecture-de-birch-et-swinnerton-dyer-un-probleme-mathematique-a-un-million-de-dollars.html",
+      "publishedAt": "2026-12-21T06:30:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Shai Gilgeous-Alexander et le Thunder en contrôle à Atlanta",
+      "url": "https://www.basketusa.com/news/975094/shai-gilgeous-alexander-et-le-thunder-en-controle-a-atlanta/",
+      "publishedAt": "2026-12-21T06:26:43+00:00"
+    },
     {
       "source": "clubic",
       "title": "La police nationale et la gendarmerie basculent sur le Réseau Radio du Futur, le réseau 4G des secours",
@@ -152,6 +170,12 @@
       "title": "Oubliez le démarchage téléphonique : cette application gratuite française bloque 16 millions de numéros",
       "url": "https://www.presse-citron.net/oubliez-le-demarchage-telephonique-cette-application-gratuite-francaise-bloque-16-millions-de-numeros/",
       "publishedAt": "2026-12-21T06:07:54+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Epic Games retire Palworld : les acheteurs remboursés gardent le jeu gratuitement",
+      "url": "https://www.generation-nt.com/actualites/epic-games-retire-palworld-acheteurs-jeu-gratuit-2086435",
+      "publishedAt": "2026-12-21T06:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -382,12 +406,6 @@
       "publishedAt": "2026-12-20T15:40:01+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Les Hornets pensaient avoir fait le plus dur…",
-      "url": "https://www.basketusa.com/news/975011/les-hornets-pensaient-avoir-fait-le-plus-dur/",
-      "publishedAt": "2026-12-20T15:39:07+00:00"
-    },
-    {
       "source": "jdg",
       "title": "GTA 6 – Ne passez pas à côté de ces toilettes, ils vont vous rapporter gros",
       "url": "https://www.journaldugeek.com/2026/12/20/gta-6-ne-passez-pas-a-cote-de-ces-toilettes-ils-vont-vous-rapporter-gros/",
@@ -464,6 +482,12 @@
       "title": "Neuf personnes sont mises en examen après le piratage du Crédit Mutuel Arkéa, dont le préjudice passe à 220 millions d'euros",
       "url": "https://www.clubic.com/actualite-645238-credit-mutuel-arkea-piratage-neuf-mises-en-examen-220-millions-euros.html",
       "publishedAt": "2026-12-20T14:42:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les Hornets pensaient avoir fait le plus dur…",
+      "url": "https://www.basketusa.com/news/975011/les-hornets-pensaient-avoir-fait-le-plus-dur/",
+      "publishedAt": "2026-12-20T14:39:07+00:00"
     },
     {
       "source": "numerama",
@@ -622,12 +646,6 @@
       "publishedAt": "2026-12-20T12:01:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Une fin de match électrique entre les Hawks et le Magic",
-      "url": "https://www.basketusa.com/news/975000/une-fin-de-match-electrique-entre-les-hawks-et-le-magic/",
-      "publishedAt": "2026-12-20T11:45:38+00:00"
-    },
-    {
       "source": "korben",
       "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
       "url": "https://korben.info/mortal-kombat-platinum-remaster-fan.html",
@@ -668,6 +686,12 @@
       "title": "AirTag : fini la pile à changer tous les ans, cet accessoire lui donne 5 ans d’autonomie",
       "url": "https://www.iphon.fr/post/airtag-batterie-autonomie-batterie-5-ans",
       "publishedAt": "2026-12-20T11:03:20+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Une fin de match électrique entre les Hawks et le Magic",
+      "url": "https://www.basketusa.com/news/975000/une-fin-de-match-electrique-entre-les-hawks-et-le-magic/",
+      "publishedAt": "2026-12-20T10:45:38+00:00"
     },
     {
       "source": "jdg",
@@ -1772,12 +1796,6 @@
       "title": "Stats & Highlights | Les Celtics frôlent le record NBA à 3-points",
       "url": "https://www.basketusa.com/news/974717/stats-highlights-les-celtics-frolent-le-record-nba-a-3-points/",
       "publishedAt": "2026-12-19T06:51:54+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Gaming, ray tracing, IA : comment exploiter au mieux une RTX 5060 Ti 8 Go ?",
-      "url": "https://www.clubic.com/actualite-644047-gaming-ray-tracing-ia-comment-exploiter-au-mieux-une-rtx-5060-ti-8-go.html",
-      "publishedAt": "2026-12-19T06:30:00+00:00"
     },
     {
       "source": "boulet",
