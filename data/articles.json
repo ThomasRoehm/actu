@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T09:30:50.963763+00:00",
+  "generatedAt": "2026-12-21T09:40:37.758838+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T09:30:50.963763+00:00"
+      "lastSuccessAt": "2026-12-21T09:40:37.758838+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "405 voix contre 7 : le Congrès américain claque la porte aux voitures chinoises pour 15 ans, et Trump tient leur sort entre ses mains",
+      "url": "https://www.clubic.com/actualite-645286-voix-contre-7-le-congres-americain-claque-la-porte-aux-voitures-chinoises-pour-15-ans-et-trump-tient-leur-sort-entre-ses-mains.html",
+      "publishedAt": "2026-12-21T09:37:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Rachat de SFR : la vente est officiellement signée, mais les abonnés vont devoir patienter",
+      "url": "https://www.journaldugeek.com/2026/12/21/rachat-de-sfr-la-vente-est-officiellement-signee-mais-les-abonnes-vont-devoir-patienter/",
+      "publishedAt": "2026-12-21T09:32:45+00:00"
+    },
     {
       "source": "gnt",
       "title": "PlayStation annule des précommandes avant sa boutique 2027",
@@ -146,6 +158,12 @@
       "title": "Anthropic bride Claude et se prend un joli retour de bâton de la part des développeurs",
       "url": "https://www.clubic.com/actualite-645280-anthropic-bride-claude-sur-la-recherche-ia-sauf-pour-lui-meme-des-developpeurs-lui-ferment-leur-code.html",
       "publishedAt": "2026-12-21T09:27:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Ils ont tout calculé : voici ce qu’on économiserait en remplaçant une voiture diesel par une électrique",
+      "url": "https://www.presse-citron.net/ils-ont-tout-calcule-voici-ce-quon-economiserait-en-remplacant-un-voiture-diesel-par-une-electrique/",
+      "publishedAt": "2026-12-21T09:26:56+00:00"
     },
     {
       "source": "numerama",
@@ -1928,12 +1946,6 @@
       "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
       "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
       "publishedAt": "2026-12-19T09:47:11+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Forfaits B&YOU Prime / Deezer / beIN SPORTS : le point sur les 3 packs divertissement sans engagement",
-      "url": "https://www.generation-nt.com/actualites/forfait-mobile-bouygues-telecom-betyou-170-go-5g-packs-divertissement-amazon-prime-deezer-premium-bein-sports-2086302",
-      "publishedAt": "2026-12-19T09:40:01+00:00"
     },
     {
       "source": "boulet",
