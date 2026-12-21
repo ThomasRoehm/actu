@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:20:40.552582+00:00",
+  "generatedAt": "2026-12-21T14:30:54.273977+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-21T14:20:40.552582+00:00"
+      "lastSuccessAt": "2026-12-21T14:30:54.273977+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "NVIDIA demande elle-même à Bruxelles d'examiner son rachat de Hugging Face à 12,93 milliards de dollars, un choix plus malin qu'il n'y paraît",
+      "url": "https://www.clubic.com/actualite-645406-nvidia-demande-elle-meme-a-bruxelles-d-examiner-son-rachat-de-hugging-face-a-12-93-milliards-de-dollars-un-choix-plus-malin-qu-il-n-y-parait.html",
+      "publishedAt": "2026-12-21T14:27:00+00:00"
+    },
     {
       "source": "iphon",
       "title": "Apple donnera 200 000 € par an à la personne qui transformera Siri en agent IA",
       "url": "https://www.iphon.fr/post/apple-donnera-200-000-euros-par-an-personne-transformera-siri-agent-ia",
       "publishedAt": "2026-12-21T14:17:19+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le nouvel outil IA de la FAA inquiète les contrôleurs aériens",
+      "url": "https://www.generation-nt.com/actualites/outil-ia-faa-controleurs-aeriens-2086478",
+      "publishedAt": "2026-12-21T14:10:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -2168,18 +2180,6 @@
       "title": "« Il faut poser son cerveau » : Avengers : Doomsday relance le débat sur le cinéma Marvel",
       "url": "https://www.journaldugeek.com/dossier/il-faut-poser-son-cerveau-marvel-prend-il-ses-fans-pour-des-idiots/",
       "publishedAt": "2026-12-19T14:34:48+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Avec les agents IA Muse, Meta a trouvé un nouveau moyen de mieux cibler ses publicités",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/avec-les-agents-ia-muse-meta-trouve-un-nouveau-moyen-de-mieux-cibler-ses-publicites-313225",
-      "publishedAt": "2026-12-19T14:26:46+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Panne Logitech Harmony : des télécommandes bloquées 48 heures",
-      "url": "https://www.generation-nt.com/actualites/panne-logitech-harmony-telecommandes-bloquees-2086205",
-      "publishedAt": "2026-12-19T14:25:01+00:00"
     },
     {
       "source": "boulet",
