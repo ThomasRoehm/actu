@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:20:53.636699+00:00",
+  "generatedAt": "2026-12-22T09:30:54.479795+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T09:20:53.636699+00:00"
+      "lastSuccessAt": "2026-12-22T09:30:54.479795+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Meta s’invite dans le ping-pong du quotidien : voici Muse Network, un réseau où vos agents IA et ceux de votre entourage s’organisent à votre place",
+      "url": "https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html",
+      "publishedAt": "2026-12-22T09:27:48+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Le ton monte : la Chine promet des représailles aux nouvelles restrictions américaines sur les puces IA",
+      "url": "https://www.clubic.com/actualite-645487-le-ton-monte-la-chine-promet-des-represailles-aux-nouvelles-restrictions-americaines-sur-les-puces-ia.html",
+      "publishedAt": "2026-12-22T09:24:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "La France bientôt plongée dans le noir ? Un black-out électrique sera réalisé dans le pays en 2027",
+      "url": "https://www.presse-citron.net/la-france-bientot-plongee-dans-le-noir-un-black-out-electrique-sera-realise-dans-le-pays-en-2027/",
+      "publishedAt": "2026-12-22T09:23:27+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Eurostar subit une intrusion informatique majeure ciblant les dossiers de ses voyageurs",
+      "url": "https://www.generation-nt.com/actualites/eurostar-intrusion-informatique-voyageur-donnees-personnelles-2086519",
+      "publishedAt": "2026-12-22T09:20:01+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "God of War Laufey : pourquoi Sony a annulé votre précommande de l’édition collector ?",
+      "url": "https://www.journaldugeek.com/2026/12/22/god-of-war-laufey-pourquoi-sony-a-annule-votre-precommande-de-ledition-collector/",
+      "publishedAt": "2026-12-22T09:20:01+00:00"
+    },
     {
       "source": "macg",
       "title": "La suite créative Affinity revient sur le Mac App Store",
@@ -164,6 +194,12 @@
       "title": "Ce smartphone Samsung Galaxy A57 5G à écran OLED 120 Hz passe à 391,23€ sur AliExpress",
       "url": "https://www.clubic.com/bons-plans-645415-ce-smartphone-samsung-galaxy-a57-5g-a-ecran-oled-120-hz-passe-a-391-23-sur-aliexpress.html",
       "publishedAt": "2026-12-22T09:08:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic dévoile Claude Opus 5.6 et Sonnet 5.6 avec des capacités 3D inédites",
+      "url": "https://www.generation-nt.com/actualites/anthropic-claude-opus-sonnet-3d-2086542",
+      "publishedAt": "2026-12-22T09:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -2600,24 +2636,6 @@
       "title": "Forfait Free Max : l’illimité sans compromis en France comme à l’étranger, avec tarif spécial Freebox",
       "url": "https://www.generation-nt.com/actualites/forfait-free-max-mobile-illimite-voyage-international-5g-plus-box-fibre-freebox-2086381",
       "publishedAt": "2026-12-20T09:40:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le chercheur chargé de comprendre les IA de Google DeepMind démissionne et demande de ralentir le secteur",
-      "url": "https://www.clubic.com/actualite-645220-neel-nanda-demission-google-deepmind-ralentir-ia-tchernobyl.html",
-      "publishedAt": "2026-12-20T09:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Les 7 meilleurs romans de science-fiction et de fantasy à offrir à Noël 2026",
-      "url": "https://www.numerama.com/pop-culture/2402215-les-meilleurs-romans-de-science-fiction-et-de-fantasy-a-offrir-a-noel-2026.html",
-      "publishedAt": "2026-12-20T09:30:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "La fin de match complètement folle entre North Dakota et Green Bay !",
-      "url": "https://www.basketusa.com/news/975013/trois-paniers-en-6-secondes-la-fin-de-match-completement-folle-entre-north-dakota-et-green-bay/",
-      "publishedAt": "2026-12-20T09:29:37+00:00"
     },
     {
       "source": "boulet",
