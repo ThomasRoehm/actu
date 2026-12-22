@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:50:36.722167+00:00",
+  "generatedAt": "2026-12-22T17:01:11.506429+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T16:50:36.722167+00:00"
+      "lastSuccessAt": "2026-12-22T17:01:11.506429+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Oublié deux ans sur un toit par plus de 38°C et sous la neige, ce Mac de 1990 refuse obstinément de mourir",
+      "url": "https://www.clubic.com/actualite-645562-oublie-deux-ans-sur-un-toit-par-plus-de-38-c-et-sous-la-neige-ce-mac-de-1990-refuse-obstinement-de-mourir.html",
+      "publishedAt": "2026-12-22T16:53:00+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Ne jetez pas vos restes de Noël : cette appli gratuite sait quoi en faire",
       "url": "https://www.clubic.com/actualite-645556-supercook-que-faire-des-restes-de-noel-sans-retourner-faire-les-courses.html",
       "publishedAt": "2026-12-22T16:45:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Anthropic invente un langage pour valider le code des IA",
+      "url": "https://www.generation-nt.com/actualites/anthropic-langage-rattle-verification-ia-rust-2086556",
+      "publishedAt": "2026-12-22T16:35:01+00:00"
     },
     {
       "source": "clubic",
@@ -2984,12 +2996,6 @@
       "title": "Où trouver des AirPods 5, Pro et Max avant Noël ?",
       "url": "https://www.iphon.fr/post/ou-acheter-airpods-pro-max-avant-noel",
       "publishedAt": "2026-12-20T17:02:02+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
-      "url": "https://korben.info/capteur-aliments-avaries.html",
-      "publishedAt": "2026-12-20T16:57:58+00:00"
     },
     {
       "source": "boulet",
