@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:20:40.290410+00:00",
+  "generatedAt": "2026-12-22T15:30:56.851228+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T15:20:40.290410+00:00"
+      "lastSuccessAt": "2026-12-22T15:30:56.851228+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "ASML fait pour le moment de la résistance face au MATCH Act américain, qui pourrait lui fermer le marché chinois",
+      "url": "https://www.clubic.com/actualite-645541-asml-fait-pour-le-moment-de-la-resistance-face-au-match-act-americain-qui-pourrait-lui-fermer-le-marche-chinois.html",
+      "publishedAt": "2026-12-22T15:22:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Zelda : la première bande-annonce du film est enfin là",
@@ -164,6 +170,12 @@
       "title": "Test du VZMore AX9 Max : petit par la taille, mais grand par le potentiel... et le prix, hélas",
       "url": "https://www.clubic.com/test-produit-644380-test-du-vzmore-ax9-max-petit-par-la-taille-mais-grand-par-le-potentiel-et-le-prix-helas.html",
       "publishedAt": "2026-12-22T15:01:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Un chercheur démissionnaire de Google DeepMind alerte sur un Tchernobyl de l'IA",
+      "url": "https://www.generation-nt.com/actualites/alerte-chercheur-google-deepmind-tchernobyl-ia-neel-nanda-2086553",
+      "publishedAt": "2026-12-22T15:00:01+00:00"
     },
     {
       "source": "jdg",
@@ -2942,18 +2954,6 @@
       "title": "Nintendo Switch 2 à 449 € chez Amazon : -10% sur la console avant Noël",
       "url": "https://www.clubic.com/bons-plans-645133-nintendo-switch-2-a-449-chez-amazon--10-sur-la-console-avant-noel.html",
       "publishedAt": "2026-12-20T15:31:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "À la TV ce soir : 3 films à regarder ce dimanche 20 décembre 2026",
-      "url": "https://www.journaldugeek.com/2026/12/20/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-20-decembre-2026/",
-      "publishedAt": "2026-12-20T15:30:27+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Voitures connectées chinoises : le Sénat américain vote un blocage jusqu'en 2042",
-      "url": "https://www.generation-nt.com/actualites/voitures-connectees-chinoises-senat-americain-blocage-2042-2086313",
-      "publishedAt": "2026-12-20T15:25:01+00:00"
     },
     {
       "source": "boulet",
