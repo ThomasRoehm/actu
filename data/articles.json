@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:10:56.199803+00:00",
+  "generatedAt": "2026-12-22T13:20:39.302530+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T13:10:56.199803+00:00"
+      "lastSuccessAt": "2026-12-22T13:20:39.302530+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "\"L'ironie est magistrale\", le conseil d'une responsable de la BCE sur l'argent liquide fait réagir",
+      "url": "https://www.clubic.com/actualite-645517-l-ironie-est-magistrale-le-conseil-d-une-responsable-de-la-bce-sur-l-argent-liquide-fait-reagir.html",
+      "publishedAt": "2026-12-22T13:19:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "🔴Panne Xbox : il est impossible de lancer de nombreux jeux ce mardi, que se passe-t-il ?",
+      "url": "https://www.presse-citron.net/%f0%9f%94%b4panne-xbox-il-est-impossible-de-lancer-de-nombreux-jeux-ce-mardi-que-se-passe-t-il/",
+      "publishedAt": "2026-12-22T13:13:08+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Samsung News n'est pas en panne, le service ferme ses portes définitivement",
+      "url": "https://www.clubic.com/actualite-645523-samsung-news-n-est-pas-en-panne-le-service-ferme-ses-portes-definitivement.html",
+      "publishedAt": "2026-12-22T13:13:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Darkroom facilite la retouche photo et s'offre une petite promotion pour Noël",
@@ -2840,18 +2858,6 @@
       "title": "FSP lance des alimentations ATX avec batterie intégrée pour PC de bureau",
       "url": "https://www.clubic.com/actualite-645232-fsp-lance-des-alimentations-atx-avec-batterie-integree-pour-pc-de-bureau.html",
       "publishedAt": "2026-12-20T13:28:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "En France, des os de Néandertal vieux de 57 000 ans révèlent des rites funéraires inattendus",
-      "url": "https://www.generation-nt.com/actualites/france-os-neandertal-57000-ans-rites-funeraires-2086315",
-      "publishedAt": "2026-12-20T13:15:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Malgré la poisse qui s’acharne, les Raptors restent positifs",
-      "url": "https://www.basketusa.com/news/975028/malgre-la-poisse-qui-sacharne-les-raptors-restent-positifs/",
-      "publishedAt": "2026-12-20T13:11:42+00:00"
     },
     {
       "source": "boulet",
