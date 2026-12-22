@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:10:38.297707+00:00",
+  "generatedAt": "2026-12-22T14:21:04.628698+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T14:10:38.297707+00:00"
+      "lastSuccessAt": "2026-12-22T14:21:04.628698+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Vous utilisez 1Password ? Alors cette simple action vous met en grand danger",
+      "url": "https://www.iphon.fr/post/utilisez-1password-alors-simple-action-vous-met-grand-danger",
+      "publishedAt": "2026-12-22T14:18:58+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "La première bande-annonce du film Zelda est enfin là, et ça donne sacrément envie",
+      "url": "https://www.clubic.com/actualite-645532-the-legend-of-zelda-la-premiere-bande-annonce-du-film-est-la.html",
+      "publishedAt": "2026-12-22T14:12:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "The Legend of Zelda : la première bande-annonce du film est tombée, et c’est canon",
       "url": "https://www.numerama.com/pop-culture/2406467-the-legend-of-zelda-la-premiere-bande-annonce-du-film-est-tombee-et-cest-canon.html",
       "publishedAt": "2026-12-22T14:08:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "À la retraite, Kyle Lowry savoure son quotidien de papa-coach",
+      "url": "https://www.basketusa.com/news/975364/a-la-retraite-kyle-lowry-savoure-son-quotidien-de-papa-coach/",
+      "publishedAt": "2026-12-22T14:07:27+00:00"
     },
     {
       "source": "presse",
@@ -868,12 +886,6 @@
       "publishedAt": "2026-12-22T08:20:00+00:00"
     },
     {
-      "source": "basketusa",
-      "title": "Nike rompt le contrat à vie de Kevin Durant !",
-      "url": "https://www.basketusa.com/news/975373/nike-rompt-le-contrat-a-vie-de-kevin-durant/",
-      "publishedAt": "2026-12-22T08:16:18+00:00"
-    },
-    {
       "source": "gnt",
       "title": "Un serveur Fnac Darty a été compromis et des données clients ont été exfiltrées",
       "url": "https://www.generation-nt.com/actualites/fnac-darty-cyberattaque-fuite-donnees-clients-2086540",
@@ -974,6 +986,12 @@
       "title": "Pas de ChatGPT ni de Gemini... Mini mise sur Amazon et Alexa+ pour faire parler ses voitures",
       "url": "https://www.clubic.com/actualite-645304-pas-de-chatgpt-ni-de-gemini-mini-mise-sur-amazon-et-alexa-pour-faire-parler-ses-voitures.html",
       "publishedAt": "2026-12-22T07:18:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Nike rompt le contrat à vie de Kevin Durant !",
+      "url": "https://www.basketusa.com/news/975373/nike-rompt-le-contrat-a-vie-de-kevin-durant/",
+      "publishedAt": "2026-12-22T07:16:18+00:00"
     },
     {
       "source": "jdg",
@@ -2936,12 +2954,6 @@
       "title": "GTA VI est interdit en Iran pour ses scènes de nudité et de drogue, dix jours après l'Irak",
       "url": "https://www.clubic.com/actualite-645244-iran-interdit-gta-vi-nudite-drogue-dix-jours-apres-irak.html",
       "publishedAt": "2026-12-20T14:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "GPT-6.3 Astra aurait lu sur les lèvres de Materazzi ce qu'il a dit à Zidane en 2006, mais rien ne permet de le vérifier",
-      "url": "https://www.clubic.com/actualite-645235-gpt-6-3-astra-levres-materazzi-zidane-2006-phrase-connue-depuis-2007.html",
-      "publishedAt": "2026-12-20T14:11:00+00:00"
     },
     {
       "source": "boulet",
