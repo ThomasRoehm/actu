@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:50:36.279822+00:00",
+  "generatedAt": "2026-12-22T13:01:04.767492+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T12:50:36.279822+00:00"
+      "lastSuccessAt": "2026-12-22T13:01:04.767492+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Livret A à 8,5 % : ce jour où le taux du produit d’épargne a battu tous les records",
+      "url": "https://www.presse-citron.net/livret-a-a-85-ce-jour-ou-le-taux-du-produit-depargne-a-battu-tous-les-records/",
+      "publishedAt": "2026-12-22T12:55:39+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Un point vert s’affiche sur votre smartphone ? Voici ce que cela veut vraiment dire",
+      "url": "https://www.journaldugeek.com/2026/12/22/un-point-vert-saffiche-sur-votre-smartphone-voici-ce-que-cela-veut-vraiment-dire/",
+      "publishedAt": "2026-12-22T12:54:07+00:00"
+    },
     {
       "source": "iphon",
       "title": "iPhone Duo, HomeView, etc. : voici les tops et flops d’Apple en 2026",
       "url": "https://www.iphon.fr/post/tops-et-flops-apple-2026",
       "publishedAt": "2026-12-22T12:46:56+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Un terrible 1/17 au tir pour la première titularisation de Keaton Wagler",
+      "url": "https://www.basketusa.com/news/975514/un-terrible-1-17-au-tir-pour-la-premiere-titularisation-de-keaton-wagler/",
+      "publishedAt": "2026-12-22T12:46:31+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Linux 7.4 active enfin le HDMI 2.1 sur les cartes AMD (et accélère l'IA locale)",
+      "url": "https://www.generation-nt.com/actualites/linux-7-4-hdmi-2-1-cartes-amd-ia-locale-2086495",
+      "publishedAt": "2026-12-22T12:45:01+00:00"
     },
     {
       "source": "clubic",
@@ -2840,24 +2864,6 @@
       "title": "Après douze ans de HomeKit, Apple change enfin de stratégie",
       "url": "https://www.journaldugeek.com/2026/12/20/apres-douze-ans-de-homekit-apple-change-enfin-de-strategie/",
       "publishedAt": "2026-12-20T13:01:30+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Test de l’Acer Googlebook 14 : Android a encore du mal à se prendre pour un ordinateur",
-      "url": "https://www.macg.co/tests/2026/12/test-de-lacer-googlebook-14-android-encore-du-mal-se-prendre-pour-un-ordinateur-313161",
-      "publishedAt": "2026-12-20T13:00:07+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le musée des chats ouvre ses portes : des pharaons aux mèmes internet, il met les félins à l’honneur",
-      "url": "https://www.presse-citron.net/le-musee-des-chats-ouvre-ses-portes-des-pharaons-aux-memes-internet-il-met-les-felins-a-lhonneur/",
-      "publishedAt": "2026-12-20T12:57:23+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[NCAA] Playoffs (1er tour) : Le champion tombe, Miami et Iowa miraculés !",
-      "url": "https://touchdownactu.com/362895/ncaa-playoffs-1er-tour-le-champion-tombe-miami-et-iowa-miracules/",
-      "publishedAt": "2026-12-20T12:55:40+00:00"
     },
     {
       "source": "boulet",
