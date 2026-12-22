@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:10:56.103884+00:00",
+  "generatedAt": "2026-12-22T07:20:37.877112+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-22T07:01:06.591202+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-22T07:10:56.103884+00:00"
+      "lastSuccessAt": "2026-12-22T07:20:37.877112+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Pas de ChatGPT ni de Gemini... Mini mise sur Amazon et Alexa+ pour faire parler ses voitures",
+      "url": "https://www.clubic.com/actualite-645304-pas-de-chatgpt-ni-de-gemini-mini-mise-sur-amazon-et-alexa-pour-faire-parler-ses-voitures.html",
+      "publishedAt": "2026-12-22T07:18:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Nintendo va diffuser le premier trailer du film Zelda aujourd’hui à 15h",
+      "url": "https://www.journaldugeek.com/2026/12/22/nintendo-va-diffuser-le-premier-trailer-du-film-zelda-avant-noel/",
+      "publishedAt": "2026-12-22T07:16:04+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "iPhone 18 : Apple veut faire des économies, quitte à revoir son design !",
+      "url": "https://www.mac4ever.com/iphone/199787-iphone-18-apple-veut-faire-des-economies-quitte-a-revoir-son-design",
+      "publishedAt": "2026-12-22T07:11:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le MVP de la nuit | Luka Doncic démarre encore au quart de tour",
+      "url": "https://www.basketusa.com/news/975423/le-mvp-de-la-nuit-luka-doncic-demarre-encore-au-quart-de-tour/",
+      "publishedAt": "2026-12-22T07:09:53+00:00"
+    },
     {
       "source": "jdg",
       "title": "Pendant que le PDG d’Epic Games chante les louanges de l’IA, il interdit celle-ci de s’entraîner sur Fortnite",
@@ -2498,18 +2522,6 @@
       "title": "Un smartphone à offrir pour Noël : le POCO F9 Ultra perd 364 € chez Amazon",
       "url": "https://www.clubic.com/bons-plans-645127-un-smartphone-a-offrir-pour-noel-le-poco-f9-ultra-perd-364-chez-amazon.html",
       "publishedAt": "2026-12-20T07:29:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Nickeil Alexander-Walker, un leader dans le chaos",
-      "url": "https://www.basketusa.com/news/974968/nickeil-alexander-walker-un-leader-dans-le-chaos/",
-      "publishedAt": "2026-12-20T07:11:42+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "40 cm de neige et jusqu’à -22 °C : cette vague de froid hallucinante pour Noël",
-      "url": "https://www.presse-citron.net/40-cm-de-neige-et-jusqua-22-c-ce-vague-de-froid-hallucinante-pour-noel-a-surpris-la-france/",
-      "publishedAt": "2026-12-20T07:11:15+00:00"
     },
     {
       "source": "boulet",
