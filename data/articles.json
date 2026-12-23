@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:31:17.790240+00:00",
+  "generatedAt": "2026-12-23T06:40:42.174719+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-23T06:21:00.136260+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:31:17.790240+00:00"
+      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Cooper Flagg et Zaccharie Risacher déjouent le piège des Warriors",
+      "url": "https://www.basketusa.com/news/975774/cooper-flagg-et-zaccharie-risacher-dejouent-le-piege-des-warriors/",
+      "publishedAt": "2026-12-23T06:32:50+00:00"
+    },
     {
       "source": "clubic",
       "title": "Wi-Fi d’hôtel, de gare ou d’aéroport : comment sécuriser votre connexion à l’aide d’un VPN gratuit ?",
@@ -146,6 +152,18 @@
       "title": "Renault conseille aux clients de ses concessions de vérifier chaque RIB après une fuite de numéros de téléphone et de plaques d'immatriculation",
       "url": "https://www.clubic.com/actualite-645586-renault-fuite-donnees-clients-concessions-plaques-immatriculation.html",
       "publishedAt": "2026-12-23T06:30:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Clint Eastwood est mort, une légende nous quitte",
+      "url": "https://www.journaldugeek.com/2026/12/23/clint-eastwood-est-mort-une-legende-nous-quitte/",
+      "publishedAt": "2026-12-23T06:24:29+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Des iPhone ciblés par une cyberattaque très sophistiquée : OpenAI au secours d’Apple",
+      "url": "https://www.mac4ever.com/iphone/199811-des-iphone-cibles-par-une-cyberattaque-tres-sophistiquee-openai-au-secours-d-apple",
+      "publishedAt": "2026-12-23T06:22:00+00:00"
     },
     {
       "source": "clubic",
