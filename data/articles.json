@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:01:05.925705+00:00",
+  "generatedAt": "2026-12-23T08:10:36.701988+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T08:01:05.925705+00:00"
+      "lastSuccessAt": "2026-12-23T08:10:36.701988+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "Revoilà Daniel Jones ! Les 5 infos NFL du 23 décembre",
+      "url": "https://touchdownactu.com/363094/revoila-daniel-jones-les-5-infos-nfl-du-23-decembre/",
+      "publishedAt": "2026-12-23T08:09:13+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Antropic confie déjà une grande partie des recherches en IA à l’IA : voici ce qui reste aux humains",
+      "url": "https://www.presse-citron.net/antropic-confie-deja-une-grande-partie-des-recherches-en-ia-a-lia-voici-ce-qui-reste-aux-humains/",
+      "publishedAt": "2026-12-23T08:00:50+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le processeur Exynos 2700 est officiel : Samsung présente le monstre qui pourrait équiper le Galaxy S27",
+      "url": "https://www.journaldugeek.com/2026/12/23/le-processeur-exynos-2700-est-officiel-samsung-presente-le-monstre-qui-pourrait-equiper-le-galaxy-s27/",
+      "publishedAt": "2026-12-23T08:00:24+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Starship vol 16 : SpaceX entre dans l’histoire de la conquête spatiale",
       "url": "https://www.mac4ever.com/divers/199810-starship-vol-16-spacex-entre-dans-l-histoire-de-la-conquete-spatiale",
       "publishedAt": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pour l’avocat de Kevin Durant, Nike va devoir « rendre des comptes »",
+      "url": "https://www.basketusa.com/news/975818/pour-lavocat-de-kevin-durant-nike-va-devoir-rendre-des-comptes/",
+      "publishedAt": "2026-12-23T07:56:29+00:00"
     },
     {
       "source": "numerama",
@@ -3074,24 +3098,6 @@
       "title": "Après Samsung, Huawei se paie à son tour la tête de l’iPhone Duo !",
       "url": "https://www.mac4ever.com/iphone/199771-apres-samsung-huawei-se-paie-a-son-tour-la-tete-de-l-iphone-duo",
       "publishedAt": "2026-12-21T08:11:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
-      "url": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
-      "publishedAt": "2026-12-21T08:09:29+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Pour Paul George, Jayson Tatum est le MVP de la NBA",
-      "url": "https://www.basketusa.com/news/975118/pour-paul-george-jayson-tatum-est-le-mvp-de-la-nba/",
-      "publishedAt": "2026-12-21T08:04:47+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "WhatsApp : comment modifier un message déjà envoyé",
-      "url": "https://www.iphon.fr/post/commment-modifier-message-whatsapp-deja-envoye",
-      "publishedAt": "2026-12-21T08:03:00+00:00"
     },
     {
       "source": "boulet",
