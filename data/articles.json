@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:40:42.174719+00:00",
+  "generatedAt": "2026-12-23T06:50:37.199712+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T06:40:42.174719+00:00"
+      "lastSuccessAt": "2026-12-23T06:50:37.199712+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Face à la colère des joueurs, PlayStation supprime un tweet de Noël sur les jeux physiques",
+      "url": "https://www.clubic.com/actualite-645577-face-a-la-colere-des-joueurs-playstation-supprime-un-tweet-de-noel-sur-les-jeux-physiques.html",
+      "publishedAt": "2026-12-23T06:47:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Amazon baisse ce MacBook Air M5 (24 Go, 1 To) à 1 673€, soit 276 € de moins pour Noël",
+      "url": "https://www.clubic.com/bons-plans-645382-amazon-baisse-ce-macbook-air-m5-24-go-1-to-a-1-673-soit-276-de-moins-pour-noel.html",
+      "publishedAt": "2026-12-23T06:45:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Des agents IA d’OpenAI font spontanément de l’art, s’inventent une progéniture et se marient, un (trop) beau conte de Noël ?",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/des-agents-ia-dopenai-font-spontanement-de-lart-sinventent-une-progeniture-et-se-marient-un-trop-beau-conte-de-noel-313289",
+      "publishedAt": "2026-12-23T06:45:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Cooper Flagg et Zaccharie Risacher déjouent le piège des Warriors",
@@ -3068,18 +3086,6 @@
       "title": "GeForce RTX 6090 et 6080 dès 2027 ? Une fuite déjà contestée",
       "url": "https://www.generation-nt.com/actualites/geforce-rtx-6090-6080-2027-fuite-contestee-2086432",
       "publishedAt": "2026-12-21T06:55:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "J’ai essayé le Jaecoo 5 électrique : un équipement royal pour 32 490 euros, mais une batterie timide",
-      "url": "https://www.numerama.com/vroom/2404359-jai-essaye-le-jaecoo-5-electrique-un-equipement-royal-pour-32-490-euros-mais-une-batterie-timide.html",
-      "publishedAt": "2026-12-21T06:50:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Devin Booker et les Suns ne s’arrêtent plus, le Heat voit double",
-      "url": "https://www.basketusa.com/news/975127/stats-highlights-devin-booker-et-les-suns-ne-sarretent-plus-le-heat-voit-double/",
-      "publishedAt": "2026-12-21T06:48:04+00:00"
     },
     {
       "source": "boulet",
