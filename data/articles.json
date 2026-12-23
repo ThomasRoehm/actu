@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:01:15.292380+00:00",
+  "generatedAt": "2026-12-23T10:10:37.086674+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-23T09:50:35.662668+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,51 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:01:15.292380+00:00"
+      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Test de l’Alienware 16X Aurora : un PC gamer puissant, avec un défaut difficile à ignorer",
+      "url": "https://www.clubic.com/test-produit-645205-test-alienware-16x-aurora-2026-un-excellent-modele-gaming-milieu-de-gamme.html",
+      "publishedAt": "2026-12-23T10:08:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance",
+      "url": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
+      "publishedAt": "2026-12-23T10:05:20+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Restaurez vos anciennes vidéos en 4K sur Mac grâce à l’IA : Aiarty à -43% pour Noël !",
+      "url": "https://www.mac4ever.com/mac/199817-restaurez-vos-anciennes-videos-en-4k-sur-mac-grace-a-l-ia-aiarty-a-43-pour-noel",
+      "publishedAt": "2026-12-23T10:01:13+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Le remake de Star Wars KOTOR a une mauvaise nouvelle pour les joueurs Xbox",
+      "url": "https://www.journaldugeek.com/2026/12/23/kotor-remake-le-leak-avait-tout-faux-sur-ce-point-mais-lespoir-est-encore-permis/",
+      "publishedAt": "2026-12-23T10:01:03+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "ChatGPT : les automobilistes vont adorer cette fonctionnalité de GPT-6.3 Astra, elle serait capable de diagnostiquer une panne en analysant le bruit de la voiture",
+      "url": "https://www.presse-citron.net/chatgpt-automobilistes-gpt-6-3-astra-diagnostiquer-panne-bruit-de-la-voiture/",
+      "publishedAt": "2026-12-23T10:00:59+00:00"
+    },
     {
       "source": "iphon",
       "title": "AirPods : 10 ans après, ils sont toujours les meilleurs sur ces 3 points",
       "url": "https://www.iphon.fr/post/airpods-10-ans-3-poitns",
       "publishedAt": "2026-12-23T10:00:48+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Et si les Pelicans déménageaient à Louisville ?",
+      "url": "https://www.basketusa.com/news/975849/et-si-les-pelicans-demenageaient-a-louisville/",
+      "publishedAt": "2026-12-23T09:58:53+00:00"
     },
     {
       "source": "numerama",
@@ -3026,54 +3062,6 @@
       "title": "« Trois problèmes du millénaire en trois mois » : après l’hypothèse de Riemann, une autre énigme mathématique à un million de dollars vacille face à l’IA d’OpenAI",
       "url": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html",
       "publishedAt": "2026-12-21T10:14:49+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Trains de nuit : l'État mise sur 27 locomotives hybrides dès 2030",
-      "url": "https://www.generation-nt.com/actualites/trains-nuit-etat-27-locomotives-hybrides-2030-2086446",
-      "publishedAt": "2026-12-21T10:10:01+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "8BitDo sort un clavier magnétique en aluminium aux couleurs de la GameCube",
-      "url": "https://www.mac4ever.com/mac/199773-8bitdo-sort-un-clavier-magnetique-en-aluminium-aux-couleurs-de-la-gamecube",
-      "publishedAt": "2026-12-21T10:10:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Il est égotiste, il est mesquin » : un réalisateur d’Avengers Doomsday compare Dr Doom et Thanos",
-      "url": "https://www.numerama.com/pop-culture/2405241-il-est-egotiste-il-est-mesquin-un-realisateur-davengers-doomsday-compare-dr-doom-et-thanos.html",
-      "publishedAt": "2026-12-21T10:09:13+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Les AirTags 2 en promo à -29% : une bonne idée cadeau de dernière minute, livrés avant Noël !",
-      "url": "https://www.mac4ever.com/iphone/199775-les-airtags-2-en-promo-a-29-une-bonne-idee-cadeau-de-derniere-minute-livres-avant-noel",
-      "publishedAt": "2026-12-21T10:06:06+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« C’est l’un des plus beaux Kaméhaméha que j’ai vus » : ces animations Dragon Ball et Pokémon générées par IA retournent les réseaux",
-      "url": "https://www.numerama.com/pop-culture/2405289-cest-lun-des-plus-beaux-kamehameha-que-jai-vus-ces-animations-dragon-ball-et-pokemon-generees-par-ia-retournent-les-reseaux.html",
-      "publishedAt": "2026-12-21T10:05:48+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Il a glissé 20 000 cartes Pokémon dans un seul étui de collection",
-      "url": "https://www.clubic.com/actualite-645319-il-a-glisse-20-000-cartes-pokemon-dans-un-seul-etui-de-collection.html",
-      "publishedAt": "2026-12-21T10:05:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "TikTok, jugé trop addictif, risque de perdre des fonctionnalités historiques en France après une amende record infligée par l’UE",
-      "url": "https://www.iphon.fr/post/tiktok-juge-trop-addictif-risque-perdre-fonctionnalites-historiques-france-apres-amende-record-infligee-europe",
-      "publishedAt": "2026-12-21T10:03:20+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Bonne nouvelle : Siri AI est enfin disponible en France … mais il y a un mais",
-      "url": "https://www.journaldugeek.com/2026/12/21/bonne-nouvelle-siri-ai-est-enfin-disponible-en-france-mais-il-y-a-un-mais/",
-      "publishedAt": "2026-12-21T10:01:24+00:00"
     },
     {
       "source": "boulet",
