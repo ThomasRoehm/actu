@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:20:35.582168+00:00",
+  "generatedAt": "2026-12-23T17:30:53.987294+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:20:35.582168+00:00"
+      "lastSuccessAt": "2026-12-23T17:30:53.987294+00:00"
     }
   ],
   "articles": [
     {
       "source": "clubic",
+      "title": "Près de 13 ans après Londres, le métro parisien se met à la carte bancaire, mais ce luxe vous coûtera 80 centimes de plus par trajet",
+      "url": "https://www.clubic.com/actualite-645673-pres-de-13-ans-apres-londres-le-metro-parisien-se-met-a-la-carte-bancaire-mais-ce-luxe-vous-coutera-80-centimes-de-plus-par-trajet.html",
+      "publishedAt": "2026-12-23T17:24:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le streamer xQc copie un jeu indépendant grâce à une IA",
+      "url": "https://www.generation-nt.com/actualites/xqc-copie-jeu-independant-ia-2086562",
+      "publishedAt": "2026-12-23T17:20:01+00:00"
+    },
+    {
+      "source": "clubic",
       "title": "Cette tablette enfant Amazon Kids 11 perd 130€ chez Amazon avant Noël",
       "url": "https://www.clubic.com/bons-plans-645376-cette-tablette-enfant-amazon-kids-11-perd-130-chez-amazon-avant-noel.html",
       "publishedAt": "2026-12-23T17:15:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "À Brooklyn, Mikel Brown Jr. fait déjà des impatients",
+      "url": "https://www.basketusa.com/news/975758/a-brooklyn-mikel-brown-jr-fait-deja-des-impatients/",
+      "publishedAt": "2026-12-23T17:11:34+00:00"
     },
     {
       "source": "jdg",
@@ -2960,24 +2978,6 @@
       "title": "20 contre à peine 11 mois : faut-il s’inquiéter pour Avengers Secret Wars ?",
       "url": "https://www.journaldugeek.com/2026/12/21/20-contre-a-peine-11-mois-faut-il-sinquieter-pour-avengers-secret-wars/",
       "publishedAt": "2026-12-21T17:34:31+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Poussière, fumée, farine : les tests extrêmes de la PS5",
-      "url": "https://www.generation-nt.com/actualites/poussiere-fumee-farine-tests-extremes-ps5-2086436",
-      "publishedAt": "2026-12-21T17:30:01+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "Titans : Carnell Tate souffre d’une entorse de la cheville",
-      "url": "https://touchdownactu.com/362994/titans-carnell-tate-souffre-dune-entorse-de-la-cheville/",
-      "publishedAt": "2026-12-21T17:26:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Après Anthropic, OpenAI verrouille à son tour : GPT-Ada, son nouveau modèle, ne sera pas pour vous",
-      "url": "https://www.clubic.com/actualite-645424-apres-anthropic-openai-verrouille-a-son-tour-gpt-ada-son-nouveau-modele-ne-sera-pas-pour-vous.html",
-      "publishedAt": "2026-12-21T17:25:00+00:00"
     }
   ]
 }
