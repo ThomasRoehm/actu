@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:20:39.934325+00:00",
+  "generatedAt": "2026-12-23T12:30:52.617465+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-23T12:10:57.600413+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T12:20:39.934325+00:00"
+      "lastSuccessAt": "2026-12-23T12:30:52.617465+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "On achète ou pas ? Mes produits coup de cœur et mes déceptions de 2026 !",
+      "url": "https://www.mac4ever.com/divers/199816-on-achete-ou-pas-mes-produits-coup-de-coeur-et-mes-deceptions-de-2026",
+      "publishedAt": "2026-12-23T12:30:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Comme l'Europe, le Canada conseille de garder de l'argent liquide en cas de cyberattaque pendant ces prochaine semaines",
+      "url": "https://www.clubic.com/actualite-645640-comme-europe-le-canada-conseille-de-garder-de-l-argent-liquide-en-cas-de-cyberattaque-pendant-ces-prochaine-semaines.html",
+      "publishedAt": "2026-12-23T12:28:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans",
+      "url": "https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html",
+      "publishedAt": "2026-12-23T12:20:00+00:00"
+    },
     {
       "source": "clubic",
       "title": "Vous voulez un ami IA en pendentif toujours avec vous ? C'est 999$ par mois !",
@@ -146,6 +164,12 @@
       "title": "Deux Français accusés d'avoir piraté plus de 60 entreprises avec ShinyHunters et fondé BreachForums sont inculpés aux États-Unis",
       "url": "https://www.clubic.com/actualite-645622-shinyhunters-breachforums-deux-francais-inculpes-etats-unis.html",
       "publishedAt": "2026-12-23T12:15:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Google Messages retire le bouton pour forcer l'envoi par SMS",
+      "url": "https://www.generation-nt.com/actualites/google-messages-retire-bouton-sms-2086567",
+      "publishedAt": "2026-12-23T12:05:01+00:00"
     },
     {
       "source": "jdg",
@@ -3044,24 +3068,6 @@
       "title": "Intel lance SVT-AV2, un outil gratuit pour compresser la vidéo en AV2",
       "url": "https://www.generation-nt.com/actualites/intel-svt-av2-outil-gratuit-video-2086445",
       "publishedAt": "2026-12-21T12:40:01+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "En France, 40 % des 18 à 30 ans utilisent cette banque : BoursoBank franchit les 10 millions de clients, voici son objectif 2029",
-      "url": "https://www.presse-citron.net/france-banque-boursobank-10-millions-clients/",
-      "publishedAt": "2026-12-21T12:30:33+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "CDG Express : cette taxe obligatoire va financer un train que vous ne prendrez peut-être jamais",
-      "url": "https://www.journaldugeek.com/2026/12/21/cdg-express-cette-taxe-obligatoire-va-financer-un-train-que-vous-ne-prendrez-peut-etre-jamais/",
-      "publishedAt": "2026-12-21T12:29:09+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Ivica Zubac : « Sans les Clippers, je ne sais pas si je serais encore en NBA »",
-      "url": "https://www.basketusa.com/news/975208/ivica-zubac-sans-les-clippers-je-ne-sais-pas-si-je-serais-encore-en-nba/",
-      "publishedAt": "2026-12-21T12:25:07+00:00"
     },
     {
       "source": "boulet",
