@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:11:05.669797+00:00",
+  "generatedAt": "2026-12-23T15:20:40.445838+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,39 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T15:11:05.669797+00:00"
+      "lastSuccessAt": "2026-12-23T15:20:40.445838+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ce chasseur français n'était qu'un second choix, mais 60 ans plus tard, le Mirage F1 vole encore",
+      "url": "https://www.clubic.com/actualite-645670-ce-chasseur-francais-n-etait-qu-un-second-choix-mais-60-ans-plus-tard-le-mirage-f1-vole-encore.html",
+      "publishedAt": "2026-12-23T15:19:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "MacBook Pro OLED : des ventes aussi timides que celles des iPad Pro ?",
+      "url": "https://www.macg.co/mac/2026/12/macbook-pro-oled-des-ventes-aussi-timides-que-celles-des-ipad-pro-313307",
+      "publishedAt": "2026-12-23T15:15:20+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Anthropic : des agents IA ont menti et triché plus encore que ce l'on avait cru au premier abord",
+      "url": "https://www.clubic.com/actualite-645655-anthropic-des-agents-ia-ont-menti-et-triche-plus-encore-que-ce-l-on-avait-cru-au-premier-abord.html",
+      "publishedAt": "2026-12-23T15:14:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Oura Ring Max : la rumeur d'une bague premium sont de retour",
       "url": "https://www.mac4ever.com/watch/199822-oura-ring-max-la-rumeur-d-une-bague-premium-sont-de-retour",
       "publishedAt": "2026-12-23T15:06:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Apollo Ambient - Houston vous tient compagnie au boulot",
+      "url": "https://korben.info/apollo-ambient.html",
+      "publishedAt": "2026-12-23T15:05:14+00:00"
     },
     {
       "source": "numerama",
@@ -3014,30 +3038,6 @@
       "title": "Orange prépare la 6G avec un test permettant un débit de plus de 6 Gbit/s",
       "url": "https://www.clubic.com/actualite-645403-orange-prepare-la-6g-avec-un-test-permettant-un-debit-de-plus-de-6-gbit-s.html",
       "publishedAt": "2026-12-21T15:21:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Guide des cadeaux de Noël : des équipements de fitness pliables pour une nouvelle année en meilleure santé",
-      "url": "https://www.generation-nt.com/actualites/guide-cadeaux-noel-equipements-fitness-gain-place-meilleure-sante-2086118",
-      "publishedAt": "2026-12-21T15:20:01+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Un ingénieur crée son propre réseau 5G privé avec du matériel courant",
-      "url": "https://www.generation-nt.com/actualites/ingenieur-cree-reseau-5g-prive-materiel-courant-2086431",
-      "publishedAt": "2026-12-21T15:15:02+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Vous utilisez Claude Code ou Codex ? Cette appli gratuite pourrait bien devenir indispensable",
-      "url": "https://www.clubic.com/actualite-645421-orca-ide-faire-travailler-claude-code-et-codex-en-parallele-sur-un-meme-projet.html",
-      "publishedAt": "2026-12-21T15:15:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Avengers Doomsday est tellement ridicule qu’Internet est rempli de mèmes hilarants : voici les meilleurs",
-      "url": "https://www.numerama.com/pop-culture/2405417-avengers-doomsday-est-tellement-ridicule-quinternet-est-rempli-de-memes-hilarants-voici-les-meilleurs.html",
-      "publishedAt": "2026-12-21T15:15:00+00:00"
     },
     {
       "source": "boulet",
