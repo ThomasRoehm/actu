@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:10:37.086674+00:00",
+  "generatedAt": "2026-12-23T10:20:36.666463+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
     }
   ],
   "articles": [
@@ -184,6 +184,12 @@
       "publishedAt": "2026-12-23T09:56:42+00:00"
     },
     {
+      "source": "korben",
+      "title": "UTM 5 - Cassez vos VM sur Mac, puis revenez en arrière",
+      "url": "https://korben.info/utm-5-snapshots-vm-jetables.html",
+      "publishedAt": "2026-12-23T09:53:16+00:00"
+    },
+    {
       "source": "numerama",
       "title": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
       "url": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
@@ -200,6 +206,12 @@
       "title": "Fin de mission pour Mars Odyssey, la sonde la plus endurante de la NASA",
       "url": "https://www.mac4ever.com/divers/199812-fin-de-mission-pour-mars-odyssey-la-sonde-la-plus-endurante-de-la-nasa",
       "publishedAt": "2026-12-23T09:35:00+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "NVIDIA App - Quand une simple capture d'écran matraque votre SSD",
+      "url": "https://korben.info/nvidia-app-capture-reindexation.html",
+      "publishedAt": "2026-12-23T09:34:46+00:00"
     },
     {
       "source": "clubic",
@@ -3038,30 +3050,6 @@
       "title": "Les apps des lecteurs : BodyRush, GearDex, Rebound Mixtape et Phosphene",
       "url": "https://www.mac4ever.com/divers/199776-les-apps-des-lecteurs-bodyrush-geardex-rebound-mixtape-et-phosphene",
       "publishedAt": "2026-12-21T10:25:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Microsoft avance sa transition post-quantique à 2027 face aux risques liés à l'intelligence artificielle",
-      "url": "https://www.generation-nt.com/actualites/microsoft-chiffrement-post-quantique-securite-intelligence-artificielle-2086437",
-      "publishedAt": "2026-12-21T10:20:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Si c’est vous qui gérez la musique le 31 décembre, ce bon plan est pour vous",
-      "url": "https://www.numerama.com/tech/1892256-si-cest-vous-qui-gerez-la-musique-le-31-decembre-ce-bon-plan-est-pour-vous.html",
-      "publishedAt": "2026-12-21T10:19:24+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "SpaceX va tenter d’attraper les 2 étages de la fusée Starship : comment suivre ce 16e vol en direct",
-      "url": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-comment-suivre-ce-16e-vol-en-direct.html",
-      "publishedAt": "2026-12-21T10:15:48+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« Trois problèmes du millénaire en trois mois » : après l’hypothèse de Riemann, une autre énigme mathématique à un million de dollars vacille face à l’IA d’OpenAI",
-      "url": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html",
-      "publishedAt": "2026-12-21T10:14:49+00:00"
     },
     {
       "source": "boulet",
