@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:40:36.633424+00:00",
+  "generatedAt": "2026-12-23T07:50:40.495946+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T07:40:36.633424+00:00"
+      "lastSuccessAt": "2026-12-23T07:50:40.495946+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Donnez une note à macOS 27 Golden Gate",
+      "url": "https://www.macg.co/sondage/2026/12/donnez-une-note-macos-27-golden-gate-313293",
+      "publishedAt": "2026-12-23T07:40:13+00:00"
+    },
     {
       "source": "clubic",
       "title": "Starship devient la première fusée entièrement réutilisable de l'Histoire, le \"Saint Graal\" pour SpaceX",
       "url": "https://www.clubic.com/actualite-645598-starship-devient-la-premiere-fusee-entierement-reutilisable-de-l-histoire-le-saint-graal-pour-spacex.html",
       "publishedAt": "2026-12-23T07:36:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Clavier, écran, prise jack : ce minuscule ordinateur sous Linux a tout d’un grand",
+      "url": "https://www.journaldugeek.com/2026/12/23/clavier-ecran-prise-jack-ce-minuscule-ordinateur-sous-linux-a-tout-dun-grand/",
+      "publishedAt": "2026-12-23T07:33:26+00:00"
     },
     {
       "source": "basketusa",
@@ -3080,12 +3092,6 @@
       "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
       "url": "https://korben.info/saarbar-veille-vulnerabilites.html",
       "publishedAt": "2026-12-21T08:00:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Pilote AMD 26.12.1 : YouTube et VLC bégayent sur les cartes Radeon RX 7000",
-      "url": "https://www.generation-nt.com/actualites/pilote-amd-26-12-1-youtube-vlc-radeon-rx-7000-2086441",
-      "publishedAt": "2026-12-21T07:50:01+00:00"
     },
     {
       "source": "boulet",
