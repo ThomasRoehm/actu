@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:20:36.666463+00:00",
+  "generatedAt": "2026-12-23T10:30:54.929001+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-23T10:10:37.086674+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,40 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T10:20:36.666463+00:00"
+      "lastSuccessAt": "2026-12-23T10:30:54.929001+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "Un Dock pour Mac, un sudoku pirate et deux jeux : les apps de nos lecteurs",
+      "url": "https://www.mac4ever.com/divers/199813-un-dock-pour-mac-un-sudoku-pirate-et-deux-jeux-les-apps-de-nos-lecteurs",
+      "publishedAt": "2026-12-23T10:28:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Les défaites des Clippers poursuivent Tyronn Lue jusque chez lui",
+      "url": "https://www.basketusa.com/news/975869/les-defaites-des-clippers-poursuivent-tyronn-lue-jusque-chez-lui/",
+      "publishedAt": "2026-12-23T10:22:37+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Des puces NVIDIA retrouvées dans des drones iraniens lancés contre l'armée américaine",
+      "url": "https://www.clubic.com/actualite-645613-des-puces-nvidia-retrouvees-dans-des-drones-iraniens-lances-contre-l-armee-americaine.html",
+      "publishedAt": "2026-12-23T10:22:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Des puces Nvidia découvertes au cœur des drones iraniens ciblant l'armée américaine",
+      "url": "https://www.generation-nt.com/actualites/nvidia-composant-drone-iranien-cible-armee-americaine-2086599",
+      "publishedAt": "2026-12-23T10:10:01+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "ShieldBattery - Enfin un StarCraft en ligne sans lag",
+      "url": "https://korben.info/shieldbattery-starcraft.html",
+      "publishedAt": "2026-12-23T10:08:05+00:00"
+    },
     {
       "source": "clubic",
       "title": "Test de l’Alienware 16X Aurora : un PC gamer puissant, avec un défaut difficile à ignorer",
@@ -3032,24 +3062,6 @@
       "title": "LEGO dévoile un set Avengers : Doomsday qui va faire grincer des dents",
       "url": "https://www.journaldugeek.com/2026/12/21/lego-devoile-un-set-avengers-doomsday-qui-va-faire-grincer-des-dents/",
       "publishedAt": "2026-12-21T10:31:26+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "En NCAA, Alex Doyle prend feu face à la colonie française d’Abilene Christian",
-      "url": "https://www.basketusa.com/news/975207/en-ncaa-alex-doyle-prend-feu-face-a-la-colonie-francaise-dabilene-christian/",
-      "publishedAt": "2026-12-21T10:30:43+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Google : près de 100 milliards de dollars de ventes en Europe, mais seulement 362 millions d'impôts versés dans l'UE hors d'Irlande",
-      "url": "https://www.clubic.com/actualite-645322-google-pres-de-100-milliards-de-dollars-de-ventes-en-europe-mais-seulement-362-millions-d-impots-verses-dans-l-ue-hors-d-irlande.html",
-      "publishedAt": "2026-12-21T10:29:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Les apps des lecteurs : BodyRush, GearDex, Rebound Mixtape et Phosphene",
-      "url": "https://www.mac4ever.com/divers/199776-les-apps-des-lecteurs-bodyrush-geardex-rebound-mixtape-et-phosphene",
-      "publishedAt": "2026-12-21T10:25:00+00:00"
     },
     {
       "source": "boulet",
