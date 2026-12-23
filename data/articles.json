@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:50:38.946874+00:00",
+  "generatedAt": "2026-12-23T18:01:03.555553+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T17:50:38.946874+00:00"
+      "lastSuccessAt": "2026-12-23T18:01:03.555553+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Nikola Vucevic s’offre un bol d’air pour son retour dans le cinq du Magic",
+      "url": "https://www.basketusa.com/news/975611/nikola-vucevic-soffre-un-bol-dair-pour-son-retour-dans-le-cinq-du-magic/",
+      "publishedAt": "2026-12-23T17:50:49+00:00"
+    },
     {
       "source": "clubic",
       "title": "Disneyland Paris n'a jamais attiré autant de monde, grâce à la Reine des Neiges, mais garde le chiffre exact secret, même si...",
       "url": "https://www.clubic.com/actualite-645676-disneyland-paris-n-a-jamais-attire-autant-de-monde-grace-a-la-reine-des-neiges-mais-garde-le-chiffre-exact-secret-meme-si.html",
       "publishedAt": "2026-12-23T17:47:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Un accident mortel relance les poursuites contre l'assistance de conduite Tesla",
+      "url": "https://www.generation-nt.com/actualites/tesla-autopilot-accident-mortel-plainte-2086610",
+      "publishedAt": "2026-12-23T17:45:01+00:00"
     },
     {
       "source": "clubic",
@@ -2948,24 +2960,6 @@
       "title": "Nous avons testé Siri AI de fond en comble, voici notre avis",
       "url": "https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/",
       "publishedAt": "2026-12-21T18:03:47+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "[shopping] Jusqu’à 60% de remise sur le NFL Shop !",
-      "url": "https://touchdownactu.com/362881/shopping-jusqua-60-de-remise-sur-le-nfl-shop/",
-      "publishedAt": "2026-12-21T18:00:33+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Ça y est, Carrefour officialise son premier transfert international en stablecoin : pourquoi ça compte",
-      "url": "https://www.presse-citron.net/ca-y-est-carrefour-officialise-son-premier-transfert-international-en-stablecoin-pourquoi-ca-compte/",
-      "publishedAt": "2026-12-21T18:00:29+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "pCloud pulvérise son prix pour Noël : 759€ au lieu de 1927€ pour 3 To et 5 utilisateurs",
-      "url": "https://www.clubic.com/bons-plans-645400-pour-noel-pcloud-fait-passer-son-pack-cloud-3-to-a-vie-de-1-927-a-759.html",
-      "publishedAt": "2026-12-21T17:55:00+00:00"
     }
   ]
 }
