@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:20:40.451983+00:00",
+  "generatedAt": "2026-12-23T14:31:21.039984+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-23T14:20:40.451983+00:00"
+      "lastSuccessAt": "2026-12-23T14:31:21.039984+00:00"
     }
   ],
   "articles": [
@@ -158,6 +158,12 @@
       "title": "Zaccharie Risacher dans l’ADN des Mavericks de Dusty May",
       "url": "https://www.basketusa.com/news/975776/zaccharie-risacher-dans-ladn-des-mavericks-de-dusty-may/",
       "publishedAt": "2026-12-23T14:05:22+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Ouvrir un compte pro en ligne : bonne ou mauvaise idée ?",
+      "url": "https://www.generation-nt.com/actualites/ouverture-compte-pro-banque-ligne-avantages-inconvenients-2086521",
+      "publishedAt": "2026-12-23T14:00:37+00:00"
     },
     {
       "source": "jdg",
@@ -427,7 +433,7 @@
       "source": "macg",
       "title": "Muse s’installe sur Mac : un agent IA attachant, mais à surveiller de près",
       "url": "https://www.macg.co/intelligence-artificielle/2026/12/muse-sinstalle-sur-mac-un-agent-ia-attachant-mais-surveiller-de-pres-313299",
-      "publishedAt": "2026-12-23T11:05:19+00:00"
+      "publishedAt": "2026-12-23T11:05:00+00:00"
     },
     {
       "source": "iphon",
@@ -3026,24 +3032,6 @@
       "title": "Les cinq majeurs de la semaine | À l’Ouest, il fallait tourner à 30 points de moyenne !",
       "url": "https://www.basketusa.com/news/975266/les-cinq-majeurs-de-la-semaine-a-louest-il-fallait-tourner-a-30-points-de-moyenne/",
       "publishedAt": "2026-12-21T14:32:06+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Ceux qui utilisent ChatGPT sur un Samsung vont adorer : OpenAI préparerait la fonctionnalité “Hey ChatGPT” pour les smartphones Galaxy",
-      "url": "https://www.journaldugeek.com/2026/12/21/ceux-qui-utilisent-chatgpt-sur-un-samsung-vont-adorer-openai-preparerait-la-fonctionnalite-hey-chatgpt-pour-les-smartphones-galaxy/",
-      "publishedAt": "2026-12-21T14:30:39+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Plus que 4 jours : Top 20 des idées-cadeaux Amazon livrées avant Noël, jusqu'à -61%",
-      "url": "https://www.clubic.com/bons-plans-645262-top-20-des-idees-cadeaux-amazon-livrees-avant-noel-jusqu-a--61-c-est-la-derniere-ligne-droite.html",
-      "publishedAt": "2026-12-21T14:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "NVIDIA demande elle-même à Bruxelles d'examiner son rachat de Hugging Face à 12,93 milliards de dollars, un choix plus malin qu'il n'y paraît",
-      "url": "https://www.clubic.com/actualite-645406-nvidia-demande-elle-meme-a-bruxelles-d-examiner-son-rachat-de-hugging-face-a-12-93-milliards-de-dollars-un-choix-plus-malin-qu-il-n-y-parait.html",
-      "publishedAt": "2026-12-21T14:27:00+00:00"
     },
     {
       "source": "boulet",
