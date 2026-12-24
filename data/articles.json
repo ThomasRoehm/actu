@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:40:55.843203+00:00",
+  "generatedAt": "2026-12-24T11:50:37.300052+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:40:55.843203+00:00"
+      "lastSuccessAt": "2026-12-24T11:50:37.300052+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Justice : les plaignants recourent tellement à l'IA qu'un juge leur explique comment rédiger leurs prompts",
+      "url": "https://www.clubic.com/actualite-645715-justice-les-plaignants-recourent-tellement-a-l-ia-qu-un-juge-leur-explique-comment-rediger-leurs-prompts.html",
+      "publishedAt": "2026-12-24T11:46:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Lakers ont craqué dans les grandes largeurs",
@@ -2642,18 +2648,6 @@
       "title": "Vol habité européen : voici les 4 candidats qui se détachent déjà pour la future capsule de l'ESA",
       "url": "https://www.clubic.com/actualite-645508-vol-habite-europeen-voici-les-quatre-candidats-qui-se-detachent-deja-pour-la-future-capsule-de-l-esa.html",
       "publishedAt": "2026-12-22T11:51:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Pendant que le gouvernement se veut rassurant, Stellantis ferme son usine de Rennes pour un mois de plus",
-      "url": "https://www.numerama.com/vroom/2406297-pendant-que-le-gouvernement-se-veut-rassurant-stellantis-ferme-son-usine-de-rennes-pour-un-mois-de-plus.html",
-      "publishedAt": "2026-12-22T11:50:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Oubliez GPT-6.3 Astra, Claude éclipse tous les autres IA disponibles avec le modèle Opus 5.6",
-      "url": "https://www.journaldugeek.com/2026/12/22/oubliez-gpt-6-3-astra-claude-eclipse-tous-les-autres-ia-disponibles-avec-le-modele-opus-5-6/",
-      "publishedAt": "2026-12-22T11:45:36+00:00"
     }
   ]
 }
