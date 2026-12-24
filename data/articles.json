@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:20:57.034129+00:00",
+  "generatedAt": "2026-12-24T18:30:53.822764+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T18:20:57.034129+00:00"
+      "lastSuccessAt": "2026-12-24T18:30:53.822764+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "La Finlande abat un engin volant non identifié venu de Russie",
+      "url": "https://www.generation-nt.com/actualites/finlande-chasseur-destruction-drone-russie-2086659",
+      "publishedAt": "2026-12-24T18:20:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Scandale NVIDIA : Megaspeed, la société d'Alice Huang, sur le point d'être inculpée à Singapour",
@@ -152,6 +158,12 @@
       "title": "Sorciers, astrologues et voyants : complètement chamboulée par l’IA, la Silicon Valley s’en remet au surnaturel",
       "url": "https://www.presse-citron.net/sorciers-astrologues-et-voyants-completement-chamboulee-par-lia-la-silicon-valley-sen-remet-au-surnaturel/",
       "publishedAt": "2026-12-24T18:00:56+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Rétrocompatibilité PS6 : cinq générations de jeux PlayStation dans une seule console ?",
+      "url": "https://www.generation-nt.com/actualites/retrocompatibilite-ps6-cinq-generations-jeux-2086625",
+      "publishedAt": "2026-12-24T18:00:01+00:00"
     },
     {
       "source": "clubic",
@@ -365,7 +377,7 @@
     },
     {
       "source": "gnt",
-      "title": "Mission Moonfall : la NASA mise sur des drones dotés de fusées pour explorer la Lune !",
+      "title": "Mission Moonfall : quand la NASA mise sur des drones dotés de fusées pour explorer la Lune !",
       "url": "https://www.generation-nt.com/actualites/nasa-moonfall-drones-exploration-lune-pole-sud-2086643",
       "publishedAt": "2026-12-24T14:30:01+00:00"
     },
@@ -425,7 +437,7 @@
     },
     {
       "source": "gnt",
-      "title": "Oups, les téléphones du ministère de l'Intérieur visés par une intrusion informatique",
+      "title": "Oups, les téléphones du ministère de l'Intérieur visés par une intrusion informatique, il a fallu tout couper",
       "url": "https://www.generation-nt.com/actualites/telephones-ministere-interieur-intrusion-2086644",
       "publishedAt": "2026-12-24T13:35:01+00:00"
     },
@@ -557,7 +569,7 @@
     },
     {
       "source": "gnt",
-      "title": "Curiosity bat le record absolu de longévité sur le sol martien !",
+      "title": "Plus de 15 ans, le rover Curiosity bat le record absolu de longévité sur le sol martien !",
       "url": "https://www.generation-nt.com/actualites/curiosity-rover-mars-exploration-record-longevite-2086642",
       "publishedAt": "2026-12-24T11:10:01+00:00"
     },
@@ -647,7 +659,7 @@
     },
     {
       "source": "gnt",
-      "title": "Tesla livre son tout premier Cybercab à un particulier",
+      "title": "Comme promis, Tesla livre son tout premier Cybercab à un particulier",
       "url": "https://www.generation-nt.com/actualites/tesla-livre-premier-cybercab-particulier-2086641",
       "publishedAt": "2026-12-24T10:30:01+00:00"
     },
@@ -2408,18 +2420,6 @@
       "title": "Vous avez un robot aspirateur Dreame ? Un géant chinois vole au secours de la marque, ce que ça change pour votre garantie",
       "url": "https://www.journaldugeek.com/2026/12/22/vous-avez-un-robot-aspirateur-dreame-un-geant-chinois-vole-au-secours-de-la-marque-ce-que-ca-change-pour-votre-garantie/",
       "publishedAt": "2026-12-22T18:33:04+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Samsung officialise l'Exynos 2700 gravé en 2 nm pour transformer ses futurs fleurons",
-      "url": "https://www.generation-nt.com/actualites/samsung-exynos-2700-processeur-mobile-lancement-2086555",
-      "publishedAt": "2026-12-22T18:30:01+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Vous avez un jet privé ? Il y a un abonnement Starlink à 20 000 $ pour ça",
-      "url": "https://www.macg.co/ailleurs/2026/12/vous-avez-un-jet-prive-il-y-un-abonnement-starlink-20-000-pour-ca-313283",
-      "publishedAt": "2026-12-22T18:28:00+00:00"
     }
   ]
 }
