@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:20:38.274805+00:00",
+  "generatedAt": "2026-12-24T11:30:54.549866+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-24T11:10:39.412363+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T11:20:38.274805+00:00"
+      "lastSuccessAt": "2026-12-24T11:30:54.549866+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Les Lakers ont craqué dans les grandes largeurs",
+      "url": "https://www.basketusa.com/news/976222/les-lakers-ont-craque-dans-les-grandes-largeurs/",
+      "publishedAt": "2026-12-24T11:25:09+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Screen Time History conserve l’historique de Temps d’écran sans limite de durée",
+      "url": "https://www.macg.co/logiciels/2026/12/screen-time-history-conserve-lhistorique-de-temps-decran-sans-limite-de-duree-313325",
+      "publishedAt": "2026-12-24T11:18:26+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Curiosity bat le record absolu de longévité sur le sol martien !",
+      "url": "https://www.generation-nt.com/actualites/curiosity-rover-mars-exploration-record-longevite-2086642",
+      "publishedAt": "2026-12-24T11:10:01+00:00"
+    },
     {
       "source": "numerama",
       "title": "Ce personnage d’Avengers: Doomsday n’est peut-être pas celui qu’on croit",
@@ -2636,48 +2654,6 @@
       "title": "Oubliez GPT-6.3 Astra, Claude éclipse tous les autres IA disponibles avec le modèle Opus 5.6",
       "url": "https://www.journaldugeek.com/2026/12/22/oubliez-gpt-6-3-astra-claude-eclipse-tous-les-autres-ia-disponibles-avec-le-modele-opus-5-6/",
       "publishedAt": "2026-12-22T11:45:36+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "La banque en ligne Sumeria piratée, des centaines de clients concernés",
-      "url": "https://www.presse-citron.net/la-banque-en-ligne-sumeria-piratee-des-centaines-de-clients-concernes/",
-      "publishedAt": "2026-12-22T11:30:09+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Dungeon Crawler Carl : c’est quoi ce phénomène qui arrive au cinéma ?",
-      "url": "https://www.journaldugeek.com/2026/12/22/dungeon-crawler-carl-phenomene-cinema/",
-      "publishedAt": "2026-12-22T11:30:05+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "La défense attire les milliards de la deeptech, mais l'Europe manque de cerveaux pour suivre le rythme",
-      "url": "https://www.clubic.com/actualite-645259-la-defense-attire-les-milliards-de-la-deeptech-mais-l-europe-manque-de-cerveaux-pour-suivre-le-rythme.html",
-      "publishedAt": "2026-12-22T11:30:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Xbox Elite Series 3 : les façades interchangeables Halo et Fable se dévoilent dans une fuite",
-      "url": "https://www.generation-nt.com/actualites/xbox-elite-series-3-facades-halo-fable-fuite-2086501",
-      "publishedAt": "2026-12-22T11:25:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Fautes bêtes et lancers ratés ont plombé LaMelo Ball et les Wolves",
-      "url": "https://www.basketusa.com/news/975436/fautes-betes-et-lancers-rates-ont-plombe-lamelo-ball-et-les-wolves/",
-      "publishedAt": "2026-12-22T11:24:05+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le site de la DGAC a été piraté, de nombreuses données personnelles sont exposées",
-      "url": "https://www.clubic.com/actualite-645514-le-site-de-la-dgac-a-ete-pirate-de-nombreuses-donnees-personnelles-sont-exposees.html",
-      "publishedAt": "2026-12-22T11:24:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Apple de nouveau confrontée à une tentative d’extorsion impliquant des documents confidentiels",
-      "url": "https://www.macg.co/aapl/2026/12/apple-de-nouveau-confrontee-une-tentative-dextorsion-impliquant-des-documents-confidentiels-313269",
-      "publishedAt": "2026-12-22T11:22:00+00:00"
     }
   ]
 }
