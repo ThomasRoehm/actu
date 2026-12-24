@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:31:05.343375+00:00",
+  "generatedAt": "2026-12-24T13:40:40.389310+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-24T13:20:37.604001+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T13:31:05.343375+00:00"
+      "lastSuccessAt": "2026-12-24T13:40:40.389310+00:00"
     }
   ],
   "articles": [
@@ -176,6 +176,12 @@
       "title": "Cybersécurité : alerte au ministère de l’Intérieur, qui confirme des “connexions suspectes malveillantes”",
       "url": "https://www.presse-citron.net/cybersecurite-alerte-au-ministere-de-linterieur-qui-confirme-des-connexions-suspectes-malveillantes/",
       "publishedAt": "2026-12-24T12:47:12+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Comme en 2021, Donte DiVincenzo fera sa rentrée à Noël",
+      "url": "https://www.basketusa.com/news/980001/comme-en-2021-donte-divincenzo-fera-sa-rentree-a-noel/",
+      "publishedAt": "2026-12-24T12:46:04+00:00"
     },
     {
       "source": "iphon",
@@ -2546,36 +2552,6 @@
       "title": "Promo : Microsoft 365 retrouve ses prix du Black Friday",
       "url": "https://www.macg.co/ailleurs/2026/12/promo-microsoft-365-retrouve-ses-prix-du-black-friday-313275",
       "publishedAt": "2026-12-22T13:42:59+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Intel décroche 20 milliards de dollars d'engagements en Chine face aux déboires de Nvidia",
-      "url": "https://www.generation-nt.com/actualites/intel-puce-intelligence-artificielle-chine-alternative-nvidia-2086544",
-      "publishedAt": "2026-12-22T13:40:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Alerte dans l’ISS : un système de refroidissement est en panne, et on ne peut pas le réparer pour l’instant",
-      "url": "https://www.numerama.com/sciences/2406215-alerte-dans-liss-un-systeme-de-refroidissement-est-en-panne-et-on-ne-peut-pas-le-reparer-pour-linstant.html",
-      "publishedAt": "2026-12-22T13:35:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Deuxième titularisation et double record pour Carter Bryant",
-      "url": "https://www.basketusa.com/news/975498/deuxieme-titularisation-et-double-record-pour-carter-bryant/",
-      "publishedAt": "2026-12-22T13:33:16+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "La BCE vous conseille de garder de l’argent liquide chez vous, voici combien et pourquoi",
-      "url": "https://www.journaldugeek.com/2026/12/22/la-bce-vous-conseille-de-garder-de-largent-liquide-chez-vous-voici-combien-et-pourquoi/",
-      "publishedAt": "2026-12-22T13:33:10+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Robot sans fil et nage à contre-courant : iGarden veut faire plus avec les petites piscines",
-      "url": "https://www.macg.co/services/2026/12/petite-piscine-gros-programme-igarden-mise-sur-lia-pour-lentretenir-et-y-nager-sans-fin-312971",
-      "publishedAt": "2026-12-22T13:32:00+00:00"
     }
   ]
 }
