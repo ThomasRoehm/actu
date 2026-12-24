@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:40:40.350030+00:00",
+  "generatedAt": "2026-12-24T08:50:34.463149+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T08:40:40.350030+00:00"
+      "lastSuccessAt": "2026-12-24T08:50:34.463149+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Google laisse désormais Gemini fouiller dans vos SMS sous Android 17, mais tout n’est pas rassurant pour votre vie privée",
+      "url": "https://www.clubic.com/actualite-645697-google-laisse-desormais-gemini-fouiller-dans-vos-sms-sous-android-17-mais-tout-n-est-pas-rassurant-pour-votre-vie-privee.html",
+      "publishedAt": "2026-12-24T08:48:00+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "OpenAI abandonne déjà les Mac Intel avec ChatGPT et Codex",
+      "url": "https://www.macg.co/logiciels/2026/12/openai-abandonne-deja-les-mac-intel-avec-chatgpt-et-codex-313319",
+      "publishedAt": "2026-12-24T08:44:18+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "[Preview] Semaine 16 (jeudi) : le réveillon des occasions manquées",
+      "url": "https://touchdownactu.com/362826/preview-semaine-16-jeudi-le-reveillon-des-occasions-manquees/",
+      "publishedAt": "2026-12-24T08:30:46+00:00"
+    },
     {
       "source": "clubic",
       "title": "Starlink en Ukraine : SpaceX reconnaît publiquement avoir bridé le service, et s’expose à de lourdes conséquences",
@@ -2786,24 +2804,6 @@
       "title": "Les coques Apple pour iPhone 18 Pro en promo dès 38€ : leur meilleur prix, livrées avant Noël !",
       "url": "https://www.mac4ever.com/iphone/199794-les-coques-apple-pour-iphone-18-pro-en-promo-des-38-leur-meilleur-prix-livrees-avant-noel",
       "publishedAt": "2026-12-22T08:54:20+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Samsung veut convaincre ses clients Galaxy de changer plus vite de smartphone",
-      "url": "https://www.generation-nt.com/actualites/samsung-clients-galaxy-changer-smartphone-2086494",
-      "publishedAt": "2026-12-22T08:50:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le fisc donne un an aux repentis de la crypto pour passer aux aveux et limiter la casse",
-      "url": "https://www.clubic.com/actualite-645454-le-fisc-donne-un-an-aux-repentis-de-la-crypto-pour-passer-aux-aveux-et-limiter-la-casse.html",
-      "publishedAt": "2026-12-22T08:45:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Josh Hart agite le spectre des transferts à New York…",
-      "url": "https://www.basketusa.com/news/975419/josh-hart-agite-le-spectre-des-transferts-a-new-york/",
-      "publishedAt": "2026-12-22T08:43:25+00:00"
     }
   ]
 }
