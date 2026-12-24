@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:50:42.804942+00:00",
+  "generatedAt": "2026-12-24T16:01:02.801627+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T15:50:42.804942+00:00"
+      "lastSuccessAt": "2026-12-24T16:01:02.801627+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Ce airfryer double tiroir Moulinex Easy Fry Dual XXL est à -48% chez Amazon, à 129,99€",
+      "url": "https://www.clubic.com/bons-plans-645352-ce-airfryer-double-tiroir-moulinex-easy-fry-dual-xxl-est-a--48-chez-amazon-a-129-99.html",
+      "publishedAt": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "A Knight of the Seven Kingdoms saison 2 : le calendrier complet des épisodes dévoilé",
+      "url": "https://www.numerama.com/pop-culture/2408139-a-knight-of-the-seven-kingdoms-saison-2-le-calendrier-complet-des-episodes-devoile.html",
+      "publishedAt": "2026-12-24T15:59:19+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "iPhone Duo : Apple publie un guide d'entretien très strict… et déconseille la plage",
+      "url": "https://www.generation-nt.com/actualites/iphone-duo-guide-entretien-strict-apple-plage-2086613",
+      "publishedAt": "2026-12-24T15:55:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Faille sans correctif dans Windows 11 : un pirate bien placé peut lire, modifier ou effacer vos fichiers partagés",
@@ -2450,42 +2468,6 @@
       "title": "Panne Xbox : pourquoi vos jeux ne sont plus accessibles ? (mis à jour)",
       "url": "https://www.journaldugeek.com/2026/12/22/panne-xbox-pourquoi-vos-jeux-ne-sont-plus-accessibles/",
       "publishedAt": "2026-12-22T16:02:35+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "James Bond : les jeux et les films avec Robert Pattinson auront-ils un lien ?",
-      "url": "https://www.journaldugeek.com/2026/12/22/james-bond-les-jeux-et-les-films-avec-robert-pattinson-auront-ils-un-lien/",
-      "publishedAt": "2026-12-22T16:00:18+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Samsung Galaxy S : ce qui change d’une génération à l’autre",
-      "url": "https://www.generation-nt.com/actualites/samsung-galaxy-changement-generation-2086578",
-      "publishedAt": "2026-12-22T16:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Supraconducteur à -6°C : des chercheurs allemands s'approchent du Graal de l'électricité sans perte, au prix d'une pression folle",
-      "url": "https://www.clubic.com/actualite-645550-supraconducteur-a--6-c-des-chercheurs-allemands-s-approchent-du-graal-de-l-electricite-sans-perte-au-prix-d-une-pression-folle.html",
-      "publishedAt": "2026-12-22T16:00:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Une bande-annonce pour le film The Legend of Zelda",
-      "url": "https://www.macg.co/video/2026/12/une-bande-annonce-pour-le-film-legend-zelda-313279",
-      "publishedAt": "2026-12-22T16:00:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Cette licence IA à vie ouvre ChatGPT, Claude et Gemini pour 23,32€ chez StackSocial",
-      "url": "https://www.clubic.com/bons-plans-645391-cette-licence-ia-a-vie-ouvre-chatgpt-claude-et-gemini-pour-23-32-chez-stacksocial.html",
-      "publishedAt": "2026-12-22T15:59:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Livraison DHL de Noël attendue ? Attention à cette arnaque de phishing bien ficelée",
-      "url": "https://www.presse-citron.net/livraison-dhl-de-noel-attendue-attention-a-cette-arnaque-de-phishing-bien-ficelee/",
-      "publishedAt": "2026-12-22T15:55:27+00:00"
     }
   ]
 }
