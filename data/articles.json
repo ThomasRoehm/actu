@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:10:56.482344+00:00",
+  "generatedAt": "2026-12-24T17:20:44.103096+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-24T17:01:28.039294+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-24T17:10:56.482344+00:00"
+      "lastSuccessAt": "2026-12-24T17:20:44.103096+00:00"
     }
   ],
   "articles": [
@@ -2456,30 +2456,6 @@
       "title": "Le film Zelda reprendra-t-il l’histoire de Breath of the Wild ?",
       "url": "https://www.journaldugeek.com/dossier/le-film-zelda-reprendra-t-il-lhistoire-de-breath-of-the-wild/",
       "publishedAt": "2026-12-22T17:24:19+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "AMD Radeon RX 10800 XT : 64 ou 128 unités de calcul ? AMD sème la confusion",
-      "url": "https://www.generation-nt.com/actualites/amd-radeon-rx-10800-xt-64-128-unites-2086471",
-      "publishedAt": "2026-12-22T17:20:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Quatrième report en moins d'une semaine pour Ariane 6, et cette fois Arianespace ne se projette plus",
-      "url": "https://www.clubic.com/actualite-645565-quatrieme-report-en-moins-d-une-semaine-pour-ariane-6-et-cette-fois-arianespace-ne-se-projette-plus.html",
-      "publishedAt": "2026-12-22T17:16:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Noël approche : les AirPods 5 avec boîtier sans fil perdent 21 € chez Amazon et passent à 148 €",
-      "url": "https://www.clubic.com/bons-plans-645379-noel-approche-les-airpods-5-avec-boitier-sans-fil-perdent-21-chez-amazon-et-passent-a-148.html",
-      "publishedAt": "2026-12-22T17:15:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Le MacBook Pro en promo : -250€ sur le nouveau M6, son prix le plus bas !",
-      "url": "https://www.mac4ever.com/mac/199805-le-macbook-pro-en-promo-250-sur-le-nouveau-m6-son-prix-le-plus-bas",
-      "publishedAt": "2026-12-22T17:14:26+00:00"
     }
   ]
 }
