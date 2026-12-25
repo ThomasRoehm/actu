@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:01:05.223268+00:00",
+  "generatedAt": "2026-12-25T16:10:39.349351+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:01:05.223268+00:00"
+      "lastSuccessAt": "2026-12-25T16:10:39.349351+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "La fibre de Free est rétablie à Sarcelles après deux heures de panne à Noël, selon le site Free-reseau",
+      "url": "https://www.clubic.com/actualite-645775-la-fibre-de-free-est-retablie-a-sarcelles-apres-deux-heures-de-panne-a-noel-selon-le-site-free-reseau.html",
+      "publishedAt": "2026-12-25T16:05:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Windows 11 en 2026, petit florilège des bugs les plus improbables de l'année",
+      "url": "https://www.clubic.com/dossier-644749-windows-11-en-2026-petit-florilege-des-bugs-les-plus-improbables-de-l-annee.html",
+      "publishedAt": "2026-12-25T16:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Nucléaire : pourquoi EDF et Orano signent un chèque record à 10 milliards d’euros",
+      "url": "https://www.presse-citron.net/nucleaire-pourquoi-edf-et-orano-signent-un-cheque-record-a-10-milliards-deuros/",
+      "publishedAt": "2026-12-25T16:00:31+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Il clone le jeu d’un dev solo en 20 minutes avec l’IA, et se moque de lui devant 12 millions d’abonnés",
+      "url": "https://www.journaldugeek.com/2026/12/25/il-clone-le-jeu-dun-dev-solo-en-20-minutes-avec-lia-et-se-moque-de-lui-devant-12-millions-dabonnes/",
+      "publishedAt": "2026-12-25T15:56:22+00:00"
+    },
     {
       "source": "clubic",
       "title": "Deux astronautes de l'ISS ont passé 6 h 20 dehors la veille de Noël sans réussir à débloquer une pince sur la pompe en panne",
@@ -1736,12 +1760,6 @@
       "title": "Linux s’invite sur le MacBook Neo et les Mac M6 grâce à Aurora Silicon",
       "url": "https://www.macg.co/logiciels/2026/12/linux-sinvite-sur-le-macbook-neo-et-les-mac-m6-grace-aurora-silicon-313309",
       "publishedAt": "2026-12-23T16:14:28+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Vous achetez souvent chez IKEA ? Vos infos ont peut-être été piratées",
-      "url": "https://www.journaldugeek.com/2026/12/23/vous-achetez-souvent-chez-ikea-vos-infos-ont-peut-etre-ete-piratees/",
-      "publishedAt": "2026-12-23T16:02:58+00:00"
     },
     {
       "source": "boulet",
