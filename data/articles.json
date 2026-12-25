@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:50:41.140329+00:00",
+  "generatedAt": "2026-12-25T18:01:00.671422+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T17:50:41.140329+00:00"
+      "lastSuccessAt": "2026-12-25T18:01:00.671422+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Sam Altman réclame une agence fédérale pour brider les futurs modèles d'IA",
+      "url": "https://www.generation-nt.com/actualites/agence-federale-ia-altman-2086645",
+      "publishedAt": "2026-12-25T17:40:01+00:00"
+    },
     {
       "source": "jdg",
       "title": "Cette série d’horreur cartonne sur Netflix. Faut-il s’y perdre ?",
@@ -1694,24 +1700,6 @@
       "title": "Avengers Doomsday : qui est Nomad et quel est son futur rôle dans Secret Wars ?",
       "url": "https://www.journaldugeek.com/2026/12/23/avengers-doomsday-qui-est-nomad-et-quel-est-son-futur-role-dans-secret-wars/",
       "publishedAt": "2026-12-23T18:04:17+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Guerre, assassinats, terrorisme : le Congrès américain veut interdire les paris sur la mort sur Polymarket et Kalshi",
-      "url": "https://www.presse-citron.net/guerre-assassinats-terrorisme-le-congres-americain-veut-interdire-les-paris-sur-la-mort-sur-polymarket-et-kalshi/",
-      "publishedAt": "2026-12-23T18:00:05+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "MrBeast oblige Adobe à adapter Premiere Pro à 1 107 caméras",
-      "url": "https://www.generation-nt.com/actualites/mrbeast-adobe-premiere-pro-1107-cameras-2086580",
-      "publishedAt": "2026-12-23T18:00:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Nikola Vucevic s’offre un bol d’air pour son retour dans le cinq du Magic",
-      "url": "https://www.basketusa.com/news/975611/nikola-vucevic-soffre-un-bol-dair-pour-son-retour-dans-le-cinq-du-magic/",
-      "publishedAt": "2026-12-23T17:50:49+00:00"
     },
     {
       "source": "boulet",
