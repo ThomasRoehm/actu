@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:40:38.758886+00:00",
+  "generatedAt": "2026-12-25T16:50:38.256334+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T16:40:38.758886+00:00"
+      "lastSuccessAt": "2026-12-25T16:50:38.256334+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "GPT-5.5, Gemini et Claude ont abandonné un conseil médical sûr dans 83 % des conversations où le patient insistait",
+      "url": "https://www.clubic.com/actualite-645778-gpt-gemini-claude-conseils-medicaux-patient-insiste-etude-science.html",
+      "publishedAt": "2026-12-25T16:45:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Programme de Noël | Victor Wembanyama et les Spurs à l’assaut du Madison Square Garden dès 18h00 !",
@@ -1724,18 +1730,6 @@
       "title": "BoursoBank et Arkéa Direct Bank (Fortuneo) peuvent désormais proposer des services crypto",
       "url": "https://www.presse-citron.net/boursobank-et-arkea-direct-bank-fortuneo-peuvent-desormais-proposer-des-services-crypto/",
       "publishedAt": "2026-12-23T17:00:04+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "5 chefs-d’œuvre incontournables de Clint Eastwood à revoir en streaming",
-      "url": "https://www.numerama.com/pop-culture/2407459-5-chefs-doeuvre-incontournables-de-clint-eastwood-a-revoir-en-streaming.html",
-      "publishedAt": "2026-12-23T16:50:03+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ce processeur AMD Ryzen 7 9850X3D (8 cœurs, 96 Mo de cache) passe à 479,80 € sur AliExpress",
-      "url": "https://www.clubic.com/bons-plans-645418-ce-processeur-amd-ryzen-7-9850x3d-8-c-urs-96-mo-de-cache-passe-a-479-80-sur-aliexpress.html",
-      "publishedAt": "2026-12-23T16:49:00+00:00"
     },
     {
       "source": "boulet",
