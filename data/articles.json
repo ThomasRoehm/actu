@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:10:51.531778+00:00",
+  "generatedAt": "2026-12-25T12:20:38.676836+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-25T12:01:03.042969+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T12:10:51.531778+00:00"
+      "lastSuccessAt": "2026-12-25T12:20:38.676836+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "NVIDIA App sollicite fortement le processeur et le SSD au démarrage de Windows après une capture d'écran",
+      "url": "https://www.clubic.com/actualite-645766-nvidia-app-bug-capture-ecran-ssd-30-go-demarrage.html",
+      "publishedAt": "2026-12-25T12:15:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Harry Potter : pourquoi l’épisode 3 ne sortira pas la semaine prochaine ?",
+      "url": "https://www.journaldugeek.com/2026/12/25/harry-potter-pourquoi-lepisode-3-ne-sortira-pas-la-semaine-prochaine/",
+      "publishedAt": "2026-12-25T12:04:27+00:00"
+    },
     {
       "source": "clubic",
       "title": "ASUS tease un PC portable VivoBook sans ventilateur, façon MacBook Air, pour le CES 2027",
@@ -1928,30 +1940,6 @@
       "title": "Comme l'Europe, le Canada conseille de garder de l'argent liquide en cas de cyberattaque pendant ces prochaines semaines",
       "url": "https://www.clubic.com/actualite-645640-comme-europe-le-canada-conseille-de-garder-de-l-argent-liquide-en-cas-de-cyberattaque-pendant-ces-prochaine-semaines.html",
       "publishedAt": "2026-12-23T12:28:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans",
-      "url": "https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html",
-      "publishedAt": "2026-12-23T12:20:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Vous voulez un ami IA en pendentif toujours avec vous ? C'est 999$ par mois !",
-      "url": "https://www.clubic.com/actualite-645646-vous-voulez-un-ami-ia-toujours-en-pendentif-avec-vous-c-est-999-par-mois.html",
-      "publishedAt": "2026-12-23T12:17:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Isaiah Joe s’épanouit à Detroit… pour le plus grand plaisir du Thunder",
-      "url": "https://www.basketusa.com/news/975892/isaiah-joe-sepanouit-a-detroit-pour-le-plus-grand-plaisir-du-thunder/",
-      "publishedAt": "2026-12-23T12:16:56+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Deux Français accusés d'avoir piraté plus de 60 entreprises avec ShinyHunters et fondé BreachForums sont inculpés aux États-Unis",
-      "url": "https://www.clubic.com/actualite-645622-shinyhunters-breachforums-deux-francais-inculpes-etats-unis.html",
-      "publishedAt": "2026-12-23T12:15:00+00:00"
     },
     {
       "source": "boulet",
