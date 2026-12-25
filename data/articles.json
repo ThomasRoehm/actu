@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:41:00.221460+00:00",
+  "generatedAt": "2026-12-25T06:50:41.287593+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     },
     {
       "id": "tda",
@@ -118,8 +118,8 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error timed out>",
       "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
     },
     {
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T06:41:00.221460+00:00"
+      "lastSuccessAt": "2026-12-25T06:50:41.287593+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Pas de duel entre Luka Doncic et LeBron James pour Noël",
+      "url": "https://www.basketusa.com/news/981895/pas-de-duel-entre-luka-doncic-et-lebron-james-pour-noel/",
+      "publishedAt": "2026-12-25T06:43:54+00:00"
+    },
     {
       "source": "basketusa",
       "title": "DeMar DeRozan et les Nuggets, déjà la fin ?",
@@ -2288,30 +2294,6 @@
       "title": "Doublement de la TVA à 20 % : Canal+ menace de dénoncer ses accords avec le cinéma français",
       "url": "https://www.generation-nt.com/actualites/tva-doublee-canal-plus-cinema-2086584",
       "publishedAt": "2026-12-23T06:55:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Face à la colère des joueurs, PlayStation supprime un tweet de Noël sur les jeux physiques",
-      "url": "https://www.clubic.com/actualite-645577-face-a-la-colere-des-joueurs-playstation-supprime-un-tweet-de-noel-sur-les-jeux-physiques.html",
-      "publishedAt": "2026-12-23T06:47:00+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Arrêt du permis rose : la fin de sa validité approche, voici la date limite officielle pour le changer",
-      "url": "https://www.presse-citron.net/arret-du-permis-rose-la-fin-de-sa-validite-approche-voici-la-date-limite-officielle-pour-le-changer/",
-      "publishedAt": "2026-12-23T06:45:10+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Amazon baisse ce MacBook Air M5 (24 Go, 1 To) à 1 673€, soit 276 € de moins pour Noël",
-      "url": "https://www.clubic.com/bons-plans-645382-amazon-baisse-ce-macbook-air-m5-24-go-1-to-a-1-673-soit-276-de-moins-pour-noel.html",
-      "publishedAt": "2026-12-23T06:45:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Des agents IA d’OpenAI font spontanément de l’art, s’inventent une progéniture et se marient, un (trop) beau conte de Noël ?",
-      "url": "https://www.macg.co/intelligence-artificielle/2026/12/des-agents-ia-dopenai-font-spontanement-de-lart-sinventent-une-progeniture-et-se-marient-un-trop-beau-conte-de-noel-313289",
-      "publishedAt": "2026-12-23T06:45:00+00:00"
     },
     {
       "source": "boulet",
