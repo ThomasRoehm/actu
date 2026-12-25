@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:50:37.096054+00:00",
+  "generatedAt": "2026-12-25T19:00:58.352234+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T18:50:37.096054+00:00"
+      "lastSuccessAt": "2026-12-25T19:00:58.352234+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "gnt",
+      "title": "Une intrusion chez le fournisseur d'électricité sud-coréen KEPCO expose des plans militaires secrets",
+      "url": "https://www.generation-nt.com/actualites/kepco-intrusion-fuite-documents-militaires-2086656",
+      "publishedAt": "2026-12-25T18:30:01+00:00"
+    },
     {
       "source": "gnt",
       "title": "Sam Altman réclame une agence fédérale pour brider les futurs modèles d'IA",
@@ -1664,18 +1670,6 @@
       "title": "Programme du soir | Un record NBA au pied du sapin pour Tidjane Salaün ?",
       "url": "https://www.basketusa.com/news/976063/programme-du-soir-un-record-nba-au-pied-du-sapin-pour-tidjane-salaun/",
       "publishedAt": "2026-12-23T19:07:25+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ce robot géant de 2 tonnes inspiré d'un dessin animé de Miyazaki doit porter 600 kilos à la place des ouvriers",
-      "url": "https://www.clubic.com/actualite-645679-robot-humanoide-coreen-super-humanoid-2-tonnes-600-kilos.html",
-      "publishedAt": "2026-12-23T18:57:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "La LPDIMM, un nouveau format de barrette de RAM, promet des coûts moins élevés… mais aussi une fragmentation du marché",
-      "url": "https://www.macg.co/materiel/2026/12/la-lpdimm-un-nouveau-format-de-barrette-de-ram-promet-des-couts-moins-eleves-mais-aussi-une-fragmentation-du-marche-313311",
-      "publishedAt": "2026-12-23T18:51:00+00:00"
     },
     {
       "source": "boulet",
