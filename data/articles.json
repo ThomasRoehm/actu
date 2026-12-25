@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:10:57.880912+00:00",
+  "generatedAt": "2026-12-25T11:20:40.499883+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "tda",
@@ -118,9 +118,9 @@
       "group": "Sport",
       "language": "fr",
       "icon": "icons/tda.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-25T11:01:04.251827+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T11:10:57.880912+00:00"
+      "lastSuccessAt": "2026-12-25T11:20:40.499883+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "iPhone, iPad, Android : comment bien configurer le contrôle parental pour un enfant ?",
+      "url": "https://www.numerama.com/tech/1266396-iphone-ipad-android-comment-bien-configurer-le-controle-parental-pour-un-enfant.html",
+      "publishedAt": "2026-12-25T11:18:08+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Austin Reaves n’a pas oublié la leçon de vie de LeBron James",
+      "url": "https://www.basketusa.com/news/981939/austin-reaves-na-pas-oublie-la-lecon-de-vie-de-lebron-james/",
+      "publishedAt": "2026-12-25T11:07:39+00:00"
+    },
     {
       "source": "iphon",
       "title": "Joyeux Noël à vous ! Quel cadeau (iPhone, iPad, Mac, AirPods, etc.) au pied du sapin ?",
       "url": "https://www.iphon.fr/post/quel-cadeau-noel-sous-sapin",
       "publishedAt": "2026-12-25T11:03:43+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Pourquoi voit-on ce personnage dès le premier épisode de la série Harry Potter ?",
+      "url": "https://www.journaldugeek.com/2026/12/25/pourquoi-voit-on-ce-personnage-des-le-premier-episode-de-la-serie-harry-potter/",
+      "publishedAt": "2026-12-25T11:03:36+00:00"
     },
     {
       "source": "macg",
@@ -1988,36 +2006,6 @@
       "title": "Bon plan de Noël : la fēnix 8 de Garmin frôle les 620 €",
       "url": "https://www.iphon.fr/post/garmin-fenix-8-bon-plan-amazon",
       "publishedAt": "2026-12-23T11:29:05+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "La lampe Philips Hue qui fait rêver tout le monde a une petite sœur 3 fois moins chère, et c’est elle qu’il faut acheter",
-      "url": "https://www.numerama.com/tech/2407167-la-lampe-philips-hue-qui-fait-rever-tout-le-monde-a-une-petite-soeur-3-fois-moins-chere-et-cest-elle-quil-faut-acheter.html",
-      "publishedAt": "2026-12-23T11:16:52+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Figure - 400 robots remplissent des lave-vaisselle jour et nuit",
-      "url": "https://korben.info/figure-ai-400-robots-the-loop.html",
-      "publishedAt": "2026-12-23T11:16:33+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Violet Phone : ce smartphone à 99 $ remplace Android par une IA qui code vos applis",
-      "url": "https://www.generation-nt.com/actualites/violet-phone-99-dollars-remplace-android-ia-2086581",
-      "publishedAt": "2026-12-23T11:15:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Tesla : brancher un appareil à raclette sur sa voiture devient possible en France, avec une Model 3 ou Y neuve et 115 euros d'adaptateur",
-      "url": "https://www.clubic.com/actualite-645625-tesla-brancher-un-appareil-a-raclette-sur-sa-voiture-devient-possible-en-france-avec-une-model-3-ou-y-neuve-et-115-euros-d-adaptateur.html",
-      "publishedAt": "2026-12-23T11:15:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Musk retire les compteurs de X, votre fil va perdre tous ses chiffres",
-      "url": "https://www.mac4ever.com/web/199815-musk-retire-les-compteurs-de-x-votre-fil-va-perdre-tous-ses-chiffres",
-      "publishedAt": "2026-12-23T11:15:00+00:00"
     },
     {
       "source": "boulet",
