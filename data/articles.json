@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:01:22.823262+00:00",
+  "generatedAt": "2026-12-25T08:10:40.371653+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-25T07:50:38.978496+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T08:01:22.823262+00:00"
+      "lastSuccessAt": "2026-12-25T08:10:40.371653+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Nouvelle manette DualSense PS5 repérée à la FCC : Sony va-t-il enfin corriger le stick drift ?",
+      "url": "https://www.clubic.com/actualite-645712-nouvelle-dualsense-ps5-reperee-a-la-fcc-sony-va-t-il-enfin-corriger-le-stick-drift.html",
+      "publishedAt": "2026-12-25T08:01:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Un Français nage 1000 m dans une eau glacée en surfusion : 5 jours après, il ne sent toujours pas ses doigts",
+      "url": "https://www.presse-citron.net/un-francais-nage-1000-m-dans-une-eau-glacee-en-surfusion-5-jours-apres-il-ne-sent-toujours-pas-ses-doigts/",
+      "publishedAt": "2026-12-25T08:00:32+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Jaylen Brown s’associe à ANTA pour développer sa propre marque",
@@ -2222,12 +2234,6 @@
       "title": "Apple TV+ : voilà les 4 meilleurs nouveaux films Apple de 2026",
       "url": "https://www.iphon.fr/post/apple-tv-4-meilleurs-films-2026",
       "publishedAt": "2026-12-23T08:11:32+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "Revoilà Daniel Jones ! Les 5 infos NFL du 23 décembre",
-      "url": "https://touchdownactu.com/363094/revoila-daniel-jones-les-5-infos-nfl-du-23-decembre/",
-      "publishedAt": "2026-12-23T08:09:13+00:00"
     },
     {
       "source": "boulet",
