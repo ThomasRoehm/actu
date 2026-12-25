@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:40:36.384089+00:00",
+  "generatedAt": "2026-12-25T15:50:47.501862+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-25T15:40:36.384089+00:00"
+      "lastSuccessAt": "2026-12-25T15:50:47.501862+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Deux astronautes de l'ISS ont passé 6 h 20 dehors la veille de Noël sans réussir à débloquer une pince sur la pompe en panne",
+      "url": "https://www.clubic.com/actualite-645772-iss-reparation-refroidissement-pince-coincee-sortie-spatiale-dimanche-27-decembre.html",
+      "publishedAt": "2026-12-25T15:45:00+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Pour Dylan Harper, l’heure de la revanche a sonné !",
@@ -230,6 +236,12 @@
       "title": "36 700 € et 4,9 l/100 km : le Volkswagen T-Roc progresse en consommation, mais sacrifie son coffre",
       "url": "https://www.presse-citron.net/36-700-euros-49-l-100-km-volkswagen-t-roc-progresse-consommation-sacrifie-coffre/",
       "publishedAt": "2026-12-25T13:00:21+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "La mock draft de Noël : des quarterbacks et des receveurs en cadeaux",
+      "url": "https://touchdownactu.com/362822/la-mock-draft-de-noel-des-quarterbacks-et-des-receveurs-en-cadeaux/",
+      "publishedAt": "2026-12-25T13:00:14+00:00"
     },
     {
       "source": "basketusa",
@@ -1742,30 +1754,6 @@
       "title": "Le fleuron français du vélo électrique Oklö jette aussi l’éponge : pourquoi le secteur est aux abois",
       "url": "https://www.presse-citron.net/le-fleuron-francais-du-velo-electrique-oklo-jette-aussi-leponge-pourquoi-le-secteur-est-aux-abois/",
       "publishedAt": "2026-12-23T16:00:17+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "iOS 27.3 : Apple teste enfin un nouveau tri inversé dans l'app Photos de l'iPhone",
-      "url": "https://www.generation-nt.com/actualites/ios-27-3-apple-teste-tri-inverse-photos-iphone-2086559",
-      "publishedAt": "2026-12-23T15:50:01+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Immanuel Quickley retrouve son âme d’enfant",
-      "url": "https://www.basketusa.com/news/975877/immanuel-quickley-retrouve-son-ame-denfant/",
-      "publishedAt": "2026-12-23T15:48:17+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Le «Mac Poubelle» a 13 ans : retour sur un des designs les plus clivants de l’histoire d’Apple",
-      "url": "https://www.iphon.fr/post/le-mac-poubelle-a-13-ans-retour-sur-un-des-designs-les-plus-clivants-de-lhistoire-dapple",
-      "publishedAt": "2026-12-23T15:47:40+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Pour encadrer l'IA, Donald Trump refuse de nouvelles lois et brandit des textes de 1998, comme celui qui coûte 1 milliard à Google",
-      "url": "https://www.clubic.com/actualite-645667-pour-encadrer-l-ia-donald-trump-refuse-de-nouvelles-lois-et-brandit-des-textes-de-1998-comme-celui-qui-coute-1-milliard-a-google.html",
-      "publishedAt": "2026-12-23T15:44:00+00:00"
     },
     {
       "source": "boulet",
