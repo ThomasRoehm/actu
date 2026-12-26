@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:10:40.290798+00:00",
+  "generatedAt": "2026-12-26T13:20:38.821465+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T13:10:40.290798+00:00"
+      "lastSuccessAt": "2026-12-26T13:20:38.821465+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Boris Cherny, créateur de Claude Code, partage 12 conseils pour utiliser l'agent d'Anthropic avec Projects, le mode auto et les routines",
+      "url": "https://www.clubic.com/actualite-645802-createur-claude-code-boris-cherny-projects-terminal-quota.html",
+      "publishedAt": "2026-12-26T13:16:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« 123456 » redevient le mot de passe le plus courant en France, on vous a négocié une remise pour essayer autre chose",
+      "url": "https://www.numerama.com/cyberguerre/2407217-123456-redevient-le-mot-de-passe-le-plus-courant-en-france-on-vous-a-negocie-une-remise-pour-essayer-autre-chose.html",
+      "publishedAt": "2026-12-26T13:15:00+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "macOS sur Raspberry Pi et sur PC ARM : le grand retour du Hackintosh pas cher ?",
@@ -1406,18 +1418,6 @@
       "title": "Avez-vous déjà adopté un agent IA ?",
       "url": "https://www.macg.co/sondage/2026/12/avez-vous-deja-adopte-un-agent-ia-313327",
       "publishedAt": "2026-12-24T13:21:44+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cybersécurité : une faille DNS fait passer de fausses adresses web pour légitimes",
-      "url": "https://www.generation-nt.com/actualites/cybersecurite-faille-dns-fausses-adresses-web-legitimes-2086616",
-      "publishedAt": "2026-12-24T13:15:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Ces drones et caméras DJI se cachaient sous d'autres noms aux États-Unis, mais des erreurs grossières les ont trahis",
-      "url": "https://www.clubic.com/actualite-645727-ces-drones-et-cameras-dji-se-cachaient-sous-d-autres-noms-aux-etats-unis-mais-des-erreurs-grossieres-les-ont-trahis.html",
-      "publishedAt": "2026-12-24T13:11:00+00:00"
     },
     {
       "source": "boulet",
