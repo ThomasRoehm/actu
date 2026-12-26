@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:10:37.764576+00:00",
+  "generatedAt": "2026-12-26T09:20:54.396844+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
+      "lastSuccessAt": "2026-12-26T09:20:54.396844+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui déléguer (presque) tout",
+      "url": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "publishedAt": "2026-12-26T09:11:24+00:00"
+    },
     {
       "source": "iphon",
       "title": "Apple fait pleuvoir des oreillers pour vos résolutions de 2027",
@@ -1556,18 +1562,6 @@
       "title": "« Si tout est décidé à Austin ou Shenzhen, imaginez les risques » : ce que prépare l’Europe contre les voitures connectées et autonomes",
       "url": "https://www.numerama.com/vroom/2407819-si-tout-est-decide-a-austin-ou-shenzhen-imaginez-les-risques-ce-que-prepare-leurope-contre-les-voitures-connectees-et-autonomes.html",
       "publishedAt": "2026-12-24T09:21:16+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "SpaceX bride (encore) le réseau Starlink en Ukraine face aux détournements militaires",
-      "url": "https://www.generation-nt.com/actualites/spacex-bride-starlink-drones-ukraine-2086638",
-      "publishedAt": "2026-12-24T09:20:01+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Une « bibliothèque d’or » des maths : après la polémique sur l’hypothèse de Riemann, un chercheur épaulé par Anthropic veut rendre vérifiable tout le savoir connu d’ici un an",
-      "url": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html",
-      "publishedAt": "2026-12-24T09:18:59+00:00"
     },
     {
       "source": "boulet",
