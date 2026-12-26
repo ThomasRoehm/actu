@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:01:04.954683+00:00",
+  "generatedAt": "2026-12-26T09:10:37.764576+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-26T09:01:04.954683+00:00"
+      "lastSuccessAt": "2026-12-26T09:10:37.764576+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "iphon",
+      "title": "Apple fait pleuvoir des oreillers pour vos résolutions de 2027",
+      "url": "https://www.iphon.fr/post/apple-watch-series-12-publicite-bonne-resolutions-2027",
+      "publishedAt": "2026-12-26T09:04:13+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Des clients d'une station E.Leclerc d'Alsace ont perdu plusieurs centaines d'euros avant leur plein à cause d'un lecteur de carte piégé",
+      "url": "https://www.clubic.com/actualite-645787-shimming-carte-bancaire-station-service-leclerc-alsace.html",
+      "publishedAt": "2026-12-26T09:02:00+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Comment passer d’une simple idée IA à une entreprise qui lève des fonds : 6 conseils clés pour les jeunes pousses",
+      "url": "https://www.presse-citron.net/comment-passer-dune-simple-idee-ia-a-une-entreprise-qui-leve-des-fonds-6-conseils-cles-pour-les-jeunes-pousses/",
+      "publishedAt": "2026-12-26T09:00:38+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Critique Ray Gunn : le meilleur film de la fin d’année est sur Netflix",
+      "url": "https://www.journaldugeek.com/critique/critique-ray-gunn-le-film-qui-met-une-pile-a-dune-3-et-avengers-doomsday-et-on-assume/",
+      "publishedAt": "2026-12-26T09:00:03+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "Profitez des meilleures offres NordVPN (jusqu'à -74%) + code promo : MAC4EVERNOEL",
@@ -146,6 +170,12 @@
       "title": "Après deux fessées, du changement à venir aux Lakers ?",
       "url": "https://www.basketusa.com/news/982131/apres-deux-fessees-du-changement-a-venir-aux-lakers/",
       "publishedAt": "2026-12-26T08:51:12+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+      "url": "https://korben.info/ia-idees-fausses-cinq-minutes.html",
+      "publishedAt": "2026-12-26T08:40:03+00:00"
     },
     {
       "source": "mac4ever",
@@ -1538,18 +1568,6 @@
       "title": "Une « bibliothèque d’or » des maths : après la polémique sur l’hypothèse de Riemann, un chercheur épaulé par Anthropic veut rendre vérifiable tout le savoir connu d’ici un an",
       "url": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html",
       "publishedAt": "2026-12-24T09:18:59+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Bye bye les rennes : le Père Noël va-t-il passer à l’électrique ?",
-      "url": "https://www.mac4ever.com/divers/199826-bye-bye-les-rennes-le-pere-noel-va-t-il-passer-a-l-electrique",
-      "publishedAt": "2026-12-24T09:10:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone 20 Pro : Apple est déjà prête à abandonner cette innovation ?",
-      "url": "https://www.iphon.fr/post/iphone-20-pro-abandon-apple-innovation",
-      "publishedAt": "2026-12-24T09:01:10+00:00"
     },
     {
       "source": "boulet",
