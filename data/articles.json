@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:40:48.084254+00:00",
+  "generatedAt": "2026-12-27T15:50:41.336415+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "lastSuccessAt": "2026-12-27T15:30:56.891979+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-27T15:40:48.084254+00:00"
+      "lastSuccessAt": "2026-12-27T15:50:41.336415+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "BYD a trouvé un argument massue pour vous convaincre, Tesla risque de ne pas apprécier",
+      "url": "https://www.clubic.com/actualite-645865-byd-a-trouve-un-argument-massue-pour-vous-convaincre-tesla-risque-de-ne-pas-apprecier.html",
+      "publishedAt": "2026-12-27T15:43:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "La force d’attraction de Cooper Flagg fait le bonheur des Mavs",
+      "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
+      "publishedAt": "2026-12-27T15:36:33+00:00"
+    },
     {
       "source": "clubic",
       "title": "2026, l'année où l'État français a perdu le contrôle de nos données personnelles",
@@ -1268,12 +1280,6 @@
       "title": "Il clone le jeu d’un dev solo en 20 minutes avec l’IA, et se moque de lui devant 12 millions d’abonnés",
       "url": "https://www.journaldugeek.com/2026/12/25/il-clone-le-jeu-dun-dev-solo-en-20-minutes-avec-lia-et-se-moque-de-lui-devant-12-millions-dabonnes/",
       "publishedAt": "2026-12-25T15:56:22+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Deux astronautes de l'ISS ont passé 6 h 20 dehors la veille de Noël sans réussir à débloquer une pince sur la pompe en panne",
-      "url": "https://www.clubic.com/actualite-645772-iss-reparation-refroidissement-pince-coincee-sortie-spatiale-dimanche-27-decembre.html",
-      "publishedAt": "2026-12-25T15:45:00+00:00"
     },
     {
       "source": "boulet",
