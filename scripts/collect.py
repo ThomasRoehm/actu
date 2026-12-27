@@ -2,6 +2,7 @@ import concurrent.futures
 import datetime
 import email.utils
 import html
+import itertools
 import json
 import pathlib
 import re
@@ -123,10 +124,16 @@ def collect_source(source):
 def merge_articles(previous, incoming, source_ids, now, latest_source_ids=()):
     cutoff = now - datetime.timedelta(hours=48)
     merged = {}
-    for item in previous + incoming:
+    for item in itertools.chain(previous, incoming):
+        source = item.get("source")
+        if source not in source_ids:
+            continue
         date = parse_date(item.get("publishedAt"))
+        if not date or date > now or (date < cutoff and source not in latest_source_ids):
+            continue
         url = canonical_url(item.get("url"))
-        if date and date <= now and (date >= cutoff or item.get("source") in latest_source_ids) and url and item.get("source") in source_ids:
+        # À date égale, garder les éventuelles corrections du nouveau flux.
+        if url and (url not in merged or date >= merged[url][0]):
             merged[url] = (date, dict(item, url=url))
     result = []
     seen = set()

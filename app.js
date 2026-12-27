@@ -82,14 +82,12 @@ function relativeTime(date) {
   return `${Math.floor(minutes / 60)} h`;
 }
 
-function renderSources(sources, articles, revision) {
+function renderSources(sources, counts, revision) {
   const dialog = byId('sources-dialog');
   if (!dialog.open) return;
   const key = `${revision}:${state.newsError}`;
   if (renderCache.sources === key) return;
   renderCache.sources = key;
-  const counts = new Map();
-  for (const article of articles) counts.set(article.source, (counts.get(article.source) || 0) + 1);
   const container = byId('sources-list');
   const active = document.activeElement;
   const focusedUrl = container.contains(active) ? active.href : null;
@@ -193,12 +191,6 @@ async function fetchData(path) {
   return response.json();
 }
 
-// Les articles sont déjà triés. Seuls les mangas doivent être intercalés.
-function feedEntries(entries, mangaEntries) {
-  if (!mangaEntries.length) return entries;
-  return entries.concat(mangaEntries).sort((first, second) => (second.date?.getTime() ?? -Infinity) - (first.date?.getTime() ?? -Infinity));
-}
-
 async function loadMangas() {
   if (state.mangaLoading) return;
   state.mangaLoading = true;
@@ -258,7 +250,10 @@ function viewModel(now) {
   const midnight = new Date(now);
   midnight.setHours(24, 0, 0, 0);
   let until = midnight.getTime();
-  const dated = [];
+  const today = new Date(now).toLocaleDateString('fr-FR');
+  const counts = { BD: 0, Sport: 0, Tech: 0 };
+  const groups = { BD: [], Sport: [], Tech: [] };
+  const sourceCounts = new Map();
   for (const article of state.data?.articles || []) {
     const source = sources.get(article.source);
     if (!source) continue;
@@ -269,28 +264,25 @@ function viewModel(now) {
       if (expires <= now) continue;
       until = Math.min(until, expires);
     }
-    dated.push({ article, date: new Date(time), group: source.group });
+    const date = new Date(time);
+    const day = date.toLocaleDateString('fr-FR');
+    groups[source.group].push({ article, date, day });
+    sourceCounts.set(source.id, (sourceCounts.get(source.id) || 0) + 1);
+    if (day === today) counts[source.group]++;
   }
-  dated.sort((a, b) => b.date - a.date);
-  const articles = [];
-  const today = new Date(now).toLocaleDateString('fr-FR');
-  const counts = { BD: 0, Sport: 0, Tech: 0 };
-  const groups = { BD: [], Sport: [], Tech: [] };
-  for (const entry of dated) {
-    const { article, group, date } = entry;
-    articles.push(article);
-    groups[group].push(entry);
-    if (date.toLocaleDateString('fr-FR') === today) counts[group]++;
-  }
-  const mangaEntries = (state.mangas || []).map(manga => {
+  for (const manga of state.mangas || []) {
     const observed = Date.parse(manga.firstSeenAt || manga.lastSuccessAt);
     if (observed > now) until = Math.min(until, observed);
     const displayed = mangaDate(manga);
     const date = displayed?.date || null;
-    if (date?.toLocaleDateString('fr-FR') === today && safeUrl(manga.url)) counts.BD++;
-    return { manga, date, displayed, releaseNote: mangaReleaseNote(manga, today, now) };
-  });
-  return cachedView = { version, revision: (cachedView?.revision || 0) + 1, time: now, until, sources, articles, today, counts, groups, mangaEntries };
+    const day = date?.toLocaleDateString('fr-FR') ?? 'Date inconnue';
+    if (day === today && safeUrl(manga.url)) counts.BD++;
+    groups.BD.push({ manga, date, day, displayed, releaseNote: mangaReleaseNote(manga, today, now) });
+  }
+  for (const entries of Object.values(groups)) {
+    entries.sort((a, b) => (b.date?.getTime() ?? -Infinity) - (a.date?.getTime() ?? -Infinity));
+  }
+  return cachedView = { version, revision: (cachedView?.revision || 0) + 1, time: now, until, sources, sourceCounts, today, counts, groups };
 }
 
 function renderCollectionStatus(now, sources) {
@@ -321,25 +313,24 @@ function render(preservePosition = true) {
   try {
     renderMangas();
     const now = Date.now();
-    const { sources, articles, today, counts, groups, mangaEntries, revision } = viewModel(now);
+    const { sources, sourceCounts, today, counts, groups, revision } = viewModel(now);
     tabs.forEach((button) => {
       const group = button.dataset.group;
       button.querySelector('.tab-count').textContent = counts[group];
       button.setAttribute('aria-label', `${group} : ${counts[group]} publication${counts[group] === 1 ? '' : 's'} aujourd’hui`);
     });
     renderCollectionStatus(now, sources);
-    renderSources(state.data?.sources || [], articles, revision);
+    renderSources(state.data?.sources || [], sourceCounts, revision);
     const feedKey = `${revision}:${state.group}:${!state.data && state.newsError}`;
     if (renderCache.feed === feedKey) return;
     renderCache.feed = feedKey;
-    const entries = feedEntries(groups[state.group], state.group === 'BD' ? mangaEntries : []);
+    const entries = groups[state.group];
     const feed = byId('feed');
     const previous = new Map([...feed.querySelectorAll('.article')].map(row => [row.dataset.key, row]));
     const fragment = document.createDocumentFragment();
     const days = new Map();
     for (const entry of entries) {
-      const date = entry.date;
-      const day = date ? date.toLocaleDateString('fr-FR') : 'Date inconnue';
+      const { date, day } = entry;
       if (!days.has(day)) days.set(day, { date, articles: [] });
       days.get(day).articles.push(entry);
     }

@@ -41,6 +41,14 @@ class CollectionTests(unittest.TestCase):
         result = merge_articles(old, new, {"test"}, now)
         self.assertEqual([entry["title"] for entry in result], ["new", "retained", "duplicate", "boundary"])
 
+    def test_duplicate_keeps_latest_date_and_accepts_title_corrections(self):
+        now = datetime.datetime(2026, 10, 23, 12, tzinfo=datetime.timezone.utc)
+        latest = article(self.source, "Original", "https://example.com/a", now.isoformat())
+        older = dict(latest, publishedAt="2026-10-23T09:00:00Z", url=latest["url"] + "?utm_source=rss")
+        corrected = dict(latest, title="Correction")
+        self.assertEqual(merge_articles([latest], [older], {"test"}, now), [latest])
+        self.assertEqual(merge_articles([latest], [corrected, older], {"test"}, now), [corrected])
+
     def test_forbidden_xml_declarations(self):
         for encoding in ("utf-8", "utf-16"):
             content = '<!DOCTYPE rss [<!ENTITY x "test">]><rss>&x;</rss>'.encode(encoding)
