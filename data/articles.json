@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:10:43.876983+00:00",
+  "generatedAt": "2026-12-28T15:20:41.747156+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T15:10:43.876983+00:00"
+      "lastSuccessAt": "2026-12-28T15:20:41.747156+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "mac4ever",
+      "title": "BYD pourrait vendre en Europe sa Seal 06 GT, annoncée en Chine de 10 à 70 % en 5 minutes",
+      "url": "https://www.mac4ever.com/auto/199857-byd-pourrait-vendre-en-europe-sa-seal-06-gt-annoncee-en-chine-de-10-a-70-en-5-minutes",
+      "publishedAt": "2026-12-28T15:20:00+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Le suspect du piratage du Grand Orient de France, un homme de 22 ans arrêté par la DGSI, sera jugé le 8 janvier à Paris",
+      "url": "https://www.clubic.com/actualite-645988-piratage-grand-orient-de-france-suspect-22-ans-juge-8-janvier.html",
+      "publishedAt": "2026-12-28T15:16:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "BYD offre la conduite assistée en ville gratuite à vie sur 3 millions de voitures",
+      "url": "https://www.numerama.com/vroom/2408901-byd-offre-la-conduite-assistee-en-ville-gratuite-a-vie-sur-3-millions-de-voitures.html",
+      "publishedAt": "2026-12-28T15:15:31+00:00"
+    },
     {
       "source": "iphon",
       "title": "Quelle manette iPhone et iPad acheter ? Notre sélection de 9 gamepads de 50 à 120 €",
@@ -176,6 +194,12 @@
       "title": "Réparation de la rétine : une nouvelle technologie française arrive dans la médecine de l’œil",
       "url": "https://www.presse-citron.net/reparation-de-la-retine-une-nouvelle-technologie-francaise-arrive-dans-la-medecine-de-loeil/",
       "publishedAt": "2026-12-28T14:47:56+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Apple transforme l'AirTag en Daruma porte-bonheur pour le Nouvel An au Japon",
+      "url": "https://korben.info/apple-transforme-lairtag-en-daruma-porte-bonheur-pour-le-nouvel-an-au-japon.html",
+      "publishedAt": "2026-12-28T14:46:13+00:00"
     },
     {
       "source": "mac4ever",
@@ -1682,12 +1706,6 @@
       "title": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
       "url": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
       "publishedAt": "2026-12-26T15:30:00+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Robots maison et jardin : 2026, l'année où ils ont quitté le sol, pas toujours pour le mieux",
-      "url": "https://www.clubic.com/dossier-644656-robots-maison-et-jardin-2026-l-annee-ou-ils-ont-quitte-le-sol-pas-toujours-pour-le-mieux.html",
-      "publishedAt": "2026-12-26T15:17:00+00:00"
     },
     {
       "source": "boulet",
