@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:10:36.709925+00:00",
+  "generatedAt": "2026-12-28T08:20:36.623880+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "lastSuccessAt": "2026-12-28T08:01:02.870719+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     },
     {
       "id": "boulet",
@@ -131,14 +131,26 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T08:10:36.709925+00:00"
+      "lastSuccessAt": "2026-12-28T08:20:36.623880+00:00"
     }
   ],
   "articles": [
     {
+      "source": "jdg",
+      "title": "LEP plein : voici combien il va vraiment vous rapporter le 31 décembre",
+      "url": "https://www.journaldugeek.com/2026/12/28/lep-plein-voici-combien-il-va-vraiment-vous-rapporter-le-31-decembre/",
+      "publishedAt": "2026-12-28T08:09:25+00:00"
+    },
+    {
       "source": "clubic",
       "title": "Top 10 Apple 2026 : une année historique, à condition de ne pas vivre en Europe",
       "url": "https://www.clubic.com/dossier-644884-top-10-apple-2026-une-annee-historique-a-condition-de-ne-pas-vivre-en-europe.html",
+      "publishedAt": "2026-12-28T08:04:00+00:00"
+    },
+    {
+      "source": "mac4ever",
+      "title": "Amendes, Suez, Mistral AI... : les cyberattaques de Noël en France",
+      "url": "https://www.mac4ever.com/securite/199847-amendes-suez-mistral-ai-les-cyberattaques-de-noel-en-france",
       "publishedAt": "2026-12-28T08:04:00+00:00"
     },
     {
@@ -1352,24 +1364,6 @@
       "title": "Distrobox - Toutes les distros Linux dans votre terminal",
       "url": "https://korben.info/distrobox-linux-dans-terminal-linux.html",
       "publishedAt": "2026-12-26T08:25:18+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le Heat encore humilié, Giannis Antetokounmpo réclame davantage de fierté",
-      "url": "https://www.basketusa.com/news/982150/le-heat-encore-humilie-giannis-antetokounmpo-reclame-davantage-de-fierte/",
-      "publishedAt": "2026-12-26T08:20:28+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
-      "url": "https://www.numerama.com/pop-culture/2408405-prevoyez-une-nuit-blanche-la-saison-5-de-la-chronique-des-bridgerton-arrivera-en-un-seul-bloc-sur-netflix-voici-les-premieres-images-et-la-date-de-sortie.html",
-      "publishedAt": "2026-12-26T08:19:46+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Figure fait laver la vaisselle à 400 robots pour les entraîner",
-      "url": "https://www.generation-nt.com/actualites/figure-400-robots-vaisselle-2086597",
-      "publishedAt": "2026-12-26T08:15:01+00:00"
     },
     {
       "source": "boulet",
