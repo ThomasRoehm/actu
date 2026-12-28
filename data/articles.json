@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T09:40:49.105498+00:00",
+  "generatedAt": "2026-12-28T09:50:38.151641+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,34 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T09:40:49.105498+00:00"
+      "lastSuccessAt": "2026-12-28T09:50:38.151641+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Amazon fait baisser le prix de l’Instax Mini 13 à moins de 70 € juste avant les photos du réveillon",
+      "url": "https://www.numerama.com/tech/2408691-amazon-fait-baisser-le-prix-de-linstax-mini-13-a-moins-de-70-e-juste-avant-les-photos-du-reveillon.html",
+      "publishedAt": "2026-12-28T09:47:01+00:00"
+    },
+    {
+      "source": "clubic",
+      "title": "Cryptographie : Google interdit à Gemini de s'attaquer au chiffrement le plus répandu",
+      "url": "https://www.clubic.com/actualite-645874-cryptographie-google-interdit-a-gemini-de-s-attaquer-au-chiffrement-le-plus-repandu.html",
+      "publishedAt": "2026-12-28T09:44:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Pourquoi la série Harry Potter fait intervenir ce personnage aussi tôt ?",
+      "url": "https://www.journaldugeek.com/2026/12/28/pourquoi-voit-on-ce-personnage-des-le-premier-episode-de-la-serie-harry-potter/",
+      "publishedAt": "2026-12-28T09:38:36+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Steve Kerr refuse toujours de sortir Draymond Green du cinq majeur",
+      "url": "https://www.basketusa.com/news/982612/steve-kerr-refuse-toujours-de-sortir-draymond-green-du-cinq-majeur/",
+      "publishedAt": "2026-12-28T09:36:08+00:00"
+    },
     {
       "source": "numerama",
       "title": "« Inutilement difficile » : pourquoi les mathématiques de Claude, l’IA d’Anthropic, exaspèrent jusqu’à des médaillés Fields",
