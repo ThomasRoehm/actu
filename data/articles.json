@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:50:39.549633+00:00",
+  "generatedAt": "2026-12-28T12:01:24.480017+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T11:50:39.549633+00:00"
+      "lastSuccessAt": "2026-12-28T12:01:24.480017+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Anthropic désactive un contrôle caché des PC dans Claude Desktop, découvert par des développeurs",
+      "url": "https://www.clubic.com/actualite-645937-anthropic-desactive-un-controle-cache-des-pc-dans-claude-desktop-decouvert-par-des-developpeurs.html",
+      "publishedAt": "2026-12-28T11:58:00+00:00"
+    },
     {
       "source": "numerama",
       "title": "L’Argentine songe à interdire les véhicules hybrides et électriques « made in China », mais BYD s’en sort mieux que Ford et Tesla",
       "url": "https://www.numerama.com/vroom/2408793-largentine-songe-a-interdire-les-vehicules-hybrides-et-electriques-made-in-china-mais-byd-sen-sort-mieux-que-ford-et-tesla.html",
       "publishedAt": "2026-12-28T11:45:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "PC équipés Snapdragon à la Fnac : jusqu’à -25 % sur une sélection (Lenovo IdeaPad Slim, HP OmniBook...)",
+      "url": "https://www.generation-nt.com/actualites/pc-portable-snapdragon-fnac-hp-omnibook-3-next-gen-ai-16-lenovo-ideapad-slim-3-samsung-galaxy-book4-edge-se-promos-pas-cher-2086681",
+      "publishedAt": "2026-12-28T11:40:01+00:00"
     },
     {
       "source": "macg",
@@ -257,7 +269,7 @@
     },
     {
       "source": "mac4ever",
-      "title": "Noël 2026 : allez-vous revendre vos cadeaux ?",
+      "title": "Noël 2026 : quels sont les cadeaux les plus revendus sur Leboncoin, eBay et Vinted ?",
       "url": "https://www.mac4ever.com/divers/199845-noel-2026-quels-sont-les-cadeaux-les-plus-revendus-sur-leboncoin-ebay-et-vinted",
       "publishedAt": "2026-12-28T10:11:00+00:00"
     },
