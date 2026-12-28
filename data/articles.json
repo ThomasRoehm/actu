@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:50:44.869022+00:00",
+  "generatedAt": "2026-12-28T15:01:09.111206+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-28T14:50:44.869022+00:00"
+      "lastSuccessAt": "2026-12-28T15:01:09.111206+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Red Dead Redemption 3 : un jeu qui pourrait être plus rapide à produire que GTA 6, et un hypothétique calendrier",
+      "url": "https://www.clubic.com/actualite-645958-red-dead-redemption-3-un-jeu-qui-pourrait-etre-plus-rapide-a-produire-que-gta-6-et-un-hypothetique-calendrier.html",
+      "publishedAt": "2026-12-28T14:54:00+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "Le Problème à trois corps saison 2 : tout savoir sur la suite de la série Netflix",
+      "url": "https://www.numerama.com/pop-culture/1658194-le-probleme-a-3-corps-saison-2-tout-ce-que-lon-sait-sur-la-suite-de-la-serie-netflix.html",
+      "publishedAt": "2026-12-28T14:51:31+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Megaspeed est inculpée à Singapour pour le détournement de technologies Nvidia",
+      "url": "https://www.generation-nt.com/actualites/megaspeed-inculpee-singapour-serveurs-nvidia-2086688",
+      "publishedAt": "2026-12-28T14:50:14+00:00"
+    },
     {
       "source": "clubic",
       "title": "Megaspeed risque plus de 320 millions de dollars d'amende à Singapour pour 576 serveurs équipés de puces NVIDIA",
@@ -170,6 +188,12 @@
       "title": "Jamal Murray, l’Orange mécanique",
       "url": "https://www.basketusa.com/news/982636/nouveau-maillot-nuggets-jamal-murray/",
       "publishedAt": "2026-12-28T14:32:25+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Meta tente d'évincer le français Twin de WhatsApp pour imposer son propre assistant",
+      "url": "https://www.generation-nt.com/actualites/meta-eviction-twin-whatsapp-assistant-2086686",
+      "publishedAt": "2026-12-28T14:30:47+00:00"
     },
     {
       "source": "macg",
@@ -1652,18 +1676,6 @@
       "title": "Robots maison et jardin : 2026, l'année où ils ont quitté le sol, pas toujours pour le mieux",
       "url": "https://www.clubic.com/dossier-644656-robots-maison-et-jardin-2026-l-annee-ou-ils-ont-quitte-le-sol-pas-toujours-pour-le-mieux.html",
       "publishedAt": "2026-12-26T15:17:00+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "Avez-vous téléchargé notre app i-nfo.fr ?",
-      "url": "https://www.iphon.fr/post/telechargez-app-i-nfo-fr",
-      "publishedAt": "2026-12-26T15:01:07+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "L’IA empêche-t-elle les élèves de réfléchir ? Même Anthropic commence à s’inquiéter",
-      "url": "https://www.journaldugeek.com/2026/12/26/lia-empeche-t-elle-les-eleves-de-reflechir-meme-anthropic-commence-a-sinquieter/",
-      "publishedAt": "2026-12-26T15:00:36+00:00"
     },
     {
       "source": "boulet",
