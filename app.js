@@ -395,7 +395,20 @@ async function load() {
   }
 }
 
+const toolbar = document.querySelector('.toolbar');
+let lastScroll = scrollY;
+window.addEventListener('scroll', () => {
+  // Ignorer les petits mouvements et le rebond de Safari en bas de page.
+  const bottom = document.documentElement.scrollHeight - innerHeight;
+  const top = Math.max(0, Math.min(scrollY, bottom));
+  if (top > 0 && Math.abs(top - lastScroll) < 6) return;
+  toolbar.classList.toggle('is-hidden', top > toolbar.offsetHeight && top > lastScroll);
+  lastScroll = top;
+}, { passive: true });
+toolbar.addEventListener('focusin', () => toolbar.classList.remove('is-hidden'));
+
 tabs.forEach((button) => button.addEventListener('click', () => {
+  if (state.group !== button.dataset.group) scrollTo({ top: 0, behavior: 'instant' });
   state.group = button.dataset.group;
   tabs.forEach((tab) => { const active = tab === button; tab.classList.toggle('active', active); tab.setAttribute('aria-pressed', String(active)); });
   render(false);

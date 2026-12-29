@@ -50,8 +50,8 @@ Korben utilise le flux complet officiel `https://korben.info/feedfull`, recomman
 - Aucun bouton pour rafraîchir ou synchroniser : l’ancien bouton créait une confusion avec le déclenchement d’une collecte.
 - Aucun compteur de résultats sous le menu.
 - Aucun titre « Mangas · derniers chapitres » ni texte explicatif « Sans limite de date… » dans BD, ni ligne de texte en pied de page. Les messages de chargement et d’erreur restent affichés si nécessaire.
-- À côté du bouton Src, l’âge de la collecte s’affiche en texte seul, avec « 0 min » pendant la première minute.
-- Sur petit écran, le bloc Sources / indicateur peut passer à la ligne pour conserver la lisibilité des filtres.
+- Le temps depuis la collecte figure à côté du titre « Sources », avec « 0 min » pendant la première minute.
+- Le menu flottant se masque en descendant et revient en remontant. Un changement de rubrique ramène en haut de liste.
 - Chaque article s’ouvre sur son site d’origine ; aucun contenu complet n’est stocké.
 - Liste sur mobile et ordinateur : icône, nom du site et heure sur la première ligne ; titre en dessous sur toute la largeur, limité à deux lignes. La même disposition s’applique aux mangas avec leur date.
 

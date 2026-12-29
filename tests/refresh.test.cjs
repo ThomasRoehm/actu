@@ -127,6 +127,17 @@ const root = path.resolve(__dirname, "..");
       await p.locator("#notice").innerText(),
       /Actualisation.*impossible/,
     );
+    assert.equal(await p.locator(".toolbar #updated").count(), 0);
+    for (const width of [320, 1280, 390]) {
+      await p.setViewportSize({ width, height: 844 });
+      await p.evaluate(() => scrollTo(0, 450));
+      await p.waitForFunction(() => document.querySelector(".toolbar").getBoundingClientRect().bottom <= 0);
+      await p.evaluate(() => scrollTo(0, 310));
+      await p.waitForFunction(() => document.querySelector(".toolbar").getBoundingClientRect().top >= 0);
+      assert.ok((await p.locator(".toolbar").boundingBox()).y < 20);
+      await p.evaluate(() => scrollTo(0, 0));
+      await p.waitForFunction(() => scrollY === 0);
+    }
     // Position and keyboard focus survive insertion above the article being read.
     await p.locator(".article").nth(35).focus();
     await p.evaluate(() => {
@@ -293,6 +304,7 @@ const root = path.resolve(__dirname, "..");
       "Expire bientôt",
     );
     await p.locator("#show-sources").click();
+    assert.match(await p.locator("#sources-title + #updated").innerText(), /^\d+ (min|h)$/);
     assert.match(
       await p.locator(".source-row").first().innerText(),
       /1 article/,
