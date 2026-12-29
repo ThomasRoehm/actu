@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:40:38.592133+00:00",
+  "generatedAt": "2026-12-29T07:50:56.206083+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
+      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Claude : Anthropic fait son mea culpa, l’iPhone aussi concerné par la collecte de données",
+      "url": "https://www.macg.co/intelligence-artificielle/2026/12/claude-anthropic-fait-son-mea-culpa-liphone-aussi-concerne-par-la-collecte-de-donnees-313371",
+      "publishedAt": "2026-12-29T07:44:07+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Le Jazz toujours prêt à écouter les offres pour Lauri Markkanen ?",
+      "url": "https://www.basketusa.com/news/982808/le-jazz-toujours-pret-a-ecouter-les-offres-pour-lauri-markkanen/",
+      "publishedAt": "2026-12-29T07:44:02+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Cette équipe de scientifiques vient de découvrir que les roches possèdent une étrange forme de mémoire comparable à celle des êtres vivants",
+      "url": "https://www.presse-citron.net/equipe-scientifiques-decouvrir-roches-possedent-forme-memoire-comparable-celle-etres-vivants/",
+      "publishedAt": "2026-12-29T07:31:20+00:00"
+    },
     {
       "source": "korben",
       "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
@@ -242,6 +260,12 @@
       "title": "Après les voitures, BYD veut révolutionner les camions électriques avec une recharge éclair",
       "url": "https://www.clubic.com/actualite-645967-apres-les-voitures-byd-veut-revolutionner-les-camions-electriques-avec-une-recharge-eclair.html",
       "publishedAt": "2026-12-29T06:01:00+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "Lions – Giants (17-10) : un quart temps seulement",
+      "url": "https://touchdownactu.com/363262/lions-giants-17-10-un-quart-temps-seulement/",
+      "publishedAt": "2026-12-29T05:45:36+00:00"
     },
     {
       "source": "macg",
