@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:40:41.712657+00:00",
+  "generatedAt": "2026-12-29T06:50:37.643251+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T06:40:41.712657+00:00"
+      "lastSuccessAt": "2026-12-29T06:50:37.643251+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Avec un immense Rudy Gobert, les Wolves donnent la leçon aux Nuggets !",
+      "url": "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
+      "publishedAt": "2026-12-29T06:39:39+00:00"
+    },
     {
       "source": "macg",
       "title": "RAM chinoise : le Pentagone lève un obstacle de taille pour Apple",
@@ -1862,18 +1868,6 @@
       "title": "iOS 27.3, Apple TV+, iPhone Duo… voici les 5 articles les plus lus cette semaine sur iPhon.fr",
       "url": "https://www.iphon.fr/post/recapitulatif-top-articles-semaine-52-2026",
       "publishedAt": "2026-12-27T06:59:08+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Stats & Highlights | Une nuit sous le signe de la maladresse",
-      "url": "https://www.basketusa.com/news/982345/stats-highlights-une-nuit-sous-le-signe-de-la-maladresse/",
-      "publishedAt": "2026-12-27T06:48:17+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "À la TV ce soir : 3 films à regarder ce dimanche",
-      "url": "https://www.presse-citron.net/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-151/",
-      "publishedAt": "2026-12-27T06:45:17+00:00"
     },
     {
       "source": "boulet",
