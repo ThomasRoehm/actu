@@ -127,6 +127,18 @@ const root = path.resolve(__dirname, "..");
       await p.locator("#notice").innerText(),
       /Actualisation.*impossible/,
     );
+    // À largeur égale, seule la fenêtre courte passe en mode compact.
+    for (const height of [900, 678, 560, 900]) {
+      await p.setViewportSize({ width: 466, height });
+      const compact = height < 900;
+      const list = await p.locator(".article-list").first().boundingBox();
+      assert.equal(list.width, compact ? 466 : 442);
+      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), 466);
+      const row = p.locator(".article").first();
+      assert.ok((await row.boundingBox()).height >= 44);
+      assert.equal(await row.evaluate(e => getComputedStyle(e).paddingTop), compact ? "5px" : "8px");
+      assert.equal(await row.locator(".article-title").evaluate(e => getComputedStyle(e).fontSize), "12px");
+    }
     assert.equal(await p.locator(".toolbar #updated").count(), 0);
     for (const width of [320, 1280, 390]) {
       await p.setViewportSize({ width, height: 844 });
@@ -296,8 +308,8 @@ const root = path.resolve(__dirname, "..");
         },
       ],
     };
-    await pageClock(boundary);
     await p.locator('[data-group="Tech"]').click();
+    await pageClock(boundary);
     await p.evaluate(() => load());
     assert.equal(
       await p.locator(".article-title").innerText(),
