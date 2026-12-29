@@ -157,7 +157,13 @@ function articleLink(entry, sources, previous) {
   rowSignatures.set(link, signature);
   link.href = safeUrl(article.url) || safeUrl(article.pageUrl);
   link.target = '_blank';
-  link.rel = 'noopener noreferrer';
+  // Seuls les chapitres MangaKatana peuvent recevoir l’origine d’Actu.
+  if (manga && link.origin === 'https://mangakatana.com' && /^\/manga\/[^/]+\/c\d+(?:\.\d+)*[a-z]?$/.test(link.pathname)) {
+    link.rel = 'noopener';
+    link.referrerPolicy = 'strict-origin';
+  } else {
+    link.rel = 'noopener noreferrer';
+  }
   const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
   const time = element(manga ? 'span' : 'time', 'article-time', manga ? (displayed ? displayed.date.toLocaleDateString('fr-FR') : 'Date inconnue') : clockFormat.format(entry.date));
   if (!manga) time.dateTime = article.publishedAt;
