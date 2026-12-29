@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:20:40.860422+00:00",
+  "generatedAt": "2026-12-29T15:30:52.053120+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T15:20:40.860422+00:00"
+      "lastSuccessAt": "2026-12-29T15:30:52.053120+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+      "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+      "publishedAt": "2026-12-29T15:29:01+00:00"
+    },
     {
       "source": "clubic",
       "title": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
@@ -146,6 +152,12 @@
       "title": "Apple pourrait être la première société de l’histoire à dépasser cette limite",
       "url": "https://www.iphon.fr/post/apple-record-bourse-6-billions-dollars",
       "publishedAt": "2026-12-29T15:06:20+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Le site de torrents EZTV a fait le jeu d'un malware pour Windows",
+      "url": "https://www.generation-nt.com/actualites/piratage-eztv-torrents-malware-windows-2086722",
+      "publishedAt": "2026-12-29T15:05:01+00:00"
     },
     {
       "source": "mac4ever",
@@ -200,6 +212,12 @@
       "title": "Pour le futur de Star Wars, Dave Filoni recycle la recette de la trilogie originale avec le duel Empire contre rebelles",
       "url": "https://www.numerama.com/pop-culture/2409681-pour-le-futur-de-star-wars-dave-filoni-recycle-la-recette-de-la-trilogie-originale-avec-le-duel-empire-contre-rebelles.html",
       "publishedAt": "2026-12-29T14:27:27+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Pascal Siakam bientôt transféré ?",
+      "url": "https://www.basketusa.com/news/982960/pascal-siakam-bientot-transfere/",
+      "publishedAt": "2026-12-29T14:24:45+00:00"
     },
     {
       "source": "clubic",
@@ -2216,12 +2234,6 @@
       "title": "La force d’attraction de Cooper Flagg fait le bonheur des Mavs",
       "url": "https://www.basketusa.com/news/982403/super-passeur-cooper-flagg-change-de-dimension/",
       "publishedAt": "2026-12-27T15:36:33+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Cette pub choc fait réciter à des parents de vraies réponses de chatbots adressées à des mineurs",
-      "url": "https://www.generation-nt.com/actualites/pub-choc-parents-reponses-chatbots-mineurs-2086513",
-      "publishedAt": "2026-12-27T15:30:01+00:00"
     },
     {
       "source": "boulet",
