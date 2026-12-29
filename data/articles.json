@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:10:41.683918+00:00",
+  "generatedAt": "2026-12-29T13:20:58.377788+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T13:10:41.683918+00:00"
+      "lastSuccessAt": "2026-12-29T13:20:58.377788+00:00"
     }
   ],
   "articles": [
@@ -148,10 +148,22 @@
       "publishedAt": "2026-12-29T13:05:47+00:00"
     },
     {
+      "source": "presse",
+      "title": "Vous utilisez Gmail avec une adresse Orange, Free ou SFR ? C’est bientôt fini…",
+      "url": "https://www.presse-citron.net/vous-utilisez-gmail-avec-une-adresse-orange-free-ou-sfr-cest-bientot-fini/",
+      "publishedAt": "2026-12-29T13:02:10+00:00"
+    },
+    {
       "source": "macg",
       "title": "Au fait, comment va MacGeneration ?",
       "url": "https://www.macg.co/macgeneration/2026/12/au-fait-comment-va-macgeneration-313351",
       "publishedAt": "2026-12-29T13:00:28+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Linux man-pages - Le mainteneur s'arrête, faute de sous",
+      "url": "https://korben.info/linux-man-pages-financement.html",
+      "publishedAt": "2026-12-29T13:00:27+00:00"
     },
     {
       "source": "numerama",
