@@ -70,8 +70,12 @@ dialog::backdrop{background:#131b2d66;overflow:hidden;overscroll-behavior:contai
   .toolbar{margin-bottom:6px}
   .day-section{margin-bottom:12px}
   .day-heading{margin-bottom:6px}
-  .article-list{margin-inline:-12px;border-inline:0;border-radius:0}
-  .article{padding:5px 10px}
+  .article-list{margin-inline:-12px;border:0;border-radius:0}
+  .article{position:relative;padding:5px 10px;border-bottom:0}
+  .article:not(:last-child)::after{content:"";position:absolute;inset-inline:10px;bottom:0;height:1px;background:var(--border);pointer-events:none}
+  @media (min-resolution:2dppx) and (prefers-contrast:no-preference){
+    .article::after{transform:scaleY(.5);transform-origin:bottom}
+  }
   .article-metadata{margin-bottom:1px;grid-template-columns:18px minmax(0,max-content) auto;justify-content:start;gap:6px}
   .article-time::before{content:"·";margin-right:6px}
 }
