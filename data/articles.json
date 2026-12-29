@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:30:53.915696+00:00",
+  "generatedAt": "2026-12-29T08:40:42.175402+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T08:30:53.915696+00:00"
+      "lastSuccessAt": "2026-12-29T08:40:42.175402+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "La série Harry Potter est-elle un succès ? Les chiffres sont tombés et ils font peur",
+      "url": "https://www.journaldugeek.com/2026/12/29/la-serie-harry-potter-est-elle-un-succes-les-chiffres-sont-tombes-et-ils-font-peur/",
+      "publishedAt": "2026-12-29T08:30:04+00:00"
+    },
+    {
+      "source": "presse",
+      "title": "Le Doliprane « made in France » arrive bientôt, allez-vous payer votre boîte plus cher ?",
+      "url": "https://www.presse-citron.net/le-doliprane-made-in-france-arrive-bientot-allez-vous-payer-votre-boite-plus-cher/",
+      "publishedAt": "2026-12-29T08:27:39+00:00"
+    },
     {
       "source": "numerama",
       "title": "GTA 6 : trop sombre sur les bords, le jeu de Rockstar pourrait avoir une option pour atténuer l’un des effets visuels les plus critiqués",
       "url": "https://www.numerama.com/pop-culture/2409263-gta-6-trop-sombre-sur-les-bords-le-jeu-de-rockstar-pourrait-avoir-une-option-pour-attenuer-lun-des-effets-visuels-les-plus-critiques.html",
       "publishedAt": "2026-12-29T08:26:29+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
+      "url": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html",
+      "publishedAt": "2026-12-29T08:23:05+00:00"
     },
     {
       "source": "basketusa",
@@ -152,6 +170,12 @@
       "title": "Fin de saison pour Malik Willis : les 9 infos NFL du 29 décembre",
       "url": "https://touchdownactu.com/363245/fin-de-saison-pour-malik-willis-les-9-infos-nfl-du-29-decembre/",
       "publishedAt": "2026-12-29T08:06:42+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "J'ai testé Tinydroid, le Wine des applis Android",
+      "url": "https://korben.info/tinydroid-applis-android-50-mo.html",
+      "publishedAt": "2026-12-29T08:04:52+00:00"
     },
     {
       "source": "numerama",
@@ -197,7 +221,7 @@
     },
     {
       "source": "korben",
-      "title": "Unreal Tournament 99 revient dans un onglet Chrome",
+      "title": "Unreal Tournament 99 revient dans le navigateur",
       "url": "https://korben.info/remake-unreal-tournament-99.html",
       "publishedAt": "2026-12-29T07:43:16+00:00"
     },
