@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:30:51.393733+00:00",
+  "generatedAt": "2026-12-29T16:40:41.914579+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T16:30:51.393733+00:00"
+      "lastSuccessAt": "2026-12-29T16:40:41.914579+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Au CES 2027, Samsung a trouvé comment agrandir votre frigo sans pousser les murs",
+      "url": "https://www.journaldugeek.com/2026/12/29/au-ces-2027-samsung-a-trouve-comment-agrandir-votre-frigo-sans-pousser-les-murs/",
+      "publishedAt": "2026-12-29T16:30:18+00:00"
+    },
     {
       "source": "clubic",
       "title": "Canal+ prévient ses abonnés que leurs adresses et numéros de téléphone ont pu fuiter après une cyberattaque contre une filiale de La Poste",
@@ -2288,18 +2294,6 @@
       "title": "iPhone et iPad : les promos App Store apps et jeux à ne pas manquer ce week-end",
       "url": "https://www.iphon.fr/post/apps-gratuites-iphone-ipad-ios",
       "publishedAt": "2026-12-27T16:59:07+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
-      "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
-      "publishedAt": "2026-12-27T16:35:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
-      "url": "https://korben.info/caviar-caviardage-pdf-mac.html",
-      "publishedAt": "2026-12-27T16:34:26+00:00"
     },
     {
       "source": "boulet",
