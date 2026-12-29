@@ -127,6 +127,15 @@ const root = path.resolve(__dirname, "..");
       await p.locator("#notice").innerText(),
       /Actualisation.*impossible/,
     );
+    for (const colorScheme of ["dark", "light"]) {
+      await p.emulateMedia({ colorScheme });
+      const backgrounds = await p.evaluate(() =>
+        ["body", ".article-list", "#sources-dialog"].map(selector =>
+          getComputedStyle(document.querySelector(selector)).backgroundColor));
+      assert.deepEqual(backgrounds, colorScheme === "dark"
+        ? Array(3).fill("rgb(0, 0, 0)")
+        : ["rgb(244, 245, 248)", "rgb(255, 255, 255)", "rgb(255, 255, 255)"]);
+    }
     // À largeur égale, seule la fenêtre courte passe en mode compact.
     for (const height of [900, 678, 560, 900]) {
       await p.setViewportSize({ width: 466, height });
