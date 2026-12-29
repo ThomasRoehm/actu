@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:50:56.206083+00:00",
+  "generatedAt": "2026-12-29T08:01:01.170588+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "mac4ever",
@@ -86,7 +86,7 @@
       "language": "fr",
       "icon": "icons/mac4ever.png",
       "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "lastSuccessAt": "2026-12-29T07:40:38.592133+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-29T07:50:56.206083+00:00"
+      "lastSuccessAt": "2026-12-29T08:01:01.170588+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Grâce à 20 ans d'images de Hubble, des astronomes ont détecté un noyau rocheux sous la glace de la planète naine Hauméa",
+      "url": "https://www.clubic.com/actualite-646018-haumea-planete-naine-noyau-rocheux-glace-hubble.html",
+      "publishedAt": "2026-12-29T08:00:00+00:00"
+    },
     {
       "source": "macg",
       "title": "Claude : Anthropic fait son mea culpa, l’iPhone aussi concerné par la collecte de données",
@@ -148,10 +154,28 @@
       "publishedAt": "2026-12-29T07:44:02+00:00"
     },
     {
+      "source": "korben",
+      "title": "Unreal Tournament 99 revient dans un onglet Chrome",
+      "url": "https://korben.info/remake-unreal-tournament-99.html",
+      "publishedAt": "2026-12-29T07:43:16+00:00"
+    },
+    {
+      "source": "korben",
+      "title": "Qu'est-ce que je fais en ce moment ?",
+      "url": "https://korben.info/now/",
+      "publishedAt": "2026-12-29T07:38:27+00:00"
+    },
+    {
       "source": "presse",
       "title": "Cette équipe de scientifiques vient de découvrir que les roches possèdent une étrange forme de mémoire comparable à celle des êtres vivants",
       "url": "https://www.presse-citron.net/equipe-scientifiques-decouvrir-roches-possedent-forme-memoire-comparable-celle-etres-vivants/",
       "publishedAt": "2026-12-29T07:31:20+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Puces IA : Donald Trump laisse passer la loi anti-Chine sans la signer",
+      "url": "https://www.generation-nt.com/actualites/trump-loi-puces-ia-chine-2086708",
+      "publishedAt": "2026-12-29T07:31:13+00:00"
     },
     {
       "source": "korben",
@@ -1892,24 +1916,6 @@
       "title": "Anyway - Vos MP3 et vos FLAC sur une vraie Game Boy",
       "url": "https://korben.info/game-boy-lecteur-mp3-flac.html",
       "publishedAt": "2026-12-27T08:05:09+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "GNT : le top des actualités de la semaine qu'il ne fallait pas manquer",
-      "url": "https://www.generation-nt.com/actualites/gnt-top-2086667",
-      "publishedAt": "2026-12-27T08:00:01+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "OpenAI remet en service l'IA expérimentale dont les 17 agents s'étaient mariés dans un jeu vidéo",
-      "url": "https://www.clubic.com/actualite-645826-openai-reactive-eim-1-mariage-virtuel-17-agents-ia.html",
-      "publishedAt": "2026-12-27T08:00:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Essai BMW i3 sur 3000 Km : la meilleure voiture électrique de 2026 ?",
-      "url": "https://www.mac4ever.com/auto/199836-essai-bmw-i3-sur-3000-km-la-meilleure-voiture-electrique-de-2026",
-      "publishedAt": "2026-12-27T07:57:27+00:00"
     },
     {
       "source": "boulet",
