@@ -165,7 +165,7 @@ function articleLink(entry, sources, previous) {
     link.rel = 'noopener noreferrer';
   }
   const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
-  const time = element(manga ? 'span' : 'time', 'article-time', manga ? (displayed ? displayed.date.toLocaleDateString('fr-FR') : 'Date inconnue') : clockFormat.format(entry.date));
+  const time = element(manga ? 'span' : 'time', 'article-time', state.group === 'BD' ? entry.day : clockFormat.format(entry.date));
   if (!manga) time.dateTime = article.publishedAt;
   if (displayed?.observed) time.title = `Date annoncée par ${source.name} : ${manga.publishedDate}. Chapitre déjà disponible lors de la collecte.`;
   link.title = manga ? (manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;
@@ -334,31 +334,37 @@ function render(preservePosition = true) {
     const feed = byId('feed');
     const previous = new Map([...feed.querySelectorAll('.article')].map(row => [row.dataset.key, row]));
     const fragment = document.createDocumentFragment();
-    const days = new Map();
-    for (const entry of entries) {
-      const { date, day } = entry;
-      if (!days.has(day)) days.set(day, { date, articles: [] });
-      days.get(day).articles.push(entry);
-    }
-    const yesterdayDate = new Date(now);
-    yesterdayDate.setDate(yesterdayDate.getDate() - 1);
-    const yesterday = yesterdayDate.toLocaleDateString('fr-FR');
-    for (const [day, collection] of days) {
-      const section = document.createElement('section');
-      section.className = 'day-section';
-      if (day === today || day === yesterday) {
-        section.setAttribute('aria-label', day === today ? 'Aujourd’hui' : 'Hier');
-      } else {
-        const title = collection.date ? dateFormat.format(collection.date) : 'Date inconnue';
-        const heading = element('h2', 'day-heading', title);
-        heading.append(element('span', '', ` / ${collection.articles.length}`));
-        section.append(heading);
+    const articleList = items => {
+      const list = element('div', 'article-list');
+      for (const entry of items) list.append(articleLink(entry, sources, previous));
+      return list;
+    };
+    if (state.group === 'BD') {
+      if (entries.length) fragment.append(articleList(entries));
+    } else {
+      const days = new Map();
+      for (const entry of entries) {
+        const { date, day } = entry;
+        if (!days.has(day)) days.set(day, { date, articles: [] });
+        days.get(day).articles.push(entry);
       }
-      const list = document.createElement('div');
-      list.className = 'article-list';
-      for (const entry of collection.articles) list.append(articleLink(entry, sources, previous));
-      section.append(list);
-      fragment.append(section);
+      const yesterdayDate = new Date(now);
+      yesterdayDate.setDate(yesterdayDate.getDate() - 1);
+      const yesterday = yesterdayDate.toLocaleDateString('fr-FR');
+      for (const [day, collection] of days) {
+        const section = document.createElement('section');
+        section.className = 'day-section';
+        if (day === today || day === yesterday) {
+          section.setAttribute('aria-label', day === today ? 'Aujourd’hui' : 'Hier');
+        } else {
+          const title = collection.date ? dateFormat.format(collection.date) : 'Date inconnue';
+          const heading = element('h2', 'day-heading', title);
+          heading.append(element('span', '', ` / ${collection.articles.length}`));
+          section.append(heading);
+        }
+        section.append(articleList(collection.articles));
+        fragment.append(section);
+      }
     }
     if (!entries.length) {
       if (state.data) {

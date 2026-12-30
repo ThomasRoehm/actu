@@ -229,7 +229,9 @@ const root = path.resolve(__dirname, "..");
     await p.evaluate(() => scrollTo(0, 0));
     data = {
       ...data,
+      sources: [...data.sources, { id: "boulet", name: "Bouletcorp", group: "BD", url: "https://example.com/bd", ok: true }],
       articles: [
+        { source: "boulet", title: "BD ancienne", url: "https://example.com/strip", publishedAt: "2026-10-10T12:00:00Z" },
         {
           source,
           title: "Encore une nouveauté",
@@ -242,6 +244,10 @@ const root = path.resolve(__dirname, "..");
     await p.evaluate(() => load());
     assert.equal(await p.evaluate(() => scrollY), 0);
     await p.locator('[data-group="BD"]').click();
+    assert.equal(await p.locator("#feed .article-list").count(), 1);
+    assert.equal(await p.locator("#feed .day-section, #feed .day-heading").count(), 0);
+    assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
+      ["12/11/2026", "10/10/2026", "Date inconnue"]);
     const datedManga = p.getByRole("link", { name: /Isekai Walking/ });
     const undatedManga = p.getByRole("link", { name: /Teto X Egen/ });
     for (const [link, description] of [
