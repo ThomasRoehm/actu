@@ -21,7 +21,7 @@ class MangaTests(unittest.TestCase):
         previous = {"chapter": "Chapter 12: Test", "publishedDate": "2026-10-19",
                     "pageUrl": "https://example.com/previous", "checkedAt": self.now.isoformat()}
         def response(number):
-            detail = {"hid": "abc", "url": "/title/abc-example", "hasChapters": True, "latestChapter": number}
+            detail = {"title": "Titre Comix", "hid": "abc", "url": "/title/abc-example", "hasChapters": True, "latestChapter": number}
             data = {"queries": {"other": {"latestChapter": 99}, '["manga","detail","abc"]': detail}}
             return b'<script type="application/json" id="initial-data">' + json.dumps(data).encode() + b'</script>'
 
@@ -38,10 +38,17 @@ class MangaTests(unittest.TestCase):
         self.assertEqual(fresh["chapter"], "Chapter 12.5")
         self.assertIsNone(fresh["publishedDate"])
         self.assertEqual(fresh["firstSeenAt"], later.isoformat())
-        for invalid in [response(11), b"<html></html>", response(15).replace(b"abc", b"xyz")]:
+        fetch.return_value = response(11)
+        corrected = collect_manga(manga, fresh, later + datetime.timedelta(hours=1))
+        self.assertEqual(corrected["chapter"], "Chapter 11")
+        self.assertNotIn("firstSeenAt", corrected)
+        self.assertEqual(saved["chapter"], "Chapter 12")
+        self.assertEqual(saved["title"], "Titre Comix")
+        for invalid in [response(0), b"<html></html>", response(15).replace(b"abc", b"xyz")]:
             fetch.return_value = invalid
             failed = collect_manga(manga, fresh, later + datetime.timedelta(hours=1))
             self.assertFalse(failed["ok"])
+            self.assertEqual(failed["title"], "Titre Comix")
             self.assertEqual(failed["chapter"], fresh["chapter"])
             self.assertEqual(failed["lastSuccessAt"], fresh["lastSuccessAt"])
 

@@ -73,6 +73,29 @@ def recently_checked(manga, previous, now):
     return checked is not None and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30)
 
 
+def comix_result(item, previous, now, detail):
+    page = item["pageUrl"]
+    hid = page.rsplit("/", 1)[-1].split("-", 1)[0]
+    number = str(detail["latestChapter"])
+    title = detail["title"]
+    if (detail["hid"] != hid or detail["url"] != urlsplit(page).path or not detail["hasChapters"]
+            or not isinstance(title, str) or not title.strip()
+            or not re.fullmatch(r"\d+(?:\.\d+)?", number) or Decimal(number) <= 0):
+        raise ValueError("Fiche Comix non reconnue")
+    old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
+    stamp = now.isoformat()
+    result = dict(item, url=page, ok=True, checkedAt=stamp, lastSuccessAt=stamp)
+    result.update(title=title.strip(), chapter="Chapter " + number, publishedDate=None)
+    if old and Decimal(number) == Decimal(old[1]):
+        for key in ("firstSeenAt", "publishedDate", "sameDayCount"):
+            if key in previous:
+                result[key] = previous[key]
+    elif not old or Decimal(number) > Decimal(old[1]):
+        result["firstSeenAt"] = stamp
+    # Une renumérotation à la baisse ne constitue pas une sortie du jour.
+    return result
+
+
 def collect_comix(item, previous, now):
     # La fiche contient aussi des recommandations. Ne lire que la série demandée.
     page = item["pageUrl"]
@@ -87,23 +110,9 @@ def collect_comix(item, previous, now):
             raise ValueError("Fiche Comix indisponible")
         key = json.dumps(["manga", "detail", hid], separators=(",", ":"))
         detail = json.loads(script[1], parse_float=Decimal)["queries"][key]
-        number = str(detail["latestChapter"])
-        if (detail["hid"] != hid or detail["url"] != urlsplit(page).path or not detail["hasChapters"]
-                or not re.fullmatch(r"\d+(?:\.\d+)?", number)):
-            raise ValueError("Chapitre Comix non reconnu")
-        old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
-        if old and Decimal(number) < Decimal(old[1]):
-            raise ValueError("Chapitre Comix antérieur au dernier chapitre connu")
-        same = old and Decimal(number) == Decimal(old[1])
-        result = dict(previous if same else {}, **item, url=page, ok=True,
-                      checkedAt=stamp, lastSuccessAt=stamp)
-        result.pop("error", None)
-        result.pop("httpStatus", None)
-        if not same:
-            result.update(chapter="Chapter " + number, publishedDate=None, firstSeenAt=stamp)
-        return result
+        return comix_result(item, previous, now, detail)
     except Exception as error:
-        return dict(previous, **item, url=page, ok=False, checkedAt=stamp,
+        return dict({**item, **previous}, url=page, ok=False, checkedAt=stamp,
                     httpStatus=getattr(error, "code", None), error=str(error)[:180])
 
 
@@ -111,7 +120,7 @@ def collect_manga(manga, previous, now, otl_dates=None):
     item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga["pageUrl"], "source": manga["source"]}
     if item["source"] == "comix":
         if recently_checked(manga, previous, now):
-            return dict(previous, **item)
+            return dict(item, **previous)
         return collect_comix(item, previous, now)
     if item["source"] != "otl":
         raise ValueError("Source de manga inconnue")
@@ -165,7 +174,7 @@ def main():
         previous_item = saved.get(manga["slug"], {})
         requested = not recently_checked(manga, previous_item, now)
         if manga["source"] == "comix" and requested and blocked:
-            item = dict(previous_item, **manga, ok=False, checkedAt=now.isoformat(),
+            item = dict({**manga, **previous_item}, ok=False, checkedAt=now.isoformat(),
                         error="Vérification suspendue après un refus de Comix")
             requested = False
         else:

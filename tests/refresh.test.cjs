@@ -55,7 +55,7 @@ const root = path.resolve(__dirname, "..");
               {
                 source: "comix", title: "Test Comix", chapter: "Chapter 43",
                 pageUrl: "https://comix.ws/title/abc-example",
-                url: "https://comix.ws/title/abc-example", ok: true,
+                url: "https://comix.ws/title/abc-example", ok: false,
                 firstSeenAt: "2026-11-11T12:00:00Z", publishedDate: null,
               },
               {
@@ -254,10 +254,11 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await p.locator("#feed .article-list").count(), 1);
     assert.equal(await p.locator("#feed .day-section, #feed .day-heading").count(), 0);
     assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
-      ["12/11/2026", "Détecté le 11/11/2026", "10/10/2026", "Date inconnue"]);
+      ["12/11/2026", "11/11/2026", "10/10/2026", "Date inconnue"]);
     const comix = p.getByRole("link", { name: /Test Comix/ });
     assert.equal(await comix.getAttribute("href"), "https://comix.ws/title/abc-example");
     assert.equal(await comix.locator(".article-source").innerText(), "Comix");
+    assert.equal(await comix.locator(".article-title").innerText(), "Chapter 43 — Test Comix");
     const datedManga = p.getByRole("link", { name: /Isekai Walking/ });
     const undatedManga = p.getByRole("link", { name: /Teto X Egen/ });
     for (const [link, description] of [

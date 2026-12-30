@@ -31,7 +31,7 @@ function mangaDate(manga) {
   const value = manga.publishedDate;
   if (manga.source === 'comix' && !value && manga.chapter && manga.firstSeenAt) {
     const date = new Date(manga.firstSeenAt);
-    if (date.getTime() <= Date.now()) return { date, detected: true };
+    if (date.getTime() <= Date.now()) return { date };
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return null;
   const date = new Date(`${value}T12:00:00`);
@@ -167,15 +167,18 @@ function articleLink(entry, sources, previous) {
   }
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
   const time = element(manga ? 'span' : 'time', 'article-time', state.group === 'BD' ? entry.day : clockFormat.format(entry.date));
-  if (displayed?.detected) time.textContent = 'Détecté le ' + entry.day;
   if (!manga) time.dateTime = article.publishedAt;
   if (displayed?.observed) time.title = `Date annoncée par ${source.name} : ${manga.publishedDate}. Chapitre déjà disponible lors de la collecte.`;
   link.title = manga ? (manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;
   const metadata = element('div', 'article-metadata');
-  metadata.append(icon(source), element('span', 'article-source', label), time);
-  const title = manga ? `${manga.title} — ${manga.chapter || 'Chapitre indisponible'}` : article.title;
+  metadata.append(icon(source), element('span', 'article-source', source.name), time);
+  let title = article.title;
+  if (manga) {
+    title = manga.source === 'comix' && manga.chapter
+      ? `${manga.chapter} — ${manga.title}`
+      : `${manga.title} — ${manga.chapter || 'Chapitre indisponible'}`;
+  }
   const titleNode = element('span', 'article-title', title);
   link.append(metadata);
   if (entry.releaseNote) {
