@@ -261,18 +261,18 @@ const root = path.resolve(__dirname, "..");
       assert.ok((await link.getAttribute("title")).startsWith(description));
     }
     assert.equal(await undatedManga.getAttribute("rel"), "noopener noreferrer");
-    assert.equal(await datedManga.getAttribute("rel"), "noopener");
-    assert.equal(await datedManga.getAttribute("referrerpolicy"), "strict-origin");
-    const chapter = "https://mangakatana.com/manga/isekai-walking.26776/c42";
-    assert.equal(await datedManga.getAttribute("href"), chapter);
+    assert.equal(await datedManga.getAttribute("rel"), "noopener noreferrer");
+    const series = "https://mangakatana.com/manga/isekai-walking.26776";
+    assert.equal(await datedManga.getAttribute("href"), series);
+    assert.match(await datedManga.innerText(), /Chapitre de test/);
     // Intercepter le nouvel onglet sans contacter le site externe.
     await p.context().route("https://mangakatana.com/**", route =>
       route.fulfill({ contentType: "text/html", body: "<title>Test</title>" }));
     const [popup] = await Promise.all([p.waitForEvent("popup"), datedManga.click()]);
     await popup.waitForLoadState();
-    assert.equal(popup.url(), chapter);
+    assert.equal(popup.url(), series);
     assert.equal(await popup.evaluate(() => window.opener === null), true);
-    assert.equal(await popup.evaluate(() => document.referrer), "http://actu.test/");
+    assert.equal(await popup.evaluate(() => document.referrer), "");
     await popup.close();
     assert.equal(await undatedManga.getAttribute("href"), "https://otl.moe/read/teto-x-egen/31");
     assert.equal(await p.locator(".manga-article").count(), 2);

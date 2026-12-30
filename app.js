@@ -155,15 +155,15 @@ function articleLink(entry, sources, previous) {
   const link = element('a', manga ? 'article manga-article' : 'article');
   link.dataset.key = key;
   rowSignatures.set(link, signature);
-  link.href = safeUrl(article.url) || safeUrl(article.pageUrl);
-  link.target = '_blank';
-  // Seuls les chapitres MangaKatana peuvent recevoir l’origine d’Actu.
-  if (manga && link.origin === 'https://mangakatana.com' && /^\/manga\/[^/]+\/c\d+(?:\.\d+)*[a-z]?$/.test(link.pathname)) {
-    link.rel = 'noopener';
-    link.referrerPolicy = 'strict-origin';
+  const url = safeUrl(article.url);
+  if (manga && source.id === 'mangakatana') {
+    // Les anciennes données peuvent ne contenir que le lien du chapitre.
+    link.href = safeUrl(manga.pageUrl) || url.replace(/^(https:\/\/mangakatana\.com\/manga\/[^/]+)\/c\d.*$/, '$1');
   } else {
-    link.rel = 'noopener noreferrer';
+    link.href = url || safeUrl(article.pageUrl);
   }
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
   const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
   const time = element(manga ? 'span' : 'time', 'article-time', state.group === 'BD' ? entry.day : clockFormat.format(entry.date));
   if (!manga) time.dateTime = article.publishedAt;
