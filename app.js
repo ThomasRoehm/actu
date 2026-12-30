@@ -5,7 +5,6 @@ const rowSignatures = new WeakMap();
 const versions = { news: 0, mangas: 0 };
 const tabs = [...document.querySelectorAll('[data-group]')];
 const mangaSources = new Map([
-  ['mangakatana', { id: 'mangakatana', name: 'MangaKatana' }],
   ['comix', { id: 'comix', name: 'Comix' }],
   ['otl', { id: 'otl', name: 'OTL' }],
 ]);
@@ -151,7 +150,7 @@ function element(tag, className, text) {
 function articleLink(entry, sources, previous) {
   const manga = entry.manga;
   const article = manga || entry.article;
-  const source = manga ? (mangaSources.get(manga.source) || mangaSources.get('mangakatana')) : sources.get(article.source);
+  const source = manga ? (mangaSources.get(manga.source) || mangaSources.get('comix')) : sources.get(article.source);
   const key = safeUrl(manga ? article.pageUrl || article.url : article.url);
   const displayed = entry.displayed;
   const signature = JSON.stringify([article, source.id, source.name, source.icon, displayed, entry.releaseNote]);
@@ -161,10 +160,7 @@ function articleLink(entry, sources, previous) {
   link.dataset.key = key;
   rowSignatures.set(link, signature);
   const url = safeUrl(article.url);
-  if (manga && source.id === 'mangakatana') {
-    // Les anciennes données peuvent ne contenir que le lien du chapitre.
-    link.href = safeUrl(manga.pageUrl) || url.replace(/^(https:\/\/mangakatana\.com\/manga\/[^/]+)\/c\d.*$/, '$1');
-  } else if (manga && source.id === 'comix') {
+  if (manga && source.id === 'comix') {
     link.href = safeUrl(manga.pageUrl) || url;
   } else {
     link.href = url || safeUrl(article.pageUrl);

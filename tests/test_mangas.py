@@ -1,14 +1,17 @@
 import json
 import datetime
 import unittest
+import tempfile
+from pathlib import Path
+from urllib.error import HTTPError
 from unittest.mock import patch
 
 from scripts.collect import merge_articles
-from scripts.mangas import chapter_list, collect_comix_backup, collect_manga, otl_publication_dates, recently_checked
+from scripts.mangas import main, chapter_list, collect_manga, otl_publication_dates, recently_checked
 
 
 class MangaTests(unittest.TestCase):
-    manga = {"slug": "example.123", "title": "Example"}
+    manga = {"slug": "example.123", "title": "Example", "source": "otl", "pageUrl": "https://otl.moe/series/example/"}
     now = datetime.datetime(2026, 10, 24, tzinfo=datetime.timezone.utc)
 
     @patch("scripts.mangas.fetch")
@@ -16,7 +19,7 @@ class MangaTests(unittest.TestCase):
         page = "https://comix.ws/title/abc-example"
         manga = dict(self.manga, source="comix", pageUrl=page)
         previous = {"chapter": "Chapter 12: Test", "publishedDate": "2026-10-19",
-                    "pageUrl": "https://mangakatana.com/manga/example.123", "checkedAt": self.now.isoformat()}
+                    "pageUrl": "https://example.com/previous", "checkedAt": self.now.isoformat()}
         def response(number):
             detail = {"hid": "abc", "url": "/title/abc-example", "hasChapters": True, "latestChapter": number}
             data = {"queries": {"other": {"latestChapter": 99}, '["manga","detail","abc"]': detail}}
@@ -42,32 +45,25 @@ class MangaTests(unittest.TestCase):
             self.assertEqual(failed["chapter"], fresh["chapter"])
             self.assertEqual(failed["lastSuccessAt"], fresh["lastSuccessAt"])
 
-    @patch("scripts.mangas.fetch")
-    def test_comix_backup_keeps_link_and_never_rolls_back(self, fetch):
-        page = "https://comix.ws/title/abc-example"
-        manga = dict(self.manga, source="comix", pageUrl=page)
-        previous = dict(manga, url=page, chapter="Chapter 43", ok=True, firstSeenAt=self.now.isoformat())
-        fetch.return_value = b'<tr><td><a href="https://mangakatana.com/manga/example.123/c42">Chapter 42</a></td></tr>'
-        result = collect_comix_backup(manga, previous, self.now)
-        self.assertEqual(result["chapter"], "Chapter 43")
-        self.assertEqual(result["url"], page)
-        self.assertEqual(collect_comix_backup(manga, result, self.now), result)
-        fetch.assert_called_once_with("https://mangakatana.com/manga/example.123")
-        fetch.return_value = fetch.return_value.replace(b"42", b"44")
-        new = collect_comix_backup(manga, result, self.now + datetime.timedelta(minutes=30))
-        self.assertEqual(new["chapter"], "Chapter 44")
-        self.assertEqual(new["url"], page)
-        self.assertTrue(new["ok"])
-        fetch.side_effect = ValueError("unavailable")
-        failed = collect_comix_backup(manga, new, self.now + datetime.timedelta(hours=1))
-        self.assertFalse(failed["ok"])
-        self.assertEqual(failed["chapter"], "Chapter 44")
-
-    def test_latest_chapter_uses_table_order_and_preserves_old_date(self):
-        content = b'<a href="https://mangakatana.com/manga/example.123/c1">Read first</a><table><tr><td><a href="https://mangakatana.com/manga/example.123/c12.5">Chapter 12.5: A &amp; B</a></td><td><div class="update_time">Feb-11-2026</div></td></tr><tr><td><a href="https://mangakatana.com/manga/example.123/c11">Chapter 11</a></td></tr></table>'
-        result = chapter_list(content, self.manga)[0]
-        self.assertEqual(result["chapter"], "Chapter 12.5: A & B")
-        self.assertEqual(result["publishedDate"], "2026-02-11")
+    def test_comix_refusal_stops_batch_without_losing_chapters(self):
+        selection = [dict(self.manga, slug=slug, source="comix", pageUrl="https://comix.ws/title/"+slug)
+                     for slug in ("abc-first", "def-second")]
+        saved = [dict(m, chapter="Chapter 7", url=m["pageUrl"]) for m in selection]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "data").mkdir()
+            (root / "mangas.json").write_text(json.dumps(selection))
+            target = root / "data/mangas.json"
+            target.write_text(json.dumps({"mangas": saved}))
+            with patch("scripts.mangas.ROOT", root), patch("scripts.mangas.time.sleep"), patch(
+                "scripts.mangas.fetch", side_effect=HTTPError("", 403, "Forbidden", {}, None)
+            ) as request:
+                main()
+                main()
+            request.assert_called_once_with(selection[0]["pageUrl"])
+            results = json.loads(target.read_text())["mangas"]
+            self.assertEqual([m["chapter"] for m in results], ["Chapter 7", "Chapter 7"])
+            self.assertFalse(any(m["ok"] for m in results))
 
     def test_unrelated_links_are_rejected(self):
         with self.assertRaises(ValueError):
@@ -103,7 +99,7 @@ class MangaTests(unittest.TestCase):
 
     def test_source_change_fetches_immediately_and_drops_old_link_on_failure(self):
         manga = dict(self.manga, source="otl", pageUrl="https://otl.moe/series/example/")
-        previous = {"pageUrl": "https://mangakatana.com/manga/example.123", "url": "https://mangakatana.com/manga/example.123/c12", "checkedAt": self.now.isoformat(), "ok": True}
+        previous = {"pageUrl": "https://comix.ws/title/abc-example", "url": "https://otl.moe/read/example/12", "checkedAt": self.now.isoformat(), "ok": True}
         with patch("scripts.mangas.fetch", side_effect=ValueError("Indisponible")) as request:
             result = collect_manga(manga, previous, self.now)
         request.assert_called_once_with(manga["pageUrl"])
@@ -112,7 +108,7 @@ class MangaTests(unittest.TestCase):
         self.assertEqual(result["source"], "otl")
 
     def test_failed_collection_preserves_last_known_chapter(self):
-        previous = {"chapter": "Chapter 12", "url": "https://mangakatana.com/manga/example.123/c12"}
+        previous = {"chapter": "Chapter 12", "url": "https://otl.moe/read/example/12"}
         with patch("scripts.mangas.fetch", side_effect=ValueError("Indisponible")):
             result = collect_manga(self.manga, previous, self.now)
         self.assertFalse(result["ok"])
@@ -133,32 +129,28 @@ class MangaTests(unittest.TestCase):
         self.assertEqual(result["chapter"], "Chapter 12")
 
     def test_first_observation_is_stable_for_same_chapter(self):
-        previous = {"url": "https://mangakatana.com/manga/example.123/c12", "firstSeenAt": "2026-10-23T20:00:00+00:00"}
+        previous = {"url": "https://otl.moe/read/example/12", "firstSeenAt": "2026-10-23T20:00:00+00:00"}
         chapter = {"url": previous["url"], "chapter": "Chapter 12", "publishedDate": "2026-10-24"}
         with patch("scripts.mangas.fetch", return_value=b""), patch("scripts.mangas.chapter_list", return_value=[chapter]):
-            result = collect_manga(self.manga, previous, self.now)
+            result = collect_manga(self.manga, previous, self.now, {chapter["url"]: chapter["publishedDate"]})
         self.assertEqual(result["firstSeenAt"], previous["firstSeenAt"])
         self.assertEqual(result["publishedDate"], "2026-10-24")
 
     def test_new_chapter_has_new_observation(self):
-        previous = {"url": "https://mangakatana.com/manga/example.123/c11", "firstSeenAt": "2026-10-20T20:00:00+00:00"}
-        chapter = {"url": "https://mangakatana.com/manga/example.123/c12", "chapter": "Chapter 12", "publishedDate": "2026-10-25"}
+        previous = {"url": "https://otl.moe/read/example/11", "firstSeenAt": "2026-10-20T20:00:00+00:00"}
+        chapter = {"url": "https://otl.moe/read/example/12", "chapter": "Chapter 12", "publishedDate": "2026-10-25"}
         with patch("scripts.mangas.fetch", return_value=b""), patch("scripts.mangas.chapter_list", return_value=[chapter]):
-            result = collect_manga(self.manga, previous, self.now)
+            result = collect_manga(self.manga, previous, self.now, {chapter["url"]: chapter["publishedDate"]})
         self.assertEqual(result["firstSeenAt"], self.now.isoformat())
         self.assertEqual(result["publishedDate"], "2026-10-25")
 
     def test_same_day_publications_ignore_duplicates_and_other_dates(self):
-        base = "https://mangakatana.com/manga/example.123"
-        def row(number, date):
-            return f'<tr><a href="{base}/c{number}">Chapter {number}</a><div class="update_time">{date}</div></tr>'
-        content = "".join([
-            row("13", "Oct-24-2026"), row("12.5", "Oct-24-2026"),
-            row("12.5", "Oct-24-2026"), row("12", "Oct-23-2026"),
-        ])
+        base = "https://otl.moe/read/example/"
+        content = "".join(f'<a class="chapter-title" href="{base}{n}">Chapter {n}</a>' for n in (13, 12.5, 12.5, 12))
+        dates = {base+"13": "2026-10-24", base+"12.5": "2026-10-24", base+"12": "2026-10-23"}
         with patch("scripts.mangas.fetch", return_value=content.encode()):
-            result = collect_manga(self.manga, {}, self.now)
-        self.assertEqual(result["url"], f"{base}/c13")
+            result = collect_manga(self.manga, {}, self.now, dates)
+        self.assertEqual(result["url"], base+"13")
         self.assertEqual(result["sameDayCount"], 2)
         self.assertEqual(len(result["recentChapters"]), 1)
 
@@ -187,7 +179,7 @@ class MangaTests(unittest.TestCase):
         self.assertEqual(recent[1]["publishedDate"], "2026-10-25")
 
     def test_migration_even_when_check_is_throttled(self):
-        previous = {"url": "https://mangakatana.com/manga/example.123/c12", "checkedAt": self.now.isoformat(), "lastSuccessAt": "2026-10-23T23:55:00+00:00"}
+        previous = {"url": "https://otl.moe/read/example/12", "checkedAt": self.now.isoformat(), "lastSuccessAt": "2026-10-23T23:55:00+00:00"}
         with patch("scripts.mangas.fetch") as request:
             result = collect_manga(self.manga, previous, self.now)
         request.assert_not_called()

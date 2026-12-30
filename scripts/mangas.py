@@ -1,16 +1,12 @@
 import datetime
 import html
 import json
-import os
 import re
 import time
 from decimal import Decimal
 from urllib.parse import urljoin, urlsplit
 
 from scripts.collect import ROOT, UTC, clean_title, fetch, parse_date
-
-
-BASE = "https://mangakatana.com/manga/"
 
 
 def otl_publication_dates(content):
@@ -41,32 +37,8 @@ def otl_chapters(content, manga):
     return [chapter for _, chapter in sorted(candidates, key=lambda candidate: candidate[0], reverse=True)]
 
 
-def mangakatana_chapters(content, manga):
-    chapter_path = re.compile(re.escape(BASE + manga["slug"]) + r"/c\d+(?:\.\d+)*(?:[a-z])?")
-    chapters = []
-    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", content.decode("utf-8", "replace"), re.S | re.I):
-        for href, label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', row, re.S | re.I):
-            url = html.unescape(href)
-            if not chapter_path.fullmatch(url):
-                continue
-            chapter = clean_title(label)
-            if not chapter:
-                continue
-            date_match = re.search(r'class="update_time"[^>]*>(.*?)</div>', row, re.S)
-            published = None
-            if date_match:
-                try:
-                    published = datetime.datetime.strptime(clean_title(date_match[1]), "%b-%d-%Y").date().isoformat()
-                except ValueError:
-                    pass
-            chapters.append({"chapter": chapter, "url": url, "publishedDate": published})
-            break
-    return chapters
-
-
 def chapter_list(content, manga):
-    parser = otl_chapters if manga.get("source") == "otl" else mangakatana_chapters
-    chapters = parser(content, manga)
+    chapters = otl_chapters(content, manga)
     if not chapters:
         raise ValueError("Aucun lien de chapitre reconnu")
     unique = {}
@@ -95,7 +67,7 @@ def recent_observations(chapters, previous, now):
 
 
 def recently_checked(manga, previous, now):
-    if previous.get("pageUrl") and previous["pageUrl"] != manga.get("pageUrl", BASE + manga["slug"]):
+    if previous.get("pageUrl") and previous["pageUrl"] != manga["pageUrl"]:
         return False
     checked = parse_date(previous.get("checkedAt"))
     return checked is not None and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30)
@@ -126,51 +98,23 @@ def collect_comix(item, previous, now):
         result = dict(previous if same else {}, **item, url=page, ok=True,
                       checkedAt=stamp, lastSuccessAt=stamp)
         result.pop("error", None)
-        result.pop("checkedVia", None)
+        result.pop("httpStatus", None)
         if not same:
             result.update(chapter="Chapter " + number, publishedDate=None, firstSeenAt=stamp)
         return result
     except Exception as error:
-        return dict(previous, **item, url=page, ok=False, checkedAt=stamp, error=str(error)[:180])
-
-
-def collect_comix_backup(manga, previous, now):
-    # Comix refuse les requêtes des runners GitHub. Garder la fiche comme lien de lecture.
-    if recently_checked(manga, previous, now) and previous.get("checkedVia") == "mangakatana":
-        return previous
-    last = parse_date(previous.get("lastSuccessAt"))
-    if previous.get("checkedVia") != "mangakatana" and last and now - last < datetime.timedelta(minutes=30):
-        return previous
-    original = {"slug": manga["slug"], "title": manga["title"]}
-    saved = previous.get("backup", {})
-    backup = collect_manga(original, saved, now)
-    result = dict(previous, **manga, url=manga["pageUrl"], checkedVia="mangakatana",
-                  checkedAt=backup["checkedAt"], ok=backup["ok"], backup=backup)
-    if not backup["ok"]:
-        result["error"] = backup["error"]
-        return result
-    result.pop("error", None)
-    old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
-    number = re.search(r"/c(\d+(?:\.\d+)?)", backup["url"])
-    if old and (not number or Decimal(number[1]) < Decimal(old[1])):
-        return result
-    for field in ("chapter", "publishedDate", "firstSeenAt", "lastSuccessAt", "sameDayCount", "recentChapters"):
-        if field in backup:
-            result[field] = backup[field]
-        else:
-            result.pop(field, None)
-    if old and Decimal(number[1]) == Decimal(old[1]) and previous.get("firstSeenAt"):
-        result["firstSeenAt"] = previous["firstSeenAt"]
-        result["publishedDate"] = backup.get("publishedDate") or previous.get("publishedDate")
-    return result
+        return dict(previous, **item, url=page, ok=False, checkedAt=stamp,
+                    httpStatus=getattr(error, "code", None), error=str(error)[:180])
 
 
 def collect_manga(manga, previous, now, otl_dates=None):
-    item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga.get("pageUrl", BASE + manga["slug"]), "source": manga.get("source", "mangakatana")}
+    item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga["pageUrl"], "source": manga["source"]}
     if item["source"] == "comix":
         if recently_checked(manga, previous, now):
             return dict(previous, **item)
         return collect_comix(item, previous, now)
+    if item["source"] != "otl":
+        raise ValueError("Source de manga inconnue")
     previous = dict(previous)
     if previous.get("pageUrl") and previous["pageUrl"] != item["pageUrl"]:
         previous = {}
@@ -183,12 +127,11 @@ def collect_manga(manga, previous, now, otl_dates=None):
         content = fetch(item["pageUrl"])
         chapters = chapter_list(content, manga)
         previous_url = previous.get("url", "").rstrip("/")
-        if item["source"] == "otl":
-            known_dates = {entry["url"]: entry["publishedDate"] for entry in previous.get("recentChapters", [])}
-            known_dates[previous_url] = previous.get("publishedDate")
-            for chapter in chapters:
-                url = chapter["url"]
-                chapter["publishedDate"] = (otl_dates or {}).get(url) or known_dates.get(url)
+        known_dates = {entry["url"]: entry["publishedDate"] for entry in previous.get("recentChapters", [])}
+        known_dates[previous_url] = previous.get("publishedDate")
+        for chapter in chapters:
+            url = chapter["url"]
+            chapter["publishedDate"] = (otl_dates or {}).get(url) or known_dates.get(url)
         latest = chapters[0]
         same_day_count = sum(chapter["publishedDate"] == latest["publishedDate"] for chapter in chapters) if latest["publishedDate"] else 0
         first_seen = previous.get("firstSeenAt") if previous_url == latest["url"].rstrip("/") else None
@@ -217,15 +160,21 @@ def main():
         except Exception:
             print("Dates OTL indisponibles ; conservation des dates déjà connues.", flush=True)
         time.sleep(1)
+    blocked = False
     for manga in selection:
         previous_item = saved.get(manga["slug"], {})
-        if manga.get("source") == "comix" and os.getenv("GITHUB_ACTIONS") == "true":
-            item = collect_comix_backup(manga, previous_item, now)
+        requested = not recently_checked(manga, previous_item, now)
+        if manga["source"] == "comix" and requested and blocked:
+            item = dict(previous_item, **manga, ok=False, checkedAt=now.isoformat(),
+                        error="Vérification suspendue après un refus de Comix")
+            requested = False
         else:
             item = collect_manga(manga, previous_item, now, otl_dates)
+            if manga["source"] == "comix" and requested and item.get("httpStatus") in (403, 429):
+                blocked = True
         items.append(item)
         print(manga["title"] + ": " + (item.get("chapter", "Sans chapitre") if item["ok"] else item["error"]), flush=True)
-        if item["checkedAt"] == now.isoformat():
+        if requested:
             time.sleep(1)
     temporary = target.with_suffix(".tmp")
     temporary.write_text(json.dumps({"mangas": items}, ensure_ascii=False, indent=2) + "\n")

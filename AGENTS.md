@@ -12,7 +12,7 @@
 - Site statique HTML/CSS/JavaScript sans framework ni étape de compilation.
 - Cible navigateur : Safari sur Mac, iPhone et iPad. Vérifier les changements d’interface sous WebKit.
 - `index.html`, `style.css`, `app.js` : interface et rechargement des données publiées.
-- `sources.json` : sources d’actualités ; `mangas.json` : sélection MangaKatana.
+- `sources.json` : sources d’actualités ; `mangas.json` : sélection Comix et OTL.
 - `scripts/collect.py` et `scripts/mangas.py` : collecte Python standard, sans paquet externe.
 - `data/articles.json` et `data/mangas.json` : données persistantes, mises à jour par GitHub Actions.
 - `.github/workflows/publish.yml` : tests, collecte, conservation des données, déploiement GitHub Pages.
@@ -38,7 +38,7 @@
 - Ne récupérer que titres, liens et métadonnées publiques ; pas de contenu intégral, de pages de chapitres, de contournement de connexion, de paywall ou de protection.
 - Ne jamais inventer un titre, chapitre ou horodatage pour masquer un échec.
 - Conserver les derniers résultats connus en cas d’échec suivant les règles de rétention, et signaler l’indisponibilité.
-- MangaKatana : au moins 30 minutes entre vérifications d’une série, une seconde entre requêtes effectuées ; préserver ce ralentissement.
+- Comix et OTL : au moins 30 minutes entre vérifications d’une série, une seconde entre requêtes effectuées ; préserver ce ralentissement.
 - cron-job.org appelle workflow_dispatch toutes les 10 minutes. Ne pas réintroduire de schedule GitHub sans demande : cela créerait des doublons. GitHub Actions peut retarder les exécutions ; ne pas promettre de délai garanti.
 - Tout fichier du dépôt public peut être lu par un tiers. Ne jamais y ajouter de secrets, jetons ou identifiants personnels supplémentaires.
 - Garder les favicons locaux et utiliser `textContent` pour les titres externes ainsi que la validation des URL HTTP(S).

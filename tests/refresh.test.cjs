@@ -59,10 +59,10 @@ const root = path.resolve(__dirname, "..");
                 firstSeenAt: "2026-11-11T12:00:00Z", publishedDate: null,
               },
               {
-                slug: "isekai-walking.26776",
+                source: "comix", slug: "isekai-walking",
                 title: "Isekai Walking",
-                pageUrl: "https://mangakatana.com/manga/isekai-walking.26776",
-                url: "https://mangakatana.com/manga/isekai-walking.26776/c42",
+                pageUrl: "https://comix.ws/title/0q2k5-isekai-walking",
+                url: "https://comix.ws/title/0q2k5-isekai-walking/c42",
                 chapter: "Chapitre de test",
                 publishedDate: "2026-11-12",
                 sameDayCount: 2,
@@ -272,11 +272,11 @@ const root = path.resolve(__dirname, "..");
     }
     assert.equal(await undatedManga.getAttribute("rel"), "noopener noreferrer");
     assert.equal(await datedManga.getAttribute("rel"), "noopener noreferrer");
-    const series = "https://mangakatana.com/manga/isekai-walking.26776";
+    const series = "https://comix.ws/title/0q2k5-isekai-walking";
     assert.equal(await datedManga.getAttribute("href"), series);
     assert.match(await datedManga.innerText(), /Chapitre de test/);
     // Intercepter le nouvel onglet sans contacter le site externe.
-    await p.context().route("https://mangakatana.com/**", route =>
+    await p.context().route("https://comix.ws/**", route =>
       route.fulfill({ contentType: "text/html", body: "<title>Test</title>" }));
     const [popup] = await Promise.all([p.waitForEvent("popup"), datedManga.click()]);
     await popup.waitForLoadState();
