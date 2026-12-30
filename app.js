@@ -6,6 +6,7 @@ const versions = { news: 0, mangas: 0 };
 const tabs = [...document.querySelectorAll('[data-group]')];
 const mangaSources = new Map([
   ['mangakatana', { id: 'mangakatana', name: 'MangaKatana' }],
+  ['comix', { id: 'comix', name: 'Comix' }],
   ['otl', { id: 'otl', name: 'OTL' }],
 ]);
 const byId = (id) => document.getElementById(id);
@@ -29,6 +30,10 @@ function validManga(manga) {
 
 function mangaDate(manga) {
   const value = manga.publishedDate;
+  if (manga.source === 'comix' && !value && manga.chapter && manga.firstSeenAt) {
+    const date = new Date(manga.firstSeenAt);
+    if (date.getTime() <= Date.now()) return { date, detected: true };
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return null;
   const date = new Date(`${value}T12:00:00`);
   if (!Number.isFinite(date.getTime()) || date.getFullYear() !== Number(value.slice(0, 4)) || date.getMonth() + 1 !== Number(value.slice(5, 7)) || date.getDate() !== Number(value.slice(8, 10))) return null;
@@ -159,6 +164,8 @@ function articleLink(entry, sources, previous) {
   if (manga && source.id === 'mangakatana') {
     // Les anciennes données peuvent ne contenir que le lien du chapitre.
     link.href = safeUrl(manga.pageUrl) || url.replace(/^(https:\/\/mangakatana\.com\/manga\/[^/]+)\/c\d.*$/, '$1');
+  } else if (manga && source.id === 'comix') {
+    link.href = safeUrl(manga.pageUrl) || url;
   } else {
     link.href = url || safeUrl(article.pageUrl);
   }
@@ -166,6 +173,7 @@ function articleLink(entry, sources, previous) {
   link.rel = 'noopener noreferrer';
   const label = source.name + (manga && !manga.ok ? ' · à vérifier' : '');
   const time = element(manga ? 'span' : 'time', 'article-time', state.group === 'BD' ? entry.day : clockFormat.format(entry.date));
+  if (displayed?.detected) time.textContent = 'Détecté le ' + entry.day;
   if (!manga) time.dateTime = article.publishedAt;
   if (displayed?.observed) time.title = `Date annoncée par ${source.name} : ${manga.publishedDate}. Chapitre déjà disponible lors de la collecte.`;
   link.title = manga ? (manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;

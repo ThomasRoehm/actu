@@ -100,8 +100,44 @@ def recently_checked(manga, previous, now):
     return checked is not None and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30)
 
 
+def collect_comix(item, previous, now):
+    # La fiche contient aussi des recommandations. Ne lire que la série demandée.
+    page = item["pageUrl"]
+    stamp = now.isoformat()
+    try:
+        match = re.fullmatch(r"https://comix\.ws/title/([a-z0-9]+)-[a-z0-9-]+", page)
+        if not match:
+            raise ValueError("Adresse Comix invalide")
+        hid = match[1]
+        script = re.search(rb'<script\b[^>]*\bid="initial-data"[^>]*>(.*?)</script>', fetch(page), re.S)
+        if not script:
+            raise ValueError("Fiche Comix indisponible")
+        key = json.dumps(["manga", "detail", hid], separators=(",", ":"))
+        detail = json.loads(script[1], parse_float=Decimal)["queries"][key]
+        number = str(detail["latestChapter"])
+        if (detail["hid"] != hid or detail["url"] != urlsplit(page).path or not detail["hasChapters"]
+                or not re.fullmatch(r"\d+(?:\.\d+)?", number)):
+            raise ValueError("Chapitre Comix non reconnu")
+        old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
+        if old and Decimal(number) < Decimal(old[1]):
+            raise ValueError("Chapitre Comix antérieur au dernier chapitre connu")
+        same = old and Decimal(number) == Decimal(old[1])
+        result = dict(previous if same else {}, **item, url=page, ok=True,
+                      checkedAt=stamp, lastSuccessAt=stamp)
+        result.pop("error", None)
+        if not same:
+            result.update(chapter="Chapter " + number, publishedDate=None, firstSeenAt=stamp)
+        return result
+    except Exception as error:
+        return dict(previous, **item, url=page, ok=False, checkedAt=stamp, error=str(error)[:180])
+
+
 def collect_manga(manga, previous, now, otl_dates=None):
     item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga.get("pageUrl", BASE + manga["slug"]), "source": manga.get("source", "mangakatana")}
+    if item["source"] == "comix":
+        if recently_checked(manga, previous, now):
+            return dict(previous, **item)
+        return collect_comix(item, previous, now)
     previous = dict(previous)
     if previous.get("pageUrl") and previous["pageUrl"] != item["pageUrl"]:
         previous = {}

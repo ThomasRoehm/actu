@@ -53,6 +53,12 @@ const root = path.resolve(__dirname, "..");
           json: {
             mangas: [
               {
+                source: "comix", title: "Test Comix", chapter: "Chapter 43",
+                pageUrl: "https://comix.ws/title/abc-example",
+                url: "https://comix.ws/title/abc-example", ok: true,
+                firstSeenAt: "2026-11-11T12:00:00Z", publishedDate: null,
+              },
+              {
                 slug: "isekai-walking.26776",
                 title: "Isekai Walking",
                 pageUrl: "https://mangakatana.com/manga/isekai-walking.26776",
@@ -161,6 +167,7 @@ const root = path.resolve(__dirname, "..");
     }
     // Position and keyboard focus survive insertion above the article being read.
     await p.locator(".article").nth(35).focus();
+    await p.waitForFunction(() => document.activeElement.getBoundingClientRect().bottom <= innerHeight);
     await p.evaluate(() => {
       const e = document.activeElement;
       window.anchor = {
@@ -247,7 +254,10 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await p.locator("#feed .article-list").count(), 1);
     assert.equal(await p.locator("#feed .day-section, #feed .day-heading").count(), 0);
     assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
-      ["12/11/2026", "10/10/2026", "Date inconnue"]);
+      ["12/11/2026", "Détecté le 11/11/2026", "10/10/2026", "Date inconnue"]);
+    const comix = p.getByRole("link", { name: /Test Comix/ });
+    assert.equal(await comix.getAttribute("href"), "https://comix.ws/title/abc-example");
+    assert.equal(await comix.locator(".article-source").innerText(), "Comix");
     const datedManga = p.getByRole("link", { name: /Isekai Walking/ });
     const undatedManga = p.getByRole("link", { name: /Teto X Egen/ });
     for (const [link, description] of [
@@ -275,7 +285,7 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await popup.evaluate(() => document.referrer), "");
     await popup.close();
     assert.equal(await undatedManga.getAttribute("href"), "https://otl.moe/read/teto-x-egen/31");
-    assert.equal(await p.locator(".manga-article").count(), 2);
+    assert.equal(await p.locator(".manga-article").count(), 3);
     for (const width of [320, 1280, 390]) {
       await p.setViewportSize({ width, height: 844 });
       assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width);
@@ -390,7 +400,7 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await dialog.isVisible(), false);
     assert.equal(await p.evaluate(() => document.activeElement.id), "show-sources");
     await p.locator('[data-group="BD"]').click();
-    assert.equal(await p.locator(".manga-article").count(), 2);
+    assert.equal(await p.locator(".manga-article").count(), 3);
     await p.locator('[data-group="Tech"]').click();
     assert.equal(await p.locator(".manga-article").count(), 0);
     failNews = false;

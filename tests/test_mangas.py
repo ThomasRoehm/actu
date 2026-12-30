@@ -1,3 +1,4 @@
+import json
 import datetime
 import unittest
 from unittest.mock import patch
@@ -9,6 +10,37 @@ from scripts.mangas import chapter_list, collect_manga, otl_publication_dates, r
 class MangaTests(unittest.TestCase):
     manga = {"slug": "example.123", "title": "Example"}
     now = datetime.datetime(2026, 10, 24, tzinfo=datetime.timezone.utc)
+
+    @patch("scripts.mangas.fetch")
+    def test_comix_migration_refresh_and_failure(self, fetch):
+        page = "https://comix.ws/title/abc-example"
+        manga = dict(self.manga, source="comix", pageUrl=page)
+        previous = {"chapter": "Chapter 12: Test", "publishedDate": "2026-10-19",
+                    "pageUrl": "https://mangakatana.com/manga/example.123", "checkedAt": self.now.isoformat()}
+        def response(number):
+            detail = {"hid": "abc", "url": "/title/abc-example", "hasChapters": True, "latestChapter": number}
+            data = {"queries": {"other": {"latestChapter": 99}, '["manga","detail","abc"]': detail}}
+            return b'<script type="application/json" id="initial-data">' + json.dumps(data).encode() + b'</script>'
+
+        fetch.return_value = response(12)
+        saved = collect_manga(manga, previous, self.now)
+        self.assertTrue(saved["ok"])
+        self.assertEqual(saved["publishedDate"], previous["publishedDate"])
+        self.assertEqual(saved["url"], page)
+        self.assertEqual(collect_manga(manga, saved, self.now), saved)
+        fetch.assert_called_once_with(page)
+        later = self.now + datetime.timedelta(minutes=30)
+        fetch.return_value = response(12.5)
+        fresh = collect_manga(manga, saved, later)
+        self.assertEqual(fresh["chapter"], "Chapter 12.5")
+        self.assertIsNone(fresh["publishedDate"])
+        self.assertEqual(fresh["firstSeenAt"], later.isoformat())
+        for invalid in [response(11), b"<html></html>", response(15).replace(b"abc", b"xyz")]:
+            fetch.return_value = invalid
+            failed = collect_manga(manga, fresh, later + datetime.timedelta(hours=1))
+            self.assertFalse(failed["ok"])
+            self.assertEqual(failed["chapter"], fresh["chapter"])
+            self.assertEqual(failed["lastSuccessAt"], fresh["lastSuccessAt"])
 
     def test_latest_chapter_uses_table_order_and_preserves_old_date(self):
         content = b'<a href="https://mangakatana.com/manga/example.123/c1">Read first</a><table><tr><td><a href="https://mangakatana.com/manga/example.123/c12.5">Chapter 12.5: A &amp; B</a></td><td><div class="update_time">Feb-11-2026</div></td></tr><tr><td><a href="https://mangakatana.com/manga/example.123/c11">Chapter 11</a></td></tr></table>'
