@@ -1,6 +1,7 @@
 import datetime
 import html
 import json
+import os
 import re
 import time
 from decimal import Decimal
@@ -125,11 +126,43 @@ def collect_comix(item, previous, now):
         result = dict(previous if same else {}, **item, url=page, ok=True,
                       checkedAt=stamp, lastSuccessAt=stamp)
         result.pop("error", None)
+        result.pop("checkedVia", None)
         if not same:
             result.update(chapter="Chapter " + number, publishedDate=None, firstSeenAt=stamp)
         return result
     except Exception as error:
         return dict(previous, **item, url=page, ok=False, checkedAt=stamp, error=str(error)[:180])
+
+
+def collect_comix_backup(manga, previous, now):
+    # Comix refuse les requêtes des runners GitHub. Garder la fiche comme lien de lecture.
+    if recently_checked(manga, previous, now) and previous.get("checkedVia") == "mangakatana":
+        return previous
+    last = parse_date(previous.get("lastSuccessAt"))
+    if previous.get("checkedVia") != "mangakatana" and last and now - last < datetime.timedelta(minutes=30):
+        return previous
+    original = {"slug": manga["slug"], "title": manga["title"]}
+    saved = previous.get("backup", {})
+    backup = collect_manga(original, saved, now)
+    result = dict(previous, **manga, url=manga["pageUrl"], checkedVia="mangakatana",
+                  checkedAt=backup["checkedAt"], ok=backup["ok"], backup=backup)
+    if not backup["ok"]:
+        result["error"] = backup["error"]
+        return result
+    result.pop("error", None)
+    old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
+    number = re.search(r"/c(\d+(?:\.\d+)?)", backup["url"])
+    if old and (not number or Decimal(number[1]) < Decimal(old[1])):
+        return result
+    for field in ("chapter", "publishedDate", "firstSeenAt", "lastSuccessAt", "sameDayCount", "recentChapters"):
+        if field in backup:
+            result[field] = backup[field]
+        else:
+            result.pop(field, None)
+    if old and Decimal(number[1]) == Decimal(old[1]) and previous.get("firstSeenAt"):
+        result["firstSeenAt"] = previous["firstSeenAt"]
+        result["publishedDate"] = backup.get("publishedDate") or previous.get("publishedDate")
+    return result
 
 
 def collect_manga(manga, previous, now, otl_dates=None):
@@ -185,7 +218,11 @@ def main():
             print("Dates OTL indisponibles ; conservation des dates déjà connues.", flush=True)
         time.sleep(1)
     for manga in selection:
-        item = collect_manga(manga, saved.get(manga["slug"], {}), now, otl_dates)
+        previous_item = saved.get(manga["slug"], {})
+        if manga.get("source") == "comix" and os.getenv("GITHUB_ACTIONS") == "true":
+            item = collect_comix_backup(manga, previous_item, now)
+        else:
+            item = collect_manga(manga, previous_item, now, otl_dates)
         items.append(item)
         print(manga["title"] + ": " + (item.get("chapter", "Sans chapitre") if item["ok"] else item["error"]), flush=True)
         if item["checkedAt"] == now.isoformat():

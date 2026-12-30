@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts.collect import merge_articles
-from scripts.mangas import chapter_list, collect_manga, otl_publication_dates, recently_checked
+from scripts.mangas import chapter_list, collect_comix_backup, collect_manga, otl_publication_dates, recently_checked
 
 
 class MangaTests(unittest.TestCase):
@@ -41,6 +41,27 @@ class MangaTests(unittest.TestCase):
             self.assertFalse(failed["ok"])
             self.assertEqual(failed["chapter"], fresh["chapter"])
             self.assertEqual(failed["lastSuccessAt"], fresh["lastSuccessAt"])
+
+    @patch("scripts.mangas.fetch")
+    def test_comix_backup_keeps_link_and_never_rolls_back(self, fetch):
+        page = "https://comix.ws/title/abc-example"
+        manga = dict(self.manga, source="comix", pageUrl=page)
+        previous = dict(manga, url=page, chapter="Chapter 43", ok=True, firstSeenAt=self.now.isoformat())
+        fetch.return_value = b'<tr><td><a href="https://mangakatana.com/manga/example.123/c42">Chapter 42</a></td></tr>'
+        result = collect_comix_backup(manga, previous, self.now)
+        self.assertEqual(result["chapter"], "Chapter 43")
+        self.assertEqual(result["url"], page)
+        self.assertEqual(collect_comix_backup(manga, result, self.now), result)
+        fetch.assert_called_once_with("https://mangakatana.com/manga/example.123")
+        fetch.return_value = fetch.return_value.replace(b"42", b"44")
+        new = collect_comix_backup(manga, result, self.now + datetime.timedelta(minutes=30))
+        self.assertEqual(new["chapter"], "Chapter 44")
+        self.assertEqual(new["url"], page)
+        self.assertTrue(new["ok"])
+        fetch.side_effect = ValueError("unavailable")
+        failed = collect_comix_backup(manga, new, self.now + datetime.timedelta(hours=1))
+        self.assertFalse(failed["ok"])
+        self.assertEqual(failed["chapter"], "Chapter 44")
 
     def test_latest_chapter_uses_table_order_and_preserves_old_date(self):
         content = b'<a href="https://mangakatana.com/manga/example.123/c1">Read first</a><table><tr><td><a href="https://mangakatana.com/manga/example.123/c12.5">Chapter 12.5: A &amp; B</a></td><td><div class="update_time">Feb-11-2026</div></td></tr><tr><td><a href="https://mangakatana.com/manga/example.123/c11">Chapter 11</a></td></tr></table>'
