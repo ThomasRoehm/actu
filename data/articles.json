@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:10:59.037422+00:00",
+  "generatedAt": "2026-12-31T12:20:38.247306+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T12:10:59.037422+00:00"
+      "lastSuccessAt": "2026-12-31T12:20:38.247306+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Impots.gouv.fr, le cadastre et les demandes de permis de conduire sont inaccessibles après une vague de cyberattaques contre l'État",
+      "url": "https://www.clubic.com/actualite-646339-cyberattaques-impots-cadastre-permis-de-conduire-services-publics-fermes.html",
+      "publishedAt": "2026-12-31T12:15:00+00:00"
+    },
     {
       "source": "jdg",
       "title": "Samsung va dévoiler un mystérieux compagnon IA au CES 2027",
@@ -2318,12 +2324,6 @@
       "title": "Les Cavaliers mesurent le fossé avec les meilleures équipes",
       "url": "https://www.basketusa.com/news/982910/les-cavaliers-mesurent-le-fosse-avec-les-meilleures-equipes/",
       "publishedAt": "2026-12-29T12:30:39+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Encore une fuite de données pour le cadastre français",
-      "url": "https://www.generation-nt.com/actualites/cadastre-vol-donnees-dgfip-cyberattaque-2086717",
-      "publishedAt": "2026-12-29T12:15:01+00:00"
     },
     {
       "source": "boulet",
