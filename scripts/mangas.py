@@ -66,9 +66,16 @@ def recent_observations(chapters, previous, now):
     return recent
 
 
+def same_comix_series(first, second):
+    pattern = r"https://comix\.ws/title/([a-z0-9]+)-[a-z0-9-]+"
+    a, b = re.fullmatch(pattern, first), re.fullmatch(pattern, second)
+    return bool(a and b and a[1] == b[1])
+
+
 def recently_checked(manga, previous, now):
     if previous.get("pageUrl") and previous["pageUrl"] != manga["pageUrl"]:
-        return False
+        if manga["source"] != "comix" or not same_comix_series(previous["pageUrl"], manga["pageUrl"]):
+            return False
     checked = parse_date(previous.get("checkedAt"))
     return checked is not None and datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30)
 
@@ -78,13 +85,16 @@ def comix_result(item, previous, now, detail):
     hid = page.rsplit("/", 1)[-1].split("-", 1)[0]
     number = str(detail["latestChapter"])
     title = detail["title"]
-    if (detail["hid"] != hid or detail["url"] != urlsplit(page).path or not detail["hasChapters"]
+    if (detail["hid"] != hid or not re.fullmatch(r"/title/" + re.escape(hid) + r"-[a-z0-9-]+", detail["url"]) or not detail["hasChapters"]
             or not isinstance(title, str) or not title.strip()
             or not re.fullmatch(r"\d+(?:\.\d+)?", number) or Decimal(number) <= 0):
         raise ValueError("Fiche Comix non reconnue")
     old = re.match(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
     stamp = now.isoformat()
+    # Le titre peut changer, mais l’identifiant Comix doit rester identique.
+    page = "https://comix.ws" + detail["url"]
     result = dict(item, url=page, ok=True, checkedAt=stamp, lastSuccessAt=stamp)
+    result["pageUrl"] = page
     result.update(title=title.strip(), chapter="Chapter " + number, publishedDate=None)
     if old and Decimal(number) == Decimal(old[1]):
         for key in ("firstSeenAt", "publishedDate", "sameDayCount"):
@@ -121,6 +131,8 @@ def collect_manga(manga, previous, now, otl_dates=None):
     if item["source"] == "comix":
         if recently_checked(manga, previous, now):
             return dict(item, **previous)
+        if same_comix_series(item["pageUrl"], previous.get("pageUrl", "")):
+            item["pageUrl"] = previous["pageUrl"]
         return collect_comix(item, previous, now)
     if item["source"] != "otl":
         raise ValueError("Source de manga inconnue")
