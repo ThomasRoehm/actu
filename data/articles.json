@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:01:23.795103+00:00",
+  "generatedAt": "2026-12-31T08:10:41.871517+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
+      "lastSuccessAt": "2026-12-31T08:10:41.871517+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "jdg",
+      "title": "Gaz, timbres, tabac, mutuelle… Tout ce qui va augmenter en 2027",
+      "url": "https://www.journaldugeek.com/2026/12/31/gaz-timbres-tabac-mutuelle-tout-ce-qui-va-augmenter-en-2027/",
+      "publishedAt": "2026-12-31T08:02:50+00:00"
+    },
+    {
+      "source": "macg",
+      "title": "Avec FX Steam Launcher, SteamOS s’invite sur les Mac Apple Silicon pour faire tourner les jeux Windows",
+      "url": "https://www.macg.co/logiciels/2026/12/avec-fx-steam-launcher-steamos-sinvite-sur-les-mac-apple-silicon-pour-faire-tourner-les-jeux-windows-313429",
+      "publishedAt": "2026-12-31T08:00:00+00:00"
+    },
     {
       "source": "presse",
       "title": "C’est officiel, Donald Trump interdit les voitures chinoises aux États-Unis pour les 15 prochaines années",
@@ -2318,42 +2330,6 @@
       "title": "Payton Pritchard, un banc de remplaçants à lui tout seul",
       "url": "https://www.basketusa.com/news/982845/payton-pritchard-un-banc-de-remplacants-a-lui-tout-seul/",
       "publishedAt": "2026-12-29T08:11:59+00:00"
-    },
-    {
-      "source": "tda",
-      "title": "Fin de saison pour Malik Willis : les 9 infos NFL du 29 décembre",
-      "url": "https://touchdownactu.com/363245/fin-de-saison-pour-malik-willis-les-9-infos-nfl-du-29-decembre/",
-      "publishedAt": "2026-12-29T08:06:42+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "J'ai testé Tinydroid, le Wine des applis Android",
-      "url": "https://korben.info/tinydroid-applis-android-50-mo.html",
-      "publishedAt": "2026-12-29T08:04:52+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« C’est OK de jeter le carton de sa PS5 » : quand PlayStation raconte n’importe quoi sur les réseaux sociaux",
-      "url": "https://www.numerama.com/pop-culture/2409255-cest-ok-de-jeter-le-carton-de-sa-ps5-quand-playstation-raconte-nimporte-quoi-sur-les-reseaux-sociaux.html",
-      "publishedAt": "2026-12-29T08:04:39+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Cyberattaque : le cadastre français piraté pour la 2e fois en 2026 ! Quelles données touchées ?",
-      "url": "https://www.mac4ever.com/securite/199862-cyberattaque-le-cadastre-francais-pirate-pour-la-2e-fois-en-2026-quelles-donnees-touchees",
-      "publishedAt": "2026-12-29T08:04:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Joe Russo explique la vraie signification de la scène post-crédits d’Avengers Doomsday",
-      "url": "https://www.journaldugeek.com/2026/12/29/joe-russo-explique-la-vraie-signification-de-la-scene-post-credits-davengers-doomsday/",
-      "publishedAt": "2026-12-29T08:03:50+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Top 3 du jour : écouteurs Sony WF-1000XM6 à 200€, Xiaomi TV F Pro 75 2026 à 600€ et barre de son JBL à 149€",
-      "url": "https://www.generation-nt.com/actualites/ecouteurs-sans-fil-sony-wf-1000xm6-xiaomi-tv-f-pro-75-2026-qled-barre-son-jbl-sb-550-mk2-promos-pas-cher-2086707",
-      "publishedAt": "2026-12-29T08:03:06+00:00"
     },
     {
       "source": "boulet",
