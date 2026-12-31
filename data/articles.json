@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:20:38.318992+00:00",
+  "generatedAt": "2026-12-31T08:30:57.118878+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T08:20:38.318992+00:00"
+      "lastSuccessAt": "2026-12-31T08:30:57.118878+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "tda",
+      "title": "[Preview] Semaine 17 (jeudi) : une couronne pour le réveillon",
+      "url": "https://touchdownactu.com/363321/preview-semaine-17-jeudi-une-couronne-pour-le-reveillon/",
+      "publishedAt": "2026-12-31T08:30:05+00:00"
+    },
     {
       "source": "clubic",
       "title": "Snapchat paiera 350 millions de dollars et limitera les adolescents à 90 minutes par jour dans 34 États américains",
@@ -160,6 +166,12 @@
       "publishedAt": "2026-12-31T08:10:39+00:00"
     },
     {
+      "source": "gnt",
+      "title": "Télépaiement des amendes : amendes.gouv.fr rouvre avec un délai de grâce",
+      "url": "https://www.generation-nt.com/actualites/telepaiement-amendes-reouverture-antai-delai-grace-2086789",
+      "publishedAt": "2026-12-31T08:05:01+00:00"
+    },
+    {
       "source": "jdg",
       "title": "Gaz, timbres, tabac, mutuelle… Tout ce qui va augmenter en 2027",
       "url": "https://www.journaldugeek.com/2026/12/31/gaz-timbres-tabac-mutuelle-tout-ce-qui-va-augmenter-en-2027/",
@@ -173,7 +185,7 @@
     },
     {
       "source": "korben",
-      "title": "FrostWire - Une IA aux commandes du client Bittorrent",
+      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
       "url": "https://korben.info/frostwire-bittorrent-agents-ia.html",
       "publishedAt": "2026-12-31T08:00:00+00:00"
     },
@@ -2330,30 +2342,6 @@
       "title": "Jonathan Kuminga évite le pire",
       "url": "https://www.basketusa.com/news/982816/jonathan-kuminga-evite-le-pire/",
       "publishedAt": "2026-12-29T08:36:31+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "La série Harry Potter est-elle un succès ? Les chiffres sont tombés et ils font peur",
-      "url": "https://www.journaldugeek.com/2026/12/29/la-serie-harry-potter-est-elle-un-succes-les-chiffres-sont-tombes-et-ils-font-peur/",
-      "publishedAt": "2026-12-29T08:30:04+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Le Doliprane « made in France » arrive bientôt, allez-vous payer votre boîte plus cher ?",
-      "url": "https://www.presse-citron.net/le-doliprane-made-in-france-arrive-bientot-allez-vous-payer-votre-boite-plus-cher/",
-      "publishedAt": "2026-12-29T08:27:39+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "GTA 6 : trop sombre sur les bords, le jeu de Rockstar pourrait avoir une option pour atténuer l’un des effets visuels les plus critiqués",
-      "url": "https://www.numerama.com/pop-culture/2409263-gta-6-trop-sombre-sur-les-bords-le-jeu-de-rockstar-pourrait-avoir-une-option-pour-attenuer-lun-des-effets-visuels-les-plus-critiques.html",
-      "publishedAt": "2026-12-29T08:26:29+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Votre iPhone se remplit tout seul ? Jetez un œil à vos AirPods Pro 3",
-      "url": "https://korben.info/airpods-pro-3-bug-stockage-iphone.html",
-      "publishedAt": "2026-12-29T08:23:05+00:00"
     },
     {
       "source": "boulet",
