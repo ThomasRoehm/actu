@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:20:41.410709+00:00",
+  "generatedAt": "2026-12-31T13:30:50.810095+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,28 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:20:41.410709+00:00"
+      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Elon Musk a-t-il secrètement utilisé Claude pour rendre Grok plus intelligent ?",
+      "url": "https://www.presse-citron.net/elon-musk-a-t-il-secretement-utilise-claude-pour-rendre-grok-plus-intelligent/",
+      "publishedAt": "2026-12-31T13:28:40+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "« Le marché s’oriente vers une consommation réactive » : Harry Potter sur HBO Max fait jusqu’à +423 % d’inscriptions en un seul week-end",
+      "url": "https://www.numerama.com/pop-culture/2411183-le-marche-soriente-vers-une-consommation-reactive-harry-potter-sur-hbo-max-fait-jusqua-423-dinscriptions-en-un-seul-week-end.html",
+      "publishedAt": "2026-12-31T13:27:11+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "C’est la fin de Free2move : le service d’autopartage annonce son arrêt à Paris",
+      "url": "https://www.numerama.com/vroom/2411263-cest-la-fin-de-free2move-le-service-dautopartage-annonce-son-arret-a-paris.html",
+      "publishedAt": "2026-12-31T13:26:39+00:00"
+    },
     {
       "source": "jdg",
       "title": "Harry Potter : pourquoi l’épisode 3 ne sortira pas demain ?",
@@ -2294,24 +2312,6 @@
       "title": "L'iPhone 18e pourrait enfin profiter de cette fonction de l'iPhone 16 Pro",
       "url": "https://www.clubic.com/actualite-646093-l-iphone-18e-pourrait-enfin-profiter-de-cette-fonction-de-l-iphone-16-pro.html",
       "publishedAt": "2026-12-29T13:37:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Cancer de l’estomac : un vaccin expérimental pourra bientôt empêcher la maladie de se développer",
-      "url": "https://www.journaldugeek.com/2026/12/29/cancer-de-lestomac-un-vaccin-experimental-pourra-bientot-empecher-la-maladie-de-se-developper/",
-      "publishedAt": "2026-12-29T13:30:04+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "BYD T5 : ce camion électrique se recharge de 10 à 70 % en huit minutes",
-      "url": "https://www.mac4ever.com/auto/199866-byd-t5-ce-camion-electrique-se-recharge-de-10-a-70-en-huit-minutes",
-      "publishedAt": "2026-12-29T13:28:00+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "Tailscale - Limitez votre agent IA à une seule machine",
-      "url": "https://korben.info/tailscale-agents-ia-acces-reseau.html",
-      "publishedAt": "2026-12-29T13:25:21+00:00"
     },
     {
       "source": "boulet",
