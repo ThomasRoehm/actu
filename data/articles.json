@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:50:38.030277+00:00",
+  "generatedAt": "2026-12-31T08:01:23.795103+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,8 +85,8 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "<urlopen error [Errno 111] Connection refused>",
       "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
     },
     {
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,33 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T07:50:38.030277+00:00"
+      "lastSuccessAt": "2026-12-31T08:01:23.795103+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "C’est officiel, Donald Trump interdit les voitures chinoises aux États-Unis pour les 15 prochaines années",
+      "url": "https://www.presse-citron.net/cest-officiel-donald-trump-interdit-les-voitures-chinoises-aux-etats-unis-pour-les-15-prochaines-annees/",
+      "publishedAt": "2026-12-31T07:58:31+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "George Gervin encourage Victor Wembanyama à effacer son record",
+      "url": "https://www.basketusa.com/news/983358/george-gervin-encourage-victor-wembanyama-a-effacer-son-record/",
+      "publishedAt": "2026-12-31T07:46:42+00:00"
+    },
     {
       "source": "clubic",
       "title": "La prime au rétrofit, jusqu'à 5 000 euros pour convertir une voiture à l'électrique, disparaît le 1ᵉʳ janvier et un devis signé ne suffira pas",
       "url": "https://www.clubic.com/actualite-646315-prime-retrofit-electrique-supprimee-1er-janvier-2027-facture-31-decembre.html",
       "publishedAt": "2026-12-31T07:45:00+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "ASRock prépare un mini PC sous SteamOS avec 16 Go de VRAM pour concurrencer la Steam Machine",
+      "url": "https://www.generation-nt.com/actualites/asrock-mini-pc-steamos-16-go-vram-steam-machine-2086698",
+      "publishedAt": "2026-12-31T07:30:01+00:00"
     },
     {
       "source": "jdg",
@@ -2336,12 +2354,6 @@
       "title": "Top 3 du jour : écouteurs Sony WF-1000XM6 à 200€, Xiaomi TV F Pro 75 2026 à 600€ et barre de son JBL à 149€",
       "url": "https://www.generation-nt.com/actualites/ecouteurs-sans-fil-sony-wf-1000xm6-xiaomi-tv-f-pro-75-2026-qled-barre-son-jbl-sb-550-mk2-promos-pas-cher-2086707",
       "publishedAt": "2026-12-29T08:03:06+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Grâce à 20 ans d'images de Hubble, des astronomes ont détecté un noyau rocheux sous la glace de la planète naine Hauméa",
-      "url": "https://www.clubic.com/actualite-646018-haumea-planete-naine-noyau-rocheux-glace-hubble.html",
-      "publishedAt": "2026-12-29T08:00:00+00:00"
     },
     {
       "source": "boulet",
