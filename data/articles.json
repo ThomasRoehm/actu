@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:30:50.810095+00:00",
+  "generatedAt": "2026-12-31T13:40:36.752672+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2026-12-31T13:30:50.810095+00:00"
+      "lastSuccessAt": "2026-12-31T13:40:36.752672+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "71 % des Français s'inquiètent de voir plus d'IA au quotidien : 7 résolutions pour reprendre la main en 2027",
+      "url": "https://www.clubic.com/actualite-646327-des-francais-s-inquietent-de-voir-plus-d-ia-au-quotidien-7-resolutions-pour-reprendre-la-main-en-2027.html",
+      "publishedAt": "2026-12-31T13:35:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "À cause de cyberattaques, l’État coupe encore un service en urgence",
+      "url": "https://www.journaldugeek.com/2026/12/31/cyberattaques-meme-le-site-des-permis-de-conduire-est-touche-letat-coupe-le-service/",
+      "publishedAt": "2026-12-31T13:29:58+00:00"
+    },
     {
       "source": "presse",
       "title": "Elon Musk a-t-il secrètement utilisé Claude pour rendre Grok plus intelligent ?",
@@ -368,12 +380,6 @@
       "title": "Tempête Éric : les cartes pour suivre les rafales heure par heure en France",
       "url": "https://www.numerama.com/sciences/2410969-tempete-eric-ces-cartes-montrent-lintensite-des-vents-attendus-en-france.html",
       "publishedAt": "2026-12-31T10:15:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Cyberattaques : même le site des permis de conduire est touché, l’État coupe le service",
-      "url": "https://www.journaldugeek.com/2026/12/31/cyberattaques-meme-le-site-des-permis-de-conduire-est-touche-letat-coupe-le-service/",
-      "publishedAt": "2026-12-31T10:14:58+00:00"
     },
     {
       "source": "macg",
@@ -2300,18 +2306,6 @@
       "title": "Le Mac Studio M5 Max déjà en promo : -300€ par rapport à l'Apple Store, profitez du meilleur prix !",
       "url": "https://www.mac4ever.com/mac/199871-le-mac-studio-m5-max-deja-en-promo-300-par-rapport-a-l-apple-store-profitez-du-meilleur-prix",
       "publishedAt": "2026-12-29T13:46:28+00:00"
-    },
-    {
-      "source": "korben",
-      "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
-      "url": "https://korben.info/stem-fission.html",
-      "publishedAt": "2026-12-29T13:39:41+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "L'iPhone 18e pourrait enfin profiter de cette fonction de l'iPhone 16 Pro",
-      "url": "https://www.clubic.com/actualite-646093-l-iphone-18e-pourrait-enfin-profiter-de-cette-fonction-de-l-iphone-16-pro.html",
-      "publishedAt": "2026-12-29T13:37:00+00:00"
     },
     {
       "source": "boulet",
