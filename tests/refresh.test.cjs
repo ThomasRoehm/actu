@@ -51,9 +51,11 @@ const root = path.resolve(__dirname, "..");
         if (failMangas) return r.abort();
         return r.fulfill({
           json: {
+            releaseWatch: { checkedAt: data.generatedAt, lastSuccessAt: data.generatedAt,
+              alerts: [{ slug: "example", number: "44" }] },
             mangas: [
               {
-                source: "comix", title: "Test Comix", chapter: "Chapter 43",
+                source: "comix", slug: "example", title: "Test Comix", chapter: "Chapter 43",
                 pageUrl: "https://comix.ws/title/abc-example",
                 url: "https://comix.ws/title/abc-example", ok: false,
                 firstSeenAt: "2026-11-11T12:00:00Z", publishedDate: null,
@@ -255,7 +257,11 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await p.locator("#feed .day-section, #feed .day-heading").count(), 0);
     assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
       ["12/11/2026", "11/11/2026", "10/10/2026", "Date inconnue"]);
-    const comix = p.getByRole("link", { name: /Test Comix/ });
+    const alert = p.locator(".release-alert");
+    assert.match(await alert.innerText(), /chapitre 44.*Non confirmé/);
+    assert.equal(await alert.getAttribute("href"), "https://comix.ws/title/abc-example");
+    assert.match(await p.locator("#manga-feed").innerText(), /Comix indisponible/);
+    const comix = p.locator("#feed").getByRole("link", { name: /Test Comix/ });
     assert.equal(await comix.getAttribute("href"), "https://comix.ws/title/abc-example");
     assert.equal(await comix.locator(".article-source").innerText(), "Comix");
     assert.equal(await comix.locator(".article-title").innerText(), "Chapter 43 — Test Comix");

@@ -79,3 +79,5 @@ dialog::backdrop{background:#131b2d66;overflow:hidden;overscroll-behavior:contai
   .article-metadata{margin-bottom:1px;grid-template-columns:18px minmax(0,max-content) auto;justify-content:start;gap:6px}
   .article-time::before{content:"·";margin-right:6px}
 }
+
+.release-alert{display:block;min-height:44px;padding:10px 12px;margin-bottom:8px;color:var(--accent);background:var(--soft);border-radius:10px;line-height:1.5;overflow-wrap:anywhere}

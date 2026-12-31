@@ -3,10 +3,11 @@ import html
 import json
 import re
 import time
+import xml.etree.ElementTree as ET
 from decimal import Decimal
 from urllib.parse import urljoin, urlsplit
 
-from scripts.collect import ROOT, UTC, clean_title, fetch, parse_date
+from scripts.collect import FeedTree, ROOT, UTC, clean_title, fetch, parse_date
 
 
 def otl_publication_dates(content):
@@ -167,6 +168,54 @@ def collect_manga(manga, previous, now, otl_dates=None):
         return dict(previous, **item, ok=False, checkedAt=now.isoformat(), error=str(error)[:180])
 
 
+def release_feed(content):
+    root = ET.fromstring(content, parser=ET.XMLParser(target=FeedTree()))
+    releases = []
+    for row in root.findall("./channel/item"):
+        description = row.findtext("description") or ""
+        series = re.search(r'https://www\.mangaupdates\.com/series\.html\?id=(\d+)"', description)
+        chapter = re.search(r" c\.(?:\d+(?:\.\d+)?-)?(\d+(?:\.\d+)?)\s*$", row.findtext("title") or "")
+        if not series or not chapter:
+            continue
+        try:
+            day = datetime.date.fromisoformat(description[:10])
+        except ValueError:
+            continue
+        releases.append((int(series[1]), day, chapter[1]))
+    if not releases:
+        raise ValueError("Flux MangaUpdates sans sortie reconnue")
+    return releases
+
+
+def release_watch(selection, items, previous, now):
+    # Une lecture publique groupée. Les annonces restent séparées des données Comix.
+    tracked = {m["muId"]: m["slug"] for m in selection if m["source"] == "comix" and "muId" in m}
+    if not tracked:
+        return {}
+    known = {m["slug"]: m for m in items}
+    watch = {"checkedAt": now.isoformat(), "lastSuccessAt": previous.get("lastSuccessAt")}
+    candidates = []
+    for alert in previous.get("alerts", []):
+        candidates.append((alert["id"], datetime.date.fromisoformat(alert["day"]), alert["number"]))
+    try:
+        candidates.extend(release_feed(fetch("https://api.mangaupdates.com/v1/releases/rss")))
+        watch["lastSuccessAt"] = watch["checkedAt"]
+    except Exception as error:
+        print(f"MangaUpdates indisponible : {error}", flush=True)
+    alerts = {}
+    for series, day, number in candidates:
+        slug = tracked.get(series)
+        if not slug or not 0 <= (now.date() - day).days < 7:
+            continue
+        current = re.fullmatch(r"Chapter (\d+(?:\.\d+)?)", known[slug].get("chapter", ""))
+        if current and Decimal(number) <= Decimal(current[1]):
+            continue
+        if slug not in alerts or Decimal(number) > Decimal(alerts[slug]["number"]):
+            alerts[slug] = dict(id=series, slug=slug, day=day.isoformat(), number=number)
+    watch["alerts"] = sorted(alerts.values(), key=lambda a: a["day"], reverse=True)
+    return watch
+
+
 def main():
     target = ROOT / "data" / "mangas.json"
     previous = json.loads(target.read_text()) if target.exists() else {"mangas": []}
@@ -197,8 +246,9 @@ def main():
         print(manga["title"] + ": " + (item.get("chapter", "Sans chapitre") if item["ok"] else item["error"]), flush=True)
         if requested:
             time.sleep(1)
+    watch = release_watch(selection, items, previous.get("releaseWatch", {}), now)
     temporary = target.with_suffix(".tmp")
-    temporary.write_text(json.dumps({"mangas": items}, ensure_ascii=False, indent=2) + "\n")
+    temporary.write_text(json.dumps({"mangas": items, "releaseWatch": watch}, ensure_ascii=False, indent=2) + "\n")
     temporary.replace(target)
 
 

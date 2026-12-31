@@ -1,4 +1,4 @@
-const state = { data: null, mangas: null, mangaError: false, mangaLoading: false, group: 'Tech', loading: false, newsError: false };
+const state = { data: null, mangas: null, releaseWatch: null, mangaError: false, mangaLoading: false, group: 'Tech', loading: false, newsError: false };
 const renderCache = { sources: null, mangas: null, feed: null };
 let cachedView;
 const rowSignatures = new WeakMap();
@@ -125,7 +125,14 @@ function renderMangas() {
   const section = byId('manga-feed');
   section.hidden = state.group !== 'BD';
   if (section.hidden) return;
-  const key = `${versions.mangas}:${state.mangaError}`;
+  const watch = state.releaseWatch;
+  const now = Date.now();
+  const stale = date => !Number.isFinite(date) || now - date > 90 * 60000;
+  const comix = (state.mangas || []).filter(m => m.source === 'comix');
+  const oldest = Math.min(...comix.map(m => Date.parse(m.lastSuccessAt)));
+  const delayed = comix.length && (comix.some(m => !m.ok) || stale(oldest));
+  const watchDelayed = watch && (watch.checkedAt !== watch.lastSuccessAt || stale(Date.parse(watch.lastSuccessAt)));
+  const key = `${versions.mangas}:${state.mangaError}:${delayed}:${watchDelayed}:${watch?.checkedAt}`;
   if (renderCache.mangas === key) {
     section.hidden = !section.childElementCount;
     return;
@@ -134,8 +141,29 @@ function renderMangas() {
   section.replaceChildren();
   if (!state.mangas) {
     section.append(element('p', 'manga-info', state.mangaError ? 'Impossible de charger les mangas. Réessayez en rechargeant la page.' : 'Chargement des derniers chapitres…'));
-  } else if (state.mangaError || state.mangas.some((manga) => !manga.ok)) {
-    section.append(element('p', 'notice', 'Certaines vérifications sont indisponibles. Les derniers chapitres connus restent affichés.'));
+  } else {
+    const messages = [];
+    if (state.mangaError || state.mangas.some(m => m.source !== 'comix' && !m.ok)) {
+      messages.push('Certaines vérifications sont indisponibles.');
+    }
+    if (delayed) {
+      const since = Number.isFinite(oldest)
+        ? new Date(oldest).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }) : null;
+      messages.push('Comix indisponible ou en retard.' + (since ? ` Dernière vérification complète le ${since}.` : ''));
+    }
+    if (watchDelayed) messages.push('Veille MangaUpdates en retard.');
+    if (messages.length) section.append(element('p', 'notice', messages.join(' ')));
+    if (Array.isArray(watch?.alerts)) {
+      for (const alert of watch.alerts) {
+        const manga = comix.find(m => m.slug === alert?.slug);
+        if (!manga || !/^\d+(?:\.\d+)?$/.test(alert.number) || !safeUrl(manga.pageUrl)) continue;
+        const link = element('a', 'release-alert', `MangaUpdates signale le chapitre ${alert.number} de ${manga.title} · Non confirmé sur Comix`);
+        link.href = safeUrl(manga.pageUrl);
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        section.append(link);
+      }
+    }
   }
   section.hidden = !section.childElementCount;
 }
@@ -213,6 +241,7 @@ async function loadMangas() {
     if (!data.mangas.every(validManga)) throw new Error('Données invalides');
     if (JSON.stringify(state.mangas) !== JSON.stringify(data.mangas)) versions.mangas++;
     state.mangas = data.mangas;
+    state.releaseWatch = data.releaseWatch || null;
     state.mangaError = false;
   } catch {
     state.mangaError = true;
