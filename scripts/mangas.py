@@ -3,11 +3,10 @@ import html
 import json
 import re
 import time
-import xml.etree.ElementTree as ET
 from decimal import Decimal
 from urllib.parse import urljoin, urlsplit
 
-from scripts.collect import FeedTree, ROOT, UTC, clean_title, fetch, parse_date
+from scripts.collect import ROOT, UTC, clean_title, fetch, parse_date
 
 
 def otl_publication_dates(content):
@@ -168,51 +167,54 @@ def collect_manga(manga, previous, now, otl_dates=None):
         return dict(previous, **item, ok=False, checkedAt=now.isoformat(), error=str(error)[:180])
 
 
-def release_feed(content):
-    root = ET.fromstring(content, parser=ET.XMLParser(target=FeedTree()))
-    releases = []
-    for row in root.findall("./channel/item"):
-        description = row.findtext("description") or ""
-        series = re.search(r'https://www\.mangaupdates\.com/series\.html\?id=(\d+)"', description)
-        chapter = re.search(r" c\.(?:\d+(?:\.\d+)?-)?(\d+(?:\.\d+)?)\s*$", row.findtext("title") or "")
-        if not series or not chapter:
-            continue
-        try:
-            day = datetime.date.fromisoformat(description[:10])
-        except ValueError:
-            continue
-        releases.append((int(series[1]), day, chapter[1]))
-    if not releases:
-        raise ValueError("Flux MangaUpdates sans sortie reconnue")
-    return releases
+def mangabaka_totals(ids):
+    # L’API v2 accepte 50 identifiants par requête et peut omettre les fiches inactives.
+    totals = {}
+    for start in range(0, len(ids), 50):
+        if start:
+            time.sleep(1)
+        batch = ids[start:start + 50]
+        query = "&".join(f"id={series}" for series in batch)
+        response = json.loads(fetch("https://api.mangabaka.org/v2/series/batch?" + query,
+                                    headers={"Accept": "application/json",
+                                             "User-Agent": "Actu/1.0 (+https://thomasroehm.github.io/actu/)"}))
+        if response["status"] != 200 or not isinstance(response["data"], list):
+            raise ValueError("Réponse MangaBaka invalide")
+        for row in response["data"]:
+            number = str(row.get("total_chapters"))
+            if (row["id"] in batch and row.get("state") == "active"
+                    and re.fullmatch(r"\d+(?:\.\d+)?", number) and Decimal(number) > 0):
+                totals[str(row["id"])] = number
+    return totals
 
 
 def release_watch(selection, items, previous, now):
-    # Une lecture publique groupée. Les annonces restent séparées des données Comix.
-    tracked = {m["muId"]: m["slug"] for m in selection if m["source"] == "comix" and "muId" in m}
+    tracked = {m["mangaBakaId"]: m["slug"] for m in selection
+               if m["source"] == "comix" and "mangaBakaId" in m}
     if not tracked:
         return {}
+    if previous.get("source") != "mangabaka":
+        previous = {}
+    checked = parse_date(previous.get("checkedAt"))
+    watch = dict(previous, source="mangabaka", alerts=[])
+    if not checked or not datetime.timedelta(0) <= now - checked < datetime.timedelta(minutes=30):
+        watch["checkedAt"] = now.isoformat()
+        try:
+            totals = mangabaka_totals(list(tracked))
+            watch["totals"] = {**previous.get("totals", {}), **totals}
+            if len(totals) != len(tracked):
+                raise ValueError(f"{len(totals)}/{len(tracked)} totaux disponibles")
+            watch["lastSuccessAt"] = watch["checkedAt"]
+        except Exception as error:
+            print(f"MangaBaka indisponible : {error}", flush=True)
+
+    # Un total de catalogue ne garantit ni la numérotation ni la disponibilité sur Comix.
     known = {m["slug"]: m for m in items}
-    watch = {"checkedAt": now.isoformat(), "lastSuccessAt": previous.get("lastSuccessAt")}
-    candidates = []
-    for alert in previous.get("alerts", []):
-        candidates.append((alert["id"], datetime.date.fromisoformat(alert["day"]), alert["number"]))
-    try:
-        candidates.extend(release_feed(fetch("https://api.mangaupdates.com/v1/releases/rss")))
-        watch["lastSuccessAt"] = watch["checkedAt"]
-    except Exception as error:
-        print(f"MangaUpdates indisponible : {error}", flush=True)
-    alerts = {}
-    for series, day, number in candidates:
-        slug = tracked.get(series)
-        if not slug or not 0 <= (now.date() - day).days < 7:
-            continue
+    for series, slug in tracked.items():
+        number = watch.get("totals", {}).get(str(series))
         current = re.fullmatch(r"Chapter (\d+(?:\.\d+)?)", known[slug].get("chapter", ""))
-        if current and Decimal(number) <= Decimal(current[1]):
-            continue
-        if slug not in alerts or Decimal(number) > Decimal(alerts[slug]["number"]):
-            alerts[slug] = dict(id=series, slug=slug, day=day.isoformat(), number=number)
-    watch["alerts"] = sorted(alerts.values(), key=lambda a: a["day"], reverse=True)
+        if number and current and Decimal(number) > Decimal(current[1]):
+            watch["alerts"].append(dict(id=series, slug=slug, number=number))
     return watch
 
 

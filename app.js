@@ -151,13 +151,13 @@ function renderMangas() {
         ? new Date(oldest).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }) : null;
       messages.push('Comix indisponible ou en retard.' + (since ? ` Dernière vérification complète le ${since}.` : ''));
     }
-    if (watchDelayed) messages.push('Veille MangaUpdates en retard.');
+    if (watchDelayed) messages.push('Actualisation MangaBaka en retard.');
     if (messages.length) section.append(element('p', 'notice', messages.join(' ')));
     if (Array.isArray(watch?.alerts)) {
       for (const alert of watch.alerts) {
         const manga = comix.find(m => m.slug === alert?.slug);
         if (!manga || !/^\d+(?:\.\d+)?$/.test(alert.number) || !safeUrl(manga.pageUrl)) continue;
-        const link = element('a', 'release-alert', `MangaUpdates signale le chapitre ${alert.number} de ${manga.title} · Non confirmé sur Comix`);
+        const link = element('a', 'release-alert', `${manga.title} · MangaBaka recense ${alert.number} chapitres · Disponibilité sur Comix non confirmée`);
         link.href = safeUrl(manga.pageUrl);
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
@@ -241,7 +241,7 @@ async function loadMangas() {
     if (!data.mangas.every(validManga)) throw new Error('Données invalides');
     if (JSON.stringify(state.mangas) !== JSON.stringify(data.mangas)) versions.mangas++;
     state.mangas = data.mangas;
-    state.releaseWatch = data.releaseWatch || null;
+    state.releaseWatch = data.releaseWatch?.source === 'mangabaka' ? data.releaseWatch : null;
     state.mangaError = false;
   } catch {
     state.mangaError = true;

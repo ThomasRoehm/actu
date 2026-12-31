@@ -29,10 +29,10 @@ class FeedRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch(url):
+def fetch(url, *, headers=HEADERS):
     if urllib.parse.urlsplit(url).scheme != "https":
         raise ValueError("Collecte HTTPS uniquement")
-    request = urllib.request.Request(url, headers=HEADERS)
+    request = urllib.request.Request(url, headers=headers)
     with urllib.request.build_opener(FeedRedirect).open(request, timeout=35) as response:
         content = response.read(8_000_001)
         if len(content) > 8_000_000:

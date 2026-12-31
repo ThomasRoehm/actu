@@ -51,7 +51,7 @@ const root = path.resolve(__dirname, "..");
         if (failMangas) return r.abort();
         return r.fulfill({
           json: {
-            releaseWatch: { checkedAt: data.generatedAt, lastSuccessAt: data.generatedAt,
+            releaseWatch: { source: "mangabaka", checkedAt: data.generatedAt, lastSuccessAt: data.generatedAt,
               alerts: [{ slug: "example", number: "44" }] },
             mangas: [
               {
@@ -258,7 +258,7 @@ const root = path.resolve(__dirname, "..");
     assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
       ["12/11/2026", "11/11/2026", "10/10/2026", "Date inconnue"]);
     const alert = p.locator(".release-alert");
-    assert.match(await alert.innerText(), /chapitre 44.*Non confirmé/);
+    assert.match(await alert.innerText(), /MangaBaka recense 44 chapitres.*non confirmée/);
     assert.equal(await alert.getAttribute("href"), "https://comix.ws/title/abc-example");
     assert.match(await p.locator("#manga-feed").innerText(), /Comix indisponible/);
     const comix = p.locator("#feed").getByRole("link", { name: /Test Comix/ });
