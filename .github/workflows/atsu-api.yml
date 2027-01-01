@@ -1,0 +1,46 @@
+name: Vérification ponctuelle Atsu
+on:
+  push:
+    branches: [test/atsu-api]
+    paths: [.github/workflows/atsu-api.yml]
+permissions: {}
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+    steps:
+      - id: check
+        shell: python
+        run: |
+          import urllib.request, urllib.error, json, time, os, decimal
+          results=[]
+          for name, key in [('Salary','16UIv'), ('End','8BJG'), ('Walking','clYRN')]:
+              try:
+                  with urllib.request.urlopen('https://atsu.moe/api/manga/page?id='+key,timeout=15) as response:
+                      m=json.load(response)['mangaPage']
+                  if m['id'] != key:
+                      raise ValueError()
+                  latest=max(decimal.Decimal(str(c['number'])) for c in m['chapters'] if c.get('number') is not None)
+                  if not latest.is_finite() or not 0 < latest < 100000:
+                      raise ValueError()
+                  results.append(f'{name}={latest}')
+              except urllib.error.HTTPError as e:
+                  results.append(f'{name}=HTTP{e.code}')
+                  break
+              except Exception as e:
+                  results.append(name+'='+type(e).__name__)
+                  break
+              time.sleep(2)
+          print(results)
+          if os.getenv('GITHUB_OUTPUT'):
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+                  print('result='+' '.join(results),file=f)
+  report:
+    needs: catalogue
+    if: always()
+    runs-on: ubuntu-latest
+    name: Résultats ${{ needs.catalogue.outputs.result }}
+    steps:
+      - run: echo "Test terminé"
