@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:11:52.958936+00:00",
+  "generatedAt": "2027-01-01T10:20:33.413623+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T10:11:52.958936+00:00"
+      "lastSuccessAt": "2027-01-01T10:20:33.413623+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "IA et mathématiques : OpenAI invente une théorie inédite qui déroute les experts",
+      "url": "https://www.clubic.com/actualite-646405-ia-et-mathematiques-openai-invente-une-theorie-inedite-qui-deroute-les-experts.html",
+      "publishedAt": "2027-01-01T10:17:00+00:00"
+    },
     {
       "source": "presse",
       "title": "Chauffage : la règle des 19 °C c’est fini, voici la recommandation des experts pour janvier 2027",
@@ -166,6 +172,12 @@
       "publishedAt": "2027-01-01T09:30:43+00:00"
     },
     {
+      "source": "tda",
+      "title": "[Preview] Semaine 17 : bonnes résolutions et derniers tickets",
+      "url": "https://touchdownactu.com/363342/preview-semaine-17-bonnes-resolutions-et-derniers-tickets/",
+      "publishedAt": "2027-01-01T09:30:10+00:00"
+    },
+    {
       "source": "gnt",
       "title": "Planète X2 : une planète jusqu'à deux fois plus lourde que la Terre se cacherait loin derrière Neptune",
       "url": "https://www.generation-nt.com/actualites/planete-x2-deux-fois-lourde-terre-derriere-neptune-2086669",
@@ -194,6 +206,12 @@
       "title": "762 km d’autonomie et une calandre étoilée : la Mercedes Classe C en met plein les yeux mais cache un problème de taille",
       "url": "https://www.presse-citron.net/762-km-autonomie-calandre-etoilee-mercedes-classe-c-plein-les-yeux-mais-cache-probleme-de-taille/",
       "publishedAt": "2027-01-01T09:00:58+00:00"
+    },
+    {
+      "source": "tda",
+      "title": "NCAA – Le 2e tour des playoffs : les quarts de finale sur grand écran",
+      "url": "https://touchdownactu.com/363169/ncaa-le-2e-tour-des-playoffs-les-quarts-de-finale-sur-grand-ecran/",
+      "publishedAt": "2027-01-01T09:00:43+00:00"
     },
     {
       "source": "jdg",
@@ -1868,30 +1886,6 @@
       "title": "605 satellites pour connecter la Lune : SpaceX dévoile Lunarlink, un Starlink lunaire qui écrase le projet européen et ses 5 satellites",
       "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
       "publishedAt": "2026-12-30T10:21:48+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
-      "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-      "publishedAt": "2026-12-30T10:16:40+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Elle se disait surchargée par ses missions IA, les prud'hommes valident quand même son licenciement",
-      "url": "https://www.clubic.com/actualite-646192-elle-se-disait-surchargee-par-ses-missions-ia-les-prud-hommes-valident-quand-meme-son-licenciement.html",
-      "publishedAt": "2026-12-30T10:16:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "“Les humains sont stupides” : le patron de l’IA chez Meta se lâche en privé",
-      "url": "https://www.journaldugeek.com/2026/12/30/les-humains-sont-stupides-le-patron-de-lia-chez-meta-se-lache-en-prive/",
-      "publishedAt": "2026-12-30T10:14:10+00:00"
-    },
-    {
-      "source": "clubic",
-      "title": "Le SSD externe Netac de 2 To tombe à 166,34 € au lieu de 205,99 € chez Amazon",
-      "url": "https://www.clubic.com/bons-plans-646189-le-ssd-externe-netac-de-2-to-tombe-a-166-34-au-lieu-de-205-99-chez-amazon.html",
-      "publishedAt": "2026-12-30T10:14:00+00:00"
     },
     {
       "source": "boulet",
