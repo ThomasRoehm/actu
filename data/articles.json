@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:20:50.340385+00:00",
+  "generatedAt": "2027-01-01T19:30:47.643655+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T19:20:50.340385+00:00"
+      "lastSuccessAt": "2027-01-01T19:30:47.643655+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "Programme du soir | Les Spurs et les Celtics veulent prolonger leur série",
+      "url": "https://www.basketusa.com/news/983796/programme-du-soir-les-spurs-et-les-celtics-veulent-prolonger-leur-serie/",
+      "publishedAt": "2027-01-01T19:15:28+00:00"
+    },
+    {
+      "source": "gnt",
+      "title": "Tesla dévoile les prouesses autonomes de son robot Optimus Gen 3",
+      "url": "https://www.generation-nt.com/actualites/tesla-optimus-gen-3-robot-humanoide-autonome-2086815",
+      "publishedAt": "2027-01-01T19:15:01+00:00"
+    },
     {
       "source": "gnt",
       "title": "Unreal Tournament 99 renaît gratuitement sous Unreal Engine 5.9, jouable même dans un navigateur",
@@ -1562,18 +1574,6 @@
       "title": "Cybersécurité, la France a trouvé à qui parler de l’autre côté des Alpes",
       "url": "https://www.macg.co/ailleurs/2026/12/cybersecurite-la-france-trouve-qui-parler-de-lautre-cote-des-alpes-313425",
       "publishedAt": "2026-12-30T20:15:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Apple a raté le train de l’IA… et arrive première des Sept Magnifiques",
-      "url": "https://www.macg.co/aapl/2026/12/apple-rate-le-train-de-lia-et-arrive-premiere-des-sept-magnifiques-313423",
-      "publishedAt": "2026-12-30T19:30:00+00:00"
-    },
-    {
-      "source": "numerama",
-      "title": "Google promet de fermer l’onglet si vous cherchez à récupérer votre ex, c’est un canular",
-      "url": "https://www.numerama.com/politique/2410493-google-promet-de-fermer-longlet-si-vous-cherchez-a-recuperer-votre-ex-cest-un-canular.html",
-      "publishedAt": "2026-12-30T19:29:46+00:00"
     },
     {
       "source": "boulet",
