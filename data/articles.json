@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:10:47.698520+00:00",
+  "generatedAt": "2027-01-01T12:20:31.526329+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2027-01-01T12:01:19.065161+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T12:10:47.698520+00:00"
+      "lastSuccessAt": "2027-01-01T12:20:31.526329+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "numerama",
+      "title": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
+      "url": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
+      "publishedAt": "2027-01-01T12:15:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "FaceStealer : le hack nord-coréen qui vole votre visage pour vous ruiner",
+      "url": "https://www.journaldugeek.com/2027/01/01/facestealer-le-hack-nord-coreen-qui-vole-votre-visage-pour-vous-ruiner/",
+      "publishedAt": "2027-01-01T12:00:41+00:00"
+    },
     {
       "source": "clubic",
       "title": "Apple clôture son année 2026 en beauté avec +24 % en bourse, du jamais vu depuis 2014",
@@ -1802,12 +1814,6 @@
       "title": "Ce bâtiment belge a plus d’un siècle, et il referme ses fissures tout seul",
       "url": "https://www.numerama.com/sciences/2410243-ce-batiment-belge-a-plus-dun-siecle-et-il-referme-ses-fissures-tout-seul.html",
       "publishedAt": "2026-12-30T12:30:00+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Le patron de l'IA chez Meta s'excuse après des propos chocs sur l'espèce humaine",
-      "url": "https://www.generation-nt.com/actualites/patron-ia-meta-excuses-propos-chocs-alexandr-wang-muse-2086769",
-      "publishedAt": "2026-12-30T12:15:01+00:00"
     },
     {
       "source": "boulet",
