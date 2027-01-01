@@ -1,0 +1,51 @@
+name: Vérification ponctuelle MangaDex
+on:
+  push:
+    branches: [test/mangadex-api]
+    paths: [.github/workflows/mangadex-api.yml]
+permissions: {}
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+    steps:
+      - id: check
+        shell: python
+        run: |
+          titles = {6: '7a8daad9-c002-4727-9db3-c5f9c264bb8e', 15: 'f33a4ea9-8afa-464c-9c36-b836d724d6e6', 20: '72331318-7f5e-44b3-8510-12133149fde3', 1: '246f2c0c-4c50-4ef4-b292-c17f0f68a17c', 0: '7991e715-40ae-4c3e-b0e0-aa8bee90ece7', 2: '955c730a-9304-4f82-ae96-af48ff5eaa0c', 3: 'ea0e7020-2b2f-4f17-9251-fee3632dc135', 4: 'ee96e2b7-9af2-4864-9656-649f4d3b6fec', 5: '28b8be97-44f2-4bc7-8164-f9ae8ff85491', 7: '270f205c-e9a6-4b24-b940-59d5c07829d1', 8: '83067b19-bdfb-4ba1-8178-7052e68b41bf', 9: '157ab2cc-1fc7-4b29-8955-72d94a140982', 10: '08a25bd7-ce34-4630-8552-b93fe16852d9', 11: 'bb5f1b24-58a6-49e4-847b-a322c2addbd5', 12: '4d5d4717-d116-4ebb-bc2a-1b80bac900b7', 13: '3169544f-4b87-4a14-917b-f73600941f55', 14: '051ce60f-bf16-432a-89a5-a8d52bd16de6', 19: '32fdfe9b-6e11-4a13-9e36-dcd8ea77b4e4', 21: '6c62d637-4004-426f-ba7f-be45e18941b6', 22: '8896ec06-cca8-4ee8-872a-cc8a359c3bb8', 23: 'd8a959f7-648e-4c8d-8f23-f1f3f8e129f3', 24: '275c3ee8-bdeb-4070-a333-6add23a8415a'}
+          import os, json, re, time, urllib.request, urllib.error
+          results=[]
+          for index, manga in titles.items():
+              time.sleep(1)
+              url = f'https://api.mangadex.org/manga/{manga}/feed?translatedLanguage%5B%5D=en&order%5Bchapter%5D=desc&limit=10&includeExternalUrl=0'
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'Actu/1.0 (+https://thomasroehm.github.io/actu/)'})
+                  with urllib.request.urlopen(req,timeout=12) as response:
+                      data=json.load(response)['data']
+                  numbers=[c['attributes']['chapter'] for c in data if c.get('id')
+                           and c['attributes']['translatedLanguage']=='en'
+                           and not c['attributes'].get('externalUrl')
+                           and not c['attributes'].get('isUnavailable')
+                           and c['attributes'].get('pages',0)>0
+                           and re.fullmatch(r'[0-9]{1,6}(?:\.[0-9]{1,4})?',c['attributes']['chapter'] or '')]
+                  value=max(numbers,key=float) if numbers else ('?' if data else '-')
+              except urllib.error.HTTPError as e:
+                  value=f'HTTP{e.code}'
+              except Exception as e:
+                  value=type(e).__name__
+              results.append(f'{index}={value}')
+              if value in ('HTTP403','HTTP429'): break
+          print(results)
+          if os.getenv('GITHUB_OUTPUT'):
+              with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+                  print('result='+' '.join(results),file=f)
+          
+  report:
+    needs: catalogue
+    if: always()
+    runs-on: ubuntu-latest
+    name: Résultats ${{ needs.catalogue.outputs.result }}
+    steps:
+      - run: echo "Test terminé"
