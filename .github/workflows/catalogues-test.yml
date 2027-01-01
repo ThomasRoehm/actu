@@ -56,6 +56,7 @@ jobs:
             require('node:fs').appendFileSync(process.env.GITHUB_OUTPUT,'result='+results.join(' ')+'\n');
           })();
           JS
+  report:
     needs: catalogue
     if: always()
     runs-on: ubuntu-latest
