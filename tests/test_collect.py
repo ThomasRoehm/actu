@@ -8,6 +8,13 @@ from scripts.collect import FeedRedirect, article, canonical_url, fetch, merge_a
 class CollectionTests(unittest.TestCase):
     source = {"id": "test", "name": "Test"}
 
+    def test_bd_keeps_only_latest_without_48_hour_limit(self):
+        older = {"source": "bd", "title": "Old", "url": "https://example.com/old", "publishedAt": "2025-01-01T00:00:00+00:00"}
+        latest = dict(older, url="https://example.com/latest", publishedAt="2026-01-01T00:00:00+00:00")
+        news = dict(latest, source="tech", url="https://example.com/tech")
+        result = merge_articles([older, latest, news], [], {"bd", "tech"}, datetime.datetime(2026, 10, 24, tzinfo=datetime.timezone.utc), {"bd"})
+        self.assertEqual(result, [latest])
+
     def test_rss_date_offset_and_html_title(self):
         content = b'<rss><channel><item><title>A &amp;amp; B</title><link>https://example.com/a?utm_source=rss</link><pubDate>Fri, 23 Oct 2026 18:00:00 +0200</pubDate></item></channel></rss>'
         item = parse_feed(content, self.source)[0]

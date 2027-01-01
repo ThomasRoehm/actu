@@ -13,9 +13,8 @@ const root = path.resolve(__dirname, "..");
     const p = await b.newPage({ viewport: { width: 390, height: 844 } });
     const errors = [];
     p.on("pageerror", (e) => errors.push(e.message));
-    let newsRequests = 0, mangaRequests = 0;
-    let failNews = false,
-      failMangas = false;
+    let newsRequests = 0;
+    let failNews = false;
     let data = {
       generatedAt: "2026-11-12T12:00:00Z",
       sources: [
@@ -46,48 +45,6 @@ const root = path.resolve(__dirname, "..");
         if (failNews) return r.abort();
         return r.fulfill({ json: data });
       }
-      if (u.pathname === "/data/mangas.json") {
-        mangaRequests++;
-        if (failMangas) return r.abort();
-        return r.fulfill({
-          json: {
-            releaseWatch: { source: "mangabaka", checkedAt: data.generatedAt, lastSuccessAt: data.generatedAt,
-              alerts: [{ slug: "example", number: "44" }] },
-            mangas: [
-              {
-                source: "comix", slug: "example", title: "Test Comix", chapter: "Chapter 43",
-                pageUrl: "https://comix.ws/title/abc-example",
-                url: "https://comix.ws/title/abc-example", ok: false,
-                firstSeenAt: "2026-11-11T12:00:00Z", publishedDate: null,
-              },
-              {
-                source: "comix", slug: "isekai-walking",
-                title: "Isekai Walking",
-                pageUrl: "https://comix.ws/title/0q2k5-isekai-walking",
-                url: "https://comix.ws/title/0q2k5-isekai-walking/c42",
-                chapter: "Chapitre de test",
-                publishedDate: "2026-11-12",
-                sameDayCount: 2,
-                ok: true,
-              },
-              {
-                slug: "teto-x-egen.27899",
-                title: "Teto X Egen",
-                source: "otl",
-                pageUrl: "https://otl.moe/series/teto-x-egen/",
-                url: "https://otl.moe/read/teto-x-egen/31",
-                chapter: "Chapitre 31",
-                firstSeenAt: data.generatedAt,
-                recentChapters: [
-                  { url: "https://otl.moe/read/teto-x-egen/31", firstSeenAt: data.generatedAt },
-                  { url: "https://otl.moe/read/teto-x-egen/30", firstSeenAt: data.generatedAt },
-                ],
-                ok: true,
-              },
-            ],
-          },
-        });
-      }
       try {
         await r.fulfill({
           body: fs.readFileSync(f),
@@ -108,21 +65,13 @@ const root = path.resolve(__dirname, "..");
       }
     });
     await p.goto("http://actu.test/");
-    await p.waitForFunction(() => state.data && state.mangas);
+    await p.waitForFunction(() => state.data);
     const nextNewsRequest = newsRequests + 1;
-    const nextMangaRequest = mangaRequests + 1;
     await p.evaluate(() => dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true })));
-    await p.waitForFunction(() => !state.loading && !state.mangaLoading);
+    await p.waitForFunction(() => !state.loading);
     assert.equal(newsRequests, nextNewsRequest);
-    assert.equal(mangaRequests, nextMangaRequest);
     failNews = true;
     await p.evaluate(() => load());
-    assert.match(
-      await p.locator("#notice").innerText(),
-      /Actualisation.*impossible/,
-    );
-    await p.evaluate(() => loadMangas());
-    assert.equal(await p.locator("#notice").isVisible(), true);
     assert.match(
       await p.locator("#notice").innerText(),
       /Actualisation.*impossible/,
@@ -256,55 +205,13 @@ const root = path.resolve(__dirname, "..");
     assert.equal(await p.locator("#feed .article-list").count(), 1);
     assert.equal(await p.locator("#feed .day-section, #feed .day-heading").count(), 0);
     assert.deepEqual(await p.locator("#feed .article-source + .article-time").allTextContents(),
-      ["12/11/2026", "11/11/2026", "10/10/2026", "Date inconnue"]);
-    const alert = p.locator(".release-alert");
-    assert.match(await alert.innerText(), /MangaBaka recense 44 chapitres.*non confirmée/);
-    assert.equal(await alert.getAttribute("href"), "https://comix.ws/title/abc-example");
-    assert.match(await p.locator("#manga-feed").innerText(), /Comix indisponible/);
-    const comix = p.locator("#feed").getByRole("link", { name: /Test Comix/ });
-    assert.equal(await comix.getAttribute("href"), "https://comix.ws/title/abc-example");
-    assert.equal(await comix.locator(".article-source").innerText(), "Comix");
-    assert.equal(await comix.locator(".article-title").innerText(), "Chapter 43 — Test Comix");
-    const datedManga = p.getByRole("link", { name: /Isekai Walking/ });
-    const undatedManga = p.getByRole("link", { name: /Teto X Egen/ });
-    for (const [link, description] of [
-      [datedManga, "2 chapitres publiés aujourd’hui"],
-      [undatedManga, "2 chapitres détectés aujourd’hui"],
-    ]) {
-      assert.equal(await link.locator(".chapter-star").innerText(), "★");
-      assert.match(await link.ariaSnapshot(), /link/);
-      const id = await link.getAttribute("aria-describedby");
-      assert.equal(await p.locator(`[id="${id}"]`).textContent(), description);
-      assert.ok((await link.getAttribute("title")).startsWith(description));
-    }
-    assert.equal(await undatedManga.getAttribute("rel"), "noopener noreferrer");
-    assert.equal(await datedManga.getAttribute("rel"), "noopener noreferrer");
-    const series = "https://comix.ws/title/0q2k5-isekai-walking";
-    assert.equal(await datedManga.getAttribute("href"), series);
-    assert.match(await datedManga.innerText(), /Chapitre de test/);
-    // Intercepter le nouvel onglet sans contacter le site externe.
-    await p.context().route("https://comix.ws/**", route =>
-      route.fulfill({ contentType: "text/html", body: "<title>Test</title>" }));
-    const [popup] = await Promise.all([p.waitForEvent("popup"), datedManga.click()]);
-    await popup.waitForLoadState();
-    assert.equal(popup.url(), series);
-    assert.equal(await popup.evaluate(() => window.opener === null), true);
-    assert.equal(await popup.evaluate(() => document.referrer), "");
-    await popup.close();
-    assert.equal(await undatedManga.getAttribute("href"), "https://otl.moe/read/teto-x-egen/31");
-    assert.equal(await p.locator(".manga-article").count(), 3);
+      ["10/10/2026"]);
     for (const width of [320, 1280, 390]) {
       await p.setViewportSize({ width, height: 844 });
       assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width);
-      assert.equal(await p.locator(".chapter-star:visible").count(), 2);
+      assert.equal(await p.locator("#feed .article-source").innerText(), "Bouletcorp");
+      assert.equal(await p.locator("#feed .article").getAttribute("href"), "https://example.com/strip");
     }
-    failMangas = true;
-    await p.evaluate(() => loadMangas());
-    await p.evaluate(() => load());
-    assert.match(await p.locator("#manga-feed").innerText(), /indisponibles/);
-    assert.ok((await p.locator(".manga-article").count()) > 0);
-    failMangas = false;
-    await p.evaluate(() => loadMangas());
     // A future publication replaces an expired one without changing the count.
     const boundary = now + 60000;
     data = {
@@ -393,12 +300,9 @@ const root = path.resolve(__dirname, "..");
       "0",
     );
     await p.locator('[data-group="BD"]').click();
-    assert.equal(await p.locator(".chapter-star").count(), 0);
-
-    // An initial news failure must not hide successfully loaded manga data.
     failNews = true;
     await p.reload();
-    await p.waitForFunction(() => state.newsError && state.mangas);
+    await p.waitForFunction(() => state.newsError);
     assert.match(await p.locator("#notice").innerText(), /Impossible de charger les actualités/);
     await p.getByRole("button", { name: "Sources", exact: true }).click();
     const dialog = p.getByRole("dialog", { name: "Sources", exact: true });
@@ -406,10 +310,6 @@ const root = path.resolve(__dirname, "..");
     await dialog.getByRole("button", { name: "Fermer" }).click();
     assert.equal(await dialog.isVisible(), false);
     assert.equal(await p.evaluate(() => document.activeElement.id), "show-sources");
-    await p.locator('[data-group="BD"]').click();
-    assert.equal(await p.locator(".manga-article").count(), 3);
-    await p.locator('[data-group="Tech"]').click();
-    assert.equal(await p.locator(".manga-article").count(), 0);
     failNews = false;
     await p.evaluate(() => load());
     assert.ok(await p.locator("#feed .article").count());
@@ -419,7 +319,7 @@ const root = path.resolve(__dirname, "..");
 
     assert.deepEqual(errors, []);
     console.log(
-      "WebKit: history restore, partial failures, recovery, dialog, focus, scroll and manga fallback: OK",
+      "WebKit: history restore, recovery, dialog, focus, scroll and Bouletcorp: OK",
     );
   } finally {
     await b.close();

@@ -1,14 +1,9 @@
-const state = { data: null, mangas: null, releaseWatch: null, mangaError: false, mangaLoading: false, group: 'Tech', loading: false, newsError: false };
-const renderCache = { sources: null, mangas: null, feed: null };
+const state = { data: null, group: 'Tech', loading: false, newsError: false };
+const renderCache = { sources: null, feed: null };
 let cachedView;
 const rowSignatures = new WeakMap();
-const versions = { news: 0, mangas: 0 };
+let newsVersion = 0;
 const tabs = [...document.querySelectorAll('[data-group]')];
-const mangaSources = new Map([
-  ['comix', { id: 'comix', name: 'Comix' }],
-  ['mangadex', { id: 'mangadex', name: 'MangaDex', icon: 'icons/mangadex.ico' }],
-  ['otl', { id: 'otl', name: 'OTL' }],
-]);
 const byId = (id) => document.getElementById(id);
 const dateFormat = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
 const clockFormat = new Intl.DateTimeFormat('fr-FR', { hour: '2-digit', minute: '2-digit' });
@@ -20,49 +15,6 @@ function validSource(source) {
 function validArticle(article) {
   return article && typeof article.source === 'string' && typeof article.title === 'string' && !!safeUrl(article.url) && Number.isFinite(Date.parse(article.publishedAt));
 }
-function validManga(manga) {
-  return manga && typeof manga.title === 'string'
-    && (manga.publishedDate == null || typeof manga.publishedDate === 'string')
-    && (manga.recentChapters == null || (Array.isArray(manga.recentChapters)
-      && manga.recentChapters.every(chapter => typeof chapter?.firstSeenAt === 'string')))
-    && !!(safeUrl(manga.url) || safeUrl(manga.pageUrl));
-}
-
-function mangaDate(manga) {
-  const value = manga.publishedDate;
-  if (manga.source === 'comix' && !value && manga.chapter && manga.firstSeenAt) {
-    const date = new Date(manga.firstSeenAt);
-    if (date.getTime() <= Date.now()) return { date };
-  }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(value || '')) return null;
-  const date = new Date(`${value}T12:00:00`);
-  if (!Number.isFinite(date.getTime()) || date.getFullYear() !== Number(value.slice(0, 4)) || date.getMonth() + 1 !== Number(value.slice(5, 7)) || date.getDate() !== Number(value.slice(8, 10))) return null;
-  const observed = new Date(manga.firstSeenAt || manga.lastSuccessAt);
-  // Une date sans fuseau fournie par la source peut devancer un chapitre déjà disponible.
-  if (Number.isFinite(observed.getTime()) && observed.getTime() <= Date.now()) {
-    const observedDay = new Date(observed.getFullYear(), observed.getMonth(), observed.getDate(), 12);
-    if (date > observedDay) return { date: observedDay, observed: true };
-  }
-  const today = new Date();
-  today.setHours(12, 0, 0, 0);
-  return date <= today ? { date, observed: false } : null;
-}
-
-function mangaReleaseNote(manga, today, now) {
-  if (Number.isInteger(manga.sameDayCount) && manga.sameDayCount > 1) {
-    const published = new Date(`${manga.publishedDate}T12:00:00`).toLocaleDateString('fr-FR');
-    if (published === today) return `${manga.sameDayCount} chapitres publiés aujourd’hui`;
-  }
-  const latest = new Date(manga.firstSeenAt);
-  if (latest.getTime() > now || latest.toLocaleDateString('fr-FR') !== today || !Array.isArray(manga.recentChapters)) return '';
-  const observed = manga.recentChapters.filter(chapter => {
-    const date = new Date(chapter.firstSeenAt);
-    return date.getTime() <= now && date.toLocaleDateString('fr-FR') === today;
-  });
-  return observed.length > 1 && observed.some(chapter => !chapter.publishedDate)
-    ? `${observed.length} chapitres détectés aujourd’hui` : '';
-}
-
 function icon(source) {
   const wrapper = document.createElement('span');
   wrapper.className = 'site-icon';
@@ -70,7 +22,7 @@ function icon(source) {
   wrapper.textContent = source.name.charAt(0);
   const image = document.createElement('img');
   const path = source.icon || `icons/${source.id}.png`;
-  if (!/^icons\/[a-z0-9-]+\.(png|jpg|ico)$/.test(path)) return wrapper;
+  if (!/^icons\/[a-z0-9-]+\.(png|jpg)$/.test(path)) return wrapper;
   image.src = path;
   image.width = image.height = 18;
   image.decoding = 'async';
@@ -122,53 +74,6 @@ function renderSources(sources, counts, revision) {
   if (dialog.scrollTop !== scrollTop) dialog.scrollTop = scrollTop;
 }
 
-function renderMangas() {
-  const section = byId('manga-feed');
-  section.hidden = state.group !== 'BD';
-  if (section.hidden) return;
-  const watch = state.releaseWatch;
-  const now = Date.now();
-  const stale = date => !Number.isFinite(date) || now - date > 90 * 60000;
-  const comix = (state.mangas || []).filter(m => m.source === 'comix');
-  const oldest = Math.min(...comix.map(m => Date.parse(m.lastSuccessAt)));
-  const delayed = comix.length && (comix.some(m => !m.ok) || stale(oldest));
-  const watchDelayed = watch && (watch.checkedAt !== watch.lastSuccessAt || stale(Date.parse(watch.lastSuccessAt)));
-  const key = `${versions.mangas}:${state.mangaError}:${delayed}:${watchDelayed}:${watch?.checkedAt}`;
-  if (renderCache.mangas === key) {
-    section.hidden = !section.childElementCount;
-    return;
-  }
-  renderCache.mangas = key;
-  section.replaceChildren();
-  if (!state.mangas) {
-    section.append(element('p', 'manga-info', state.mangaError ? 'Impossible de charger les mangas. Réessayez en rechargeant la page.' : 'Chargement des derniers chapitres…'));
-  } else {
-    const messages = [];
-    if (state.mangaError || state.mangas.some(m => m.source !== 'comix' && !m.ok)) {
-      messages.push('Certaines vérifications sont indisponibles.');
-    }
-    if (delayed) {
-      const since = Number.isFinite(oldest)
-        ? new Date(oldest).toLocaleString('fr-FR', { dateStyle: 'short', timeStyle: 'short' }) : null;
-      messages.push('Comix indisponible ou en retard.' + (since ? ` Dernière vérification complète le ${since}.` : ''));
-    }
-    if (watchDelayed) messages.push('Actualisation MangaBaka en retard.');
-    if (messages.length) section.append(element('p', 'notice', messages.join(' ')));
-    if (Array.isArray(watch?.alerts)) {
-      for (const alert of watch.alerts) {
-        const manga = comix.find(m => m.slug === alert?.slug);
-        if (!manga || !/^\d+(?:\.\d+)?$/.test(alert.number) || !safeUrl(manga.pageUrl)) continue;
-        const link = element('a', 'release-alert', `${manga.title} · MangaBaka recense ${alert.number} chapitres · Disponibilité sur Comix non confirmée`);
-        link.href = safeUrl(manga.pageUrl);
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        section.append(link);
-      }
-    }
-  }
-  section.hidden = !section.childElementCount;
-}
-
 function element(tag, className, text) {
   const node = document.createElement(tag);
   node.className = className;
@@ -177,79 +82,31 @@ function element(tag, className, text) {
 }
 
 function articleLink(entry, sources, previous) {
-  const manga = entry.manga;
-  const article = manga || entry.article;
-  const source = manga ? (mangaSources.get(manga.source) || mangaSources.get('comix')) : sources.get(article.source);
-  const key = safeUrl(manga ? article.pageUrl || article.url : article.url);
-  const displayed = entry.displayed;
-  const signature = JSON.stringify([article, source.id, source.name, source.icon, displayed, entry.releaseNote]);
+  const { article, date, day } = entry;
+  const source = sources.get(article.source);
+  const key = safeUrl(article.url);
+  const signature = JSON.stringify([article, source.name, source.icon, source.group, day]);
   const existing = previous.get(key);
   if (existing && rowSignatures.get(existing) === signature) return existing;
-  const link = element('a', manga ? 'article manga-article' : 'article');
+  const link = element('a', 'article');
   link.dataset.key = key;
   rowSignatures.set(link, signature);
-  const url = safeUrl(article.url);
-  if (manga && source.id === 'comix') {
-    link.href = safeUrl(manga.pageUrl) || url;
-  } else {
-    link.href = url || safeUrl(article.pageUrl);
-  }
+  link.href = key;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
-  const time = element(manga ? 'span' : 'time', 'article-time', state.group === 'BD' ? entry.day : clockFormat.format(entry.date));
-  if (!manga) time.dateTime = article.publishedAt;
-  if (displayed?.observed) time.title = `Date annoncée par ${source.name} : ${manga.publishedDate}. Chapitre déjà disponible lors de la collecte.`;
-  link.title = manga ? (manga.lastSuccessAt ? `Dernière vérification réussie : ${new Date(manga.lastSuccessAt).toLocaleString('fr-FR')}` : 'Chapitre non vérifié') : `${source.name} · ${entry.date.toLocaleString('fr-FR')} · Nouvel onglet`;
+  const time = element('time', 'article-time', source.group === 'BD' ? day : clockFormat.format(date));
+  time.dateTime = article.publishedAt;
+  link.title = `${source.name} · ${date.toLocaleString('fr-FR')} · Nouvel onglet`;
   const metadata = element('div', 'article-metadata');
   metadata.append(icon(source), element('span', 'article-source', source.name), time);
-  let title = article.title;
-  if (manga) {
-    title = ['comix', 'mangadex'].includes(manga.source) && manga.chapter
-      ? `${manga.chapter} — ${manga.title}`
-      : `${manga.title} — ${manga.chapter || 'Chapitre indisponible'}`;
-  }
-  const titleNode = element('span', 'article-title', title);
-  link.append(metadata);
-  if (entry.releaseNote) {
-    const star = element('span', 'chapter-star', '★');
-    star.setAttribute('aria-hidden', 'true');
-    const description = element('span', '', entry.releaseNote);
-    description.id = `manga-release-${encodeURIComponent(key)}`;
-    description.hidden = true;
-    link.setAttribute('aria-describedby', description.id);
-    link.title = `${entry.releaseNote} · ${link.title}`;
-    const titleLine = element('span', 'manga-title');
-    titleLine.append(star, titleNode);
-    link.append(titleLine, description);
-  } else {
-    link.append(titleNode);
-  }
+  link.append(metadata, element('span', 'article-title', article.title));
   return link;
 }
 
-async function fetchData(path) {
-  const response = await fetch(`data/${path}.json`, { cache: 'no-cache', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(20000) });
+async function fetchData() {
+  const response = await fetch('data/articles.json', { cache: 'no-cache', credentials: 'omit', redirect: 'error', signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   return response.json();
-}
-
-async function loadMangas() {
-  if (state.mangaLoading) return;
-  state.mangaLoading = true;
-  try {
-    const data = await fetchData('mangas');
-    if (!Array.isArray(data.mangas)) throw new Error('Données invalides');
-    if (!data.mangas.every(validManga)) throw new Error('Données invalides');
-    if (JSON.stringify(state.mangas) !== JSON.stringify(data.mangas)) versions.mangas++;
-    state.mangas = data.mangas;
-    state.releaseWatch = data.releaseWatch?.source === 'mangabaka' ? data.releaseWatch : null;
-    state.mangaError = false;
-  } catch {
-    state.mangaError = true;
-  } finally {
-    state.mangaLoading = false;
-    render();
-  }
 }
 
 function readingPosition() {
@@ -287,7 +144,7 @@ function restorePosition(position) {
 // Recalculer aux changements de données, à minuit ou à la prochaine
 // publication/expiration : un clic d’onglet ne retrie pas toute la sélection.
 function viewModel(now) {
-  const version = `${versions.news}:${versions.mangas}`;
+  const version = newsVersion;
   if (cachedView?.version === version && now >= cachedView.time && now < cachedView.until) return cachedView;
   const sources = new Map((state.data?.sources || []).map(source => [source.id, source]));
   const midnight = new Date(now);
@@ -313,17 +170,8 @@ function viewModel(now) {
     sourceCounts.set(source.id, (sourceCounts.get(source.id) || 0) + 1);
     if (day === today) counts[source.group]++;
   }
-  for (const manga of state.mangas || []) {
-    const observed = Date.parse(manga.firstSeenAt || manga.lastSuccessAt);
-    if (observed > now) until = Math.min(until, observed);
-    const displayed = mangaDate(manga);
-    const date = displayed?.date || null;
-    const day = date?.toLocaleDateString('fr-FR') ?? 'Date inconnue';
-    if (day === today && safeUrl(manga.url)) counts.BD++;
-    groups.BD.push({ manga, date, day, displayed, releaseNote: mangaReleaseNote(manga, today, now) });
-  }
   for (const entries of Object.values(groups)) {
-    entries.sort((a, b) => (b.date?.getTime() ?? -Infinity) - (a.date?.getTime() ?? -Infinity));
+    entries.sort((a, b) => b.date - a.date);
   }
   return cachedView = { version, revision: (cachedView?.revision || 0) + 1, time: now, until, sources, sourceCounts, today, counts, groups };
 }
@@ -354,7 +202,6 @@ function renderCollectionStatus(now, sources) {
 function render(preservePosition = true) {
   const position = preservePosition ? readingPosition() : null;
   try {
-    renderMangas();
     const now = Date.now();
     const { sources, sourceCounts, today, counts, groups, revision } = viewModel(now);
     tabs.forEach((button) => {
@@ -405,7 +252,7 @@ function render(preservePosition = true) {
     }
     if (!entries.length) {
       if (state.data) {
-        const message = state.group === 'BD' ? 'Aucune publication BD ni chapitre disponible.' : 'Aucune nouveauté dans cette catégorie sur les dernières 48 heures.';
+        const message = state.group === 'BD' ? 'Aucune publication BD disponible.' : 'Aucune nouveauté dans cette catégorie sur les dernières 48 heures.';
         fragment.append(element('div', 'empty', message));
       } else if (!state.newsError) {
         fragment.append(element('div', 'empty', 'Récupération de vos actualités…'));
@@ -422,10 +269,10 @@ async function load() {
   state.loading = true;
   byId('feed').setAttribute('aria-busy', 'true');
   try {
-    const data = await fetchData('articles');
+    const data = await fetchData();
     if (!Array.isArray(data.articles) || !Array.isArray(data.sources) || !Number.isFinite(Date.parse(data.generatedAt))) throw new Error('Données invalides');
     if (!data.sources.every(validSource) || !data.articles.every(validArticle)) throw new Error('Données invalides');
-    if (JSON.stringify(state.data) !== JSON.stringify(data)) versions.news++;
+    if (JSON.stringify(state.data) !== JSON.stringify(data)) newsVersion++;
     state.data = data;
     state.newsError = false;
   } catch {
@@ -480,14 +327,9 @@ if (!('closedBy' in HTMLDialogElement.prototype)) {
   });
   dialog.addEventListener('pointercancel', () => { pressedOutside = false; });
 }
-function refreshData() {
-  load();
-  loadMangas();
-}
-
-document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshData(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 // Un retour par l’historique peut restaurer la page depuis le cache de Safari.
-window.addEventListener('pageshow', (event) => { if (event.persisted && !document.hidden) refreshData(); });
+window.addEventListener('pageshow', (event) => { if (event.persisted && !document.hidden) load(); });
 setInterval(() => { if (!document.hidden) render(); }, 60000);
-setInterval(() => { if (!document.hidden) refreshData(); }, 300000);
-refreshData();
+setInterval(() => { if (!document.hidden) load(); }, 300000);
+load();

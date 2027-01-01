@@ -53,10 +53,9 @@ Le confinement du défilement de fond reste une amélioration progressive : les 
 
 ## Fiabilité de l’actualisation
 
-- L’échec du chargement des actualités est conservé dans l’état et reste affiché si le chargement des mangas réussit, si un filtre change ou si le rendu périodique se déclenche. Seul un chargement valide des actualités efface cette erreur.
-- Les erreurs mangas restent indépendantes ; les derniers chapitres connus restent accessibles.
+- L’échec du chargement des actualités est conservé dans l’état et reste affiché si un filtre change ou si le rendu périodique se déclenche. Seul un chargement valide des actualités efface cette erreur.
 - Les lignes inchangées sont réutilisées. Une mise à jour conserve la position de la première ligne visible encore présente et restaure son focus clavier si nécessaire. Si une ligne disparaît, une voisine visible sert de repère ; en haut de page, les nouveautés restent immédiatement visibles. Aucun suivi de lecture n’est enregistré.
-- Tests de régression Chromium et WebKit : erreurs partielles et rétablissement, insertion au-dessus de la lecture, suppression d’une ligne visible, focus clavier, haut de page et mangas conservés après échec.
+- Tests de régression Chromium et WebKit : erreurs partielles et rétablissement, insertion au-dessus de la lecture, suppression d’une ligne visible, focus clavier, retour en haut de page.
 - Test reproductible sous WebKit : `node tests/refresh.test.cjs`, avec Playwright et WebKit installés dans l’environnement de développement. La variable optionnelle `ACTU_WEBKIT_EXECUTABLE` permet d’utiliser un exécutable existant. Les réponses réseau sont simulées par des données locales.
 
 
