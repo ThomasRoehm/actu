@@ -1,0 +1,64 @@
+name: Test isolé trois catalogues
+on:
+  push:
+    branches: [test/catalogues-mangas]
+    paths: [.github/workflows/catalogues-test.yml]
+permissions: {}
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+    steps:
+      - name: Préparer le navigateur
+        run: npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - id: check
+        name: Lire les numéros anglais sur les fiches publiques
+        run: |
+          node <<'JS'
+          const { chromium } = require('playwright-core');
+          (async () => {
+            const browser = await chromium.launch({channel:'chrome', chromiumSandbox:true});
+            const results = [];
+            for (const [host, paths] of Object.entries({
+              'atsu.moe': {Walking:'manga/clYRN', Salary:'manga/16UIv', End:'manga/8BJG', Murim:'manga/uKM26'},
+              'mangaball.net': {Home:''},
+              'weebcentral.com': {Walking:'series/01J76XYFW3D3NCD328BPD75CFX/Isekai-Walking', Murim:'series/01J76XYE0NQJN87JW5VZNAQG70/Murim-Login'}
+            })) {
+              results.push(host);
+              const page = await browser.newPage({locale:'en-US'});
+              let denied;
+              page.on('response', r => {
+                if (new URL(r.url()).hostname === host && [403,429].includes(r.status()) &&
+                    ['document','fetch','xhr'].includes(r.request().resourceType())) denied = r.status();
+              });
+              for (const [name,path] of Object.entries(paths)) {
+                let value = 'erreur';
+                try {
+                  const r = await page.goto('https://' + host + '/' + path,{waitUntil:'domcontentloaded',timeout:20000});
+                  value = 'HTTP' + r.status();
+                  if (r.ok()) {
+                    await page.waitForTimeout(5000);
+                    const numbers = await page.locator('a').evaluateAll(links => links
+                      .filter(a => /^\/(read|chapters)\//.test(a.pathname))
+                      .map(a => a.innerText.trim().match(/^(?:Chapter|Step)\s+(\d+(?:\.\d+)?)/i)?.[1])
+                      .filter(Boolean).map(Number));
+                    if (numbers.length) value = Math.max(...numbers);
+                  }
+                } catch {}
+                results.push(name + '=' + (denied ? 'HTTP'+denied : value));
+                if (denied) break;
+              }
+              await page.close();
+            }
+            await browser.close();
+            require('node:fs').appendFileSync(process.env.GITHUB_OUTPUT,'result='+results.join(' ')+'\n');
+          })();
+          JS
+    needs: catalogue
+    if: always()
+    runs-on: ubuntu-latest
+    name: Résultats ${{ needs.catalogue.outputs.result }}
+    steps:
+      - run: echo "Test terminé"
