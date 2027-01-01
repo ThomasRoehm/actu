@@ -1,0 +1,90 @@
+name: Test isolé MangaFire
+on:
+  push:
+    branches: [test/mangafire-catalog]
+    paths: [.github/workflows/mangafire-test.yml]
+permissions: {}
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+    steps:
+      - name: Préparer le navigateur
+        run: npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.56.1
+      - id: check
+        name: Lire les numéros anglais sur les fiches publiques
+        run: |
+          node <<'JS'
+          const { chromium } = require('playwright-core');
+          const fs = require('node:fs');
+          const titles = {
+            salary: 'pp036-the-plain-salary-man-turned-out-to-be-a-hero-he-was-invincible-only-to-be-exposed-on-his-nieces-dungeon-stream',
+            end: '41j57-the-apocalypse-is-here',
+            walking: 'kwzrw-lets-take-a-walk-in-another-world',
+            punch: 'oo4-one-punch-man',
+            murim: 'zllwp-log-in-murim',
+            time: 'o114-jikan-teishi-yuusha-yomei-3-ka-no-settei-ja-sekai-o-sukuu-ni-wa-mijika-sugiru'
+          };
+          (async () => {
+            const browser = await chromium.launch({channel:'chrome', chromiumSandbox:true});
+            const results = [];
+            let passed = 0;
+            try {
+              for (const [name, slug] of Object.entries(titles)) {
+                const page = await browser.newPage({locale:'en-US'});
+                page.setDefaultTimeout(15000);
+                let refused = 0;
+                let result = 'navigation';
+                try {
+                  await page.route('**/*', route => {
+                    const req = route.request();
+                    if (['image','media','font'].includes(req.resourceType()) ||
+                        (req.isNavigationRequest() && req.url() !== 'https://mangafire.to/title/'+slug))
+                      return route.abort();
+                    return route.continue();
+                  });
+                  page.on('response', r => {
+                    if ([403,429].includes(r.status()) && ['document','fetch','xhr'].includes(r.request().resourceType())
+                        && new URL(r.url()).hostname === 'mangafire.to') refused = r.status();
+                  });
+                  const res = await page.goto('https://mangafire.to/title/'+slug, {waitUntil:'domcontentloaded'});
+                  result = 'HTTP'+res.status();
+                  if (res.ok()) {
+                    result = 'no-filter';
+                    await page.getByText('All languages',{exact:true}).first().click();
+                    result = 'no-English';
+                    await page.getByText('English',{exact:true}).first().click();
+                    const first = page.locator('a.chapter__num').first();
+                    result = 'no-chapter';
+                    await first.locator('img[src$="/gb.png"]').waitFor({state:'attached'});
+                    const label = (await first.locator('.chapter__label').innerText()).trim();
+                    const href = await first.getAttribute('href');
+                    const number = /^Ch\.\s*(\d+(?:\.\d+)*)$/.exec(label);
+                    result = 'invalid';
+                    if (number && href?.startsWith('/title/'+slug+'/chapter/')) {
+                      result = number[1];
+                      passed++;
+                    }
+                  }
+                } catch (e) { console.log(name, result, e.name); }
+                finally { await page.close(); }
+                results.push(name+'='+(refused ? 'HTTP'+refused : result));
+                if (refused) break;
+                await new Promise(resolve=>setTimeout(resolve,1500));
+              }
+            } finally {
+              await browser.close();
+              fs.appendFileSync(process.env.GITHUB_OUTPUT,'result='+results.join(' ')+'\n');
+              if (passed !== Object.keys(titles).length) process.exitCode = 1;
+            }
+          })();
+          JS
+  report:
+    needs: catalogue
+    if: always()
+    runs-on: ubuntu-latest
+    name: Résultats ${{ needs.catalogue.outputs.result }}
+    steps:
+      - run: echo "Test terminé"
