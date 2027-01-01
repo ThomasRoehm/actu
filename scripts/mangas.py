@@ -126,8 +126,44 @@ def collect_comix(item, previous, now):
                     httpStatus=getattr(error, "code", None), error=str(error)[:180])
 
 
+def collect_mangadex(item, previous, now):
+    stamp = now.isoformat()
+    page = item["pageUrl"]
+    try:
+        series = re.fullmatch(r"https://mangadex\.org/title/([a-f0-9-]{36})", page)
+        if not series:
+            raise ValueError("Fiche MangaDex invalide")
+        url = (f"https://api.mangadex.org/manga/{series[1]}/feed?translatedLanguage%5B%5D=en"
+               "&order%5Bchapter%5D=desc&limit=10&includeExternalUrl=0")
+        response = json.loads(fetch(url, headers={"User-Agent": "Actu/1.0 (+https://thomasroehm.github.io/actu/)"}))
+        candidates = []
+        for row in response["data"]:
+            chapter = row["attributes"]
+            number = chapter.get("chapter") or ""
+            date = parse_date(chapter.get("readableAt") or chapter.get("publishAt"))
+            if (chapter.get("translatedLanguage") == "en" and not chapter.get("externalUrl")
+                    and not chapter.get("isUnavailable") and chapter.get("pages", 0) > 0
+                    and re.fullmatch(r"\d+(?:\.\d+)?", number) and date and date <= now
+                    and re.fullmatch(r"[a-f0-9-]{36}", row["id"])):
+                candidates.append((Decimal(number), date, row["id"]))
+        if not candidates:
+            raise ValueError("Aucun chapitre anglais hébergé sur MangaDex")
+        number, date, _ = max(candidates)
+        old = re.fullmatch(r"Chapter (\d+(?:\.\d+)?)", previous.get("chapter", ""))
+        if old and number < Decimal(old[1]):
+            raise ValueError("Chapitre MangaDex antérieur au dernier numéro connu")
+        return dict(item, chapter=f"Chapter {number}", url=page, ok=True, checkedAt=stamp,
+                    lastSuccessAt=stamp, publishedDate=date.date().isoformat(),
+                    firstSeenAt=previous.get("firstSeenAt", stamp) if old and number == Decimal(old[1]) else stamp)
+    except Exception as error:
+        return dict({**item, **previous}, ok=False, checkedAt=stamp,
+                    httpStatus=getattr(error, "code", None), error=str(error)[:180])
+
+
 def collect_manga(manga, previous, now, otl_dates=None):
     item = {"slug": manga["slug"], "title": manga["title"], "pageUrl": manga["pageUrl"], "source": manga["source"]}
+    if item["source"] == "mangadex":
+        return previous if recently_checked(manga, previous, now) else collect_mangadex(item, previous, now)
     if item["source"] == "comix":
         if recently_checked(manga, previous, now):
             return dict(item, **previous)
@@ -232,18 +268,18 @@ def main():
         except Exception:
             print("Dates OTL indisponibles ; conservation des dates déjà connues.", flush=True)
         time.sleep(1)
-    blocked = False
+    blocked = set()
     for manga in selection:
         previous_item = saved.get(manga["slug"], {})
         requested = not recently_checked(manga, previous_item, now)
-        if manga["source"] == "comix" and requested and blocked:
+        if requested and manga["source"] in blocked:
             item = dict({**manga, **previous_item}, ok=False, checkedAt=now.isoformat(),
-                        error="Vérification suspendue après un refus de Comix")
+                        error="Vérification suspendue après un refus de la source")
             requested = False
         else:
             item = collect_manga(manga, previous_item, now, otl_dates)
-            if manga["source"] == "comix" and requested and item.get("httpStatus") in (403, 429):
-                blocked = True
+            if requested and item.get("httpStatus") in (403, 429):
+                blocked.add(manga["source"])
         items.append(item)
         print(manga["title"] + ": " + (item.get("chapter", "Sans chapitre") if item["ok"] else item["error"]), flush=True)
         if requested:

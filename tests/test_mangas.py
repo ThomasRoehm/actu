@@ -77,6 +77,37 @@ class MangaTests(unittest.TestCase):
             self.assertEqual([m["chapter"] for m in results], ["Chapter 7", "Chapter 7"])
             self.assertFalse(any(m["ok"] for m in results))
 
+    @patch("scripts.mangas.fetch")
+    def test_mangadex_english_hosted_only(self, fetch):
+        page = "https://mangadex.org/title/72331318-7f5e-44b3-8510-12133149fde3"
+        manga = dict(self.manga, source="mangadex", pageUrl=page)
+
+        def chapter(number, **attrs):
+            return {"id": "af3ef7a7-1ce8-449e-a5c6-54dc622c0715",
+                    "attributes": {"translatedLanguage": "en", "pages": 12, "chapter": number,
+                                   "readableAt": "2026-10-20T05:30:00Z", **attrs}}
+
+        fetch.return_value = json.dumps({"data": [
+            chapter("16", externalUrl="https://example.org"), chapter("15", translatedLanguage="fr"),
+            chapter("14", isUnavailable=True), chapter("13", pages=0), chapter("12.5"), chapter("9")
+        ]})
+        old = dict(source="comix", pageUrl="https://comix.ws/title/old", chapter="Chapter 12",
+                   checkedAt=self.now.isoformat())
+        result = collect_manga(manga, old, self.now)
+        self.assertEqual(result["chapter"], "Chapter 12.5")
+        self.assertEqual(result["url"], page)
+        self.assertEqual(result["source"], "mangadex")
+        self.assertEqual(result["publishedDate"], "2026-10-20")
+        self.assertEqual(collect_manga(manga, result, self.now), result)
+        self.assertEqual(fetch.call_count, 1)
+        later = self.now + datetime.timedelta(minutes=30)
+        for data in ([], [chapter("12")]):
+            fetch.return_value = json.dumps({"data": data})
+            failed = collect_manga(manga, result, later)
+            self.assertFalse(failed["ok"])
+            self.assertEqual(failed["chapter"], "Chapter 12.5")
+            self.assertEqual(failed["lastSuccessAt"], result["lastSuccessAt"])
+
     def test_unrelated_links_are_rejected(self):
         with self.assertRaises(ValueError):
             chapter_list(b'<tr><a href="https://evil.example/c99">Chapter 99</a></tr>', self.manga)

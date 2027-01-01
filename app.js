@@ -6,6 +6,7 @@ const versions = { news: 0, mangas: 0 };
 const tabs = [...document.querySelectorAll('[data-group]')];
 const mangaSources = new Map([
   ['comix', { id: 'comix', name: 'Comix' }],
+  ['mangadex', { id: 'mangadex', name: 'MangaDex', icon: 'icons/mangadex.ico' }],
   ['otl', { id: 'otl', name: 'OTL' }],
 ]);
 const byId = (id) => document.getElementById(id);
@@ -69,7 +70,7 @@ function icon(source) {
   wrapper.textContent = source.name.charAt(0);
   const image = document.createElement('img');
   const path = source.icon || `icons/${source.id}.png`;
-  if (!/^icons\/[a-z0-9-]+\.(png|jpg)$/.test(path)) return wrapper;
+  if (!/^icons\/[a-z0-9-]+\.(png|jpg|ico)$/.test(path)) return wrapper;
   image.src = path;
   image.width = image.height = 18;
   image.decoding = 'async';
@@ -203,7 +204,7 @@ function articleLink(entry, sources, previous) {
   metadata.append(icon(source), element('span', 'article-source', source.name), time);
   let title = article.title;
   if (manga) {
-    title = manga.source === 'comix' && manga.chapter
+    title = ['comix', 'mangadex'].includes(manga.source) && manga.chapter
       ? `${manga.chapter} — ${manga.title}`
       : `${manga.title} — ${manga.chapter || 'Chapitre indisponible'}`;
   }

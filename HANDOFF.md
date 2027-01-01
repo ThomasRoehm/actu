@@ -17,7 +17,8 @@
 - Tech et Sport : articles des dernières 48 heures.
 - Bouletcorp : dernière publication conservée quelle que soit sa date.
 - Dates des mangas : si la date source est postérieure à la première observation du chapitre (`firstSeenAt`), afficher le jour local de cette observation et l’utiliser pour le tri et le compteur BD. La date source reste conservée ; une date inconnue reste inconnue. Pour les anciennes données, la dernière observation réussie sert de repli avant migration.
-- Comix et OTL : dernier chapitre disponible de chaque série, avec date si connue ; les mangas restent visibles dans BD, mélangés aux autres publications et triés par date, sans regroupement par jour. Les dates inconnues sont affichées en dernier.
+- Comix, MangaDex et OTL : dernier chapitre disponible de chaque série, avec date si connue ; les mangas restent visibles dans BD, mélangés aux autres publications et triés par date, sans regroupement par jour. Les dates inconnues sont affichées en dernier.
+- MangaDex utilise le flux officiel des chapitres anglais hébergés sur place, avec un lien vers la fiche de la série. Les numéros Comix enregistrés servent de seuil lors du changement de source.
 - Next, Microsoft Blog, Macworld, TechCrunch, Digital Minimalist et NFL ont été retirés sur demande. Windows Experience Blog a également été retiré sur demande après des refus d’accès HTTP 403 depuis GitHub Actions. Les sources d’actualités restantes sont françaises.
 - Mangas retirés : Amano Megumi wa Suki Darake! et The Monstrous New Life of the Fallen Empire's Recruit.
 - 01net, Apple Newsroom, Frandroid, BeBasket, The Verge, Maliki, NBA, Actu.fr Grand Bourgtheroulde et Le Monde ont été retirés sur demande : ne pas les réintroduire. Du code et des icônes historiques peuvent subsister sans être utilisés.
