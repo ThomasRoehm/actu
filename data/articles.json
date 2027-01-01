@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:31:10.729750+00:00",
+  "generatedAt": "2027-01-01T17:40:30.906869+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,16 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-01T17:31:10.729750+00:00"
+      "lastSuccessAt": "2027-01-01T17:40:30.906869+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "presse",
+      "title": "Chauffage : la règle des 19 °C c’est terminé, voici la recommandation des experts pour 2027",
+      "url": "https://www.presse-citron.net/chauffage-la-regle-des-19-c-cest-termine-voici-la-recommandation-des-experts-pour-2027/",
+      "publishedAt": "2027-01-01T17:25:23+00:00"
+    },
     {
       "source": "presse",
       "title": "Plus de 500 000 km sans aucune panne : voici la voiture la plus solide d’après les contrôleurs techniques",
@@ -1586,18 +1592,6 @@
       "title": "Dominick Barlow prend la lumière aux côtés des superstars des Sixers",
       "url": "https://www.basketusa.com/news/983216/dominick-barlow-prend-la-lumiere-aux-cotes-des-superstars-des-sixers/",
       "publishedAt": "2026-12-30T17:54:26+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Apple serait le plus gros vendeur d'ordinateurs personnels aux États-Unis… mais tout le monde n'est pas d'accord",
-      "url": "https://www.macg.co/mac/2026/12/apple-serait-le-plus-gros-vendeur-dordinateurs-personnels-aux-etats-unis-mais-tout-le-monde-nest-pas-daccord-313419",
-      "publishedAt": "2026-12-30T17:35:00+00:00"
-    },
-    {
-      "source": "mac4ever",
-      "title": "Pourquoi Sam Altman, le patron de ChatGPT, transforme-t-il son ranch en forteresse ?",
-      "url": "https://www.mac4ever.com/ia/199878-pourquoi-sam-altman-le-patron-de-chatgpt-transforme-t-il-son-ranch-en-forteresse",
-      "publishedAt": "2026-12-30T17:35:00+00:00"
     },
     {
       "source": "boulet",
