@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T15:01:15.647725+00:00",
+  "generatedAt": "2027-01-02T15:10:31.751332+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     },
     {
       "id": "boulet",
@@ -131,15 +131,27 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T15:01:15.647725+00:00"
+      "lastSuccessAt": "2027-01-02T15:10:31.751332+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "macg",
+      "title": "Les OS 27.3 ajoutent une signature numérique aux images passées par Apple Intelligence",
+      "url": "https://www.macg.co/intelligence-artificielle/2027/01/les-os-273-ajoutent-une-signature-numerique-aux-images-passees-par-apple-intelligence-313467",
+      "publishedAt": "2027-01-02T15:02:25+00:00"
+    },
     {
       "source": "iphon",
       "title": "iPhone et iPad : les promos App Store apps et jeux à ne pas manquer ce week-end",
       "url": "https://www.iphon.fr/post/apps-gratuites-iphone-ipad-ios",
       "publishedAt": "2027-01-02T14:59:21+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Un nouveau Zaccharie Risacher se présente à Atlanta",
+      "url": "https://www.basketusa.com/news/984075/un-nouveau-zaccharie-risacher-se-presente-a-atlanta/",
+      "publishedAt": "2027-01-02T14:56:16+00:00"
     },
     {
       "source": "presse",
@@ -1232,12 +1244,6 @@
       "title": "Santi Aldama : « On veut être le meilleur banc de la ligue »",
       "url": "https://www.basketusa.com/news/983222/santi-aldama-on-veut-etre-le-meilleur-banc-de-la-ligue/",
       "publishedAt": "2026-12-31T15:13:17+00:00"
-    },
-    {
-      "source": "iphon",
-      "title": "iPhone, iPad, Mac … Apple va lancer 15 produits en 2027 : on connaît déjà la liste",
-      "url": "https://www.iphon.fr/post/apple-15-produits-2027-liste",
-      "publishedAt": "2026-12-31T15:01:40+00:00"
     },
     {
       "source": "boulet",
