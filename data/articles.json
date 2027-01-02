@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:50:40.284753+00:00",
+  "generatedAt": "2027-01-02T06:00:55.823533+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T05:50:40.284753+00:00"
+      "lastSuccessAt": "2027-01-02T06:00:55.823533+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "basketusa",
+      "title": "L’équipe C des Mavericks gagne à son tour à Houston !",
+      "url": "https://www.basketusa.com/news/983804/lequipe-c-des-mavericks-gagne-a-son-tour-a-houston/",
+      "publishedAt": "2027-01-02T05:56:14+00:00"
+    },
+    {
+      "source": "numerama",
+      "title": "87 092 voitures électriques en décembre : un record historique en France, porté par Tesla et Renault",
+      "url": "https://www.numerama.com/vroom/2411627-87-092-voitures-electriques-en-decembre-un-record-historique-en-france-porte-par-tesla-et-renault.html",
+      "publishedAt": "2027-01-02T05:53:50+00:00"
+    },
     {
       "source": "basketusa",
       "title": "Les Spurs sortent l’appareil à raclées",
@@ -1526,30 +1538,6 @@
       "title": "Pour le patron d'Ericsson, les opérateurs télécom européens doivent fusionner pour résister à Starlink",
       "url": "https://www.generation-nt.com/actualites/starlink-ericsson-fusion-telecoms-europe-2086743",
       "publishedAt": "2026-12-31T06:15:02+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Devin Booker et Miles Bridges font tomber la foudre sur les Sixers",
-      "url": "https://www.basketusa.com/news/983244/devin-booker-et-miles-bridges-font-tomber-la-foudre-sur-les-sixers/",
-      "publishedAt": "2026-12-31T06:00:29+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Test JBL Pulse 6 : cette enceinte Bluetooth lumineuse réinvente la lampe à lave des années 90",
-      "url": "https://www.presse-citron.net/test-jbl-pulse-6-cette-enceinte-bluetooth-lumineuse-reinvente-la-lampe-a-lave-des-annees-90/",
-      "publishedAt": "2026-12-31T06:00:00+00:00"
-    },
-    {
-      "source": "macg",
-      "title": "Cyberattaques : les Français vont devoir s’habituer aux interruptions des services publics en ligne",
-      "url": "https://www.macg.co/ailleurs/2026/12/cyberattaques-les-francais-vont-devoir-shabituer-aux-interruptions-des-services-publics-en-ligne-313427",
-      "publishedAt": "2026-12-31T06:00:00+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Invaincus en décembre, les Celtics enchaînent une 13e victoire !",
-      "url": "https://www.basketusa.com/news/983273/invaincus-en-decembre-les-celtics-enchainent-une-13e-victoire-daffilee-a-chicago/",
-      "publishedAt": "2026-12-31T05:51:02+00:00"
     },
     {
       "source": "boulet",
