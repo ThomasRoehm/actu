@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:50:51.066108+00:00",
+  "generatedAt": "2027-01-02T07:00:56.783339+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "mac4ever",
@@ -85,9 +85,9 @@
       "group": "Tech",
       "language": "fr",
       "icon": "icons/mac4ever.png",
-      "ok": false,
-      "error": "<urlopen error [Errno 111] Connection refused>",
-      "lastSuccessAt": "2027-01-02T06:40:58.111565+00:00"
+      "ok": true,
+      "error": null,
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     },
     {
       "id": "boulet",
@@ -131,7 +131,7 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T06:50:51.066108+00:00"
+      "lastSuccessAt": "2027-01-02T07:00:56.783339+00:00"
     }
   ],
   "articles": [
@@ -140,6 +140,12 @@
       "title": "Un film d’animation Demon Slayer fait entièrement par IA, la fatigue qui s’installe dans WoW forever, et une mise à jour (très) attendue sur GTA 6, c’est le récap pop culture de la semaine",
       "url": "https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html",
       "publishedAt": "2027-01-02T06:45:00+00:00"
+    },
+    {
+      "source": "basketusa",
+      "title": "Paul George et les Celtics en Utah de grâce",
+      "url": "https://www.basketusa.com/news/983860/paul-george-et-les-celtics-en-utah-de-grace/",
+      "publishedAt": "2027-01-02T06:44:21+00:00"
     },
     {
       "source": "basketusa",
@@ -1508,24 +1514,6 @@
       "title": "Une entreprise qui promettait d'automatiser la chasse aux candidats avec l'IA accusée de siphonner LinkedIn et trainée en justice",
       "url": "https://www.clubic.com/actualite-646309-une-entreprise-qui-promettait-d-automatiser-la-chasse-aux-candidats-avec-l-ia-accusee-de-siphonner-linkedin-et-trainee-en-justice.html",
       "publishedAt": "2026-12-31T07:02:00+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Tickets restaurant : supermarché, plafond, dimanche, fin du papier… la loi a été votée, voici ce qui change en 2027",
-      "url": "https://www.journaldugeek.com/2026/12/31/tickets-restaurant-2027-supermarche-plafond-dimanche-fin-du-papier-voici-ce-qui-change-vraiment/",
-      "publishedAt": "2026-12-31T07:00:03+00:00"
-    },
-    {
-      "source": "basketusa",
-      "title": "Le MVP de la nuit | Miles Bridges finit l’année en beauté",
-      "url": "https://www.basketusa.com/news/983301/le-mvp-de-la-nuit-miles-bridges-finit-lannee-en-beaute/",
-      "publishedAt": "2026-12-31T06:57:22+00:00"
-    },
-    {
-      "source": "presse",
-      "title": "Les 9 films qui nous ont fait vibrer en 2026",
-      "url": "https://www.presse-citron.net/les-9-films-qui-nous-ont-fait-vibrer-en-2026/",
-      "publishedAt": "2026-12-31T06:57:03+00:00"
     },
     {
       "source": "boulet",
