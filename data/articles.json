@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:01:23.453244+00:00",
+  "generatedAt": "2027-01-02T08:10:36.981134+00:00",
   "sources": [
     {
       "id": "gnt",
@@ -10,7 +10,7 @@
       "icon": "icons/gnt.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "clubic",
@@ -21,7 +21,7 @@
       "icon": "icons/clubic.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "numerama",
@@ -32,7 +32,7 @@
       "icon": "icons/numerama.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "jdg",
@@ -43,7 +43,7 @@
       "icon": "icons/jdg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "presse",
@@ -54,7 +54,7 @@
       "icon": "icons/presse.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "iphon",
@@ -65,7 +65,7 @@
       "icon": "icons/iphon.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "macg",
@@ -76,7 +76,7 @@
       "icon": "icons/macg.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "mac4ever",
@@ -87,7 +87,7 @@
       "icon": "icons/mac4ever.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "korben",
@@ -98,7 +98,7 @@
       "icon": "icons/korben.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "basketusa",
@@ -109,7 +109,7 @@
       "icon": "icons/basketusa.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "tda",
@@ -120,7 +120,7 @@
       "icon": "icons/tda.png",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     },
     {
       "id": "boulet",
@@ -131,10 +131,22 @@
       "icon": "icons/boulet.jpg",
       "ok": true,
       "error": null,
-      "lastSuccessAt": "2027-01-02T08:01:23.453244+00:00"
+      "lastSuccessAt": "2027-01-02T08:10:36.981134+00:00"
     }
   ],
   "articles": [
+    {
+      "source": "clubic",
+      "title": "Le patron de l'IA de Microsoft prévoit que la plupart des tâches de bureau seront automatisées d'ici août 2027",
+      "url": "https://www.clubic.com/actualite-646450-microsoft-ia-mustafa-suleyman-taches-bureau-automatisees-aout-2027.html",
+      "publishedAt": "2027-01-02T08:05:00+00:00"
+    },
+    {
+      "source": "jdg",
+      "title": "Anthropic demande à Claude de dénoncer ses collègues IA en cas de dérapage",
+      "url": "https://www.journaldugeek.com/2027/01/02/anthropic-demande-a-claude-de-denoncer-ses-collegues-ia-en-cas-de-derapage/",
+      "publishedAt": "2027-01-02T08:02:39+00:00"
+    },
     {
       "source": "mac4ever",
       "title": "L’app Mac du jour : Ardia, remplaçant open-source d’Arc",
@@ -1478,18 +1490,6 @@
       "title": "Une nouvelle version d’Avengers: Doomsday arrive au cinéma",
       "url": "https://www.numerama.com/pop-culture/2410839-une-nouvelle-version-davengers-doomsday-arrive-au-cinema.html",
       "publishedAt": "2026-12-31T08:10:39+00:00"
-    },
-    {
-      "source": "gnt",
-      "title": "Télépaiement des amendes : amendes.gouv.fr rouvre avec un délai de grâce",
-      "url": "https://www.generation-nt.com/actualites/telepaiement-amendes-reouverture-antai-delai-grace-2086789",
-      "publishedAt": "2026-12-31T08:05:01+00:00"
-    },
-    {
-      "source": "jdg",
-      "title": "Gaz, timbres, tabac, mutuelle… Tout ce qui va augmenter en 2027",
-      "url": "https://www.journaldugeek.com/2026/12/31/gaz-timbres-tabac-mutuelle-tout-ce-qui-va-augmenter-en-2027/",
-      "publishedAt": "2026-12-31T08:02:50+00:00"
     },
     {
       "source": "boulet",
